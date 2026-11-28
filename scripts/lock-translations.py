@@ -9,8 +9,8 @@ import dateutil
 
 TX_TOKEN = os.getenv("TX_TOKEN")
 RESOURCES_URL = "https://rest.api.transifex.com/resources"
-PROJECT_FILTER_PARAM = {"filter[project]": "o:wpilib:p:frc-docs"}
-PROJECT_DELETE_PARAM = {"o:wpilib:p:frc-docs:r:"}  # resource slug appended to end
+PROJECT_FILTER_PARAM = {"filter[project]": "o:wpilib:p:wpilib-docs"}
+PROJECT_DELETE_PARAM = {"o:wpilib:p:wpilib-docs:r:"}  # resource slug appended to end
 
 lock_json = {
     "data": {

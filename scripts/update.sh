@@ -5,14 +5,14 @@ set -ex
 
 LANG_TO_PULL=${1:-'fr_CA,es_MX,zh_CN,tr_TR,he_IL,pt,ja'}
 LANG_MAP='es_MX: es, fr_CA: fr, he_IL: he, tr_TR: tr'
-MAINPROJECT=frc-docs
+MAINPROJECT=wpilib-docs
 ORGANIZATION=wpilib
 
 # Set working directory to repo root
 cd `dirname $0`/..
 
 # Create POT Files
-uv run --project frc-docs sphinx-build -T -b gettext $MAINPROJECT/source locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext $MAINPROJECT/source locale/pot
 
 # Update .tx/config
 rm .tx/config

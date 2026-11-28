@@ -11,7 +11,7 @@ import os
 
 BASEDIR = os.path.dirname(os.path.abspath(__file__))
 
-exec(open(os.path.join(BASEDIR, "frc-docs/source/conf.py")).read(), globals())
+exec(open(os.path.join(BASEDIR, "wpilib-docs/source/conf.py")).read(), globals())
 
 locale_dirs = [os.path.join(BASEDIR, "locale/")]
 gettext_compact = False
@@ -20,7 +20,7 @@ setup_original = setup
 
 
 def setup(app):
-    app.srcdir = os.path.join(BASEDIR, "frc-docs/source/")
+    app.srcdir = os.path.join(BASEDIR, "wpilib-docs/source/")
     app.confdir = app.srcdir
 
     setup_original(app)

@@ -1,23 +1,23 @@
-![Update Translations](https://github.com/wpilibsuite/frc-docs-translations/workflows/Update%20Translations/badge.svg)
+![Update Translations](https://github.com/wpilibsuite/wpilib-docs-translations/workflows/Update%20Translations/badge.svg)
 
-# frc-docs-translations
+# wpilib-docs-translations
 This is the central repository that RTD points toward to view translations.
 
 ## Interested in Translating?
 
-Please visit the translation guide [here](https://docs.wpilib.org/en/latest/docs/contributing/frc-docs/translations.html)
+Please visit the translation guide [here](https://docs.wpilib.org/en/latest/docs/contributing/wpilib-docs/translations.html)
 
 ## Building Locally
 
-First, install the frc-docs build prerequisites listed [here](https://docs.wpilib.org/en/stable/docs/contributing/frc-docs/build-instructions.html#prerequisites).
+First, install the wpilib-docs build prerequisites listed [here](https://docs.wpilib.org/en/stable/docs/contributing/wpilib-docs/build-instructions.html#prerequisites).
 
 Clone this repo using the following command:
 
-- ``git clone --recurse-submodules https://github.com/wpilibsuite/frc-docs-translations.git``
+- ``git clone --recurse-submodules https://github.com/wpilibsuite/wpilib-docs-translations.git``
 
 Translated documents can be built by running
 
-- ``uv run --project frc-docs sphinx-build -D language=LANG -b html . _build/html``
+- ``uv run --project wpilib-docs sphinx-build -D language=LANG -b html . _build/html``
 
 where ``LANG`` is the locale code of your language. You can view a list of supported locales, by checking the ``locale`` directory.
 
@@ -52,7 +52,7 @@ Install the Transifex CLI following the [installation instructions](https://deve
 The first step is to generate all translatable files from Sphinx. This can be done with the ``gettext`` builder. Type the below command to generate translatable POT files.
 
 ```
-uv run --project frc-docs sphinx-build -T -b gettext frc-docs/source locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext wpilib-docs/source locale/pot
 ```
 
 Go ahead and run the below command to save your transifex token to the python transifex client.
@@ -66,7 +66,7 @@ This will bring up a prompt where you can paste in your API token.
 Now we need to grab a list of currently used resources (and their slugs) to grab from transifex. Go ahead and run the command below to do that.
 
 ```
-uvx sphinx-intl update-txconfig-resources -p locale/pot -d locale --transifex-project-name frc-docs
+uvx sphinx-intl update-txconfig-resources -p locale/pot -d locale --transifex-project-name wpilib-docs
 ```
 
 In the translation project directory, the below command can be used to grab all reviewed French (Canada) translations.
