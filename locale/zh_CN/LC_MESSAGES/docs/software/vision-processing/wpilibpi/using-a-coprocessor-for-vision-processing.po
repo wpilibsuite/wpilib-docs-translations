@@ -3,16 +3,82 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Atlus Zhang <atluslan@yahoo.co.jp>, 2021
+# Ran Xin <xinryanryan@outlook.com>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Ran Xin <xinryanryan@outlook.com>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:4
+msgid "Using a Coprocessor for vision processing"
+msgstr "使用协同处理器的视觉处理"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:13
+msgid "Strategy"
+msgstr "策略"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:14
+msgid ""
+"Generally the idea is to set up the coprocessor with the required software "
+"that generally includes:"
+msgstr "我们需要一款对应的软件来设置我们的协同处理器，一般包括有："
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:16
+msgid "OpenCV - the open source computer vision library"
+msgstr "OpenCV - 一个开源的计算机视觉库"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:18
+msgid ""
+"Camera server library - to handle the camera connections and publish streams"
+" that can be viewed on a dashboard"
+msgstr "Camera server library（摄像头服务器库） - 用于摄像头的连接与传输视频流以确保在控制面板上能看到视频"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:19
+msgid ""
+"The language library for whatever computer language is used for the vision "
+"program"
+msgstr "语言库（对应视觉程序的编程语言）"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:20
+msgid "The actual vision program that does the object detection"
+msgstr "你的程序（能探测到物体的那种）"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:27
+msgid "Network diagram with the coprocessor and roboRIO on the same network."
+msgstr "协处理器和 roboRIO 在同一网络上的网络图。"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:31
+msgid "Streaming camera data to the dashboard"
+msgstr "将视频流传输至控制面板"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:32
+msgid ""
+"It is often desirable to simply stream the camera data to the dashboard over"
+" the robot network. In this case one or more camera connections can be sent "
+"to the network and viewed on a dashboard such as Shuffleboard or a web "
+"browser. Using Shuffleboard has the advantage of having easy controls to set"
+" the camera resolution and bit rate as well as integrating the camera "
+"streams with other data sent from the robot."
+msgstr ""
+"我们通常会简单地将摄像头的数据直接通过机器人的网络传到控制面板。使用以上方法，我们可以将一个或多个视频流传输到网络并且通过例如Shuffleboard或网页浏览器在控制面板上显示。使用Shuffleboard的好处有几点：1、便于调整摄像头的分辨率；2、便于调整摄像头的比特率；3、可以将视频流与其他数据一起传输给机器人。"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:37
+msgid ""
+"It is also possible to process images and add annotation to the image, such "
+"as target lines or boxes showing what the image processing code has detected"
+" then send it forward to the dashboard to make it easier for operators to "
+"see a clear picture of what's around the robot."
+msgstr "同时，我们也可以在处理图像时添加注释并传输到控制面板，例如目标的线或是盒子，如此以便于操控手们看清机器人周围的情况。"

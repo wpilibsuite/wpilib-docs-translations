@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Deniz Şentürk, 2025\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -441,16 +441,6 @@ msgstr ""
 "tablosuna bakın. PCM hatalarının çözümü hakkında daha fazla bilgi için PCM "
 "Kullanıcı Kılavuzuna bakın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
-msgid ""
-"Note that the No CAN Comm fault will not occur only if the device cannot "
-"communicate with any other device, if the PCM and PDP can communicate with "
-"each other, but not the roboRIO."
-msgstr ""
-"CAN İletişimi Yok arızasının sadece cihaz başka bir cihazla iletişim "
-"kuramazsa değil, PCM ve PDP birbirleriyle iletişim kurup roboRIO ile "
-"iletişim kuramazsa da ortaya çıkacağına dikkat edin."
-
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
 msgid "PCM LED Special States Table"
 msgstr "PCM LED Özel Durum Tablosu"
@@ -667,7 +657,6 @@ msgid "Full forward output"
 msgstr "Tam ileri çıkış"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
 msgid "Proportional to forward output voltage"
 msgstr "İleri çıkış voltajı ile orantılı"
@@ -676,6 +665,11 @@ msgstr "İleri çıkış voltajı ile orantılı"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
 msgid "Full reverse output"
 msgstr "Tam ters çıkış"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+msgid "Proportional to reverse output voltage"
+msgstr "Geri çıkış voltajı ile orantılı"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
 msgid ""
@@ -702,10 +696,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:456
 msgid "Talon Motor Controller"
 msgstr "Talon Motor Sürücüsü"
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
-msgid "Proportional to reverse output voltage"
-msgstr "Geri çıkış voltajı ile orantılı"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "No CAN devices are connected"

@@ -3,16 +3,135 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Sidney Lavoie, 2022
+# Marc Lalonde, 2023
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2022-08-20 04:15+0000\n"
+"Last-Translator: Marc Lalonde, 2023\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:4
+msgid "Common Control Loop Tuning Issues"
+msgstr "Problèmes de réglage de boucles de contrôle communs"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:6
+msgid ""
+"There are a number of common issues which can arise while tuning feedforward"
+" and feedback controllers."
+msgstr ""
+"Plusieurs problèmes courants peuvent survenir lors du réglage de contrôleurs"
+" prédictifs et à rétroaction"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:9
+msgid "Integral Term Windup"
+msgstr "Emballement du terme Intégral"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:11
+msgid ""
+"Beware that if :math:`K_i` is too large, integral windup can occur. "
+"Following a large change in :term:`setpoint`, the integral term can "
+"accumulate an error larger than the maximal :term:`control effort`. As a "
+"result, the system overshoots and continues to increase until this "
+"accumulated error is unwound."
+msgstr ""
+"Sachez que si :math:`K_i` est trop grand, un emballement intégral peut se "
+"produire. Suite à un changement important du :term:`Point de consigne`, le "
+"terme intégral peut accumuler une erreur plus grande que l’ :term:`Entrée "
+"contrôlée` maximale. Par conséquent, le système dépasse les bornes et "
+"continue d'augmenter jusqu'à ce que cette erreur accumulée soit supprimée."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:13
+msgid "There are a few ways to mitigate this:"
+msgstr "Il y a quelques manières de limiter cela:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:15
+msgid "Decrease the value of :math:`K_i`, down to zero if possible."
+msgstr "Diminuer la valeur de :math:`K_i`, à zéro, si possible"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:16
+msgid ""
+"Add logic to reset the integrator term to zero if the :term:`output` is too "
+"far from the :term:`setpoint`. Some smart motor controllers and WPILib's "
+"``PIDController`` implement this with a ``setIZone()`` method."
+msgstr ""
+"Ajouter un contrôle logique pour retourner le terme intégrateur à zéro, si "
+"le :term:`output` est trop éloigné du :term:`setpoint`. Certains contrôleurs"
+" de moteurs intelligents et la classe PIDController de WPILib implémentent "
+"ceci avec une méthode ``setIZone()``."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:17
+msgid ""
+"Cap the integrator at some maximum value. WPILib's ``PIDController`` "
+"implements this with the ``setIntegratorRange()`` method."
+msgstr ""
+"Limiter l'intégrateur à une valeur maximale. Le ``PIDController`` de la "
+"WPILib implémente ceci avec la méthode ``setIntegratorRange()``."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:22
+msgid "Voltage Sag"
+msgstr "Affaissement du voltage"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:24
+msgid ""
+"When we operate mechanisms on our robot, we draw current from its battery.  "
+"This causes the available \"bus voltage\" that all the robot mechanisms "
+"operate off of to drop.  This means that the performance of our mechanisms "
+"will vary depending on the loading and action of the robot - this is not "
+"ideal."
+msgstr ""
+"Lorsque nous opérons des mécanismes sur notre robot, nous débitons du "
+"courant de sa batterie. Ceci cause une baisse dans le voltage disponible sur"
+" le bus d'alimentation commun du robot. Cela signifie que la performance de "
+"nos mécanismes va varier selon la charge et l'action du robot - cela n'est "
+"pas idéal."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:28
+msgid ""
+"Keep in mind that voltage compensation cannot increase the voltage applied "
+"to the motor beyond what is available on the bus - if your actuator is "
+"saturating (described below), you'll have to account for that separately."
+msgstr ""
+"Gardez en tête que la compensation de tension ne peut pas augmenter la "
+"tension appliquée au moteur plus haut que ce qui est disponible sur le bus -"
+" si votre actuateur est en saturation (décrit ci-bas), vous devrez prendre "
+"cela en compte séparément."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:31
+msgid "Actuator Saturation"
+msgstr "Saturation de l'actuateur"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:35
+msgid ""
+"If our control gains are too aggressive, our control algorithm might try to "
+"move the mechanism faster than it is capable of actually going.  In this "
+"case, the mechanism will \"saturate\", and behave as if the control gains "
+"were smaller than they are.  This might adversely affect control response "
+"(i.e., result in errors and instability)."
+msgstr ""
+"Si nos gains de contrôle sont trop agressifs, notre algorithme de contrôle "
+"pourrait tenter de bouger le mécanisme plus loin que son étendue de "
+"mouvement. Dans ce cas, le mécanisme va se \"saturer\" et se comporter comme"
+" si les gains de contrôle étaient plus petits qu'ils ne le sont. Cela peut "
+"négativement impacter la réponse adverse de contrôle (ex: résulter en des "
+"erreurs et une instabilité)."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:37
+msgid ""
+"If you are encountering problems with actuator saturation, consider "
+"modifying your mechanism gearing or powering it with a bigger motor."
+msgstr ""
+"Si vous rencontrez des problèmes de saturation d'actuateur, pensez à "
+"modifier votre mécanisme, en changeant son rapport d'engrenage ou en "
+"l'alimentant par un moteur plus puissant. "

@@ -3,16 +3,64 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2022
+# Marc Lalonde, 2023
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2022-01-10 04:14+0000\n"
+"Last-Translator: Marc Lalonde, 2023\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:14
+msgid ""
+"At the most basic level, the :ref:`Riolog <docs/software/vscode-"
+"overview/viewing-console-output:Viewing Console Output>` provides support "
+"for viewing print statements from robot code.  This is useful for on-the-fly"
+" debugging of problematic code, but does not scale as console interfaces are"
+" not suitable for rich data streams."
+msgstr ""
+"Au niveau le plus élémentaire, le :ref:`Riolog <docs/software/vscode-"
+"overview/viewing-console-output:Viewing Console Output>` gère l’affichage "
+"des instructions d’impression en provenance du code du robot. Cette "
+"fonctionnalité est utile pour le débogage à la volée d'un code présentant "
+"des erreurs, mais ne permet pas la mise à l’échelle car les interfaces de "
+"console ne conviennent pas aux flux importants de données."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:18
+msgid "``boolean``"
+msgstr "``boolean``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:19
+msgid "``boolean[]``"
+msgstr "``boolean[]``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:20
+msgid "``double``"
+msgstr "``double``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:21
+msgid "``double[]``"
+msgstr "``double[]``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:22
+msgid "``string``"
+msgstr "``string``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:23
+msgid "``string[]``"
+msgstr "``string[]``"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/telemetry.rst:24
+msgid "``byte[]``"
+msgstr "``byte[]``"

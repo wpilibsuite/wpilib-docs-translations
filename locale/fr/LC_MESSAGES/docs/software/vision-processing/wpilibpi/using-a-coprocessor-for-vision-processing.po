@@ -3,16 +3,100 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Austin Shalit <austinshalit@gmail.com>, 2020
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:4
+msgid "Using a Coprocessor for vision processing"
+msgstr "Utilisation d'un coprocesseur pour le traitement de la vision"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:13
+msgid "Strategy"
+msgstr "Stratégie"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:14
+msgid ""
+"Generally the idea is to set up the coprocessor with the required software "
+"that generally includes:"
+msgstr ""
+"Généralement, l'idée est de configurer le coprocesseur avec le logiciel "
+"requis qui comprend généralement:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:16
+msgid "OpenCV - the open source computer vision library"
+msgstr "OpenCV - la librairie de vision par ordinateur "
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:18
+msgid ""
+"Camera server library - to handle the camera connections and publish streams"
+" that can be viewed on a dashboard"
+msgstr ""
+"Bibliothèque de serveurs de caméras - pour gérer les connexions de caméras "
+"et publier des flux pouvant être affichés sur un tableau de bord"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:19
+msgid ""
+"The language library for whatever computer language is used for the vision "
+"program"
+msgstr ""
+"Les librairies associés au langage informatique utilisé pour le programme de"
+" vision"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:20
+msgid "The actual vision program that does the object detection"
+msgstr "Le programme spécifique de vision qui fait la détection d'objet"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:27
+msgid "Network diagram with the coprocessor and roboRIO on the same network."
+msgstr ""
+"Diagramme de réseau avec le coprocesseur et le roboRIO sur le même réseau."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:31
+msgid "Streaming camera data to the dashboard"
+msgstr "Diffuser des données de la caméra vers le tableau de bord"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:32
+msgid ""
+"It is often desirable to simply stream the camera data to the dashboard over"
+" the robot network. In this case one or more camera connections can be sent "
+"to the network and viewed on a dashboard such as Shuffleboard or a web "
+"browser. Using Shuffleboard has the advantage of having easy controls to set"
+" the camera resolution and bit rate as well as integrating the camera "
+"streams with other data sent from the robot."
+msgstr ""
+"Il est souvent souhaitable de simplement diffuser les données de la caméra "
+"sur le tableau de bord via le réseau du robot. Dans ce cas, une ou plusieurs"
+" connexions de caméra peuvent être envoyées au réseau et affichées sur un "
+"tableau de bord tel que Shuffleboard ou un navigateur Web. L'utilisation de "
+"Shuffleboard donne l'avantage d'avoir accès à des commandes faciles pour "
+"régler la résolution de la caméra et le débit binaire ainsi que d'intégrer "
+"les flux de caméra avec d'autres données envoyées par le robot."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:37
+msgid ""
+"It is also possible to process images and add annotation to the image, such "
+"as target lines or boxes showing what the image processing code has detected"
+" then send it forward to the dashboard to make it easier for operators to "
+"see a clear picture of what's around the robot."
+msgstr ""
+"Il est également possible de traiter des images et d'ajouter des annotations"
+" à l'image, telles que des lignes ou des boîtes cibles montrant ce que le "
+"code de traitement d'image a détecté, puis de l'envoyer vers le tableau de "
+"bord pour permettre aux opérateurs de voir plus clairement ce qui se trouve "
+"autour du robot."

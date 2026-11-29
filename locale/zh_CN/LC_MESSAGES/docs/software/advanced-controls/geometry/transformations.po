@@ -3,16 +3,66 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# 楚涵 张 <zhangchuhan1210@126.com>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-06-26 02:40+0000\n"
+"Last-Translator: 楚涵 张 <zhangchuhan1210@126.com>, 2020\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:2
+msgid "Transformations"
+msgstr "转变"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:5
+msgid "Translation2d"
+msgstr "Translation2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:7
+msgid ""
+"Operations on a ``Translation2d`` perform operations to the vector "
+"represented by the ``Translation2d``."
+msgstr "在Translation2d上的操作对由Translation2d表示的向量执行操作。"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:13
+msgid ""
+"Rotation: Rotation of a ``Translation2d`` by a counter-clockwise rotation "
+":math:`\\theta` about the origin can be performed by using ``rotateBy``. "
+"This is equivalent to multiplying the vector by the matrix "
+":math:`\\begin{bmatrix} cos\\theta & -sin\\theta \\\\ sin\\theta & "
+"cos\\theta \\end{bmatrix}`"
+msgstr ""
+"旋转：通过使用“ "
+"rotateBy”，可以绕着原点逆时针旋转``Translation2d”。这相当于将向量乘以矩阵：math:`\\begin{bmatrix} "
+"cos\\theta & -sin\\theta \\\\ sin\\theta & cos\\theta \\end{bmatrix}`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:17
+msgid "Rotation2d"
+msgstr "Rotation2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:19
+msgid ""
+"Transformations for ``Rotation2d`` are just arithmetic operations on the "
+"angle measure represented by the ``Rotation2d``."
+msgstr "``Rotation2d''的转换只是对由``Rotation2d``表示的角度度量的算术运算。"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:27
+msgid "Transform2d and Twist2d"
+msgstr "Transform2d and Twist2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:35
+msgid ""
+"For nonholonomic drivetrains, the y component of a ``Twist2d`` should always"
+" be 0."
+msgstr "对于非完整的传动系统，``Twist2d''的y分量应始终为0。"

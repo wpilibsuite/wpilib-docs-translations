@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Sidney Lavoie, 2022\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -606,16 +606,6 @@ msgstr ""
 "sur la résolution des problèmes avec le PCM, consulter le manuel utilisateur"
 " du PCM."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
-msgid ""
-"Note that the No CAN Comm fault will not occur only if the device cannot "
-"communicate with any other device, if the PCM and PDP can communicate with "
-"each other, but not the roboRIO."
-msgstr ""
-"Noter que l'erreur No CAN Comm ou Aucune communication CAN ne s'affichera "
-"pas si le PCM ne peut communiquer avec aucune autre composante, si le PCM et"
-" le PDP peuvent communiquer entre eux, mais pas le roboRIO"
-
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
 msgid "PCM LED Special States Table"
 msgstr "États particuliers des témoins du PCM"
@@ -902,7 +892,6 @@ msgid "Full forward output"
 msgstr "Avant (pleine puissance)"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
 msgid "Proportional to forward output voltage"
 msgstr "Proportionnel au voltage de sortie (avant)"
@@ -911,6 +900,11 @@ msgstr "Proportionnel au voltage de sortie (avant)"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
 msgid "Full reverse output"
 msgstr "Arrière (pleine puissance)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+msgid "Proportional to reverse output voltage"
+msgstr "Proportionnel au voltage de sortie (arrière)"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
 msgid ""
@@ -945,10 +939,6 @@ msgid ""
 msgstr ""
 "Contrôleur de moteur Talon avec une seule DEL multicolore dans le coin "
 "inférieur droit."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
-msgid "Proportional to reverse output voltage"
-msgstr "Proportionnel au voltage de sortie (arrière)"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "No CAN devices are connected"

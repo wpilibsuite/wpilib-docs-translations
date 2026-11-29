@@ -3,16 +3,98 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Duru Ünlü <aodunlu@gmail.com>, 2020
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-06-12 20:56+0000\n"
+"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:4
+msgid "What is Vision?"
+msgstr "Vision nedir?"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:6
+msgid ""
+"Vision in FRC\\ |reg| uses a camera connected to the robot in order to help "
+"teams score and drive, during both the autonomous and teleoperated periods."
+msgstr ""
+"FRC'de vizyon \\ |reg| ekiplerin hem otonom hem de teleoperasyon "
+"dönemlerinde gol atmasına ve sürüş yapmasına yardımcı olmak için robota "
+"bağlı bir kamera kullanır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:9
+msgid "Vision Methods"
+msgstr "Görme Yöntemleri"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:14
+msgid "Streaming"
+msgstr "Yayın Akışı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:16
+msgid ""
+"This method involves streaming the camera to the Driver Station so that the "
+"driver and manipulator can get visual information from the robot's point of "
+"view. This method is simple and takes little time to implement, making it a "
+"good option if you do not need features of vision processing."
+msgstr ""
+"Bu yöntem, sürücünün ve manipülatörün robotun bakış açısından görsel "
+"bilgileri alabilmesi için kameranın Sürücü İstasyonuna aktarılmasını içerir."
+" Bu yöntem basittir ve uygulanması çok az zaman alır, bu da görme işleme "
+"özelliklerine ihtiyacınız yoksa iyi bir seçenektir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:18
+msgid ""
+":ref:`Streaming using the roboRIO <docs/software/vision-"
+"processing/roborio/using-the-cameraserver-on-the-roborio:Using the "
+"CameraServer on the roboRIO>`"
+msgstr ""
+":ref: `roboRIO <docs/software/vision-processing/roborio/using-the-"
+"cameraserver-on-the-roborio:Using the CameraServer on the roboRIO> "
+"kullanarak yayın yapma`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:21
+msgid "Processing"
+msgstr "İşleme"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:25
+msgid ""
+":ref:`Vision Processing with Raspberry Pi <docs/software/vision-"
+"processing/wpilibpi/index:Vision with WPILibPi>`"
+msgstr ""
+"Raspberry Pi ile Görüntü İşleme :ref:`Vision Processing with Raspberry Pi "
+"<docs/software/vision-processing/wpilibpi/index:Vision with WPILibPi>`."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:26
+msgid ""
+":ref:`Vision Processing with the roboRIO <docs/software/vision-"
+"processing/roborio/using-the-cameraserver-on-the-roborio:Advanced Camera "
+"Server Program>`"
+msgstr ""
+":ref:` roboRIO <docs/software/vision-processing/roborio/using-the-"
+"cameraserver-on-the-roborio:Advanced Camera Server Program> ile Görüntü "
+"İşleme`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:28
+msgid ""
+"For additional information on the pros and cons of using a coprocessor for "
+"vision processing, see the next page, :ref:`docs/software/vision-"
+"processing/introduction/strategies-for-vision-programming:Strategies for "
+"Vision Programming`."
+msgstr ""
+"Görsel işleme için bir yardımcı işlemci kullanmanın artıları ve eksileri "
+"hakkında ek bilgi için sonraki sayfaya bakın :ref:`docs / software / vision-"
+"processing / Introduction / Strategies-for-vision-programlama: Strategies "
+"for Vision Programming`."

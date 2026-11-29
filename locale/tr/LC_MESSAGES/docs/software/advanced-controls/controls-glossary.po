@@ -3,16 +3,322 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
+# ceren oktemer <ceren.oktemer@gmail.com>, 2021
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2021-04-03 04:10+0000\n"
+"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:4
+msgid "Controls Glossary"
+msgstr "Kontroller Sözlüğü"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:19
+msgid "control effort"
+msgstr "Kontrol çabası - control effort"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:22
+msgid "control law"
+msgstr "Kontrol kanunu - control law"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:24
+msgid ""
+"A mathematical formula that generates :term:`inputs <input>` to drive a "
+":term:`system` to a desired :term:`state`, given the current :term:`state`. "
+"A common example is the control law :math:`\\mathbf{u} = \\mathbf{K(r - x)}`"
+msgstr ""
+"Varolan :term:`state` dikkate alınarak  bir :term:`system` i istenilen "
+":term:`state` a getirmek için gerekli  :term:`inputs <input>` ları üreten "
+"matematiksel formüldür. Yaygın bir kontrol yasası  örneği :math:`\\mathbf{u}"
+" = \\mathbf{K(r - x)}`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:25
+msgid "controller"
+msgstr "Kontrolör - Controller"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:27
+msgid ""
+"Used in position or negative feedback with a :term:`plant` to bring about a "
+"desired :term:`system state <state>` by driving the difference between a "
+":term:`reference` signal and the :term:`output` to zero."
+msgstr ""
+":term:`reference`  sinyali ile :term:`output` arasındaki farkı sıfıra "
+"sürerek istenen :term:`system state <state>` yi oluşturmak için "
+":term:`plant` i pozisyonlamak veya negatif geri beslemede kullanılır ."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:37
+msgid "dynamics"
+msgstr "dinamikler - dynamics"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:39
+msgid ""
+"A branch of physics concerned with the motion of bodies under the action of "
+"forces. In modern control, systems evolve according to their dynamics."
+msgstr ""
+"Kuvvetlerin etkisi altındaki cisimlerin hareketiyle ilgilenen bir fizik "
+"dalı. Modern kontrolde sistemler dinamiklerine göre gelişir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:43
+msgid "error"
+msgstr "hata - error"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:45
+msgid ""
+":term:`Reference <reference>` minus an :term:`output` or :term:`state`."
+msgstr ""
+":term:`Reference <reference>` minus an :term:`output`  veya :term:`state`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:52
+msgid "gain"
+msgstr "kazanç - gain"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:61
+msgid "hidden state"
+msgstr "gizli durum - hidden state"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:63
+msgid ""
+"A :term:`state` that cannot be directly measured, but whose :term:`dynamics`"
+" can be related to other states."
+msgstr ""
+":term:`state` terimi doğrudan ölçülemeyen, ancak :term:`dynamics` terimi "
+"diğer durumlarla ilgili olabilen durum."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:64
+msgid "input"
+msgstr "giriş - input"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:66
+msgid ""
+"An input to the :term:`plant` (hence the name) that can be used to change "
+"the :term:`plant's <plant>` :term:`state`."
+msgstr ""
+":term:`plant'in <plant>` :term:`state` - durumu değiştirmek için "
+"kullanılabilen :term:`plant` (adı ile ilgili) için bir girdi."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:67
+msgid "Ex. A flywheel will have 1 input: the voltage of the motor driving it."
+msgstr "Örn. Bir tekerleği kontrol eden motorun: 1 voltaj girişi olacaktır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:68
+msgid ""
+"Ex. A drivetrain might have 2 inputs: the voltages of the left and right "
+"motors."
+msgstr ""
+"Örn. Bir sürüş tasarımının, sol ve sağ motorların voltajları olarak: 2 "
+"girişi olabilir ."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:70
+msgid ""
+"Inputs are often represented by the variable :math:`\\mathbf{u}`, a column "
+"vector with one entry per :term:`input` to the :term:`system`."
+msgstr ""
+"Girişler genellikle :math:`\\mathbf{u}` değişkeni ile temsil edilir, sütun "
+"vektörü :term:`system` için :term:`input` başına bir giriş içerir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:77
+msgid "measurement"
+msgstr "ölçüm - measurement"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:79
+msgid ""
+"Measurements are :term:`outputs <output>` that are measured from a "
+":term:`plant`, or physical system, using sensors."
+msgstr ""
+"Ölçümler şunlardır  :term:`outputs <output>` , sensörler kullanılarak bir "
+":term:`plant` veya fiziksel sistemden ölçülür."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:80
+msgid "model"
+msgstr "model"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:83
+msgid "observer"
+msgstr "onserver - gözlemci"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:85
+msgid ""
+"In control theory, a system that provides an estimate of the internal "
+":term:`state` of a given real :term:`system` from measurements of the "
+":term:`input` and :term:`output` of the real :term:`system`. WPILib includes"
+" a Kalman Filter class for observing linear systems, and "
+"ExtendedKalmanFilter and UnscentedKalmanFilter classes for nonlinear "
+"systems."
+msgstr ""
+"Kontrol teorisinde, gerçek bir :term:`system` in dahili :term:`state` için "
+"verilen gerçek :term:`input` ve :term:`output` ölçümlerinden tahmini "
+":term:`state` sağlayan bir sistemdir. WPILib, doğrusal sistemleri "
+"gözlemlemek için bir Kalman Filtresi sınıfı ve doğrusal olmayan sistemler "
+"için ExtendedKalmanFilter ve UnscentedKalmanFilter sınıflarını içerir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:89
+msgid "output"
+msgstr "çıktı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:102
+msgid "plant"
+msgstr "plant - tesis"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:104
+msgid "The :term:`system` or collection of actuators being controlled."
+msgstr ":term:`system` veya kontrol edilen aktüatörlerin toplamı."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:105
+msgid "process variable"
+msgstr "süreç değişkeni - process variable"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:107
+msgid ""
+"The term used to describe the output of a :term:`plant` in the context of "
+"PID control."
+msgstr ""
+"PID kontrolü bağlamında  :term:`plant` in çıktısını açıklamak için "
+"kullanılan terim."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:112
+msgid "reference"
+msgstr "referans - reference"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:114
+msgid ""
+"The desired state. This value is used as the reference point for a "
+"controller's error calculation."
+msgstr ""
+"İstenilen durum. Bu değer, bir kontrol cihazının hata hesaplaması için "
+"referans noktası olarak kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:115
+msgid "rise time"
+msgstr "Yükseliş zamanı - rise time"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:117
+msgid ""
+"The time a :term:`system` takes to initially reach the :term:`reference` "
+"after applying a :term:`step input`."
+msgstr ""
+": term: \"system\", a: term: \"step input\" uygulandıktan sonra: term: "
+"\"reference\" ye ulaşmak için gereken süre."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:121
+msgid "setpoint"
+msgstr "ayar noktası - set point"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:123
+msgid "The term used to describe the :term:`reference` of a PID controller."
+msgstr ""
+"Bir PID kontrolörünün :term:`reference` nı açıklamak için kullanılan terim."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:124
+msgid "settling time"
+msgstr "yerleşme zamanı - settling time"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:126
+msgid ""
+"The time a :term:`system` takes to settle at the :term:`reference` after a "
+":term:`step input` is applied."
+msgstr ""
+":term:`step input` uygulandıktan sonra :term:`system` in :term:`reference` "
+"ye yerleşmesi için geçen süre."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:130
+msgid "state"
+msgstr "durum - state"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:134
+msgid ""
+"Ex. An elevator system might have the states :math:`\\begin{bmatrix} "
+"\\text{position} \\\\ \\text{velocity} \\end{bmatrix}` to describe its "
+"current height and velocity."
+msgstr ""
+"Örn. Bir elevator sistemi şu durumlara sahip olabilir, mevcut yüksekliğini "
+"ve hızını tanımlamak için :math:`\\begin{bmatrix} \\text{position} \\\\ "
+"\\text{velocity} \\end{bmatrix}`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:140
+msgid "steady-state error"
+msgstr "kararlı durum hatası - steady-state error"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:142
+msgid ":term:`Error <error>` after :term:`system` reaches equilibrium."
+msgstr ":term:`sistem` dengeye ulaştıktan sonraki :term:`Error <error>` ."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:143
+msgid "step input"
+msgstr "adım girişi - step input"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:145
+msgid ""
+"A :term:`system` :term:`input` that is :math:`0` for :math:`t < 0` and a "
+"constant greater than :math:`0` for :math:`t \\geq 0`. A step input that is "
+":math:`1` for :math:`t \\geq 0` is called a unit step input."
+msgstr ""
+":term:`system`  :term:`input` yani :math:`0` için :math:`t < 0` ve şundan "
+"büyük bir :math:`t \\geq 0` için sabit :math:`0` . :math:`t \\geq 0` için "
+":math:`1`  olan bir adım girdisine step input denir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:146
+msgid "step response"
+msgstr "adım yanıtı - step response"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:148
+msgid "The response of a :term:`system` to a :term:`step input`."
+msgstr ":term:`system` in :term:`step input` a yanıtı."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:149
+msgid "system"
+msgstr "sistem - system"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:152
+msgid "system identification"
+msgstr "sistem kimliği - system identification"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:155
+msgid "system response"
+msgstr "sistem yanıtı - system response"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:157
+msgid "The behavior of a :term:`system` over time for a given :term:`input`."
+msgstr ""
+"Belirli bir :term:`input` için :term:`system` in zaman içindeki davranışı."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:164
+msgid "x-dot"
+msgstr "x-dot"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:166
+msgid ""
+":math:`\\dot{\\mathbf{x}}`, or x-dot: the derivative of the :term:`state` "
+"vector :math:`\\mathbf{x}`. If the :term:`system` had just a velocity "
+":term:`state`, then :math:`\\dot{\\mathbf{x}}` would represent the "
+":term:`system`\\'s acceleration."
+msgstr ""
+":math:`\\dot{\\mathbf{x}}` veya x-dot, :term:`state` vektörünün türevi "
+":math:`\\mathbf{x}`. Eğer :term:`system` sadece bir hıza sahipse "
+":term:`state`, o zaman :math:`\\dot{\\mathbf{x}}`  :term:`system` ivmesini "
+"temsil eder."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:167
+msgid "x-hat"
+msgstr "x-hat"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:169
+msgid ""
+":math:`\\hat{\\mathbf{x}}`, or x-hat: the estimated :term:`state` of a "
+"system, as estimated by an :term:`observer`."
+msgstr ""
+":math:`\\hat{\\mathbf{x}}` veya x-hat: bir :term:`observer` tarafından "
+"tahmin edildiği gibi, bir sistemin tahmini :term:`state` dir."

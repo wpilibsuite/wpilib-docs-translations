@@ -3,16 +3,92 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
+# Deniz Şentürk, 2025
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Deniz Şentürk, 2025\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:4
+msgid "Using a Coprocessor for vision processing"
+msgstr "Görme işleme için bir Yardımcı İşlemci kullanma"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:13
+msgid "Strategy"
+msgstr "Strateji"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:14
+msgid ""
+"Generally the idea is to set up the coprocessor with the required software "
+"that generally includes:"
+msgstr ""
+"Genel olarak fikir, yardımcı işlemciyi genel olarak aşağıdakileri içeren "
+"gerekli yazılımla kurmaktır:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:16
+msgid "OpenCV - the open source computer vision library"
+msgstr "OpenCV - açık kaynak bilgisayar görme kitaplığı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:18
+msgid ""
+"Camera server library - to handle the camera connections and publish streams"
+" that can be viewed on a dashboard"
+msgstr ""
+"Kamera sunucusu kitaplığı - kamera bağlantılarını yönetmek ve bir panoda "
+"görüntülenebilen akışları yayınlamak için"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:19
+msgid ""
+"The language library for whatever computer language is used for the vision "
+"program"
+msgstr "Görme programı için kullanılan bilgisayar dili için dil kitaplığı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:20
+msgid "The actual vision program that does the object detection"
+msgstr "Nesne algılamayı gerçekleştiren gerçek görüş programı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:31
+msgid "Streaming camera data to the dashboard"
+msgstr "Kamera verilerinin kontrol paneline aktarılması"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:32
+msgid ""
+"It is often desirable to simply stream the camera data to the dashboard over"
+" the robot network. In this case one or more camera connections can be sent "
+"to the network and viewed on a dashboard such as Shuffleboard or a web "
+"browser. Using Shuffleboard has the advantage of having easy controls to set"
+" the camera resolution and bit rate as well as integrating the camera "
+"streams with other data sent from the robot."
+msgstr ""
+"Genellikle, kamera verilerinin robot ağı üzerinden kontrol paneline basitçe "
+"aktarılması arzu edilir. Bu durumda, bir veya daha fazla kamera bağlantısı "
+"ağa gönderilebilir ve Shuffleboard veya web tarayıcısı gibi bir kontrol "
+"panelinde görüntülenebilir. Shuffleboard'u kullanmak, kamera çözünürlüğünü "
+"ve bit hızını ayarlamak için kolay kontrollere sahip olmanın yanı sıra "
+"kamera akışlarını robottan gönderilen diğer verilerle entegre etme "
+"avantajına sahiptir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-a-coprocessor-for-vision-processing.rst:37
+msgid ""
+"It is also possible to process images and add annotation to the image, such "
+"as target lines or boxes showing what the image processing code has detected"
+" then send it forward to the dashboard to make it easier for operators to "
+"see a clear picture of what's around the robot."
+msgstr ""
+"Ayrıca görüntüleri işlemek ve görüntüye açıklama eklemek, örneğin görüntü "
+"işleme kodunun algıladıklarını gösteren hedef satırlar veya kutular gibi ek "
+"açıklama eklemek ve ardından operatörlerin etrafındakilerin net bir resmini "
+"görmesini kolaylaştırmak için gösterge panosuna iletmek de mümkündür. robot."

@@ -3,16 +3,85 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Austin Shalit <austinshalit@gmail.com>, 2020
+# Paulina Maynez <paump22@hotmail.com>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Paulina Maynez <paump22@hotmail.com>, 2021\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:2
+msgid "Using the Raspberry Pi for FRC"
+msgstr "Uso de Raspberry Pi para FRC"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:3
+msgid ""
+"One of the most popular coprocessor choices is the Raspberry Pi because:"
+msgstr ""
+"Una de las opciones de coprocesador más populares es la Raspberry Pi porque:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:5
+msgid "Low cost - around $35"
+msgstr "Bajo costo- alrededor de $ 35"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:6
+msgid ""
+"High availability - it's easy to find Raspberry Pis from a number of "
+"suppliers, including Amazon"
+msgstr ""
+"Alta disponibilidad: es fácil encontrar Raspberry Pis de varios proveedores,"
+" incluidos Amazon"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:7
+msgid ""
+"Very good performance - the current Raspberry Pi 3b+ has the following "
+"specifications:"
+msgstr ""
+"Muy buen rendimiento -el Raspberry Pi 3b + actual tiene las siguientes "
+"especificaciones:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:23
+msgid "Pre-built Raspberry Pi image"
+msgstr "Imagen de Raspberry Pi preconstruida"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:24
+msgid ""
+"To make using the Raspberry Pi as easy as possible for teams, there is a "
+"provided Raspberry Pi image. The image can be copied to a micro SD card, "
+"inserted into the Pi, and booted. By default it supports:"
+msgstr ""
+"Para hacer que el uso de la Raspberry Pi sea lo más fácil posible para los "
+"equipos, se proporciona una Raspberry Pi imagen. La imagen puede copiarse en"
+" una tarjeta micro SD, insertarse en el Pi y arrancarse. Por defecto admite:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:27
+msgid "A web interface for configuring it for the most common functions"
+msgstr "Una configuración de interfaz web para las funciones más comunes"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:29
+msgid ""
+"OpenCV, :term:`NetworkTables`, Camera Server, and language libraries for "
+"C++, Java, and Python custom programs"
+msgstr ""
+"OpenCV, :term:`NetworkTables`, Camera Server y bibliotecas de lenguaje para "
+"programas personalizados en C++, Java y Python"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:34
+msgid ""
+"The next section discusses how to install the image onto a flash card and "
+"boot the Pi."
+msgstr ""
+"La siguiente sección analiza cómo instalar la imagen en una tarjeta flash y "
+"arrancar la Pi."

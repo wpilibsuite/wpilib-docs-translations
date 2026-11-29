@@ -3,16 +3,308 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Austin Shalit <austinshalit@gmail.com>, 2020
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021
+# Marc Lalonde, 2023
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Marc Lalonde, 2023\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:4
+msgid "The Raspberry PI"
+msgstr "Le Raspberry PI"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:7
+msgid "FRC Console"
+msgstr "Console FRC"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:9
+msgid ""
+"The FRC\\ |reg| image for the Raspberry PI includes a console that can be "
+"viewed in any web browser that makes it easy to:"
+msgstr ""
+"L'image FRC\\ |reg| pour le Raspberry PI comprend une console qui peut être "
+"affichée dans n'importe quel navigateur Web, ce qui permet de:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:11
+msgid "Look at the Raspberry PI status"
+msgstr "Visualiser l'état du Raspberry PI"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:12
+msgid "View the status of the background process running the camera"
+msgstr "Afficher l'état du processus d'arrière-plan exécutant la caméra"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:13
+msgid "View or change network settings"
+msgstr "Afficher ou modifier les paramètres réseau"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:14
+msgid "Look at each camera plugged into the rPI and add additional cameras"
+msgstr ""
+"Regardez chaque caméra connectée au rPI et ajoutez des caméras "
+"supplémentaires"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:15
+msgid "Load a new vision program onto the rPI"
+msgstr "Charger un nouveau programme de vision sur le rPI"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:18
+msgid "Setting the rPI to be Read-Only vs. Writable"
+msgstr "Définition du rPI en lecture seule ou en écriture"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:27
+msgid "Status of the network connection to the rPI"
+msgstr "État de la connexion réseau au rPI"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:29
+msgid ""
+"There is a label in the top right corner of the console that indicates if "
+"the rPi is currently connected. It will change from Connected to "
+"Disconnected if there is no longer a network connection to the rPi."
+msgstr ""
+"Il y a une icône dans le coin supérieur droit de la console qui indique si "
+"le rPi est actuellement connecté. Il passera de Connected à Disconnected "
+"s'il n'y a plus de connexion réseau au rPi."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:35
+msgid "System status"
+msgstr "État du système"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:48
+msgid "Vision Status"
+msgstr "État de la vision"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:58
+msgid "Network Settings"
+msgstr "Paramètres réseau"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:60
+msgid "The rPI network settings have options to connect to the PI:"
+msgstr "Les paramètres réseau rPI ont des options pour se connecter au PI:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:63
+msgid ""
+"Static - where a fixed IP address, network mask, and router settings are "
+"filled in explicitly"
+msgstr ""
+"Static - où une adresse IP fixe, un masque de réseau et des paramètres de "
+"routeur sont définis de façon explicite."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:69
+msgid ""
+"The picture above is showing the settings for both DHCP and Static IP "
+"Addressing. The mDNS name for the rPi should always work regardless of the "
+"options selected above."
+msgstr ""
+"L'image ci-dessus montre les paramètres pour DHCP et l'adressage IP "
+"statique. Le nom mDNS du rPi doit toujours fonctionner quelles que soient "
+"les options sélectionnées ci-dessus."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:73
+msgid "Vision Settings"
+msgstr "Paramètres pour la vision"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:82
+msgid ""
+"To view and manipulate all the camera settings click on the camera in "
+"question. In this case the camera is called \"Camera rPi Camera 0\" and "
+"clicking on the name reveals the current camera view and the associated "
+"settings."
+msgstr ""
+"Pour afficher et manipuler tous les paramètres de la caméra, cliquez sur la "
+"caméra en question. Dans ce cas, la caméra est appelée \"Camera rPi Camera "
+"0\" et en cliquant sur le nom, le panorama vu par la caméra et ses "
+"paramètres associés sont affichés."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:87
+msgid ""
+"Manipulating the camera settings is reflected in the current camera view. "
+"The bottom of the page shows all the possible camera modes (combinations of "
+"Width, Height, and frame rates) that are supported by this camera."
+msgstr ""
+"La prise de vue de la caméra réflète la manipulation de ses paramètres. Le "
+"bas de la page affiche tous les modes de caméra possibles (combinaisons de "
+"largeur, hauteur et le taux de rafraichissement des images (frame rate)) "
+"pris en charge par cette caméra."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:90
+msgid ""
+"If the camera image is not visible on the :guilabel:`Open Stream` screen "
+"then check the supported video modes at the bottom of the page.  Then go "
+"back to 'Vision Settings' and click on the camera in question and verify "
+"that the pixel format, width, height, and FPS are listed in the supported "
+"video modes."
+msgstr ""
+"Si l’image de la caméra n’est pas visible sur l’écran :guilabel:`Open "
+"Stream`, vérifiez les modes vidéo pris en charge au bas de la page. Revenez "
+"ensuite aux paramètres 'Vision Settings' et cliquez sur la caméra en "
+"question et vérifiez que les paramètres format pixel, la largeur (width), la"
+" hauteur (height) et la fréquence de rafraîchissement de l'image (FPS) sont "
+"répertoriés dans les modes vidéo pris en charge."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:93
+msgid "Getting the current settings to persist over reboots"
+msgstr ""
+"Obtention des paramètres actuels pour qu'ils persistent lors des "
+"redémarrages"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:95
+msgid ""
+"The rPi will load all the camera settings on startup. Editing the camera "
+"configuration in the above screen is temporary. To make the values persist "
+"click on the \"Load Source Config From Camera\" button and the current "
+"settings will be filled in on the camera settings fields. Then click "
+"\"Save\" at the bottom of the page. Note: you must set the file system "
+"Writeable in order to save the settings. *The Writeable button is at the top"
+" of the page.*"
+msgstr ""
+"Le rPi chargera tous les paramètres de la caméra au démarrage. La "
+"modification de la configuration de la caméra dans l'écran ci-dessus est "
+"temporaire. Pour que les valeurs persistent, cliquez sur le bouton \"Load "
+"Source Config From Camera\" et les paramètres actuels seront chargés dans "
+"les champs des paramètres de la caméra. Cliquez ensuite sur \"Save\" en bas "
+"de la page. Remarque: vous devez définir le système de fichiers accessible "
+"en écriture (Writeable) pour enregistrer les paramètres. *Le bouton "
+"Writeable est en haut de la page.*"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:102
+msgid ""
+"There are some commonly used camera settings values shown in the camera "
+"settings (above). These values Brightness, White Balance, and Exposure are "
+"loaded into the camera before the user JSON file is applied. So if a user "
+"JSON file contains those settings they will overwrite the ones from the text"
+" field."
+msgstr ""
+"Certaines valeurs de paramètres de caméra couramment utilisées sont "
+"indiquées dans les réglages (ci-dessus). Ces valeurs de luminosité, de "
+"balance des blancs et d'exposition sont chargées dans la caméra en premier, "
+"avant l'application du fichier utilisateur JSON. Donc, si un fichier "
+"utilisateur JSON contient aussi ces paramètres, ils viendront remplacer ceux"
+" définis auparavent."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:107
+msgid "Application"
+msgstr "Application"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:109
+msgid ""
+"The Application tab shows the application that is currently running on the "
+"rPi."
+msgstr ""
+"L'onglet Application affiche l'application en cours d'exécution sur le rPi."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:112
+msgid "Vision workflows"
+msgstr "Implémentation des tâches pour la vision"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:114
+msgid ""
+"There is a sample vision program using OpenCV in each of the supported "
+"languages, C++, Java, or Python. Each sample program can capture and stream "
+"video from the rPi. In addition, the samples have some minimal OpenCV. They "
+"are all set up to be extended to replace the provided OpenCV sample code "
+"with the code needed for the robot application. The rPi Application tab "
+"supports a number of programming workflows:"
+msgstr ""
+"Il existe un exemple de programme de vision utilisant OpenCV dans chacun des"
+" langages supportés, C++, Java ou Python. Chaque exemple de programme peut "
+"capturer et diffuser des vidéos à partir du rPi. De plus, les exemples ont "
+"quelques commandes OpenCV. Ils sont tous configurés pour être redéployé avec"
+" un code OpenCV amélioré par l'utilisateur et conforme à l'application du "
+"robot. L'onglet Application rPi prend en charge un certain nombre "
+"d'algorithmes de programmation:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:119
+msgid ""
+"Stream one or more cameras from the rPi for consumption on the driver "
+"station computer and displayed using ShuffleBoard"
+msgstr ""
+"Diffusez une ou plusieurs caméras à partir du rPi vers l'ordinateur du poste"
+" de conduite et les afficher à l'aide de ShuffleBoard"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:120
+msgid ""
+"Edit and build one of the sample programs (one for each language: Java, C++ "
+"or Python) on the rPi using the included toolchains"
+msgstr ""
+"Modifiez et créez l'un des exemples de programmes (un pour chaque langage: "
+"Java, C++ ou Python) sur le rPi en utilisant la chaîne d'outils fournie "
+"(éditeur, compilateur...)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:122
+msgid ""
+"Download a sample program for the chosen language and edit and build it on "
+"your development computer. Then upload that built program back to the rPi"
+msgstr ""
+"Téléchargez un exemple source de programme (Java, C++ ou Python) et "
+"modifiez-le. Ensuite, compilez-le en vous servant de votre ordinateur de "
+"développement. Ensuite, téléchargez le fichier objet de ce programme sur le "
+"rPi"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:124
+msgid ""
+"Do everything yourself using completely custom applications and scripts "
+"(probably based on one of the samples)"
+msgstr ""
+"Concevez vos propres applications et scripts (en utilisant un ou plusieurs  "
+"des exemples fournis comme référence)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:128
+msgid ""
+"The running application can be changed by selecting one of the choices in "
+"the drop-down menu. The choices are:"
+msgstr ""
+"L'application en cours d'exécution peut être modifiée en sélectionnant l'un "
+"des choix dans le menu. Les choix sont:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:132
+msgid ""
+"Custom application which doesn't upload anything to the rPi and assumes that"
+" the developer wants to have a custom program and script."
+msgstr ""
+"Custom Application qui ne télécharge rien sur le rPi et suppose que le "
+"programmeur souhaite avoir un code et un script personnalisés."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:134
+msgid ""
+"Java, C++ or Python pre-installed sample programs that can be edited into "
+"your own application."
+msgstr ""
+"Exemples de programmes préinstallés Java, C++ ou Python pouvant être "
+"modifiés dans votre propre application."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:135
+msgid ""
+"Java, C++, or Python uploaded program. Java programs require a ``.jar`` file"
+" with the compiled program and C++ programs require an rPi executable to be "
+"uploaded to the rPI."
+msgstr ""
+" Programme téléversé Java, C++ ou Python. Les programmes Java nécessitent un"
+" fichier ``.jar`` avec le programme compilé et les programmes C++ "
+"nécessitent un exécutable rPi pour être téléversé sur le rPI."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:144
+msgid ""
+"Note: in order to Save a new file onto the rPi, the file system has to be "
+"set writeable using the \"Writable\" button at the top left of the web page."
+" After saving the new file, set the file system back to \"Read-Only\" so "
+"that it is protected against accidental changes."
+msgstr ""
+"Remarque: pour enregistrer un nouveau fichier sur le rPi, le système de "
+"fichiers doit être paramétrable en écriture à l'aide du bouton \"Writable\" "
+"en haut à gauche de la page Web. Après avoir enregistré le nouveau fichier, "
+"redéfinissez le système de fichiers sur \"Read-Only\" afin qu'il soit "
+"protégé contre les modifications accidentelles."

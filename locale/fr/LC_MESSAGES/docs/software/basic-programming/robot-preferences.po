@@ -3,16 +3,67 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Austin Shalit <austinshalit@gmail.com>, 2022
+# Andre Theberge <atheberge2@videotron.ca>, 2022
+# Marc Lalonde, 2023
+# Sidney Lavoie, 2023
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2022-02-08 04:10+0000\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:2
+msgid "Setting Robot Preferences"
+msgstr "Définition des préférences du robot"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:10
+msgid "Initializing Preferences"
+msgstr "Initialisation des préférences"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:47
+msgid ""
+"Preferences are stored using a name, the key. It's helpful to store the key "
+"in a constant, like ``kArmPositionKey`` and ``kArmPKey`` in the code above "
+"to avoid typing it multiple times and avoid typos. We also declare "
+"variables, ``kArmKp`` and ``armPositionDeg`` to hold the data retrieved from"
+" preferences."
+msgstr ""
+"Les préférences sont stockées sous un nom, la clé. Il est utile de stocker "
+"la clé dans une constante, comme ``kArmPositionKey`` et ``kArmPKey`` dans le"
+" code ci-dessus pour éviter de la taper plusieurs fois et d'éviter les "
+"fautes de frappe. Nous déclarons également des variables, ``kArmKp`` et "
+"``armPositionDeg`` pour contenir les données récupérées à partir des "
+"préférences."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:51
+msgid ""
+"If using the Command Framework, this type of code could be placed in the "
+"constructor of a Subsystem or Command."
+msgstr ""
+"Si vous utilisez Command Framework, ce type de code peut être placé dans le "
+"constructeur d'un sous-système ou d'une commande."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:54
+msgid "Reading Preferences"
+msgstr "Préférences de lecture"

@@ -3,16 +3,42 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# 楚涵 张 <zhangchuhan1210@126.com>, 2020
+# Yitong Zhao <lucius300er@outlook.com>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:04+0000\n"
+"Last-Translator: Yitong Zhao <lucius300er@outlook.com>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:5
+msgid ""
+"Very often the values are for one or more areas of interest such as goals or"
+" game pieces and multiple instances are returned. In the example below, "
+"several x, y, width, height, and areas are returned by the image processor "
+"and the robot program can sort out which of the returned values are "
+"interesting through further processing."
+msgstr ""
+"通常，这些值是针对一个或多个感兴趣区域（例如目标或游戏片段）的，并且会返回多个实例。在下面的示例中，图像处理器返回了多个x，y，宽度，高度和区域，并且机器人程序可以通过进一步的处理来找出返回的值中哪些是有趣的。"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:72
+msgid ""
+"The steps to getting the values and, in this program, printing them are:"
+msgstr "获取值并在此程序中打印它们的步骤是："
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:75
+msgid ""
+"Initialize the subtable instance so that it can be used later for retrieving"
+" the values."
+msgstr "初始化子表实例，以便以后可用于检索值。"

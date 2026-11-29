@@ -3,16 +3,74 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Luis Martinez <lamartinezr@miners.utep.edu>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"PO-Revision-Date: 2020-06-26 02:40+0000\n"
+"Last-Translator: Luis Martinez <lamartinezr@miners.utep.edu>, 2020\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:2
+msgid "Transformations"
+msgstr "Transformaciones"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:5
+msgid "Translation2d"
+msgstr "Translation2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:7
+msgid ""
+"Operations on a ``Translation2d`` perform operations to the vector "
+"represented by the ``Translation2d``."
+msgstr ""
+"Las operaciones en un ``Translation2d`` llevan a cabo operaciones en el "
+"vector representado por ``Translation2d``."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:13
+msgid ""
+"Rotation: Rotation of a ``Translation2d`` by a counter-clockwise rotation "
+":math:`\\theta` about the origin can be performed by using ``rotateBy``. "
+"This is equivalent to multiplying the vector by the matrix "
+":math:`\\begin{bmatrix} cos\\theta & -sin\\theta \\\\ sin\\theta & "
+"cos\\theta \\end{bmatrix}`"
+msgstr ""
+"Rotación: La rotación de un ``Translation2d`` por una rotación  contraria a "
+"las manecillas del reloj :math:`\\theta` sobre el origen puede ser logrado "
+"al usar ``rotateBy``. Esto es equivalente a multiplicar el vector por la "
+"matriz :math:`\\begin{bmatrix} cos\\theta & -sin\\theta \\\\ sin\\theta & "
+"cos\\theta \\end{bmatrix}`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:17
+msgid "Rotation2d"
+msgstr "Rotation2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:19
+msgid ""
+"Transformations for ``Rotation2d`` are just arithmetic operations on the "
+"angle measure represented by the ``Rotation2d``."
+msgstr ""
+"Las transformaciones para ``Rotation2d`` son solo operaciones aritméticas en"
+" la medida del ángulo representadas por ``Rotation2d``."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:27
+msgid "Transform2d and Twist2d"
+msgstr "Transform2d y Twist2d"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:35
+msgid ""
+"For nonholonomic drivetrains, the y component of a ``Twist2d`` should always"
+" be 0."
+msgstr ""
+"Para trenes motrices no holonómicos, el componente y de ``Twist2d`` debe "
+"siempre ser 0."

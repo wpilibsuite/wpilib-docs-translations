@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-11-29 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Nathan zhou, 2024\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
@@ -421,13 +421,6 @@ msgid ""
 "Manual."
 msgstr "如果PCM LED显示不止一种颜色，请参阅下面的PCM LED特殊状态表。有关解决PCM故障的更多信息，请参见《 PCM用户手册》。"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
-msgid ""
-"Note that the No CAN Comm fault will not occur only if the device cannot "
-"communicate with any other device, if the PCM and PDP can communicate with "
-"each other, but not the roboRIO."
-msgstr "请注意，仅当设备无法与任何其他设备通信，PCM和PDP可以彼此通信，而roboRIO不能彼此通信时，才会发生 没有 CAN 通信 故障。"
-
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
 msgid "PCM LED Special States Table"
 msgstr "PCM LED特殊状态表"
@@ -636,7 +629,6 @@ msgid "Full forward output"
 msgstr "全前向输出"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
 msgid "Proportional to forward output voltage"
 msgstr "正比输出电压"
@@ -645,6 +637,11 @@ msgstr "正比输出电压"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
 msgid "Full reverse output"
 msgstr "全反向输出"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+msgid "Proportional to reverse output voltage"
+msgstr "与输出电压成正比"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
 msgid ""
@@ -667,10 +664,6 @@ msgstr "准备进行校准。几次绿色闪烁表示校准成功，而多次红
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:456
 msgid "Talon Motor Controller"
 msgstr "Talon电机控制器"
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
-msgid "Proportional to reverse output voltage"
-msgstr "与输出电压成正比"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "No CAN devices are connected"
