@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:24+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -59,6 +59,14 @@ msgstr "Hue - Ton: Piksel renginini ölçmektedir."
 msgid "Saturation: Measures the intensity of color of the pixel."
 msgstr "Saturation - Doygunluk: Piksel renk yoğunluğunu ölçmektedir."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:13
+msgid "Value: Measures the brightness of the pixel."
+msgstr "Value (Değer): Pikselin parlaklığını ölçer."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:15
+msgid "The effects hue, saturation, and value each have on a color."
+msgstr "Ton, doygunluk ve değerin her birinin bir renk üzerindeki etkileri."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:18
 msgid "You can use OpenCV to convert a BGR image matrix to HSV."
 msgstr ""
@@ -85,6 +93,11 @@ msgstr ""
 "Bu alan görüntüsünü tüm görüntü işleme süreci için örnek olarak "
 "kullanacağız."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:34
+msgid "A low brightness image with the retroreflective tape showing green."
+msgstr ""
+"Reflektif bandın yeşil olarak göründüğü düşük parlaklıkta bir görüntü."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:37
 msgid ""
 "By thresholding the image using HSV, you can separate the image into the "
@@ -97,9 +110,28 @@ msgstr ""
 "örneği, bir HSV görüntüsünü HSV değerleriyle eşikleyerek ikili görüntüye "
 "dönüştürür."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:46
+msgid ""
+"These values may have to be tuned on a per-venue basis, as ambient lighting "
+"may differ across venues. It is recommended to allow editing of these values"
+" through NetworkTables in order to facilitate on-the-fly editing."
+msgstr ""
+"Ortam aydınlatması mekândan mekâna farklılık gösterebileceğinden bu "
+"değerlerin mekân bazında ayarlanması gerekebilir. Anında düzenlemeyi "
+"kolaylaştırmak için bu değerlerin NetworkTables üzerinden düzenlenmesine "
+"izin verilmesi önerilir."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:48
 msgid "After thresholding, your image should look like this."
 msgstr "Eşiklemeden sonra, görüntünüz böyle görünmelidir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:50
+msgid ""
+"After thresholding most of the rest of the image is masked out and the green"
+" tape is returned as white."
+msgstr ""
+"Eşiklemeden sonra görüntünün geri kalanının çoğu maskelenir ve yeşil bant "
+"beyaz olarak döndürülür."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/image-thresholding.rst:53
 msgid ""

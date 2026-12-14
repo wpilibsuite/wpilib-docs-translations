@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Lal Serdaroğlu, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Lal Serdaroğlu, 2022\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,6 +27,23 @@ msgstr ""
 msgid "Triangulating Rangefinders"
 msgstr "Triangulating Mesafe Ölçerler"
 
+#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:6
+msgid "Sharp-brand triangulating rangefinder."
+msgstr "Sharp marka üçgenlemeli mesafe ölçer."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:9
+msgid ""
+"Triangulating rangefinders (often called \"IR rangefinders,\" as they "
+"commonly function in the infrared wavelength band) are another common type "
+"of rangefinder used in FRC\\ |reg|. The sensor shown above is a `common "
+"Sharp-brand sensor <https://www.sparkfun.com/products/242>`__."
+msgstr ""
+"Üçgenleme yapan mesafe ölçerler (genellikle kızılötesi dalga boyu bandında "
+"çalıştıkları için \"IR mesafe ölçerler\" olarak adlandırılır) FRC\\ |reg|'de"
+" kullanılan bir başka yaygın mesafe ölçer türüdür. Yukarıda gösterilen "
+"sensör bir `common Sharp-brand sensor "
+"<https://www.sparkfun.com/products/242>`__'dür."
+
 #: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:11
 msgid ""
 "Unlike :doc:`LIDAR <lidar>`, triangulating rangefinders do not measure the "
@@ -36,15 +53,22 @@ msgid ""
 "point of contact of the reflected beam to the emitter, the closer the object"
 " to the sensor."
 msgstr ""
-"Bunun aksine: doc: `LIDAR <lidar> '', triangulating telemetreleri bir "
-"darbenin emisyonu ile bir yansımanın alınması arasındaki süreyi ölçmez. "
-"Bunun yerine, çoğu IR telemetre, hafif bir açıyla sabit bir ışın yayarak ve "
+":doc:`LIDAR <lidar>`'ın aksine, üçgenleme yapan mesafe ölçerler bir darbenin"
+" emisyonu ile bir yansımanın alınması arasındaki süreyi ölçmez. Bunun "
+"yerine, çoğu IR telemetre, hafif bir açıyla sabit bir ışın yayarak ve "
 "yansıyan ışının konumunu ölçerek çalışır. Yansıtılan ışının yayıcıya temas "
 "noktası ne kadar yakınsa, nesne sensöre o kadar yakın olur."
 
 #: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:14
 msgid "Using IR rangefinders"
 msgstr "IR telemetreleri kullanma"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:16
+msgid ""
+"Connecting the Sharp GP2Y0A21YK IR rangefinder to the analog in port of the "
+"roboRIO."
+msgstr ""
+"Sharp GP2Y0A21YK IR telemetreyi roboRIO’nun analog giriş portuna bağlama."
 
 #: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:19
 msgid ""

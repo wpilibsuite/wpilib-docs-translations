@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:25+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -63,6 +63,26 @@ msgstr "RPI'ye yeni bir görsel denetim programı yükleyin"
 msgid "Setting the rPI to be Read-Only vs. Writable"
 msgstr "RPI'yı Salt Okunur ve Yazılabilir Olarak Ayarlama"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:20
+msgid ""
+"The rPI is normally set to Read-Only which means that the file system cannot"
+" be changed. This ensures that if power is removed without first shutting "
+"down the rPi the file system isn't corrupted. When settings are changed "
+"(following sections), the new settings cannot be saved while the rPI file "
+"system is  set as Read-Only. Buttons are provided that allow the file system"
+" to be changed from Read-Only to Writable and back whenever changes are "
+"made. If the other buttons that change information stored on the rPI cannot "
+"be pressed, check the Read-Only status of the system."
+msgstr ""
+"rPI normalde Salt Okunur olarak ayarlanmıştır; bu, dosya sisteminin "
+"değiştirilemeyeceği anlamına gelir. Bu, rPi önce kapatılmadan güç kesilirse "
+"dosya sisteminin bozulmamasını sağlar. Ayarlar değiştirildiğinde (sonraki "
+"bölümler), rPI dosya sistemi Salt Okunur olarak ayarlıyken yeni ayarlar "
+"kaydedilemez. Değişiklik yapıldığında dosya sistemini Salt Okunur'dan "
+"Yazılabilir'e ve tekrar geri değiştirmeye olanak tanıyan düğmeler "
+"sağlanmıştır. rPI'de saklanan bilgileri değiştiren diğer düğmelere "
+"basılamıyorsa sistemin Salt Okunur durumunu kontrol edin."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:27
 msgid "Status of the network connection to the rPI"
 msgstr "RPI'ye ağ bağlantısının durumu"
@@ -81,9 +101,56 @@ msgstr ""
 msgid "System status"
 msgstr "Sistem durumu"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:39
+msgid ""
+"The system status shows what the CPU on the rPI is doing at any time. There "
+"are two columns of status values, one being a 1 second average and the other"
+" a 5 second average. Shown is:"
+msgstr ""
+"Sistem durumu, rPI'deki CPU'nun herhangi bir anda ne yaptığını gösterir. İki"
+" sütun durum değeri vardır; biri 1 saniyelik ortalama, diğeri 5 saniyelik "
+"ortalamadır. Gösterilenler:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:42
+msgid "Free and available RAM on the PI"
+msgstr "PI'da boş ve kullanılabilir RAM alanı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:43
+msgid "CPU usage for user processes and system processes as well as idle time"
+msgstr ""
+"Kullanıcı ve sistem işlemleri için CPU kullanımı ile boşta kalma süresi"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:44
+msgid ""
+"Network bandwidth - which allows one to determine if the used camera "
+"bandwidth is exceeding the maximum bandwidth allowed in the robot rules for "
+"any year"
+msgstr ""
+"Ağ bant genişliği, kullanılan kamera bant genişliğinin herhangi bir yılın "
+"robot kurallarında belirtilen maksimum bant genişliğini aşıp aşmadığının "
+"belirlenmesine olanak tanımaktadır."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:48
 msgid "Vision Status"
 msgstr "Vizyon Durumu"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:52
+msgid ""
+"Allows monitoring of the task which is running the camera code in the rPI, "
+"either one of the default programs or your own program in Java, C++, or "
+"Python. You can also enable and view the console output to see messages "
+"coming from the background camera service. In this case there are a number "
+"of messages about being unable to connect to :term:`NetworkTables` (NT: "
+"connect()) because in this example the rPI is simply connected to a laptop "
+"with no NetworkTables server running (usually the roboRIO.)"
+msgstr ""
+"rPI'de kamera kodunu çalıştıran görevin, varsayılan programlardan birinin "
+"veya Java, C++ ya da Python'daki kendi programınızın izlenmesini sağlar. "
+"Arka plandaki kamera hizmetinden gelen mesajları görmek için konsol "
+"çıktısını etkinleştirip görüntüleyebilirsiniz. Bu durumda "
+":term:`NetworkTables`'a bağlanılamadığına (NT: connect()) dair birkaç mesaj "
+"vardır, çünkü bu örnekte rPI yalnızca NetworkTables sunucusu (genellikle "
+"roboRIO) çalışmayan bir dizüstü bilgisayara bağlıdır."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:58
 msgid "Network Settings"
@@ -93,6 +160,14 @@ msgstr "Ağ ayarları"
 msgid "The rPI network settings have options to connect to the PI:"
 msgstr "RPI ağ ayarlarının PI'ya bağlanma seçenekleri vardır:"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:62
+msgid ""
+":term:`DHCP` - the default name resolution usually used by the roboRIO. The "
+"default name is wpilibpi.local."
+msgstr ""
+":term:`DHCP`, genellikle roboRIO tarafından kullanılan varsayılan ad "
+"çözümlemesidir. Varsayılan ad wpilibpi.local şeklindedir."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:63
 msgid ""
 "Static - where a fixed IP address, network mask, and router settings are "
@@ -100,6 +175,16 @@ msgid ""
 msgstr ""
 "Statik - sabit bir IP adresi, ağ maskesi ve yönlendirici ayarlarının açıkça "
 "doldurulduğu yer"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:64
+msgid ""
+"DHCP with Static Fallback - the PI will try to get an IP address via DHCP, "
+"but if it can't find a DHCP server, it will use the provided static IP "
+"address and parameters"
+msgstr ""
+"Statik Yedekli DHCP - PI, DHCP aracılığıyla bir IP adresi almaya çalışır, "
+"ancak bir DHCP sunucusu bulamazsa verilen statik IP adresini ve "
+"parametreleri kullanır"
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:69
 msgid ""
@@ -114,6 +199,25 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:73
 msgid "Vision Settings"
 msgstr "Görme Ayarları"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:77
+msgid ""
+"The Vision Settings are to set the parameters for each camera and whether "
+"the rPI should be a NetworkTables client or server. There can only be one "
+"server on the network and the roboRIO is always a server. Therefore when "
+"connected to a roboRIO, the rPI should always be in client mode with the "
+"team number filled in. If testing on a desktop setup with no roboRIO or "
+"anything acting as a server then it should be set to Server (Client switch "
+"is off)."
+msgstr ""
+"Görüntü Ayarları her bir kameranın parametrelerini belirleyip rPI'ın "
+"NetworkTables istemcisi mi yoksa sunucusu mu olacağını belirleyecektir. Ağda"
+" yalnızca tek bir sunucu bulunabilmekte ve roboRIO her zaman bir sunucudur. "
+"Bu sebeple roboRIO'ya bağlanıldığı zaman rPI, takım numarası doldurulmuş bir"
+" şekilde, her zaman istemci konumunda olmalıdır. roboRIO veya sunucu "
+"olabilecek herhangi bir unsurun bulunmadığı bir masaüstü kurulumda test "
+"yapılıyorsa, rPI'ın (İstemci ayarı kapalı bir şekilde) Sunucu olarak "
+"belirlenmesi gerekmektedir."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:82
 msgid ""
@@ -258,6 +362,16 @@ msgstr ""
 "Çalışan uygulama, açılır menüdeki seçeneklerden biri seçilerek "
 "değiştirilebilir. Seçenekler şunlardır:"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:130
+msgid ""
+"Built-in multi camera streaming which streams whatever cameras are plugged "
+"into the rPi. The camera configuration including number of cameras can be "
+"set on the \"Vision Settings\" tab."
+msgstr ""
+"rPi'ye takılı tüm kameraları yayınlayan yerleşik çoklu kamera yayını. Kamera"
+" sayısı dahil kamera yapılandırması \"Vision Settings\" sekmesinden "
+"ayarlanabilir."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:132
 msgid ""
 "Custom application which doesn't upload anything to the rPi and assumes that"
@@ -280,9 +394,23 @@ msgid ""
 " with the compiled program and C++ programs require an rPi executable to be "
 "uploaded to the rPI."
 msgstr ""
-"Java, C ++ veya Python yüklenmiş program. Java programları, derlenen "
-"programla birlikte bir \".jar '' dosyası gerektirir ve C ++ programları, "
-"rPI'nin rPI'ye yüklenmesini gerektirir."
+"Java, C++ veya Python ile yüklenmiş program. Java programları derlenmiş "
+"programı içeren bir ``.jar`` dosyası, C++ programları ise rPi'ye yüklenecek "
+"bir rPi yürütülebilir dosyası gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:140
+msgid ""
+"When selecting one of the Upload options, a file chooser is presented where "
+"the jar, executable, or Python program can be selected and uploaded to the "
+"rPi. In the following picture an Uploaded Java jar is chosen and the "
+"\"Choose File\" button will select a file and clicking on the \"Save\" "
+"button will upload the selected file."
+msgstr ""
+"Yükleme seçeneklerinden biri seçilirken kullanıcılara jar, yürütülebilir "
+"veya Python programının seçilebildiği ve rPI'a yüklenebildiği bir dosya "
+"seçici sunulmaktadır. Aşağıdaki resimde Yüklenmiş bir Java jar dosyası "
+"seçilmiştir, \"Choose File - Dosya Seç\" tuşu bir dosya seçerken \"Save - "
+"Kaydet\" tuşuna tıklamak seçili dosyayı yükleyecektir."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:144
 msgid ""

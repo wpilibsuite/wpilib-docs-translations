@@ -7,15 +7,16 @@
 # Alisa Kurun, 2022
 # Çağan Uslu, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-04-01 04:08+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -219,6 +220,25 @@ msgstr ""
 "çalışmak, 19/0.0372 (19 telli bağlantı teli) kablolara göre *çok* daha kolay"
 " olacaktır. "
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:51
+msgid ""
+"The insulation must be color-coded per the Game Manual: the +12Vdc wire must"
+" be red, white, brown, yellow, or black w/stripe and the ground wire (return"
+" wire) must be black or blue. There is no explicit insulation temperature "
+"rating requirement, but any blackened or damaged insulation means the wire "
+"needs to be replaced: offhand, 105°C is plenty and lower will work for "
+"almost all robots. There is no insulation voltage rating requirement, lower "
+"is better for thinner insulation."
+msgstr ""
+"Yalıtım, Oyun Kılavuzuna göre renk kodlu olmalıdır: +12Vdc kablosu kırmızı, "
+"beyaz, kahverengi, sarı veya çizgili siyah, toprak kablosu (dönüş kablosu) "
+"ise siyah veya mavi olmalıdır. Açık bir yalıtım sıcaklık derecesi "
+"gereksinimi yoktur, ancak kararmış veya hasarlı herhangi bir yalıtım "
+"kablonun değiştirilmesi gerektiği anlamına gelir: kabaca 105°C fazlasıyla "
+"yeterlidir ve daha düşük değerler de neredeyse tüm robotlar için işe yarar. "
+"Yalıtım gerilim derecesi gereksinimi yoktur; daha ince yalıtım için daha "
+"düşük olması daha iyidir."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:54
 msgid "SB Connector"
 msgstr "SB Konektörü"
@@ -253,6 +273,40 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:61
 msgid "Battery Lugs"
 msgstr "Akü Pabuçları"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:63
+msgid ""
+"Compression lugs (\"crimp lugs\") for #10 bolt (or M5) battery tabs (~0.2\" "
+"or ~5mm hole diameter) are available online and through electrical supply "
+"houses, sold by the accepted wire sizes in AWG (or mm2) and post diameter "
+"(\"bolt size\", \"hole diameter\"). Higher end vendors will also distinguish"
+" between Standard (~19) and Flex (>80) strand counts in their lug catalogs. "
+"Some vendors also offer right angle lugs, in addition to more common "
+"straight styles. Follow manufacturer's instructions to crimp the lugs."
+msgstr ""
+"#10 cıvata (veya M5) akü kutup başları (~0.2 inç veya ~5 mm delik çapı) için"
+" sıkmalı pabuçlar (\"crimp lug\") internetten ve elektrik malzemesi "
+"satıcılarından temin edilebilir; kabul ettikleri kablo kesitine göre AWG "
+"(veya mm2) ve kutup çapına (\"cıvata boyutu\", \"delik çapı\") göre "
+"satılırlar. Daha üst düzey satıcılar, pabuç kataloglarında Standart (~19) ve"
+" Flex (>80) tel sayılarını da ayırt eder. Bazı satıcılar yaygın düz "
+"pabuçların yanı sıra dik açılı pabuçlar da sunar. Pabuçları sıkmak için "
+"üreticinin talimatlarını izleyin."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:65
+msgid ""
+"Screw terminal lugs are legal, but not recommended. If using screw terminal "
+"lugs, use the correct tip size screwdriver to tighten the terminal. Check "
+"the terminal tightness frequently because they may loosen over time."
+msgstr ""
+"Vidalı terminal pabuçları kurallara uygundur ancak önerilmez. Vidalı "
+"terminal pabuçları kullanıyorsanız, terminali sıkmak için doğru uç boyutunda"
+" bir tornavida kullanın. Zamanla gevşeyebilecekleri için terminallerin "
+"sıkılığını sık sık kontrol edin."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:68
+msgid "Battery Lead Lug To Post Connection"
+msgstr "Akü Kablosu Pabucunun Kutup Başına Bağlantısı"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:70
 msgid ""
@@ -348,3 +402,432 @@ msgstr ""
 "derecelendirilmiş, 'bakım modu' özelliklerine sahip birçok COTS \"akıllı\" "
 "akü şarj aleti mevcuttur. 6A üstü için derecelendirilmiş şarj aletlerine FRC"
 " pitlerinde izin verilmemektedir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:94
+msgid ""
+"Chargers used at competition are required to use Anderson SB connectors. "
+"Attaching a COTS SB connector battery lead to the charger leads using "
+"appropriately sized wire nuts or screw terminals is fast and simple (be sure"
+" to cover any exposed copper with heat shrink or electrical tape). SB "
+"Connector Contacts are also available for smaller wire sizes, if the team "
+"has crimping capability."
+msgstr ""
+"Müsabakalarda kullanılan şarj cihazlarında Anderson SB konektörü "
+"kullanılması zorunludur. Hazır (COTS) bir SB konektörlü akü kablosunu uygun "
+"boyutta kablo bağlantı başlıkları veya vidalı terminallerle şarj cihazı "
+"kablolarına bağlamak hızlı ve kolaydır (açıkta kalan bakırı ısıyla daralan "
+"makaron veya izole bantla kapattığınızdan emin olun). Takımın sıkma (crimp) "
+"imkânı varsa, daha küçük kablo boyları için SB konektör kontakları da "
+"mevcuttur."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:96
+msgid ""
+"After attaching the SB, double check the charger polarities with a "
+"multimeter before plugging in the first battery."
+msgstr ""
+"SB takıldıktan sonra, ilk aküyü takmadan önce bir multimetre kullanarak şarj"
+" cihazının kutuplarını tekrardan kontrol ediniz."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:98
+msgid "Some FRC vendors sell chargers with red SB50 connectors pre-attached."
+msgstr ""
+"Bazı FRC satıcıları, kırmızı SB50 konektörleri önceden takılmış olan şarj "
+"cihazları satmaktadır."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:101
+msgid "Battery Evaluation Tools"
+msgstr "Akü Ölçüm Araçları"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:103
+msgid "**Battery Charger**"
+msgstr "**Akü Şarj Cihazı**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:105
+msgid ""
+"If your battery charger has Maintenance Mode indicator, such as a GREEN LED,"
+" you can use that indicator to tell you whether you are READY. Some chargers"
+" will cycle between \"CHARGING\" and \"READY\" periodically. This is a "
+"\"maintenance\" behavior, sometimes associated with the battery cooling off "
+"and being able to accept more charge."
+msgstr ""
+"Akü şarj cihazınızda YEŞİL LED gibi bir Bakım Modu göstergesi varsa, HAZIR "
+"olup olmadığınızı anlamak için bu göstergeyi kullanabilirsiniz. Bazı şarj "
+"cihazları düzenli aralıklarla \"ŞARJ OLUYOR\" ve \"HAZIR\" arasında geçiş "
+"yapar. Bu bir \"bakım\" davranışıdır ve bazen akünün soğuyup daha fazla şarj"
+" alabilir hale gelmesiyle ilişkilidir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:107
+msgid "**Driver Station Display and Log**"
+msgstr "**Driver Station Ekranı ve Kayıtları**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:109
+msgid ""
+"When the robot is plugged in and connected to the driver station laptop, the"
+" battery voltage is displayed on the NI Driver Station software."
+msgstr ""
+"Robota akü takılı ve Driver Station dizüstü bilgisayarına bağlıyken, akü "
+"voltajı NI Driver Station yazılımında görüntülenir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:111
+msgid ""
+"After you finish a driving session, you can :doc:`review the battery voltage"
+" in the Log Viewer. </docs/software/firstdriverstation/first-driver-station-"
+"log-viewer>`"
+msgstr ""
+"Bir sürüş oturumunu bitirdikten sonra :doc:`review the battery voltage in "
+"the Log Viewer. </docs/software/firstdriverstation/first-driver-station-log-"
+"viewer>`"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:113
+msgid "Hand-held **Voltmeter** or **Multimeter**"
+msgstr "Taşınabilir **Voltmetre** veya **Multimetre**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:115
+msgid ""
+"A voltage reading from probes on the SB connector of a disconnected battery "
+"will give you a snapshot of what the Voc (Voltage open circuit, or \"float "
+"voltage\") is in the \"Unloaded\" state. In general the Voc is not a "
+"recommended method for understanding battery health: the open circuit "
+"voltage is not as useful as the combination of internal resistance and "
+"voltages at specific loads provided by a Load Tester (or Battery Analyzer)."
+msgstr ""
+"Bağlı olmayan bir akünün SB konektöründen problarla alınan voltaj ölçümü, "
+"\"yüksüz\" durumdaki Voc (açık devre gerilimi ya da \"float gerilimi\") "
+"hakkında anlık bir fikir verir. Genel olarak Voc, akü sağlığını anlamak için"
+" önerilen bir yöntem değildir: açık devre gerilimi, bir Yük Test Cihazının "
+"(veya Akü Analizörünün) sağladığı iç direnç ve belirli yüklerdeki "
+"gerilimlerin birleşimi kadar faydalı değildir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:117
+msgid "**Load Tester**"
+msgstr "**Yük Test Cihazı**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:119
+msgid ""
+"A battery load tester can be used as a quick way to determine the detailed "
+"readiness of a battery. It may provide information like: open-load voltage, "
+"voltage under load, internal resistance, and state of charge. These metrics "
+"can be used to quickly confirm that a battery is ready for a match and even "
+"help to identify some long term problems with the battery."
+msgstr ""
+"Akü yük test cihazı, bir akünün hazır olup olmadığını hızlı ve ayrıntılı "
+"biçimde belirlemek için kullanılabilir. Cihaz; açık devre gerilimi, yük "
+"altındaki gerilim, iç direnç ve şarj durumu gibi bilgiler sunabilir. Bu "
+"ölçümler, bir akünün maça hazır olduğunu hızlıca doğrulamak ve hatta aküdeki"
+" bazı uzun vadeli sorunları tespit etmek için kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:121
+msgid ""
+"Output screen of a common load tester showing properties of the battery."
+msgstr ""
+"Akünün özelliklerini gösteren yaygın bir yük test cihazının çıktı ekranı."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:124
+msgid ""
+"Ideal internal resistance should be less than 0.015 Ohms. The manufacturer "
+"specification for most batteries is 0.011 Ohms. If a battery gets higher "
+"than 0.020 Ohms it is a good idea to consider not using that battery for "
+"competition matches."
+msgstr ""
+"İdeal iç direnç 0.015 Ohm altında olmalıdır. Çoğu akü için üretici "
+"tarafından belirtilen direnç 0.011 Ohm'dur. Bir akü 0.020 Ohm'un üstüne "
+"çıkıyorsa, bu aküyü müsabakalarda kullanmamak iyi bir fikir olacaktır."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:126
+msgid ""
+"If a battery shows significantly lower voltages at the higher test current "
+"loads, it may not be done charging, or it may need to be retired."
+msgstr ""
+"Akü, yüksek test akımı yüklerinde belirgin şekilde düşük voltaj gösteriyorsa"
+" şarjı henüz tamamlanmamış olabilir veya kullanımdan kaldırılması "
+"gerekebilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:129
+msgid "Understanding Battery Voltages"
+msgstr "Akü Voltajlarını Anlama"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:131
+msgid "A \"12V battery\" is anything but 12.0V."
+msgstr "Bir \"12V akü\"nün voltajı neredeyse hiçbir zaman tam 12.0V değildir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:133
+msgid ""
+"Fully charged, a battery can be anywhere from 12.7 to 13.5 volts open "
+"circuit (Voc). Open circuit voltage is measured with *nothing* connected."
+msgstr ""
+"Tam şarjlı bir akü, 12.7 ila 13.5 volt açık devre (Voc) olabilir. Açık devre"
+" voltajı “hiçbir şey” bağlı değilken ölçülür."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:135
+msgid ""
+"Once a load (like a robot) is connected, and any amount of current is "
+"flowing, the battery voltage will drop. So if you check a battery with a "
+"Voltmeter, and it reads 13.2, and then connect it to your robot and power "
+"on, it will read lower, maybe 12.9 on the Driver Station display. Those "
+"numbers will vary with every battery and specific robot, see "
+"Characterization below. Once your robot starts running, it will pull more "
+"current, and the voltage will drop further."
+msgstr ""
+"Şarj edilecek şey (örneğin robot) bağlandıktan sonra ve akım verilmeye "
+"başlayınca akü voltajı düşecektir. Dolayısıyla, eğer aküyü bir Voltmetre ile"
+" kontrol ederseniz ve voltajı 13.2 gösterirse, aküyü robotunuza bağlayın ve "
+"çalıştırın, voltaj daha düşük gösterecektir, Sürücü İstasyonu göstergesinde "
+"voltaj belki de 12.9 olacaktır. Bu sayılar aküye ve belli robot tipine göre "
+"değişecektir, aşağıdaki Nitelendirmeye bakınız. Robotunuz çalışmaya "
+"başladığında daha fazla akım çekecektir ve voltaj daha da düşecektir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:137
+msgid ""
+"Batteries reading 12.5V on an idle robot should be swapped and charged "
+"before a match. Always swap the batteries before the robot starts reaching "
+"brownout safety thresholds (dwelling at low voltages on the Driver Station "
+"display), as frequently entering low voltage ranges risks permanent battery "
+"damage; this behavior can happen at a variety of Voc states depending on "
+"battery health, battery manufacturer, and robot design. The battery State of"
+" Charge should be kept over 50% for battery longevity."
+msgstr ""
+"Boşta bir robotun 12.5V değeri gösteren aküleri değiştirilmeli ve aküler "
+"müsabaka öncesi şarj edilmelidir. Aküleri, robot düşük voltaj güvenlik alt "
+"sınırına (Sürücü İstasyonu göstergesinde düşük voltaj göstermesi) inmeden "
+"önce daima değiştiriniz, akünün düşük voltaj sınırlarına sıklıkla inmesi "
+"aküde kalıcı hasar riski oluşturmaktadır; bu durum, akünün durumu, üreticisi"
+" ve robot tasarımına bağlı olarak farklı açık-devre voltaj (Voc) "
+"değerlerinde ortaya çıkabilmektedir. Akü ömrünün olabildiğince uzun olması "
+"için akü Şarj Durumu %50'nin üzerinde tutulmalıdır."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:139
+msgid ""
+"Battery voltage and current also depends on temperature: cool batteries are "
+"happy batteries."
+msgstr ""
+"Akü sıcaklığı ve akımı aynı zamanda sıcaklığa bağlıdır: soğuk aküler mutlu "
+"akülerdir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:142
+msgid "Battery Characterization"
+msgstr "Akü Nitelendirmesi"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:144
+msgid ""
+"A battery analyzer can be used to give a detailed inspection and comparison "
+"of battery performance."
+msgstr ""
+"Akü performansının ayrıntılı bir incelemesini ve karşılaştırmasını yapmak "
+"için bir akü analizörü kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:146
+msgid ""
+"Graph from a common battery analyzer plotting volts and AmpHrs for many "
+"different batteries."
+msgstr ""
+"Birçok farklı akü için volt ve amper grafiği çizen genel bir akü "
+"çözümleyicisinden grafik çizimi al."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:149
+msgid ""
+"It will provide graphs of battery performance over time. This test takes "
+"significant time (roughly two hours) so it is less suited to testing during "
+"competition. It is recommended to run this test on each battery every year "
+"to monitor and track its performance. This will determine how it should be "
+"used: matches, practice, testing, or disposed of."
+msgstr ""
+"Bu, akünün zaman boyunca performans durumunun çizimini verecektir. Bu test "
+"hayli zaman (yaklaşık 2 saat) aldığı için müsabaka esnasında testin "
+"yapılması pek karşılaşılan bir durum değildir. Her akünün performansını "
+"izlemek ve takip etmek için yıllık olarak yapılması önerilir. Buna göre "
+"akünün nasıl kullanılması gerektiği belirlenecektir: maçlarda kullanmak, "
+"uygulama ya da test amaçlı kullanmak veya elden çıkarmak için. "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:151
+msgid ""
+"At the standard 7.5 amps test load, competition batteries should have at "
+"least an 11.5 amp hour rating. Anything less than that should only be used "
+"for practice or other less demanding use cases."
+msgstr ""
+"Standart 7,5 amperlik test yükünde, yarışma akülerinin en az 11,5 amper saat"
+" değerine sahip olması gerekir. Bundan düşük olanlar yalnızca antrenman veya"
+" daha az zorlu diğer kullanım senaryoları için kullanılmalıdır."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:154
+msgid "Battery Longevity"
+msgstr "Akü Ömrü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:156
+msgid ""
+"A battery is rated for about 1200 normal charge/recharge cycles. The high "
+"currents required for an FRC match reduce that lifespan to about 400 cycles."
+" These cycles are intended to be relatively low discharge, from around 13.5 "
+"down to 12 or 12.5 volts. Deep cycling the battery (running it all the way "
+"down) will damage it."
+msgstr ""
+"Bir akü yaklaşık 1200 normal şarj/yeniden-şarj döngüsüne sahiptir. Bir FRC "
+"maçı için gerekli olan yüksek akım bu süreyi yaklaşık 400 döngü kadar "
+"kısaltır. Bu döngülerin yaklaşık 13.5 volttan 12 ya da 12.5 volta kadar "
+"göreceli olarak daha düşük olması amaçlanmıştır. Aküyü derin döngüye sokmak "
+"(sonuna kadar çalıştırmak) ona zarar verecektir. "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:158
+msgid ""
+"Batteries last the longest if they are kept fully charged when not in use, "
+"either by charging regularly or by use of a maintenance charger. Batteries "
+"drop roughly 0.1V every month of non-use."
+msgstr ""
+"Aküler, kullanılmadıkları zaman düzenli olarak şarj edilerek veya bir bakım "
+"şarj cihazı kullanılarak tam şarjlı tutulurlarsa en uzun süre dayanırlar. "
+"Aküler kullanılmadıkları her ay kabaca 0.1V kaybeder."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:160
+msgid ""
+"Batteries need to be kept away from both extreme heat and cold. This "
+"generally means storing the batteries in a climate controlled area: a "
+"classroom closet is usually fine, a parking lot shipping container is more "
+"risky."
+msgstr ""
+"Akülerin hem aşırı sıcaktan hem de aşırı soğuktan uzak tutulması gerekir. Bu"
+" genel olarak akülerin klima ile kontrol edilen bir ortamda saklanması "
+"anlamına gelir: örneğin bir sınıf dolabı genellikle iyidir, bir park yeri "
+"nakliye konteynırı ise en risklidir. "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:163
+msgid "Battery Best Practices"
+msgstr "En İyi Akü Uygulamaları"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:165
+msgid ""
+"Only use a charged battery for competition matches. If you are in a "
+"situation where you have run out of charged batteries, please ask a veteran "
+"team for help! Nobody wants to see a robot dead on the field (:ref:`brownout"
+" <docs/software/systemcore-info/roborio-brownouts:roboRIO Brownout and "
+"Understanding Current Draw>`) due to a bad or uncharged battery."
+msgstr ""
+"Yarışma maçlarında yalnızca şarjlı bir akü kullanın. Şarjlı aküleriniz "
+"biterse lütfen deneyimli bir takımdan yardım isteyin! Kimse kötü veya "
+"şarjsız bir akü nedeniyle sahada ölü bir robot (:ref:`brownout "
+"<docs/software/systemcore-info/roborio-brownouts:roboRIO Brownout and "
+"Understanding Current Draw>`) görmek istemez."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:167
+msgid ""
+"Teams are strongly recommended to use properly rated tools and stringent "
+"quality control practices for crimping processes (ask local veteran teams or"
+" a commercial electrician for help), or use vendor-made Battery Leads."
+msgstr ""
+"Ekiplerin sıkma işlemleri için uygun şekilde derecelendirilmiş araçları ve "
+"sıkı kalite kontrol uygulamalarını kullanmaları ya da tedarikçi yapımı Akü "
+"kablosu kullanmaları önemle tavsiye edilir (yardım için yerel veteran "
+"takımlarına veya ticari amaçlı elektrikçilere danışabilirsiniz). "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:169
+msgid ""
+"Wait for batteries to cool after the match before recharging: the case "
+"should not be warm to the touch, fifteen minutes is usually plenty."
+msgstr ""
+"Bir maçtan sonra yeniden şart etmeden önce akünün soğumasını bekleyiniz: "
+"yüzeyi dokunalamayacak kadar sıcak olmamalıdır, on beş dakika genellikle "
+"yeterlidir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:171
+msgid ""
+"Teams should consider purchasing several new batteries each year to help "
+"keep their batteries fresh. Elimination matches can require many batteries "
+"and there may not be enough time to recharge."
+msgstr ""
+"Takımlar mevcut akülerini iyi durumda tutmak için her yıl birkaç tane yeni "
+"akü satin almayı düşünmelidir. Eleme maçları birden fazla akünün "
+"kullanılmasını gerektirebilir ve tek aküyü yeniden şarj etmek için yeterli "
+"zaman olmayabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:173
+msgid "A wooden bookcase like cart for storing and charging batteries."
+msgstr ""
+"Akülerin saklanması ve şarj edilmesi için ahşap kitaplıkvari taşıma aracı."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:176
+msgid ""
+"A multi bank battery charger allows you to charge more than one battery at a"
+" time. Many teams build a robot cart for their batteries and chargers "
+"allowing for easy transport and storage."
+msgstr ""
+"Çoklu akü şarj aleti aynı anda birden fazla aküyü şart etmenizi sağlar. Çoğu"
+" takım, akülerini ve şarj aletlerini saklamak ve kolay taşımak için bir "
+"robot taşıyıcı el arabası yapar. "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:178
+msgid ""
+"It is a good idea to permanently identify each battery with at least: team "
+"number, year, and a unique identifier."
+msgstr ""
+"Her aküyü kalıcı olarak en azından şu bilgileri içerecek şekilde tanımlamak "
+"iyi bir fikirdir: takım numarası, yıl ve benzersiz bir tanımlayıcı."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:180
+msgid ""
+"Teams may also want to use something removable (stickers, labeling machine "
+"etc.) to identify what that battery should be used for based on its "
+"performance data and when the last analyzer test was run."
+msgstr ""
+"Takımlar ayrıca, bir akünün performans verilerine ve son analizör testinin "
+"ne zaman yapıldığına göre ne için kullanılacağını belirtmek üzere "
+"çıkarılabilir bir işaret (çıkartma, etiket makinesi vb.) kullanmak "
+"isteyebilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:182
+msgid ""
+"A battery flag is just a small piece of plastic that fits in the battery "
+"connector."
+msgstr "Akü bayrağı, akü konnektörüne uyan küçük bir plastik parçasıdır."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:185
+msgid ""
+"Using battery flags (a piece of plastic placed in the battery connector) is "
+"a common way to indicate that a battery has been charged. Battery flags can "
+"also be easily 3D printed."
+msgstr ""
+"Akü bayrakları (akü konnektörüne yerleştirilen küçük bir plastic parça), bir"
+" akünün şarj edilmiş olduğunu göstermek için kullanılan ortak bir yöntemdir."
+" Akü bayrakları 3D yazıcıyla da kolayca yapılabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:187
+msgid ""
+"Handles for SB50 contacts can be purchased or 3D printed to help avoid "
+"pulling on the leads while connecting or disconnecting batteries. Do not use"
+" these handles to carry the weight of the battery."
+msgstr ""
+"SB50 temasları için aküleri bağlarken veya çıkarırken kabloların çekilmesini"
+" önlemeye yardımcı olmak amacıyla kulplar satın alınabilir veya 3D "
+"yazdırılabilir. Akünün ağırlığını taşımak için bu kolları kullanmayın."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:189
+msgid "A plastic handle bolted on to an assembled SB50 connector."
+msgstr "Monte edilmiş bir SB50 konektörüne tutturulmuş plastik bir kulp."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:192
+msgid ""
+"Some teams sew battery carrying straps from old seatbelts or other flat "
+"nylon that fit around the battery to help prevent carrying by leads."
+msgstr ""
+"Bazı ekipler kablolardan tutarak taşımanın önüne geçmek için akünün etrafına"
+" uyacak şekilde eski emniyet kemerlerinden ya da düz naylonlardan kayış "
+"dikmektedirler."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:194
+msgid ""
+"An example showing a 2\" wide nylon strap, wrapped around the battery and "
+"sewn into a loop."
+msgstr ""
+"Akünün etrafına sarılmış ve bir halka şeklinde dikilmiş 2 inç genişliğinde "
+"naylon kayış örnek olarak gösterilebilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:197
+msgid ""
+"Cable tie edge clips can be used with 90 degree crimp lugs to strain relieve"
+" battery leads."
+msgstr ""
+"Akü kablolarının gerilimini azaltmak için 90 derece eğimli kablo başlığıyla "
+"beraber kablo bağı kenar klipsleri kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/robot-battery.rst:199
+msgid "An example showing edge clips with zipties holding leads on a battery."
+msgstr ""
+"Akü üzerinde kabloları tutan fermuarlı kenar klipsleri örnek olarak "
+"gösterilebilir."

@@ -3,16 +3,177 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Arhan Ünay <arhanyo@gmail.com>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:2
+msgid "Introduction to Kinematics and The ChassisVelocities Class"
+msgstr "Kinematiğe Giriş ve ChassisVelocities Sınıfı"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:4
+msgid ""
+"Kinematics and odometry uses a common coordinate system. You may wish to "
+"reference the :doc:`/docs/software/basic-programming/coordinate-system` "
+"section for details."
+msgstr ""
+"Kinematik ve odometri ortak bir koordinat sistemi kullanır. Ayrıntılar için "
+":doc:`/docs/software/basic-programming/coordinate-system` bölümüne başvurmak"
+" isteyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:7
+msgid "What is kinematics?"
+msgstr "Kinematik nedir?"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:9
+msgid ""
+"The kinematics suite contains classes for differential drive, swerve drive, "
+"and mecanum drive kinematics and odometry. The kinematics classes help "
+"convert between a universal ``ChassisVelocities`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/kinematics/ChassisVelocities.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/structwpi_1_1math_1_1_chassis_velocities.html>`__,"
+" :external:py:class:`Python <wpimath.ChassisVelocities>`) object, containing"
+" linear and angular velocities for a robot into usable velocities for each "
+"individual type of drivetrain i.e. left and right wheel velocities for a "
+"differential drive, four wheel velocities for a mecanum drive, or individual"
+" module states (velocity and angle) for a swerve drive."
+msgstr ""
+"Kinematik paketi, diferansiyel sürüş, swerve sürüş ve mecanum sürüş "
+"kinematiği ve odometrisi için sınıflar içerir. Kinematik sınıfları, bir "
+"robotun doğrusal ve açısal hızlarını içeren evrensel bir "
+"``ChassisVelocities`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/kinematics/ChassisVelocities.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/structwpi_1_1math_1_1_chassis_velocities.html>`__,"
+" :external:py:class:`Python <wpimath.ChassisVelocities>`) nesnesini her "
+"drivetrain türü için kullanılabilir hızlara, yani diferansiyel sürüş için "
+"sol ve sağ tekerlek hızlarına, mecanum sürüş için dört tekerlek hızına veya "
+"swerve sürüş için tek tek modül durumlarına (hız ve açı) dönüştürmeye "
+"yardımcı olur."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:12
+msgid "What is odometry?"
+msgstr "Odometri nedir?"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:13
+msgid ""
+"Odometry involves using sensors on the robot to create an estimate of the "
+"position of the robot on the field. In FRC, these sensors are typically "
+"several encoders (the exact number depends on the drive type) and a "
+"gyroscope to measure robot angle. The odometry classes utilize the "
+"kinematics classes along with periodic user inputs about velocities (and "
+"angles in the case of swerve) to create an estimate of the robot's location "
+"on the field."
+msgstr ""
+"Odometri, robottaki sensörleri kullanarak robotun sahadaki konumunun bir "
+"tahminini oluşturmayı içerir. FRC'de bu sensörler genellikle birkaç enkoder "
+"(tam sayısı sürüş türüne bağlıdır) ve robot açısını ölçmek için bir "
+"jiroskoptur. Odometri sınıfları, robotun sahadaki konumunun bir tahminini "
+"oluşturmak için kinematik sınıflarını hızlar (ve swerve durumunda açılar) "
+"hakkındaki periyodik kullanıcı girişleriyle birlikte kullanır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:16
+msgid "The ChassisVelocities Class"
+msgstr "ChassisVelocities Sınıfı"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:17
+msgid ""
+"The ``ChassisVelocities`` object is essential to the new WPILib kinematics "
+"and odometry suite. The ``ChassisVelocities`` object represents the "
+"velocities of a robot chassis. This struct has three components:"
+msgstr ""
+"``ChassisVelocities`` nesnesi yeni WPILib kinematik ve odometri paketi için "
+"temel önemdedir. ``ChassisVelocities`` nesnesi bir robot şasisinin hızlarını"
+" temsil eder. Bu yapının üç bileşeni vardır:"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:19
+msgid "``vx``: The velocity of the robot in the x (forward) direction."
+msgstr "``vx`` : Robotun x (ileri) yönündeki hızı."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:20
+msgid ""
+"``vy``: The velocity of the robot in the y (sideways) direction. (Positive "
+"values mean the robot is moving to the left)."
+msgstr ""
+"``vy`` : Robotun y (yana doğru) yönündeki hızı. (Pozitif değerler, robotun "
+"sola hareket ettiği anlamına gelir)."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:21
+msgid "``omega``: The angular velocity of the robot in radians per second."
+msgstr "``omega`` : Robotun saniyede radyan cinsinden açısal hızı."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:23
+msgid ""
+"A non-holonomic drivetrain (i.e. a drivetrain that cannot move sideways, ex:"
+" a differential drive) will have a ``vy`` component of zero because of its "
+"inability to move sideways."
+msgstr ""
+"Holonomik olmayan bir drivetrain (yani, yana doğru hareket edemeyen bir "
+"drivetrain, örneğin bir diferansiyel tahrik), yanlara doğru hareket "
+"edememesi nedeniyle sıfır ``vy`` bileşenine sahip olacaktır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:26
+msgid "Constructing a ChassisVelocities object"
+msgstr "Bir ChassisVelocities Nesnesi Oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:27
+msgid ""
+"The constructor for the ``ChassisVelocities`` object is very "
+"straightforward, accepting three arguments for ``vx``, ``vy``, and "
+"``omega``. In Java and Python, ``vx`` and ``vy`` must be in meters per "
+"second. In C++, the units library may be used to provide a linear velocity "
+"using any linear velocity unit."
+msgstr ""
+"``ChassisVelocities`` nesnesinin yapıcısı çok basittir; ``vx``, ``vy`` ve "
+"``omega`` için üç argüman kabul eder. Java ve Python'da ``vx`` ve ``vy`` "
+"saniyede metre cinsinden olmalıdır. C++'ta herhangi bir doğrusal hız birimi "
+"kullanarak doğrusal hız vermek için units kütüphanesi kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:59
+msgid ""
+"Creating a Robot-Relative ChassisVelocities Object from Field-Relative "
+"Velocities"
+msgstr ""
+"Sahaya Göre Hızlardan Robota Göre Bir ChassisVelocities Nesnesi Oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:60
+msgid ""
+"The ``toRobotRelative`` (Java / Python) / ``ToRobotRelative`` (C++) method "
+"can be used to generate a robot-relative ``ChassisVelocities`` object from a"
+" field-relative ``ChassisVelocities`` object. This method accepts the robot "
+"angle and creates a new Robot-Relative ``ChassisVelocities`` object. This is"
+" useful for implementing field-oriented controls for a swerve or mecanum "
+"drive robot."
+msgstr ""
+"``toRobotRelative`` (Java / Python) / ``ToRobotRelative`` (C++) yöntemi, "
+"sahaya göre bir ``ChassisVelocities`` nesnesinden robota göre bir "
+"``ChassisVelocities`` nesnesi üretmek için kullanılabilir. Bu yöntem robot "
+"açısını kabul eder ve robota göre yeni bir ``ChassisVelocities`` nesnesi "
+"oluşturur. Bu, swerve veya mecanum sürüşlü bir robot için sahaya yönelik "
+"kontroller uygulamakta yararlıdır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/intro-and-chassis-velocities.rst:100
+msgid ""
+"The angular velocity is not explicitly stated to be \"relative to the "
+"field\" because the angular velocity is the same as measured from a field "
+"perspective or a robot perspective."
+msgstr ""
+"Açısal hız, açık bir şekilde \"sahaya göre\" olarak belirtilmemiştir çünkü "
+"açısal hız, saha perspektifinden veya bir robot perspektifinden ölçülen ile "
+"aynıdır."

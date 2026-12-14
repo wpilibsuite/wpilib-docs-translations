@@ -3,16 +3,372 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Ece Ekincikli <eceekincikli@gmail.com>, 2026
+# Lal Serdaroğlu, 2026
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:13+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:2
+msgid "Build Instructions"
+msgstr "Derleme Talimatları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:4
+msgid ""
+"This document contains information on how to build the HTML, PDF, and EPUB "
+"versions of the wpilib-docs site. wpilib-docs uses Sphinx as the "
+"documentation generator. This document also assumes you have basic knowledge"
+" of `Git <https://git-scm.com/>`__ and console commands."
+msgstr ""
+"Bu belge wpilib-docs sitesinin HTML, PDF ve EPUB sürümlerinin nasıl "
+"derleneceğine ilişkin bilgiler içerir. wpilib-docs, dokümantasyon üreteci "
+"olarak Sphinx kullanır. Bu belge ayrıca `Git <https://git-scm.com/>`__ ve "
+"konsol komutları hakkında temel bilgiye sahip olduğunuzu varsayar."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:7
+msgid "Prerequisites"
+msgstr "Ön Koşullar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:9
+msgid ""
+"Ensure that `Git <https://git-scm.com/>`__ is installed and that the wpilib-"
+"docs repository is cloned by using ``git clone "
+"https://github.com/wpilibsuite/wpilib-docs.git``."
+msgstr ""
+"`Git <https://git-scm.com/>`__'in kurulu olduğundan ve wpilib-docs deposunun"
+" ``git clone https://github.com/wpilibsuite/wpilib-docs.git`` kullanılarak "
+"klonlandığından emin olun."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:11
+msgid ""
+"You will need to install `uv <https://docs.astral.sh/uv/>`__, a Python "
+"package and project manager. Follow the `installation instructions "
+"<https://docs.astral.sh/uv/getting-started/installation/>`__ for your "
+"operating system."
+msgstr ""
+"Bir Python paket ve proje yöneticisi olan `uv "
+"<https://docs.astral.sh/uv/>`__'yi kurmanız gerekecek. İşletim sisteminiz "
+"için `installation instructions <https://docs.astral.sh/uv/getting-"
+"started/installation/>`__ izleyin."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:14
+msgid "Text Editors / IDE"
+msgstr "Metin Editörleri / IDE"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:16
+msgid ""
+"For development, we recommend that you use VS Code along with the "
+"`reStructuredText extension "
+"<https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`__."
+" However, any text editor will work."
+msgstr ""
+"Geliştirme için VS Code'un yanı sıra `reStructuredText uzantısını "
+"<https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`__"
+" kullanmanızı öneriyoruz. Fakat, herhangi bir metin editörü işe "
+"yarayacaktır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:18
+msgid ""
+"By default, the reStructuredText extension enables linting with all doc8 "
+"features enabled. As wpilib-docs does not follow the line length lint, add "
+"the following to your VS Code ``settings.json`` to disable line length "
+"linting."
+msgstr ""
+"Varsayılan olarak reStructuredText uzantısı, tüm doc8 özellikleri etkin "
+"şekilde lint denetimini etkinleştirir. wpilib-docs satır uzunluğu lint "
+"kuralını izlemediğinden, satır uzunluğu lint denetimini devre dışı bırakmak "
+"için VS Code ``settings.json`` dosyanıza aşağıdakini ekleyin."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:27
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:29
+msgid ""
+"MikTeX and ``rsvg-convert`` are not required for building HTML, they are "
+"only required for Windows PDF builds."
+msgstr ""
+"MikTeX ve ``rsvg-convert`` HTML derlemesi için gerekli değildir; yalnızca "
+"Windows'ta PDF derlemesi için gereklidir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:31
+msgid "`Python 3.12-3.14 <https://www.python.org/downloads/>`__"
+msgstr "`Python 3.12-3.14 <https://www.python.org/downloads/>`__"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:32
+msgid "`Perl <https://strawberryperl.com/>`__"
+msgstr "`Perl <https://strawberryperl.com/>`__"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:33
+msgid "`MiKTeX <https://miktex.org/download>`__ (Only needed for PDF builds)"
+msgstr ""
+"`MiKTeX <https://miktex.org/download>`__ (Sadece PDF derlemelerinde ihtiyaç "
+"duyulur)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:34
+msgid ""
+"`rsvg-convert <https://community.chocolatey.org/packages/rsvg-convert>`__ "
+"(Only needed for PDF builds)"
+msgstr ""
+"`rsvg-convert <https://community.chocolatey.org/packages/rsvg-convert>`__ "
+"(Sadece PDF derlemelerinde ihtiyaç duyulur)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:36
+msgid ""
+"Ensure that Python is in your Path by selecting the **Add Python to PATH** "
+"toggle when installing Python."
+msgstr ""
+"Python'u yüklerken **Add Python to PATH** seçeneğini işaretleyerek Python'un"
+" PATH'te olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:38
+msgid "Showing where to click the box to add Python to PATH."
+msgstr ""
+"Python'u PATH'e eklemek için kutuya nerede tıklanması gerektiğini "
+"gösteriyor."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:41
+msgid ""
+"Install the missing MiKTeX packages by navigating to the wpilib-docs "
+"directory, then running the following command from Powershell: ``miktex "
+"--verbose packages require --package-id-file miktex-packages.txt``"
+msgstr ""
+"Eksik MiKTeX paketlerini wpilib-docs dizinine gidip Powershell'den şu komutu"
+" çalıştırarak kurun: ``miktex --verbose packages require --package-id-file "
+"miktex-packages.txt``"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:44
+msgid "Linux (Ubuntu)"
+msgstr "Linux (Ubuntu)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:53
+msgid "Building"
+msgstr "Derleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:55
+msgid ""
+"Open up a Powershell Window or terminal and navigate to the wpilib-docs "
+"directory that was cloned."
+msgstr ""
+"Bir Powershell Penceresi veya terminal açın ve klonlanan wpilib-docs "
+"dizinine gidin."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:72
+msgid "Lint Check"
+msgstr "Lint Check"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:74
+msgid ""
+"Lint Check will not check line endings on Windows due to a bug with line "
+"endings. See `this issue <https://bugs.launchpad.net/doc8/+bug/1756704>`__ "
+"for more information."
+msgstr ""
+"Lint Check, satır sonlarıyla ilgili bir hata nedeniyle Windows'ta satır "
+"sonlarını kontrol etmez. Daha fazla bilgi için `bu soruna "
+"<https://bugs.launchpad.net/doc8/+bug/1756704>`__ bakın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:76
+msgid ""
+"It's encouraged to check any changes you make with the linter. This **will**"
+" fail CI if it does not pass. To check, run ``uv run .\\make.bat lint``"
+msgstr ""
+"Yaptığınız değişiklikleri linter ile kontrol etmeniz teşvik edilir. Geçmezse"
+" CI **başarısız olur**. Kontrol etmek için ``uv run .\\make.bat lint`` "
+"komutunu çalıştırın"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:79
+msgid "Link Check"
+msgstr "Bağlantı Denetimi"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:81
+msgid ""
+"The link checker makes sure that all links in the documentation resolve. "
+"This **will** fail CI if it does not pass. To check, run ``uv run "
+".\\make.bat linkcheck``"
+msgstr ""
+"Bağlantı denetleyicisi, dokümantasyondaki tüm bağlantıların çözümlendiğinden"
+" emin olur. Geçmezse CI **başarısız olur**. Kontrol etmek için ``uv run "
+".\\make.bat linkcheck`` komutunu çalıştırın"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:84
+msgid "Image Size Check"
+msgstr "Resim boyutu denetimi"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:86
+msgid ""
+"Please run ``uv run .\\make.bat sizecheck`` to verify that all images are "
+"below 500KB. This check **will** fail CI if it fails. Exclusions are allowed"
+" on a case by case basis and are added to the ``IMAGE_SIZE_EXCLUSIONS`` list"
+" in the configuration file."
+msgstr ""
+"Tüm görüntülerin 500KB'ın altında olduğunu doğrulamak için lütfen ``uv run "
+".\\make.bat sizecheck`` komutunu çalıştırın. Bu denetim başarısız olursa CI "
+"**başarısız olur**. İstisnalara duruma göre izin verilir ve yapılandırma "
+"dosyasındaki ``IMAGE_SIZE_EXCLUSIONS`` listesine eklenir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:89
+msgid "Redirect Check"
+msgstr "Yönlendirme Denetimi"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:91
+msgid ""
+"Files that have been moved or renamed must have their new location (or "
+"replaced with 404) in the ``redirects.txt`` file in ``source``."
+msgstr ""
+"Taşınan veya yeniden adlandırılan dosyaların yeni konumu (ya da 404 ile "
+"değiştirildiği), ``source`` içindeki ``redirects.txt`` dosyasında "
+"belirtilmelidir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:93
+msgid ""
+"The redirect writer will automatically add renamed/moved files to the "
+"redirects file. Run ``uv run .\\make.bat rediraffewritediff``."
+msgstr ""
+"Yönlendirme yazıcısı, yeniden adlandırılan/taşınan dosyaları otomatik olarak"
+" yönlendirmeler dosyasına ekler. ``uv run .\\make.bat rediraffewritediff`` "
+"komutunu çalıştırın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:95
+msgid ""
+"if a file is both moved and substantially changed, the redirect writer will "
+"not add it to the ``redirects.txt`` file, and the ``redirects.txt`` file "
+"will need to be manually updated."
+msgstr ""
+"Bir dosya hem taşınır hem de önemli ölçüde değiştirilirse, yönlendirme "
+"yazıcısı onu ``redirects.txt`` dosyasına eklemez ve ``redirects.txt`` "
+"dosyasının elle güncellenmesi gerekir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:97
+msgid ""
+"The redirect checker makes sure that there are valid redirects for all "
+"files. This **will** fail CI if it does not pass. To check, run ``uv run "
+".\\make.bat rediraffecheckdiff`` to verify all files are redirected. "
+"Additionally, an HTML build may need to be run to ensure that all files "
+"redirect properly."
+msgstr ""
+"Yönlendirme denetleyicisi, tüm dosyalar için geçerli yönlendirmeler "
+"olduğundan emin olur. Geçmezse CI **başarısız olur**. Kontrol etmek için tüm"
+" dosyaların yönlendirildiğini doğrulamak üzere ``uv run .\\make.bat "
+"rediraffecheckdiff`` komutunu çalıştırın. Ayrıca tüm dosyaların düzgün "
+"yönlendirildiğinden emin olmak için bir HTML derlemesi çalıştırmak "
+"gerekebilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:100
+msgid "Building HTML"
+msgstr "HTML Derleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:102
+msgid ""
+"Type the command ``uv run .\\make.bat html`` to generate HTML content. The "
+"content is located in the ``build/html`` directory at the root of the "
+"repository."
+msgstr ""
+"HTML içerik üretmek için ``uv run .\\make.bat html`` komutunu yazın. İçerik "
+"deponun kök dizinindeki ``build/html`` dizininde bulunur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:105
+msgid "Building PDF"
+msgstr "PDF Oluşturma"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:107
+msgid ""
+"Please note that PDF build on Windows may result in distorted images for SVG"
+" content. This is due to a lack of librsvg2-bin support on Windows."
+msgstr ""
+"Windows üzerinde PDF derlemesinin SVG içeriği için bozuk görüntülere neden "
+"olabileceğini lütfen unutmayın. Bunun nedeni, Windows'ta librsvg2-bin "
+"desteğinin olmamasıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:109
+msgid ""
+"Type the command ``uv run .\\make.bat latexpdf`` to generate PDF content. "
+"The PDF is located in the ``build/latex`` directory at the root of the "
+"repository."
+msgstr ""
+"PDF içerik üretmek için ``uv run .\\make.bat latexpdf`` komutunu yazın. PDF "
+"deponun kök dizinindeki ``build/latex`` dizininde bulunur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:112
+msgid "Building EPUB"
+msgstr "EPUB Derleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:114
+msgid ""
+"Type the command ``uv run .\\make.bat epub`` to generate EPUB content. The "
+"EPUB is located in the ``build/epub`` directory at the root of the "
+"repository."
+msgstr ""
+"EPUB içerik üretmek için ``uv run .\\make.bat epub`` komutunu yazın. EPUB "
+"deponun kök dizinindeki ``build/epub`` dizininde bulunur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:117
+msgid "Adding Python Third-Party libraries"
+msgstr "Python Üçüncü Taraf Kütüphaneleri Ekleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:119
+msgid ""
+"After modifying wpilib-docs dependencies in any way, ``requirements.txt`` "
+"must be regenerated by running ``uv export --frozen --no-dev --no-editable "
+"-o source/requirements.txt`` from the root of the repo."
+msgstr ""
+"wpilib-docs bağımlılıklarında herhangi bir değişiklik yaptıktan sonra "
+"deponun kök dizininden ``uv export --frozen --no-dev --no-editable -o "
+"source/requirements.txt`` çalıştırılarak ``requirements.txt`` yeniden "
+"üretilmelidir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:122
+msgid "Adding a Dependency"
+msgstr "Bağımlılık Ekleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:124
+msgid ""
+"Add the dependency to the ``dependencies`` array in ``pyproject.toml``. Make"
+" sure to specify an exact version. Then, run the following command: ``uv "
+"lock``."
+msgstr ""
+"Bağımlılığı ``pyproject.toml`` dosyasındaki ``dependencies`` dizisine "
+"ekleyin. Tam bir sürüm belirttiğinizden emin olun. Ardından şu komutu "
+"çalıştırın: ``uv lock``."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:127
+msgid "Updating a Top-Level Dependency"
+msgstr "Üst Düzey Bir Bağımlılığı Güncelleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:129
+msgid ""
+"Update the dependency's version in the ``dependencies`` array in "
+"``pyproject.toml``. Then, run the following command: ``uv lock``."
+msgstr ""
+"``pyproject.toml`` dosyasındaki ``dependencies`` dizisinde bağımlılığın "
+"sürümünü güncelleyin. Ardından şu komutu çalıştırın: ``uv lock``."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:132
+msgid "Updating All Hidden Dependencies"
+msgstr "Tüm Gizli Bağımlılıkları Güncelleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:134
+msgid "Run the following command: ``uv lock --upgrade``."
+msgstr "Şu komutu çalıştırın: ``uv lock --upgrade``."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:137
+msgid "Updating a Specific Hidden Dependency"
+msgstr "Belirli Bir Gizli Bağımlılığı Güncelleme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/build-instructions.rst:139
+msgid "Run the following command: ``uv lock --upgrade-package <package>``."
+msgstr "Şu komutu çalıştırın: ``uv lock --upgrade-package <package>``."

@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2022-02-11 04:14+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -41,6 +42,16 @@ msgstr ""
 ":ref:`docs/software/vision-processing/roborio/using-the-cameraserver-on-the-"
 "roborio:Simple CameraServer Program` dışında herhangi ek bir koda ihtiyaç "
 "yoktur."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/cameraserver-webserver.rst:6
+msgid ""
+"The port ``1181`` is used for the first camera. The port increments for each"
+" additional camera, so if you have two cameras, replace ``1181`` above with "
+"``1182``."
+msgstr ""
+"İlk kamera için ``1181`` portu kullanılır. Port her ek kamera için bir "
+"artar; bu yüzden iki kameranız varsa yukarıdaki ``1181``'i ``1182`` ile "
+"değiştirin."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/roborio/cameraserver-webserver.rst:9
 msgid "Camera Settings"

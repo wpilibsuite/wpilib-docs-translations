@@ -3,16 +3,734 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2026
+# Ela Derin Sakiz, 2026
+# Mayra Şengel, 2026
+# Lal Serdaroğlu, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:13+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:4
+msgid "Style Guide"
+msgstr "Stil Kılavuzu"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:6
+msgid ""
+"This document contains the various MD and RST/Sphinx specific guidelines for"
+" the wpilib-docs project. For guidelines related to the various WPILib code "
+"projects, see `the WPILib GitHub "
+"<https://github.com/wpilibsuite/styleguide>`__"
+msgstr ""
+"Bu belge wpilib-docs projesi için çeşitli MD ve RST/Sphinx'e özgü "
+"yönergeleri içerir. Çeşitli WPILib kod projeleriyle ilgili yönergeler için "
+"`the WPILib GitHub <https://github.com/wpilibsuite/styleguide>`__ bakın"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:9
+msgid "Filenames"
+msgstr "Dosya İsimleri"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:11
+msgid "Use only lowercase alphanumeric characters and ``-`` (minus) symbol."
+msgstr ""
+"Yalnızca küçük harfli alfanümerik karakterler ve ``-`` (eksi) sembolünü "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:13
+msgid ""
+"For documents that will have an identical software/hardware name, append "
+"\"Hardware\" or \"Software\" to the end of the document name. IE, "
+"``encoders-hardware.rst``"
+msgstr ""
+"Aynı yazılım/donanım adına sahip olacak belgeler için belge adının sonuna "
+"\"Hardware\" veya \"Software\" ekleyin. Ör. ``encoders-hardware.rst``"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:15
+msgid "Suffix filenames with the ``.rst`` extension."
+msgstr "``.rst`` uzantısına sahip suffix dosya adları."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:17
+msgid ""
+"If you are having issues editing files with the ``.rst`` extension, the "
+"recommended text editor is VS Code with the `reStructuredText extension "
+"<https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`__."
+msgstr ""
+"``.rst`` uzantılı dosyaları düzenlerken sorun yaşıyorsanız, önerilen metin "
+"düzenleyici `reStructuredText extension "
+"<https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`__"
+" ile VS Code'dur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:20
+msgid "Text"
+msgstr "Metin"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:22
+msgid ""
+"All text content should be on the same line. If you need readability, use "
+"the word-wrap function of your editor."
+msgstr ""
+"Tüm metin içeriği aynı satırda olmalıdır. Eğer okunabilirliğe ihtiyacınız "
+"varsa, düzenleyicinin sözcük kaydırma işlevini kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:24
+msgid "Use the following case for these terms:"
+msgstr "Bu terimler için aşağıdaki yazımı kullanın:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:26
+msgid "Systemcore (not SystemCore or systemcore)"
+msgstr "Systemcore (SystemCore veya systemcore değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:27
+msgid "roboRIO (not RoboRIO, roboRio, or RoboRio)"
+msgstr "roboRIO (RoboRIO, roboRio ya da RoboRio değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:28
+msgid "LabVIEW (not labview or LabView)"
+msgstr "LabVIEW (labview ya da LabView değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:29
+msgid "Visual Studio Code (VS Code) (not vscode, VScode, vs code, etc)"
+msgstr "Visual Studio Code (VS Code) (vscode, VScode, vs code, v.b. değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:30
+msgid "macOS (not Mac OS, Mac OSX, Mac OS X, Mac, Mac OS, etc.)"
+msgstr "macOS (Mac OS, Mac OSX, Mac OS X, Mac, Mac OS, v.b. değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:31
+msgid "GitHub (not github, Github, etc)"
+msgstr "GitHub (github, Github vb. değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:32
+msgid "PowerShell (not powershell, Powershell, etc)"
+msgstr "PowerShell (powershell, Powershell vb. değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:33
+msgid "Linux (not linux)"
+msgstr "Linux (linux değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:34
+msgid "Java (not java)"
+msgstr "Java (java değil)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:36
+msgid ""
+"Use the ASCII character set for English text. For special characters (e.g. "
+"Greek symbols) use the `standard character entity sets "
+"<https://docutils.sourceforge.io/docs/ref/rst/definitions.html#character-"
+"entity-sets>`__."
+msgstr ""
+"İngilizce metin için ASCII karakter kümesini kullanın. Özel karakterler (ör."
+" Yunan sembolleri) için `standard character entity sets "
+"<https://docutils.sourceforge.io/docs/ref/rst/definitions.html#character-"
+"entity-sets>`__ kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:38
+msgid ""
+"Use ``.. math::`` for standalone equations and ``:math:`` for inline "
+"equations.  A useful LaTeX equation cheat sheet can be found `here "
+"<https://www.reed.edu/academic_support/pdfs/qskills/latexcheatsheet.pdf>`__."
+msgstr ""
+"Bağımsız denklemler için ``.. math::``, satır içi denklemler için ``:math:``"
+" kullanın. Kullanışlı bir LaTeX denklem başvuru sayfasını `burada "
+"<https://www.reed.edu/academic_support/pdfs/qskills/latexcheatsheet.pdf>`__ "
+"bulabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:40
+msgid "Use literals for filenames, function, and variable names."
+msgstr ""
+"Dosya adları, fonksiyon ve değişken adları için literal (kod) biçimini "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:42
+msgid ""
+"Use of the registered trademarks *FIRST*\\ |reg|, FRC\\ |reg| and FTC\\ "
+"|reg| should follow the Policy from `this page "
+"<https://www.firstinspires.org/about/brand>`__. Specifically, where possible"
+" (i.e. not nested inside other markup or in a document title), the first use"
+" of the trademarks should have the |reg| symbol and all instances of *FIRST*"
+" should be italicized. The |reg| symbol can be added by using ``.. include::"
+" <isonum.txt>`` at the top of the document and then using ``*FIRST*\\ "
+"|reg|`` or ``FRC\\ |reg|``."
+msgstr ""
+"Tescilli ticari markalar *FIRST*\\ |reg|, FRC\\ |reg| ve FTC\\ |reg| "
+"kullanımı `this page <https://www.firstinspires.org/about/brand>`__ yer alan"
+" Politikaya uymalıdır. Özellikle, mümkün olduğunda (yani başka bir "
+"işaretleme içinde iç içe olmadığında veya bir belge başlığında olmadığında),"
+" ticari markaların ilk kullanımında |reg| sembolü bulunmalı ve tüm *FIRST* "
+"örnekleri italik olmalıdır. |reg| sembolü belgenin başında ``.. include:: "
+"<isonum.txt>`` kullanılıp ardından ``*FIRST*\\ |reg|`` veya ``FRC\\ |reg|`` "
+"kullanılarak eklenebilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:44
+msgid ""
+"Commonly used terms should be added to the :ref:`docs/software/frc-"
+"glossary:FRC Glossary`.  You can reference items in the glossary by using "
+"``:term:`deprecated```."
+msgstr ""
+"Sık kullanılan terimler :ref:`docs/software/frc-glossary:FRC Glossary` "
+"bölümüne eklenmelidir. Sözlükteki öğelere ``:term:`deprecated``` kullanarak "
+"başvurabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:47
+msgid "Whitespace"
+msgstr "Boşluklar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:50
+msgid "Indentation"
+msgstr "Girinti"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:52
+msgid ""
+"Indentation should *always* match the previous level of indentation *unless*"
+" you are creating a new content block."
+msgstr ""
+"Yeni bir içerik bloğu *oluşturmadığınız sürece* girinti *her zaman* önceki "
+"girinti düzeyiyle eşleşmelidir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:54
+msgid ""
+"Indentation of content directives as new line ``.. toctree::``  should be "
+"`3` spaces."
+msgstr ""
+"İçerik yönergelerinin (örneğin yeni satırdaki ``.. toctree::``) girintisi "
+"`3` boşluk olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:57
+msgid "Blank Lines"
+msgstr "Boş Satırlar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:59
+msgid ""
+"There should be ``1`` blank line separating basic text blocks and section "
+"titles. There *should* be ``1`` blank line separating text blocks *and* "
+"content directives."
+msgstr ""
+"Temel metin bloklarını ve bölüm başlıklarını ayıran ``1`` boş satır "
+"olmalıdır. Metin bloklarını *ve* içerik yönergelerini ayıran ``1`` boş satır"
+" *olmalıdır*."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:62
+msgid "Interior Whitespace"
+msgstr "Satır İçi Boşluklar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:64
+msgid "Use one space between sentences."
+msgstr "Cümleler arasında bir boşluk kullanınız."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:67
+msgid "Headings"
+msgstr "Başlıklar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:69
+msgid "Headings should be in the following structure."
+msgstr "Başlıklar aşağıdaki yapıda olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:71
+msgid ""
+"``#`` for document titles. *Do not* use this more than *once* per article."
+msgstr ""
+"Belge başlıkları için ``#``. Bunu makale başına *bir kereden* fazla "
+"kullan*mayın*."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:72
+msgid "``##`` for document sections"
+msgstr "Belge bölümleri için ``##``"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:73
+msgid "``###`` for document sub-sections"
+msgstr "Belge alt bölümleri için ``###``"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:74
+msgid "``####`` for document sub-sub-sections"
+msgstr "Belge alt-alt bölümleri için ``####``"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:75
+msgid ""
+"If you need to use any lower levels of structure, you're doing things wrong."
+msgstr ""
+"Daha düşük seviyelerde bir yapı kullanmanız gerekirse, bir şeyleri yanlış "
+"yapıyorsunuz demektir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:77
+msgid "Use title case for headings."
+msgstr "Başlıklarda her kelimenin ilk harfini büyük yazın (title case)."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:80
+msgid "Lists"
+msgstr "Listeler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:82
+msgid ""
+"Lists should have a new line in between each indent level. The highest "
+"indent should have ``0`` indentation, and subsequent sublists should have an"
+" indentation starting at the first character of the previous indentation."
+msgstr ""
+"Listelerin her girinti düzeyi arasında yeni bir satır olması gerekir. En "
+"yüksek girinti ``0`` girintiye sahip olmalı ve sonraki alt listeler, önceki "
+"girintinin ilk karakterinden başlayan bir girintiye sahip olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:94
+msgid "Code blocks"
+msgstr "Kod Blokları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:96
+msgid "All code blocks should have a language specified."
+msgstr "Tüm kod bloklarının belirtilmiş bir dili olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:106
+msgid ""
+"Exception: Content where formatting must be preserved and has no language. "
+"Instead use ``text``."
+msgstr ""
+"İstisna: Biçimlendirmenin korunması gereken ve dili olmayan içerik. Bunun "
+"yerine ``text`` kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:108
+msgid ""
+"Follow the `WPILib style guide "
+"<https://github.com/wpilibsuite/styleguide/>`__ for C++ and Java example "
+"code. For example, use two spaces for indentation in C++ and Java."
+msgstr ""
+"C++ ve Java örnek kodları için `WPILib style guide "
+"<https://github.com/wpilibsuite/styleguide/>`__ izleyin. Örneğin C++ ve "
+"Java'da girinti için iki boşluk kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:111
+msgid "RLI (Remote Literal Include)"
+msgstr "RLI (Remote Literal Include - Uzaktan Kod Ekleme)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:113
+msgid ""
+"When possible, instead of using code blocks, an RLI should be used.  This "
+"pulls code lines directly from GitHub, most commonly using the example "
+"programs.  This automatically keeps the code up to date with any changes "
+"that are made.  The format of an RLI is:"
+msgstr ""
+"Mümkün olduğunda, kod blokları kullanmak yerine bir RLI kullanılmalıdır. Bu,"
+" kod satırlarını doğrudan GitHub'dan, en yaygın olarak örnek programları "
+"kullanarak çeker. Bu, yapılan herhangi bir değişiklikle kodu otomatik olarak"
+" güncel tutar. Bir RLI formatı:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:132
+msgid ""
+"Make sure to link to the raw version of the file on GitHub. There is a handy"
+" ``Raw`` button in the top right corner of the page."
+msgstr ""
+"GitHub'daki dosyanın ham (raw) sürümüne bağlantı verdiğinizden emin olun. "
+"Sayfanın sağ üst köşesinde kullanışlı bir ``Raw`` düğmesi vardır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:134
+msgid ""
+"RLIs should use a tag instead of main to ensure the documentation isn't "
+"broken the next time there is a change to the RLIed code. If a tag hasn't "
+"been created, use the full (40 character) commit hash."
+msgstr ""
+"RLI'lar, RLI ile alınan kodda bir sonraki değişiklik olduğunda "
+"dokümantasyonun bozulmaması için main yerine bir etiket (tag) kullanmalıdır."
+" Bir etiket oluşturulmamışsa tam (40 karakterlik) commit hash'ini kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:137
+msgid "Tabs"
+msgstr "Sekmeler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:138
+msgid ""
+"To create code tabs in an article, you can use the ``.. tab-set-code::`` "
+"directive.  You can use md style \\`\\`\\` codeblocks and ``rli`` directives"
+" inside. The format is:"
+msgstr ""
+"Bir makalede kod sekmeleri oluşturmak için ``.. tab-set-code::`` yönergesini"
+" kullanabilirsiniz. İçinde md tarzı \\`\\`\\` kod blokları ve ``rli`` "
+"yönergeleri kullanabilirsiniz. Biçim şöyledir:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:159
+msgid ""
+"If you need to use more than one tab per language, multiple RLIs per "
+"language, or text tabs, you can use the ``.. tab-set::`` and ``.. tab-"
+"item::`` directive.  The format is:"
+msgstr ""
+"Dil başına birden fazla sekme, dil başına birden fazla RLI veya metin "
+"sekmeleri kullanmanız gerekiyorsa ``.. tab-set::`` ve ``.. tab-item::`` "
+"yönergesini kullanabilirsiniz. Biçim şöyledir:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:168
+msgid ""
+"This example uses the sync argument to allow all of the tabs with the same "
+"key to be synced together.  This means that when you click on a tab, all of "
+"the tabs with the same key will open."
+msgstr ""
+"Bu örnek, aynı anahtara sahip tüm sekmelerin birlikte senkronize edilmesine "
+"izin vermek için sync argümanını kullanır. Bu, bir sekmeye tıkladığınızda "
+"aynı anahtara sahip tüm sekmelerin açılacağı anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:170
+msgid ""
+"If you have a mix of ``tab-set`` and ``tab-set-code`` directives on a page, "
+"you can sync them by setting the sync id on the ``tab-item`` directives to "
+"``tabcode-LANGUAGE``. For example, a java tab would have a sync id of "
+"``tabcode-java``."
+msgstr ""
+"Bir sayfada ``tab-set`` ve ``tab-set-code`` yönergelerinin karışımı varsa, "
+"``tab-item`` yönergelerindeki sync kimliğini ``tabcode-LANGUAGE`` olarak "
+"ayarlayarak bunları senkronize edebilirsiniz. Örneğin bir java sekmesinin "
+"sync kimliği ``tabcode-java`` olur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:173
+msgid "Admonitions"
+msgstr "Uyarı Kutuları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:175
+msgid ""
+"Admonitions (list `here "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#admonitions>`__)"
+" should have their text on the same line as the admonition itself. There are"
+" exceptions to this rule, however, when having multiple sections of content "
+"inside of an admonition. Generally having multiple sections of content "
+"inside of an admonition is not recommended."
+msgstr ""
+"Uyarılar (liste için `buraya "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#admonitions>`__"
+" bakın), metinlerini uyarının kendisiyle aynı satırda bulundurmalıdır. "
+"Bununla birlikte, bir uyarının içinde birden fazla içerik bölümü "
+"bulunduğunda bu kuralın istisnaları vardır. Genellikle bir uyarının içinde "
+"birden fazla içerik bölümünün bulunması önerilmez."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:177
+msgid "Use"
+msgstr "Kullanın"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:183
+msgid "NOT"
+msgstr "Kullanmayın"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:191
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:194
+msgid "Internal Links"
+msgstr "Dahili Bağlantılar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:196
+msgid ""
+"Internal Links will be auto-generated based on the ReStructuredText filename"
+" and section title."
+msgstr ""
+"Dahili Bağlantılar, ReStructuredText dosya adı ve bölüm başlığına göre "
+"otomatik olarak oluşturulur."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:198
+msgid "For example, here are several ways to link to sections and documents."
+msgstr ""
+"Örneğin, bölümlere ve belgelere bağlantı vermenin birkaç yolu aşağıdadır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:200
+msgid ""
+"Use this format to reference a document section. You must use the absolute "
+"path of the document. ``:ref:`docs/hardware/sensors/encoders-"
+"hardware:Quadrature Encoders``` renders to "
+":ref:`docs/hardware/sensors/encoders-hardware:Quadrature Encoders`."
+msgstr ""
+"Bir belge bölümüne bağlantı vermek için bu biçimi kullanın. Belgenin mutlak "
+"yolunu kullanmalısınız. ``:ref:`docs/hardware/sensors/encoders-"
+"hardware:Quadrature Encoders``` şu şekilde görüntülenir: "
+":ref:`docs/hardware/sensors/encoders-hardware:Quadrature Encoders`."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:202
+msgid ""
+"Use this format to reference a section of the same document. Note the single"
+" underscore. ```Images`_`` renders to `Images`_."
+msgstr ""
+"Aynı belgenin bir bölümüne bağlantı vermek için bu biçimi kullanın. Tek alt "
+"çizgiye dikkat edin. ```Images`_``, `Images`_ olarak görüntülenir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:204
+msgid ""
+"Use this format to reference the top-level of a document. You can use "
+"relative paths ``:doc:`build-instructions``` renders to :doc:`build-"
+"instructions` Or to use absolute paths, put a forward slash at the beginning"
+" of the path ``:doc:`/docs/hardware/sensors/encoders-hardware``` renders to "
+":doc:`/docs/hardware/sensors/encoders-hardware`. Note that the text rendered"
+" is the main section title of the target page regardless of the target "
+"filename."
+msgstr ""
+"Bir belgenin en üst düzeyine bağlantı vermek için bu biçimi kullanın. Göreli"
+" yol kullanabilirsiniz: ``:doc:`build-instructions``` şu şekilde "
+"görüntülenir: :doc:`build-instructions` Mutlak yol kullanmak için ise yolun "
+"başına bir eğik çizgi koyun: ``:doc:`/docs/hardware/sensors/encoders-"
+"hardware``` şu şekilde görüntülenir: :doc:`/docs/hardware/sensors/encoders-"
+"hardware`. Görüntülenen metnin, hedef dosya adından bağımsız olarak hedef "
+"sayfanın ana bölüm başlığı olduğunu unutmayın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:206
+msgid ""
+"When using ``:ref:`` or ``:doc:`` you may customize the displayed text by "
+"surrounding the actual link with angle brackets ``<>`` and adding the custom"
+" text between the first backtick ````` and the first angle bracket ``<``. "
+"For example ``:ref:`custom text <docs/hardware/sensors/encoders-"
+"hardware:Quadrature Encoders>``` renders to :ref:`custom text "
+"<docs/hardware/sensors/encoders-hardware:Quadrature Encoders>`."
+msgstr ""
+"``:ref:`` veya ``:doc:`` kullanırken, asıl bağlantıyı açılı ayraçlar ``<>`` "
+"içine alıp ilk ters tırnak ````` ile ilk açılı ayraç ``<`` arasına özel "
+"metni ekleyerek görüntülenen metni özelleştirebilirsiniz. Örneğin "
+"``:ref:`custom text <docs/hardware/sensors/encoders-hardware:Quadrature "
+"Encoders>``` şu şekilde görüntülenir: :ref:`custom text "
+"<docs/hardware/sensors/encoders-hardware:Quadrature Encoders>`."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:209
+msgid "External Links"
+msgstr "Dış Bağlantılar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:211
+msgid "It is preferred to format external links as md style hyperlinks."
+msgstr ""
+"Harici bağlantıların md tarzı köprüler olarak biçimlendirilmesi tercih "
+"edilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:217
+msgid ""
+"However, in some cases where the same link must be referenced multiple "
+"times, the syntax below is accepted."
+msgstr ""
+"Bununla birlikte, aynı bağlantıya birden çok kez başvurulması gereken bazı "
+"durumlarda, aşağıdaki sözdizimi kabul edilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:225
+msgid "Python API Links"
+msgstr "Python API Bağlantıları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:227
+msgid ""
+"Links to the RobotPY API documentation should use the following sphinx "
+"`python syntax <https://www.sphinx-"
+"doc.org/en/master/usage/domains/python.html>`__ (example linking to the "
+"DriverStation API docs)."
+msgstr ""
+"RobotPY API dokümantasyonuna verilen bağlantılar aşağıdaki sphinx `python "
+"syntax <https://www.sphinx-doc.org/en/master/usage/domains/python.html>`__ "
+"kullanmalıdır (DriverStation API dokümanlarına bağlantı veren örnek)."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:233
+msgid "This expands to be equivalent to:"
+msgstr "Bu, şuna eşdeğer olacak şekilde genişler:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:240
+msgid "Images"
+msgstr "Resimler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:242
+msgid ""
+"Images should be created with ``1`` new line separating content and "
+"directive."
+msgstr ""
+"Görseller, içerik ve yönergeyi ayıran ``1`` yeni satırla oluşturulmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:244
+msgid ""
+"All images (including vectors) should be less than ``500`` kilobytes in "
+"size. Please make use of a smaller resolution and more efficient compression"
+" algorithms."
+msgstr ""
+"Tüm görseller (vektörler dahil) boyut olarak ``500`` kilobayttan daha küçük "
+"olmalıdır. Lütfen daha küçük bir çözünürlük ve daha verimli sıkıştırma "
+"algoritmaları kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:252
+msgid "Image Files"
+msgstr "Resim Dosyaları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:254
+msgid ""
+"Image files should be stored in the document directory, sub-directory of "
+"``document-name/images``."
+msgstr ""
+"Görüntü dosyaları, ``document-name/images`` alt dizini olan belge dizininde "
+"saklanmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:256
+msgid ""
+"They should follow the naming scheme of ``short-description.png``, where the"
+" name of the image is a short description of what the image shows. This "
+"should be less than ``24`` characters."
+msgstr ""
+"Resimler, adı resmin ne gösterdiğini kısaca açıklayan ``short-"
+"description.png`` adlandırma şemasına uymalıdır. Bu ad ``24`` karakterden "
+"kısa olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:258
+msgid ""
+"They should be of the ``.png`` or ``.jpg`` image extension. ``.gif`` is "
+"unacceptable due to storage and accessibility concerns."
+msgstr ""
+"``.png`` veya ``.jpg`` uzantılı olmalıdırlar. ``.gif``, depolama ve "
+"erişilebilirlik endişeleri nedeniyle kabul edilmez."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:260
+msgid ""
+"Accessibility is important! Images should be marked with a ``:alt:`` "
+"directive."
+msgstr ""
+"Erişilebilirlik önemlidir! Resimler bir ``:alt:`` direktifiyle "
+"işaretlenmelidir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:269
+msgid "Vector Images"
+msgstr "Vektörel Resimler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:271
+msgid ""
+"SVG files are supported through the ``svg2pdfconverter`` Sphinx extension."
+msgstr "SVG dosyaları ``svg2pdfconverter`` Sphinx uzantısı ile desteklenir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:273
+msgid "Simply use them as you would with any other image."
+msgstr "Bunları başka herhangi bir resim dosyasında yaptığınız gibi kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:275
+msgid ""
+"Ensure that any embedded images in the vector do not bloat the vector to "
+"exceed the 500KB limit."
+msgstr ""
+"Vektördeki gömülü görüntülerin vektörü 500KB sınırını aşacak şekilde "
+"şişirmediğinden emin olun."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:283
+msgid "Draw.io Diagrams"
+msgstr "Draw.io Diyagramları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:285
+msgid ""
+"Draw.io (also known as `diagrams.net <https://app.diagrams.net/>`__) "
+"diagrams are supported through ``svg`` files with embedded ``.drawio`` "
+"metadata, allowing the ``svg`` file to act as a source file of the diagrams,"
+" and to be rendered like a normal vector graphics file."
+msgstr ""
+"Draw.io (`diagrams.net <https://app.diagrams.net/>`__ olarak da bilinir) "
+"diyagramları, gömülü ``.drawio`` meta verisi içeren ``svg`` dosyalarıyla "
+"desteklenir; böylece ``svg`` dosyası diyagramların kaynak dosyası işlevi "
+"görür ve normal bir vektör grafik dosyası gibi işlenir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:287
+msgid ""
+"Simply use them like you would any other vector image, or any other image."
+msgstr ""
+"Bunları başka herhangi bir vektör görüntüsü veya başka bir görüntü gibi "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:295
+msgid "Draw.io Files"
+msgstr "Draw.io Dosyaları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:297
+msgid ""
+"Draw.io files follow almost the same naming scheme as normal images. To keep"
+" track of files that have the embedded ``.drawio`` metadata, append a "
+"``.drawio`` to the end of the file name, before the extension, meaning the "
+"name of the file should be ``document-title-1.drawio.svg`` and so on. "
+"Additionally, diagrams should be stored in the document directory in a sub-"
+"folder named ``diagrams``."
+msgstr ""
+"Draw.io dosyaları, normal resimler ile neredeyse aynı adlandırma düzenini "
+"izler. Gömülü ``.drawio`` meta verisine sahip dosyaları takip etmek için, "
+"dosya adının sonuna, uzantının önüne bir ``.drawio`` ekleyin, yani dosyanın "
+"adı ``document-title-1.drawio.svg`` vb olmalıdır. Ek olarak, diyagramlar "
+"belge dizininde ``diagrams`` adlı bir alt klasörde saklanmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:299
+msgid ""
+"For the specifics of saving a diagram as a ``.svg`` with metadata, take a "
+"look at :ref:`docs/contributing/wpilib-docs/drawio-saving-"
+"instructions:Draw.io Saving Instructions`."
+msgstr ""
+"Bir diyagramı meta verilerle ``.svg`` olarak kaydetmenin ayrıntıları için "
+":ref:`docs/contributing/wpilib-docs/drawio-saving-instructions:Draw.io "
+"Saving Instructions` bölümüne göz atın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:301
+msgid ""
+"Make sure you don't modify any file that is in a ``diagrams`` folder, or "
+"ends in ``.drawio.svg`` in any program other than draw.io, otherwise you "
+"might risk breaking the metadata of the file, making it uneditable."
+msgstr ""
+"``diagrams`` klasöründe bulunan veya ``.drawio.svg`` ile biten hiçbir "
+"dosyayı draw.io dışında bir programla değiştirmediğinizden emin olun; aksi "
+"takdirde dosyanın meta verilerini bozup dosyayı düzenlenemez hale "
+"getirebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:304
+msgid "File Extensions"
+msgstr "Dosya Uzantıları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:306
+msgid "File extensions should use code formatting. For example, use:"
+msgstr ""
+"Dosya uzantıları kod biçimlendirmesi kullanmalıdır. Örneğin, şunu kullanın:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:312
+msgid "instead of:"
+msgstr "şunun yerine:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:321
+msgid "Table of Contents (TOC)"
+msgstr "İçindekiler (TOC)"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:323
+msgid ""
+"Each category should contain an ``index.rst``. This index file should "
+"contain a ``maxdepth`` of ``1``. Sub-categories are acceptable, with a "
+"``maxdepth`` of 1."
+msgstr ""
+"Her kategori bir ``index.rst`` içermelidir. Bu dizin dosyasında ``maxdepth``"
+" değeri ``1`` olmalıdır. Alt kategoriler, ``maxdepth`` değeri 1 olacak "
+"şekilde kabul edilebilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:325
+msgid ""
+"The category ``index.rst`` file can then be added to the root index file "
+"located at ``source/index.rst``."
+msgstr ""
+"Kategorinin ``index.rst`` dosyası daha sonra ``source/index.rst`` "
+"konumundaki kök dizin dosyasına eklenebilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:328
+msgid "Examples"
+msgstr "Örnekler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:341
+msgid "Youtube Videos"
+msgstr "Youtube Videoları"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:343
+msgid ""
+"Youtube videos should be embedded using the ``.. youtube::`` directive. The "
+"format is:"
+msgstr ""
+"Youtube videoları ``.. youtube::`` yönergesi kullanılarak gömülmelidir. "
+"Biçim şöyledir:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:352
+msgid "Important Note!"
+msgstr "Önemli Not!"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:354
+msgid ""
+"This list is not exhaustive and administrators reserve the right to make "
+"changes. Changes will be reflected in this document."
+msgstr ""
+"Bu liste kapsamlı değildir ve yöneticiler değişiklik yapma hakkını saklı "
+"tutar. Değişiklikler bu belgeye yansıtılacaktır."

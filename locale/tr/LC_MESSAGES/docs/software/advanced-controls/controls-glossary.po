@@ -4,18 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
-# ceren oktemer <ceren.oktemer@gmail.com>, 2021
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-04-03 04:10+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,13 +26,91 @@ msgstr ""
 msgid "Controls Glossary"
 msgstr "Kontroller Sözlüğü"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:7
+msgid "bang-bang control"
+msgstr "aç-kapa kontrol - bang-bang control"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:9
+msgid ""
+"A very simple, no-tuning-required closed-loop control technique. It simply "
+"\"turns on\" the :term:`control effort` when the :term:`process variable` is"
+" too small, and \"turns off\" the control effort when the process variable "
+"is too big. It works well in some cases, but not all. See `\"Bang-bang\" "
+"control <https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control>`__ on "
+"Wikipedia for more info."
+msgstr ""
+"Ayar gerektirmeyen, çok basit bir kapalı döngü kontrol tekniğidir. "
+":term:`process variable` çok küçük olduğunda :term:`control effort`'u "
+"basitçe \"açar\", süreç değişkeni çok büyük olduğunda ise kontrol çabasını "
+"\"kapatır\". Bazı durumlarda iyi çalışır, ancak her durumda değil. Daha "
+"fazla bilgi için Wikipedia'daki `\"Bang-bang\" control "
+"<https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control>`__ sayfasına "
+"bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:10
+msgid "Cartesian coordinate system"
+msgstr "Kartezyen koordinat sistemi - Cartesian coordinate system"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:12
+msgid ""
+"A set of points in space where each point is described by a set of numbers, "
+"indicating its *coordinates* within that space. These coordinates are an "
+"expression of the :term:`orthogonal` distance of each point from a set of "
+"fixed, orthogonal axes (IE, a \"rectangular\" system). 2-dimension and "
+"3-dimension spaces are most common in FRC\\ |reg| & FTC\\ |reg| (and likely "
+"what was learned in algebra 1), but any number of dimensions is "
+"theoretically possible. See `Cartesian coordinate system "
+"<https://en.wikipedia.org/wiki/Cartesian_coordinate_system>`__ on Wikipedia "
+"for more info."
+msgstr ""
+"Uzaydaki her noktanın, o uzay içindeki *koordinatlarını* belirten bir sayı "
+"kümesiyle tanımlandığı noktalar kümesi. Bu koordinatlar, her noktanın sabit "
+"ve birbirine dik eksenlerden oluşan bir kümeye (yani \"dikdörtgen\" bir "
+"sisteme) olan :term:`orthogonal` uzaklığının ifadesidir. FRC\\ |reg| ve "
+"FTC\\ |reg|'de en yaygın olanlar 2 boyutlu ve 3 boyutlu uzaylardır (ve "
+"muhtemelen cebir 1'de öğrenilen de budur), ancak teorik olarak herhangi bir "
+"sayıda boyut mümkündür. Daha fazla bilgi için Wikipedia'daki `Cartesian "
+"coordinate system "
+"<https://en.wikipedia.org/wiki/Cartesian_coordinate_system>`__ sayfasına "
+"bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:13
+msgid "churning losses"
+msgstr "çalkalanma kayıpları - churning losses"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:15
+msgid ""
+"Complex friction-like forces arising from the fact that when gears and "
+"bearings rotate, they must displace liquid lubricant. This reduces the "
+"efficiency of rotating mechanisms."
+msgstr ""
+"Dişliler ve rulmanlar dönerken sıvı yağlayıcıyı yerinden itmek zorunda "
+"olmalarından kaynaklanan, sürtünmeye benzer karmaşık kuvvetler. Bu, dönen "
+"mekanizmaların verimini düşürür."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:16
+msgid "control signal"
+msgstr "kontrol sinyali - control signal"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:18
+msgid ""
+"The driving signal sent to a :term:`plant` by a :term:`controller`, usually "
+"quantified as a voltage."
+msgstr ""
+"Bir :term:`controller` tarafından bir :term:`plant`'a gönderilen ve "
+"genellikle gerilim olarak ifade edilen sürüş sinyali."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:19
 msgid "control effort"
-msgstr "Kontrol çabası - control effort"
+msgstr "kontrol çabası - control effort"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:21
+msgid ":term:`Control signal`"
+msgstr ":term:`Control signal`"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:22
 msgid "control law"
-msgstr "Kontrol kanunu - control law"
+msgstr "kontrol yasası - control law"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:24
 msgid ""
@@ -48,7 +125,7 @@ msgstr ""
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:25
 msgid "controller"
-msgstr "Kontrolör - Controller"
+msgstr "kontrolcü - controller"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:27
 msgid ""
@@ -59,6 +136,58 @@ msgstr ""
 ":term:`reference`  sinyali ile :term:`output` arasındaki farkı sıfıra "
 "sürerek istenen :term:`system state <state>` yi oluşturmak için "
 ":term:`plant` i pozisyonlamak veya negatif geri beslemede kullanılır ."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:28
+msgid "convolution"
+msgstr "konvolüsyon - convolution"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:30
+msgid ""
+"A mathematical operation that calculates a weighted moving average of one "
+"function, with the weights assigned by a second function. A common way to "
+"\"filter\" sensor input is to apply a *convolution* to it, using a "
+"carefully-chosen filtering function. See `convolution "
+"<https://en.wikipedia.org/wiki/Convolution>`__ on Wikipedia for more info."
+msgstr ""
+"Bir fonksiyonun ağırlıklı hareketli ortalamasını, ağırlıkları ikinci bir "
+"fonksiyonun belirlediği şekilde hesaplayan matematiksel bir işlem. Sensör "
+"girişini \"filtrelemenin\" yaygın bir yolu, dikkatle seçilmiş bir filtreleme"
+" fonksiyonu kullanarak girişe bir *konvolüsyon* uygulamaktır. Daha fazla "
+"bilgi için Wikipedia'daki `convolution "
+"<https://en.wikipedia.org/wiki/Convolution>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:31
+msgid "counter-electromotive force"
+msgstr "zıt elektromotor kuvvet - counter-electromotive force"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:33
+msgid ""
+"A :term:`voltage` generated in a spinning motor. The voltage is a result of "
+"the fact that it has a coil of wire rotating near a magnet. See `Counter-"
+"electromotive_force <https://en.wikipedia.org/wiki/Counter-"
+"electromotive_force>`__ on Wikipedia for more info."
+msgstr ""
+"Dönen bir motorda üretilen :term:`voltage`. Bu gerilim, motorun bir "
+"mıknatısın yakınında dönen bir tel bobini içermesinin sonucudur. Daha fazla "
+"bilgi için Wikipedia'daki `Counter-electromotive_force "
+"<https://en.wikipedia.org/wiki/Counter-electromotive_force>`__ sayfasına "
+"bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:34
+msgid "current"
+msgstr "akım - current"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:36
+msgid ""
+"The flow of electrons through a conductor. Current is described with a unit "
+"of \"Amps\" (or simply \"A\"), and is measured at a single point in a "
+"circuit. One amp is equal to :math:`6241509074000000000` electrons moving "
+"past the measurement point in one second."
+msgstr ""
+"Elektronların bir iletken içinden akışı. Akım \"Amper\" (veya kısaca \"A\") "
+"birimiyle ifade edilir ve bir devrede tek bir noktada ölçülür. Bir amper, "
+"bir saniyede ölçüm noktasından geçen :math:`6241509074000000000` elektrona "
+"eşittir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:37
 msgid "dynamics"
@@ -72,6 +201,20 @@ msgstr ""
 "Kuvvetlerin etkisi altındaki cisimlerin hareketiyle ilgilenen bir fizik "
 "dalı. Modern kontrolde sistemler dinamiklerine göre gelişir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:40
+msgid "derivative"
+msgstr "türev - derivative"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:42
+msgid ""
+"A mathematical operation which evaluates the \"rate-of-change\" of a "
+"function at a given point. See `derivative "
+"<https://en.wikipedia.org/wiki/Derivative>`__ on Wikipedia for more info."
+msgstr ""
+"Bir fonksiyonun belirli bir noktadaki \"değişim hızını\" hesaplayan "
+"matematiksel bir işlem. Daha fazla bilgi için Wikipedia'daki `derivative "
+"<https://en.wikipedia.org/wiki/Derivative>`__ sayfasına bakın."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:43
 msgid "error"
 msgstr "hata - error"
@@ -80,11 +223,95 @@ msgstr "hata - error"
 msgid ""
 ":term:`Reference <reference>` minus an :term:`output` or :term:`state`."
 msgstr ""
-":term:`Reference <reference>` minus an :term:`output`  veya :term:`state`."
+":term:`Reference <reference>` eksi bir :term:`output` veya :term:`state`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:46
+msgid "exponential search"
+msgstr "üstel arama - exponential search"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:48
+msgid ""
+"An iterative process of finding a specific value within a wide search range "
+"by applying a multiplicative factor to the search value. See `exponential "
+"search <https://en.wikipedia.org/wiki/Exponential_search>`__ on Wikipedia "
+"for more info."
+msgstr ""
+"Arama değerine çarpımsal bir katsayı uygulayarak geniş bir arama aralığında "
+"belirli bir değeri bulmaya yönelik yinelemeli bir süreç. Daha fazla bilgi "
+"için Wikipedia'daki `exponential search "
+"<https://en.wikipedia.org/wiki/Exponential_search>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:49
+msgid "exponential smoothing"
+msgstr "üstel yumuşatma - exponential smoothing"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:51
+msgid ""
+"A very common way to implement a simple low-pass filter, using an "
+"exponential window function in a :term:`convolution` with an input signal. "
+"The convolution operation simplifies down to a very simple set of math "
+"operations on the current input and previous output. See `exponential "
+"smoothing <https://en.wikipedia.org/wiki/Exponential_smoothing>`__ on "
+"Wikipedia for more info."
+msgstr ""
+"Bir giriş sinyaliyle :term:`convolution` içinde üstel bir pencere fonksiyonu"
+" kullanarak basit bir alçak geçiren filtre oluşturmanın çok yaygın bir yolu."
+" Konvolüsyon işlemi, mevcut giriş ve önceki çıkış üzerinde çok basit bir "
+"dizi matematiksel işleme indirgenir. Daha fazla bilgi için Wikipedia'daki "
+"`exponential smoothing "
+"<https://en.wikipedia.org/wiki/Exponential_smoothing>`__ sayfasına bakın."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:52
 msgid "gain"
 msgstr "kazanç - gain"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:54
+msgid ""
+"A scalar value that relates the magnitude of an input signal to the "
+"magnitude of an output signal. For example, ``gain`` in ``output = gain * "
+"input``. A gain greater than one would amplify an input signal, while a gain"
+" less than one would dampen an input signal. A negative gain would negate "
+"the input signal."
+msgstr ""
+"Bir giriş sinyalinin büyüklüğünü bir çıkış sinyalinin büyüklüğüyle "
+"ilişkilendiren skaler bir değer. Örneğin ``output = gain * input`` "
+"ifadesindeki ``gain``. Birden büyük bir kazanç giriş sinyalini yükseltir, "
+"birden küçük bir kazanç ise giriş sinyalini zayıflatır. Negatif bir kazanç "
+"giriş sinyalinin işaretini tersine çevirir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:55
+msgid "Gaussian distribution"
+msgstr "Gauss dağılımı - Gaussian distribution"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:57
+msgid ""
+"A special mathematical function that describes distributions of averages. "
+"The graph of a Gaussian function is a \"bell curve\" shape. This function is"
+" described by its mean (the location of the \"peak\" of the bell curve) and "
+"variance (a measure of how \"spread out\" the bell curve is). See `Gaussian "
+"distribution <https://en.wikipedia.org/wiki/Gaussian_function>`__  on "
+"Wikipedia for more info."
+msgstr ""
+"Ortalamaların dağılımlarını tanımlayan özel bir matematiksel fonksiyon. Bir "
+"Gauss fonksiyonunun grafiği \"çan eğrisi\" şeklindedir. Bu fonksiyon, "
+"ortalaması (çan eğrisinin \"tepe noktasının\" konumu) ve varyansı (çan "
+"eğrisinin ne kadar \"yayıldığının\" ölçüsü) ile tanımlanır. Daha fazla bilgi"
+" için Wikipedia'daki `Gaussian distribution "
+"<https://en.wikipedia.org/wiki/Gaussian_function>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:58
+msgid "gradient"
+msgstr "gradyan - gradient"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:60
+msgid ""
+"The :term:`derivative`, but applied to a function with multiple inputs. As a"
+" result, the output is both the magnitude of the rate of change, and the "
+"vector direction along which it occurs."
+msgstr ""
+"Birden fazla girişi olan bir fonksiyona uygulanan :term:`derivative`. Sonuç "
+"olarak çıkış, hem değişim hızının büyüklüğünü hem de değişimin gerçekleştiği"
+" vektör yönünü verir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:61
 msgid "hidden state"
@@ -107,8 +334,8 @@ msgid ""
 "An input to the :term:`plant` (hence the name) that can be used to change "
 "the :term:`plant's <plant>` :term:`state`."
 msgstr ""
-":term:`plant'in <plant>` :term:`state` - durumu değiştirmek için "
-"kullanılabilen :term:`plant` (adı ile ilgili) için bir girdi."
+"Bir :term:`plant`'a verilen ve :term:`plant'ın <plant>` :term:`state`'ini "
+"değiştirmek için kullanılabilen bir girdi (adı da buradan gelir)."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:67
 msgid "Ex. A flywheel will have 1 input: the voltage of the motor driving it."
@@ -130,6 +357,48 @@ msgstr ""
 "Girişler genellikle :math:`\\mathbf{u}` değişkeni ile temsil edilir, sütun "
 "vektörü :term:`system` için :term:`input` başına bir giriş içerir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:71
+msgid "least-squares regression"
+msgstr "en küçük kareler regresyonu - least-squares regression"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:73
+msgid ""
+"A curve-fitting technique which picks a curve to minimize the *square* of "
+"the error between the fitted curve and the actual measured data. See "
+"`ordinary least-squares regression "
+"<https://en.wikipedia.org/wiki/Linear_regression>`__ on Wikipedia for more "
+"info."
+msgstr ""
+"Uydurulan eğri ile gerçek ölçülen veriler arasındaki hatanın *karesini* en "
+"aza indirecek bir eğri seçen bir eğri uydurma tekniği. Daha fazla bilgi için"
+" Wikipedia'daki `ordinary least-squares regression "
+"<https://en.wikipedia.org/wiki/Linear_regression>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:74
+msgid "LQR"
+msgstr "LQR"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:76
+msgid ""
+"Linear-Quadratic Regulator - A feedback control scheme which seeks to "
+"operate a system in a \"most optimal\" or \"lowest cost\" manner, in the "
+"sense of minimizing the square of some \"cost function\" that represents a "
+"combination of system error and control effort. This requires an accurate "
+"mathematical model of the system being controlled, and a function describing"
+" the \"cost\" of any given system state. See `LQR "
+"<https://en.wikipedia.org/wiki/Linear%E2%80%93quadratic_regulator>`__ on "
+"Wikipedia for more info."
+msgstr ""
+"Doğrusal-Karesel Düzenleyici (Linear-Quadratic Regulator) - Sistem hatası "
+"ile kontrol çabasının bir birleşimini temsil eden bir \"maliyet "
+"fonksiyonunun\" karesini en aza indirme anlamında, bir sistemi \"en "
+"optimal\" veya \"en düşük maliyetli\" şekilde çalıştırmayı amaçlayan bir "
+"geri besleme kontrol yöntemi. Bu yöntem, kontrol edilen sistemin doğru bir "
+"matematiksel modelini ve herhangi bir sistem durumunun \"maliyetini\" "
+"tanımlayan bir fonksiyonu gerektirir. Daha fazla bilgi için Wikipedia'daki "
+"`LQR <https://en.wikipedia.org/wiki/Linear%E2%80%93quadratic_regulator>`__ "
+"sayfasına bakın."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:77
 msgid "measurement"
 msgstr "ölçüm - measurement"
@@ -146,9 +415,17 @@ msgstr ""
 msgid "model"
 msgstr "model"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:82
+msgid ""
+"A set of mathematical equations that reflects some aspect of a physical "
+":term:`system <system>`\\'s behavior."
+msgstr ""
+"Fiziksel bir :term:`system <system>`\\'in davranışının bir yönünü yansıtan "
+"matematiksel denklemler kümesi."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:83
 msgid "observer"
-msgstr "onserver - gözlemci"
+msgstr "gözlemci - observer"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:85
 msgid ""
@@ -159,19 +436,117 @@ msgid ""
 "ExtendedKalmanFilter and UnscentedKalmanFilter classes for nonlinear "
 "systems."
 msgstr ""
-"Kontrol teorisinde, gerçek bir :term:`system` in dahili :term:`state` için "
-"verilen gerçek :term:`input` ve :term:`output` ölçümlerinden tahmini "
-":term:`state` sağlayan bir sistemdir. WPILib, doğrusal sistemleri "
-"gözlemlemek için bir Kalman Filtresi sınıfı ve doğrusal olmayan sistemler "
-"için ExtendedKalmanFilter ve UnscentedKalmanFilter sınıflarını içerir."
+"Kontrol teorisinde, gerçek bir :term:`system`'in :term:`input` ve "
+":term:`output` ölçümlerinden, verilen gerçek bir :term:`system`'in dahili "
+":term:`state`'inin tahminini sağlayan bir sistem. WPILib, doğrusal "
+"sistemleri gözlemlemek için bir Kalman Filtresi sınıfı ve doğrusal olmayan "
+"sistemler için ExtendedKalmanFilter ve UnscentedKalmanFilter sınıflarını "
+"içerir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:86
+msgid "orthogonal"
+msgstr "dik - orthogonal"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:88
+msgid ""
+"Having the property of being independent, or lacking mutual influence. For "
+"example, two lines are orthogonal if moving any number of units along one "
+"line causes zero displacement along the other line. In a :term:`cartesian "
+"coordinate system`, orthogonal lines are often said to have 90-degree angles"
+" between each other."
+msgstr ""
+"Bağımsız olma veya karşılıklı etkiden yoksun olma özelliği. Örneğin, iki "
+"doğrudan biri boyunca herhangi bir miktarda ilerlemek diğeri boyunca sıfır "
+"yer değiştirmeye neden oluyorsa, bu iki doğru diktir. Bir :term:`cartesian "
+"coordinate system`'de dik doğruların genellikle aralarında 90 derecelik açı "
+"olduğu söylenir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:89
 msgid "output"
-msgstr "çıktı"
+msgstr "çıkış - output"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:91
+msgid ""
+"Measurements from sensors. There can be more measurements than states. These"
+" outputs are used in the \"correct\" step of Kalman Filters."
+msgstr ""
+"Sensörlerden alınan ölçümler. Durumlardan daha fazla ölçüm olabilir. Bu "
+"çıktılar Kalman Filtrelerinin \"düzeltme\" adımında kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:92
+msgid ""
+"Ex. A flywheel might have 1 :term:`output` from an encoder that measures its"
+" velocity."
+msgstr ""
+"Örn. Bir volan, hızını ölçen bir enkoderden gelen 1 :term:`output`'a sahip "
+"olabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:93
+msgid ""
+"Ex. A drivetrain might use solvePNP and V-SLAM to find its x/y/heading "
+"position on the field. It's fine that there are 6 measurements (solvePNP "
+"x/y/heading and V-SLAM x/y/heading) and 3 states (robot x/y/heading)."
+msgstr ""
+"Örn. Bir drivetrain sahadaki x/y/yönelim konumunu bulmak için solvePNP ve "
+"V-SLAM kullanabilir. 6 ölçüm (solvePNP x/y/yönelim ve V-SLAM x/y/yönelim) ve"
+" 3 durum (robot x/y/yönelim) olması sorun değildir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:95
+msgid ""
+"Outputs of a :term:`system` are often represented using the variable "
+":math:`\\mathbf{y}`, a column vector with one entry per :term:`output` (or "
+"thing we can measure). For example, if our :term:`system` had states for "
+"velocity and acceleration but our sensor could only measure velocity, our "
+":term:`output` vector would only include the :term:`system`\\'s velocity."
+msgstr ""
+"Bir :term:`system`'in çıktıları genellikle :math:`\\mathbf{y}` değişkeniyle,"
+" yani her :term:`output` (veya ölçebildiğimiz her şey) için bir girdi içeren"
+" bir sütun vektörüyle temsil edilir. Örneğin :term:`system`'imizin hız ve "
+"ivme için durumları olsa ama sensörümüz yalnızca hızı ölçebilse, "
+":term:`output` vektörümüz yalnızca :term:`system`\\'in hızını içerirdi."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:96
+msgid "phase portrait"
+msgstr "faz portresi - phase portrait"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:98
+msgid ""
+"A graph of a function's value and its :term:`derivative` as they change in "
+"time, given some initial starting conditions. They are useful for analyzing "
+"system behavior (stable/unstable operating points, limit cycles, etc.) given"
+" a certain set of parameters or starting conditions. See `phase portrait "
+"<https://en.wikipedia.org/wiki/Phase_portrait>`__ on Wikipedia for more "
+"info."
+msgstr ""
+"Belirli başlangıç koşulları verildiğinde, bir fonksiyonun değerinin ve "
+":term:`derivative`'inin zaman içinde nasıl değiştiğini gösteren bir grafik. "
+"Belirli bir parametre kümesi veya başlangıç koşulları verildiğinde sistem "
+"davranışını (kararlı/kararsız çalışma noktaları, limit döngüleri vb.) analiz"
+" etmek için kullanışlıdır. Daha fazla bilgi için Wikipedia'daki `phase "
+"portrait <https://en.wikipedia.org/wiki/Phase_portrait>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:99
+msgid "PID"
+msgstr "PID"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:101
+msgid ""
+"Proportional-Integral-Derivative - A feedback controller which calculates a "
+":term:`control signal` from a weighted sum of the :term:`error`, the rate of"
+" change of the error, and an accumulated sum of previous errors. See `PID "
+"controller <https://en.wikipedia.org/wiki/PID_controller>`__ on Wikipedia "
+"for more info."
+msgstr ""
+"Oransal-İntegral-Türev (Proportional-Integral-Derivative) - "
+":term:`error`'ün, hatanın değişim hızının ve önceki hataların birikmiş "
+"toplamının ağırlıklı toplamından bir :term:`control signal` hesaplayan geri "
+"beslemeli bir kontrolcü. Daha fazla bilgi için Wikipedia'daki `PID "
+"controller <https://en.wikipedia.org/wiki/PID_controller>`__ sayfasına "
+"bakın."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:102
 msgid "plant"
-msgstr "plant - tesis"
+msgstr "plant"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:104
 msgid "The :term:`system` or collection of actuators being controlled."
@@ -189,6 +564,30 @@ msgstr ""
 "PID kontrolü bağlamında  :term:`plant` in çıktısını açıklamak için "
 "kullanılan terim."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:108
+msgid "r-squared"
+msgstr "r-kare - r-squared"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:111
+msgid ""
+"A statistical measurement of how well a model predicts a set of data, "
+"representing the fraction of the observed variation in the independent "
+"variable that is accurately predicted by the model. The value typically runs"
+" from 0.0 (a terrible fit, equivalent to just guessing the average value of "
+"your independent variable) to 1.0 (a perfect fit). See "
+"`Coefficient_of_determination "
+"<https://en.wikipedia.org/wiki/Coefficient_of_determination>`__ on Wikipedia"
+" for more info."
+msgstr ""
+"Bir modelin bir veri kümesini ne kadar iyi tahmin ettiğine dair "
+"istatistiksel bir ölçüm; bağımsız değişkende gözlenen varyasyonun model "
+"tarafından doğru tahmin edilen oranını temsil eder. Değer genellikle 0.0 "
+"(çok kötü bir uyum; bağımsız değişkeninizin ortalama değerini tahmin etmekle"
+" eşdeğer) ile 1.0 (mükemmel bir uyum) arasındadır. Daha fazla bilgi için "
+"Wikipedia'daki `Coefficient_of_determination "
+"<https://en.wikipedia.org/wiki/Coefficient_of_determination>`__ sayfasına "
+"bakın."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:112
 msgid "reference"
 msgstr "referans - reference"
@@ -203,19 +602,40 @@ msgstr ""
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:115
 msgid "rise time"
-msgstr "Yükseliş zamanı - rise time"
+msgstr "yükselme süresi - rise time"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:117
 msgid ""
 "The time a :term:`system` takes to initially reach the :term:`reference` "
 "after applying a :term:`step input`."
 msgstr ""
-": term: \"system\", a: term: \"step input\" uygulandıktan sonra: term: "
-"\"reference\" ye ulaşmak için gereken süre."
+"Bir :term:`step input` uygulandıktan sonra bir :term:`system`'in "
+":term:`reference`'a ilk kez ulaşması için geçen süre."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:118
+msgid "RMSE"
+msgstr "RMSE"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:120
+msgid ""
+"Root Mean Squared Error - Statistical measurement of how well a curve is fit"
+" to a set of data. It is calculated as the square root of the average (mean)"
+" of the squares of all the errors between the actual sample and the curve "
+"fit. It has units of the original input data. See `Root Mean Squared Error "
+"<https://en.wikipedia.org/wiki/Root-mean-square_deviation>`__ on Wikipedia "
+"for more info."
+msgstr ""
+"Kök Ortalama Kare Hata (Root Mean Squared Error) - Bir eğrinin bir veri "
+"kümesine ne kadar iyi uyduğunun istatistiksel ölçümü. Gerçek örnek ile "
+"uydurulan eğri arasındaki tüm hataların karelerinin ortalamasının karekökü "
+"olarak hesaplanır. Birimi orijinal giriş verisinin birimiyle aynıdır. Daha "
+"fazla bilgi için Wikipedia'daki `Root Mean Squared Error "
+"<https://en.wikipedia.org/wiki/Root-mean-square_deviation>`__ sayfasına "
+"bakın."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:121
 msgid "setpoint"
-msgstr "ayar noktası - set point"
+msgstr "ayar noktası - setpoint"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:123
 msgid "The term used to describe the :term:`reference` of a PID controller."
@@ -234,9 +654,46 @@ msgstr ""
 ":term:`step input` uygulandıktan sonra :term:`system` in :term:`reference` "
 "ye yerleşmesi için geçen süre."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:127
+msgid "signum function"
+msgstr "işaret fonksiyonu - signum function"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:129
+msgid ""
+"A non-continuous function that expresses the \"sign\" of its input. It is "
+"equal to -1 for all negative input numbers, 0 for an input of 0, and 1 for "
+"all positive input numbers. See `signum function "
+"<https://en.wikipedia.org/wiki/Sign_function>`__ on Wikipedia for more info."
+msgstr ""
+"Girişinin \"işaretini\" ifade eden, sürekli olmayan bir fonksiyon. Tüm "
+"negatif giriş sayıları için -1, 0 girişi için 0 ve tüm pozitif giriş "
+"sayıları için 1'e eşittir. Daha fazla bilgi için Wikipedia'daki `signum "
+"function <https://en.wikipedia.org/wiki/Sign_function>`__ sayfasına bakın."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:130
 msgid "state"
 msgstr "durum - state"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:132
+msgid ""
+"A characteristic of a :term:`system` (e.g., velocity) that can be used to "
+"determine the :term:`system <system>`\\'s future behavior. In state-space "
+"notation, the state of a system is written as a column vector describing its"
+" position in state-space."
+msgstr ""
+"Bir :term:`system`'in, :term:`system <system>`\\'in gelecekteki davranışını "
+"belirlemek için kullanılabilen bir özelliği (örn. hız). Durum-uzayı "
+"gösteriminde bir sistemin durumu, durum uzayındaki konumunu tanımlayan bir "
+"sütun vektörü olarak yazılır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:133
+msgid ""
+"Ex. A drivetrain system might have the states :math:`\\begin{bmatrix}x \\\\ "
+"y \\\\ \\theta \\end{bmatrix}` to describe its position on the field."
+msgstr ""
+"Örn. Bir drivetrain, sahadaki konumunu tanımlamak için "
+":math:`\\begin{bmatrix}x \\\\ y \\\\ \\theta \\end{bmatrix}` durumlarına "
+"sahip olabilir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:134
 msgid ""
@@ -248,13 +705,43 @@ msgstr ""
 "ve hızını tanımlamak için :math:`\\begin{bmatrix} \\text{position} \\\\ "
 "\\text{velocity} \\end{bmatrix}`."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:136
+msgid ""
+"A :term:`system <system>`\\'s state is often represented by the variable "
+":math:`\\mathbf{x}`, a column vector with one entry per :term:`state`."
+msgstr ""
+"Bir :term:`system <system>`\\'in durumu genellikle :math:`\\mathbf{x}` "
+"değişkeniyle, yani her :term:`state` için bir girdi içeren bir sütun "
+"vektörüyle temsil edilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:137
+msgid "statistically robust"
+msgstr "istatistiksel olarak sağlam - statistically robust"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:139
+msgid ""
+"The property of a data processing algorithm which makes it resilient to a "
+"noisy or outlier-prone data set. Designing statistically robust algorithms "
+"on robots is important because real-world sensor data can often be "
+"unpredictable, but unexpected robot behavior is never desirable. See `Robust"
+" Statistics <https://en.wikipedia.org/wiki/Robust_statistics>`__ on "
+"Wikipedia for more info."
+msgstr ""
+"Bir veri işleme algoritmasını gürültülü veya aykırı değerlere eğilimli bir "
+"veri kümesine karşı dayanıklı kılan özellik. Gerçek dünyadaki sensör "
+"verileri çoğu zaman öngörülemez olabildiğinden ve beklenmedik robot "
+"davranışı hiçbir zaman istenmediğinden, robotlarda istatistiksel olarak "
+"sağlam algoritmalar tasarlamak önemlidir. Daha fazla bilgi için "
+"Wikipedia'daki `Robust Statistics "
+"<https://en.wikipedia.org/wiki/Robust_statistics>`__ sayfasına bakın."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:140
 msgid "steady-state error"
-msgstr "kararlı durum hatası - steady-state error"
+msgstr "kalıcı durum hatası - steady-state error"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:142
 msgid ":term:`Error <error>` after :term:`system` reaches equilibrium."
-msgstr ":term:`sistem` dengeye ulaştıktan sonraki :term:`Error <error>` ."
+msgstr ":term:`system` dengeye ulaştıktan sonraki :term:`Error <error>`."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:143
 msgid "step input"
@@ -282,9 +769,33 @@ msgstr ":term:`system` in :term:`step input` a yanıtı."
 msgid "system"
 msgstr "sistem - system"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:151
+msgid ""
+"A term encompassing a :term:`plant` and its interaction with a "
+":term:`controller` and :term:`observer`, which are treated as a single "
+"entity. Mathematically speaking, a :term:`system` maps :term:`inputs "
+"<input>` to :term:`outputs <output>` through a linear combination of "
+":term:`states <state>`."
+msgstr ""
+"Bir :term:`plant`'ı ve onun tek bir bütün olarak ele alınan "
+":term:`controller` ve :term:`observer` ile etkileşimini kapsayan bir terim. "
+"Matematiksel olarak bir :term:`system`, :term:`inputs <input>`'ları "
+":term:`states <state>`'lerin doğrusal bir birleşimi aracılığıyla "
+":term:`outputs <output>`'lara eşler."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:152
 msgid "system identification"
-msgstr "sistem kimliği - system identification"
+msgstr "sistem tanılama - system identification"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:154
+msgid ""
+"The process of capturing a :term:`system <system>`\\'s :term:`dynamics` in a"
+" mathematical model using measured data. The SysId toolsuite uses system "
+"identification to find kS, kV, and kA terms."
+msgstr ""
+"Ölçülen verileri kullanarak bir :term:`system <system>`\\'in "
+":term:`dynamics`'ini matematiksel bir modelde yakalama süreci. SysId araç "
+"takımı kS, kV ve kA terimlerini bulmak için sistem tanılamayı kullanır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:155
 msgid "system response"
@@ -294,6 +805,48 @@ msgstr "sistem yanıtı - system response"
 msgid "The behavior of a :term:`system` over time for a given :term:`input`."
 msgstr ""
 "Belirli bir :term:`input` için :term:`system` in zaman içindeki davranışı."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:158
+msgid "voltage"
+msgstr "gerilim - voltage"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:160
+msgid ""
+"The measurement of how much an electric field is \"pushing\" electrons "
+"through a circuit. It is sometimes called \"Electromotive Force\", or "
+"\"EMF\". It is measured in units of \"Volts\". It always is defined between "
+"*two* points in a circuit. If one electron travels between two points that "
+"have one volt of EMF between them, it will have been accelerated to the "
+"point of having :math:`\\frac{1}{6241509074000000000}` joules of energy."
+msgstr ""
+"Bir elektrik alanının elektronları bir devre içinden ne kadar \"ittiğinin\" "
+"ölçüsü. Bazen \"Elektromotor Kuvvet\" veya \"EMK\" (EMF) olarak da "
+"adlandırılır. \"Volt\" birimiyle ölçülür. Her zaman bir devredeki *iki* "
+"nokta arasında tanımlanır. Bir elektron, aralarında bir voltluk EMK bulunan "
+"iki nokta arasında hareket ederse :math:`\\frac{1}{6241509074000000000}` "
+"joule enerjiye sahip olacak kadar hızlanmış olur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:161
+msgid "viscous drag"
+msgstr "viskoz sürüklenme - viscous drag"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:163
+msgid ""
+"The force generated from an object moving *relatively* slowly through non-"
+"turbulent fluid. In this region, the force is roughly proportional to the "
+"*velocity* of the object. It describes the most common type of \"air "
+"resistance\" an FRC robot would encounter, as well as losses in a gearbox "
+"from displacing grease. See `Drag (physics) "
+"<https://en.wikipedia.org/wiki/Drag_%28physics%29#Low_Reynolds_numbers:_Stokes'_drag>`__"
+" on Wikipedia for more info."
+msgstr ""
+"Bir cismin türbülanssız bir akışkan içinde *görece* yavaş hareket etmesiyle "
+"oluşan kuvvet. Bu bölgede kuvvet, cismin *hızıyla* yaklaşık olarak "
+"orantılıdır. Bir FRC robotunun karşılaşacağı en yaygın \"hava direnci\" "
+"türünü ve bir dişli kutusunda gresin yerinden itilmesinden kaynaklanan "
+"kayıpları tanımlar. Daha fazla bilgi için Wikipedia'daki `Drag (physics) "
+"<https://en.wikipedia.org/wiki/Drag_%28physics%29#Low_Reynolds_numbers:_Stokes'_drag>`__"
+" sayfasına bakın."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controls-glossary.rst:164
 msgid "x-dot"

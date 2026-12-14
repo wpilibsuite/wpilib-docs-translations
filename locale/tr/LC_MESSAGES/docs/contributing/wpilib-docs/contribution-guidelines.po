@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:13+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,3 +23,251 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:4
+msgid "Contribution Guidelines"
+msgstr "Katkı Yönergeleri"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:6
+msgid ""
+"Welcome to the contribution guidelines for the wpilib-docs project. If you "
+"are unfamiliar with writing in the reStructuredText format, please read up "
+"on it `here <https://sphinx-tutorial.readthedocs.io/cheatsheet/>`__."
+msgstr ""
+"wpilib-docs projesinin katkı yönergelerine hoş geldiniz. reStructuredText "
+"biçiminde yazmaya aşina değilseniz lütfen `here <https://sphinx-"
+"tutorial.readthedocs.io/cheatsheet/>`__ okuyun."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:8
+msgid ""
+"*FIRST*\\ |reg| retains all rights to documentation and images provided. "
+"Credit for articles/updates will be in the `GitHub commit history. "
+"<https://github.com/wpilibsuite/wpilib-docs/graphs/commit-activity>`__"
+msgstr ""
+"*FIRST*\\ |reg|, sağlanan dokümantasyon ve görüntülerle ilgili tüm hakları "
+"saklı tutar. Makaleler/güncellemeler için emek sahipleri `GitHub commit "
+"history. <https://github.com/wpilibsuite/wpilib-docs/graphs/commit-"
+"activity>`__ yer alacaktır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:11
+msgid "Mission Statement"
+msgstr "Misyon"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:13
+msgid ""
+"The WPILib Mission is to enable *FIRST* teams to focus on writing game-"
+"specific software rather than focusing on hardware details - \"raise the "
+"floor, don't lower the ceiling\". We work to enable teams with limited "
+"programming knowledge and/or mentor experience to be as successful as "
+"possible, while not hampering the abilities of teams with more advanced "
+"programming capabilities. We support Kit of Parts control system components "
+"directly in the library. We also strive to keep parity between major "
+"features of each language (Java, C++, and NI's LabVIEW), so that teams "
+"aren't at a disadvantage for choosing a specific programming language."
+msgstr ""
+"WPILib Misyonu, *FIRST* takımlarının donanım ayrıntılarına odaklanmak yerine"
+" oyuna özgü yazılım yazmaya odaklanmalarını sağlamaktır - \"tabanı yükselt, "
+"tavanı alçaltma\". Gelişmiş programlama yeteneklerine sahip takımların "
+"becerilerini kısıtlamadan, sınırlı programlama bilgisine ve/veya mentor "
+"deneyimine sahip takımların olabildiğince başarılı olmasını sağlamak için "
+"çalışıyoruz. Kit of Parts kontrol sistemi bileşenlerini doğrudan kütüphanede"
+" destekliyoruz. Ayrıca takımların belirli bir programlama dilini seçtikleri "
+"için dezavantajlı duruma düşmemeleri amacıyla her dilin (Java, C++ ve NI'ın "
+"LabVIEW'i) ana özellikleri arasında eşitliği korumaya çalışıyoruz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:15
+msgid ""
+"These docs serve to provide a learning ground for all *FIRST* teams. "
+"Contributions to the project must follow these core principles."
+msgstr ""
+"Bu dokümanlar tüm *FIRST* takımları için bir öğrenme alanı sağlamaya hizmet "
+"eder. Projeye yapılan katkılar şu temel ilkelere uymalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:17
+msgid ""
+"Community-led documentation. Documentation sources are hosted publicly and "
+"the community is able to make contributions"
+msgstr ""
+"Topluluk liderliğinde dokümantasyon. Dokümantasyon kaynakları herkese açık "
+"olarak barındırılır ve topluluk katkıda bulunabilir"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:18
+msgid ""
+"Structured, well-formatted, clean documentation. Documentation should be "
+"clean and easy to read, from both a source and release standpoint"
+msgstr ""
+"Yapılandırılmış, iyi biçimlendirilmiş, temiz dokümantasyon. Dokümantasyon "
+"hem kaynak hem de yayın açısından temiz ve okunması kolay olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:19
+msgid ""
+"Relevant. Documentation should be focused on WPILib, FRC\\ |reg| or FTC\\ "
+"|reg|."
+msgstr ""
+"İlgili. Dokümantasyon WPILib, FRC\\ |reg| veya FTC\\ |reg| odaklı olmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:21
+msgid ""
+"Please see the :ref:`docs/contributing/wpilib-docs/style-guide:Style Guide` "
+"for information on styling your documentation."
+msgstr ""
+"Dokümantasyonunuzun stili hakkında bilgi için lütfen "
+":ref:`docs/contributing/wpilib-docs/style-guide:Style Guide` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:24
+msgid "Release Process"
+msgstr "Sürüm Yayınlama Süreci"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:26
+msgid ""
+"wpilib-docs uses a special release process for handling the main site "
+"``/stable/`` and the development site ``/latest/``. This flow is detailed "
+"below."
+msgstr ""
+"wpilib-docs, ana site ``/stable/`` ve geliştirme sitesi ``/latest/`` için "
+"özel bir sürüm süreci kullanır. Bu akış aşağıda ayrıntılı olarak "
+"anlatılmıştır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:28
+msgid "During Season:"
+msgstr "Sezon Boyunca:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:30
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:41
+msgid "Commit made to ``main`` branch"
+msgstr "``main`` dalına commit yapılır"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:32
+msgid "Updates ``/stable/`` and ``/latest/`` on the website"
+msgstr "Web sitesinde ``/stable/`` ve ``/latest/`` güncellenir"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:34
+msgid "End of Season:"
+msgstr "Sezonun Sonunda:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:36
+msgid "Repository is tagged with year, for archival purposes"
+msgstr "Depo, arşivleme amacıyla yıl etiketiyle etiketlenir"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:38
+msgid "Off-Season:"
+msgstr "Sezon Dışı:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:40
+msgid "``stable`` branch is locked to the last on-season commit"
+msgstr "``stable`` dalı, sezon içindeki son commit'te kilitlenir"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:43
+msgid "Only updates ``/latest/`` on the documentation site"
+msgstr "Sadece dokümantasyon sitesinde ``/latest/`` güncellenir"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:46
+msgid "Creating a PR"
+msgstr "PR Oluşturma"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:48
+msgid ""
+"PRs should be made to the `wpilib-docs "
+"<https://github.com/wpilibsuite/wpilib-docs>`__ repo on GitHub. They should "
+"point to the ``main`` branch and *not* ``stable``."
+msgstr ""
+"PR'lar GitHub'daki `wpilib-docs <https://github.com/wpilibsuite/wpilib-"
+"docs>`__ deposuna yapılmalıdır. ``stable`` dalını *değil*, ``main`` dalını "
+"hedeflemelidirler."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:51
+msgid "Creating New Content"
+msgstr "Yeni İçerik Oluşturma"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:53
+msgid ""
+"Thanks for contributing to the `wpilib-docs "
+"<https://github.com/wpilibsuite/wpilib-docs>`__ project! There are a couple "
+"things you should know before getting started!"
+msgstr ""
+"`wpilib-docs <https://github.com/wpilibsuite/wpilib-docs>`__ projesine "
+"katkıda bulunduğunuz için teşekkürler! Başlamadan önce bilmeniz gereken "
+"birkaç şey var!"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:56
+msgid "Where to place articles?"
+msgstr "Makaleler nereye yerleştirilir?"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:58
+msgid ""
+"The location for new articles can be a pretty opinionated subject. "
+"Standalone articles that fit clearly into an existing subject category "
+"should be placed in that category (for example, documentation on simulation "
+"belongs in the simulation section). However, things can get pretty "
+"complicated when an article combines or references two separate existing "
+"sections. In this situation, we advise the author to open an issue on the "
+"repository to get discussion going before opening the PR."
+msgstr ""
+"Yeni makalelerin konumu oldukça tartışmalı bir konu olabilir. Mevcut bir "
+"konu kategorisine açıkça uyan bağımsız makaleler o kategoriye konmalıdır "
+"(örneğin simülasyonla ilgili dokümantasyon simülasyon bölümüne aittir). "
+"Ancak bir makale iki ayrı mevcut bölümü birleştirdiğinde veya bunlara "
+"başvurduğunda işler oldukça karmaşıklaşabilir. Bu durumda yazara, PR açmadan"
+" önce tartışmayı başlatmak için depoda bir issue açmasını öneririz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:60
+msgid ""
+"All new articles will undergo a review process before being merged into the "
+"repository. This review process will be done by members of the WPILib team. "
+"New Articles must be on official *FIRST* supported Software and Hardware. "
+"Documentation on unofficial libraries or sensors *will not* be accepted. "
+"This process may take some time to review, please be patient."
+msgstr ""
+"Tüm yeni makaleler arşivle birleştirilmeden önce bir inceleme sürecinden "
+"geçecektir. Bu inceleme süreci WPILib ekibinin üyeleri tarafından "
+"yapılacaktır. Yeni Makaleler resmi *FIRST* destekli Yazılım ve Donanım "
+"üzerinde olmalıdır. Resmi olmayan kitaplıklar veya sensörler ile ilgili "
+"dokümantasyon *kabul edilmeyecektir*. Bu incelemenin tamamlanması biraz "
+"zaman alabilir, lütfen sabırlı olun."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:63
+msgid "Where to place sections?"
+msgstr "Bölümler nereye yerleştirilir?"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:65
+msgid ""
+"Sections are quite tricky, as they contain a large amount of content. We "
+"advise the author to open an `issue <https://github.com/wpilibsuite/wpilib-"
+"docs/issues>`__ to gather discussion before opening up a PR."
+msgstr ""
+"Bölümler çok fazla içerik barındırdığı için oldukça zordur. Yazara, PR "
+"açmadan önce tartışma toplamak için bir `issue "
+"<https://github.com/wpilibsuite/wpilib-docs/issues>`__ açmasını öneririz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:68
+msgid "Linking Other Articles"
+msgstr "Diğer Makalelere Bağlantı Verme"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:70
+msgid ""
+"In the instance that the article references content that is described in "
+"another article, the author should make best effort to link to that article "
+"upon the first reference."
+msgstr ""
+"Makalenin başka bir makalede açıklanan içeriğe atıfta bulunması durumunda, "
+"yazar ilk referansta o makaleye bağlantı vermek için elinden geleni "
+"yapmalıdır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:72
+msgid "Imagine we have the following content in a drivetrain tutorial:"
+msgstr ""
+"Bir drivetrain rehberinde aşağıdaki içeriğe sahip olduğumuzu hayal edin:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/contribution-guidelines.rst:78
+msgid ""
+"Notice how only the first instance of Simulation is linked. This is the "
+"structure the author should follow. There are times where a linked article "
+"has different topics of content. If you reference the different types of "
+"content in the article, you should link to each new reference once (except "
+"in situations where the author has deemed it appropriate otherwise)."
+msgstr ""
+"Simulation'ın yalnızca ilk örneğinin nasıl bağlantılı olduğuna dikkat edin. "
+"Yazarın izlemesi gereken yapı budur. Bağlantılı bir makalenin farklı içerik "
+"konularına sahip olduğu durumlar vardır. Makalede farklı içerik türlerine "
+"atıfta bulunuyorsanız, her yeni referansa bir kez bağlantı vermelisiniz "
+"(yazarın aksini uygun gördüğü durumlar hariç)."

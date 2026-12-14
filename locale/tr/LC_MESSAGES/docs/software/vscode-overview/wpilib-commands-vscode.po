@@ -7,17 +7,17 @@
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -47,6 +47,11 @@ msgstr ""
 "basın, ardından komut listesini filtrelemek için burada gösterildiği gibi "
 "komut adını yazmaya başlayın. Komutu yürütmek için komut adına tıklayın."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:7
+msgid "**WPILib: Build Robot Code** - Builds the open project using GradleRIO"
+msgstr ""
+"**WPILib: Build Robot Code** - Açık projeyi GradleRIO kullanarak derler"
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:8
 msgid "**WPILib: Create a new project** - Create a new robot project"
 msgstr ""
@@ -60,6 +65,26 @@ msgid ""
 msgstr ""
 "**WPILib C++: Refresh C++ Intellisense** - C++ Intellisense yapılandırmasına"
 " yönelik bir güncellemeyi zorlamaktadır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:10
+msgid ""
+"**WPILib C++: Select Current C++ Toolchain** - Select the toolchain to use "
+"for Intellisense (i.e. desktop vs. roboRIO vs...). This is the same as "
+"clicking the current mode in the bottom right status bar."
+msgstr ""
+"**WPILib C++: Select Current C++ Toolchain** - Intellisense için "
+"kullanılacak araç zincirinin (toolchain) (diğer bir deyişle masaüstü mü, "
+"roboRIO mu...) seçimi. Bu işlem sağ alttaki durum çubuğundaki anlık moda "
+"tıklanmasıyla aynı etkiyi yaratacaktır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:11
+msgid ""
+"**WPILib C++: Select Enabled C++ Intellisense Binary Types** - Switch "
+"Intellisense between static, shared, and executable"
+msgstr ""
+"**WPILib C++: Select Enabled C++ Intellisense Binary Types** - "
+"Intellisense'in statik, paylaşımlı ve yürütülebilir dosyalar arasında geçiş "
+"yapmasını sağlamaktadır."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:12
 msgid ""
@@ -89,6 +114,20 @@ msgstr ""
 "**WPILib: Change Language Setting** - Şu anda açık olan projenin C++ veya "
 "Java olup olmadığını değiştirir."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:15
+msgid ""
+"**WPILib: Check for WPILib Updates** - Check for an update to the WPILib "
+"GradleRIO version for the project. This does not update the Visual Studio "
+"Code extension, tools, or offline dependencies. Users are strongly "
+"recommended to use the :doc:`offline wpilib installer </docs/zero-to-"
+"robot/step-2/wpilib-setup>`"
+msgstr ""
+"**WPILib: Check for WPILib Updates** - Proje için WPILib GradleRIO sürümünde"
+" güncelleme olup olmadığını kontrol eder. Bu, Visual Studio Code "
+"eklentisini, araçları veya çevrimdışı bağımlılıkları güncellemez. "
+"Kullanıcıların :doc:`çevrimdışı WPILib yükleyicisini </docs/zero-to-"
+"robot/step-2/wpilib-setup>` kullanması şiddetle önerilir."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:16
 msgid ""
 "**WPILib: Debug Robot Code** - Build and deploy robot code to roboRIO in "
@@ -104,6 +143,41 @@ msgstr ""
 "**WPILib: Deploy Robot Code-WPILib: Robot Kodunu Yükleyin** - Robot kodunu "
 "oluşturur ve roboRIO'ya yükler."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:18
+msgid ""
+"**WPILib: Hardware Sim Robot Code** - This builds the current robot code "
+"project on your PC and starts it running in simulation using hardware "
+"attached to the computer rather than pure software simulation. Requires "
+"vendor support."
+msgstr ""
+"**WPILib: Hardware Sim Robot Code** - Bu, mevcut robot kodu projesini "
+"bilgisayarınızda derler ve saf yazılım simülasyonu yerine bilgisayara bağlı "
+"donanımı kullanarak simülasyonda çalıştırmaya başlar. Tedarikçi desteği "
+"gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:19
+msgid ""
+"**WPILib: Import a WPILib 2020-2022 Gradle Project** - Open a wizard to help"
+" you create a new project from an existing VS Code Gradle project from "
+"2020-2022. Further documentation is at :doc:`importing gradle project "
+"</docs/software/vscode-overview/importing-last-years-robot-code>`"
+msgstr ""
+"**WPILib: Import a WPILib 2020-2022 Gradle Project** - 2020-2022'den mevcut "
+"bir VS Code Gradle projesinden yeni bir proje oluşturmanıza yardımcı olacak "
+"bir sihirbaz açar. Daha fazla dokümantasyon :doc:`importing gradle project "
+"</docs/software/vscode-overview/importing-last-years-robot-code>` "
+"bölümündedir"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:20
+msgid ""
+"**WPILib: Install tools from GradleRIO** - Install the WPILib Java tools "
+"(e.g. Glass, OutlineViewer, etc.). Note that this is done by default by the "
+"offline installer"
+msgstr ""
+"**WPILib: Install tools from GradleRIO** - WPILib Java araçlarını (ör. "
+"Glass, OutlineViewer vb.) kurar. Bunun çevrimdışı yükleyici tarafından "
+"varsayılan olarak yapıldığını unutmayın"
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:21
 msgid ""
 "**WPILib: Manage Vendor Libraries** - Install/update 3rd party libraries"
@@ -116,8 +190,8 @@ msgid ""
 "**WPILib: Open API Documentation** - Opens either the WPILib Javadocs or C++"
 " Doxygen documentation"
 msgstr ""
-"**WPILib: Open API Documentation-WPILib: Açık API Belgeleri** - WPILib "
-"Javadocs veya C++ Doxygen belgelerini açar"
+"**WPILib: Open API Documentation-WPILib: Açık API Dokümantasyonu** - WPILib "
+"Javadocs veya C++ Doxygen dokümantasyonunu açar"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:23
 msgid ""
@@ -143,7 +217,7 @@ msgid ""
 "WPILib documentation (this site)"
 msgstr ""
 "**WPILib: Open WPILib Help-WPILib: WPILib Yardımını Aç** - Bu, WPILib "
-"belgelerine bağlantı veren basit bir sayfa açar (bu site)."
+"dokümantasyonuna bağlantı veren basit bir sayfa açar (bu site)."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:26
 msgid ""
@@ -164,6 +238,13 @@ msgstr ""
 "**WPILib: Run a command in Gradle-WPILib: Gradle'da bir komut çalıştırın** -"
 " Bu, GradleRIO komut ortamında rastgele bir komut çalıştırmanıza olanak "
 "tanır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:28
+msgid ""
+"**WPILib: run Gradle Clean** - Run Gradle Clean to delete build artifacts"
+msgstr ""
+"**WPILib: run Gradle Clean** - Derleme çıktılarını (build artifacts) silmek "
+"için Gradle Clean'i çalıştırır"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:29
 msgid ""
@@ -200,6 +281,16 @@ msgstr ""
 "geliştiricilerine bir uzantı sorunu bildirirken/hata ayıklarken yararlı "
 "olabilir."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:32
+msgid ""
+"**WPILib: Simulate Robot Code** - This builds the current robot code project"
+" on your PC and starts it running in simulation. This requires Desktop "
+"Support to be set to Enabled."
+msgstr ""
+"**WPILib: Simulate Robot Code** - Bu işlem bilgisayarınızdaki anlık robot "
+"kodu projesini derleyip simülasyonda çalıştırmaktadır. Bu işlem için "
+"Masaüstü Desteğinin Etkin konumuna alınması gerekmektedir."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:33
 msgid ""
 "**WPILib: Start RioLog** - This starts the RioLog display used to view "
@@ -208,6 +299,14 @@ msgstr ""
 "**WPILib: Start RioLog-WPILib: RioLog'u Başlat** - Bu, bir robot "
 "programından konsol çıkışını görüntülemek için kullanılan RioLog ekranını "
 "başlatır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:34
+msgid ""
+"**WPILib: Start Tool** - This allows you to launch WPILib tools (e.g. Glass,"
+" OutlineViewer, etc.) from inside VS Code"
+msgstr ""
+"**WPILib: Start Tool** - Bu, WPILib araçlarını (ör. Glass, OutlineViewer "
+"vb.) VS Code içinden başlatmanızı sağlar"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:35
 msgid ""

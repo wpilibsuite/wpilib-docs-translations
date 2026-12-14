@@ -3,16 +3,190 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Arhan Ünay <arhanyo@gmail.com>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:2
+msgid "Mecanum Drive Odometry"
+msgstr "Mecanum Sürüş Odometrisi"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:3
+msgid ""
+"A user can use the mecanum drive kinematics classes in order to perform "
+":ref:`odometry <docs/software/kinematics-and-odometry/intro-and-chassis-"
+"velocities:What is odometry?>`. WPILib contains a ``MecanumDriveOdometry`` "
+"class that can be used to track the position of a mecanum drive robot on the"
+" field."
+msgstr ""
+"Kullanıcı :ref:`odometry <docs/software/kinematics-and-odometry/intro-and-"
+"chassis-velocities:What is odometry?>` yapmak için mecanum sürüş kinematiği "
+"sınıflarını kullanabilir. WPILib, mecanum sürüşlü bir robotun sahadaki "
+"konumunu takip etmek için kullanılabilecek bir ``MecanumDriveOdometry`` "
+"sınıfı içerir."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:5
+msgid ""
+"Because this method only uses encoders and a gyro, the estimate of the "
+"robot's position on the field will drift over time, especially as your robot"
+" comes into contact with other robots during gameplay. However, odometry is "
+"usually very accurate during the autonomous period."
+msgstr ""
+"Bu yöntemde yalnızca enkoderler ve bir jiroskop kullanıldığı için, robotun "
+"sahadaki konumunun tahmini, özellikle oyun sırasında diğer robotlarla temas "
+"kurduğunda zamanla kayacaktır. Bununla birlikte, odometri genellikle "
+"bağımsız dönemde çok doğrudur."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:8
+msgid "Creating the odometry object"
+msgstr "Odometri nesnesini oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:9
+msgid ""
+"The ``MecanumDriveOdometry`` class constructor requires three mandatory "
+"arguments and one optional argument."
+msgstr ""
+"``MecanumDriveOdometry`` sınıfı yapıcısı üç zorunlu ve bir isteğe bağlı "
+"argüman gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:11
+msgid "The mandatory arguments are:"
+msgstr "Zorunlu argümanlar şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:13
+msgid ""
+"The kinematics object that represents your mecanum drive (as a "
+"``MecanumDriveKinematics`` instance)"
+msgstr ""
+"Mecanum sürüşünüzü temsil eden kinematik nesnesi (bir "
+"``MecanumDriveKinematics`` örneği olarak)"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:14
+msgid "The angle reported by your gyroscope (as a ``Rotation2d``)"
+msgstr "Jiroskopunuzun bildirdiği açı (bir ``Rotation2d`` olarak)"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:15
+msgid ""
+"The initial positions of the wheels (as ``MecanumDriveWheelPositions``). In "
+"Java / Python, this must be constructed with each wheel position in meters. "
+"In C++, the :doc:`units library </docs/software/basic-programming/cpp-"
+"units>` must be used to represent your wheel positions."
+msgstr ""
+"Tekerleklerin başlangıç konumları (``MecanumDriveWheelPositions`` olarak). "
+"Java / Python'da bu, her tekerlek konumu metre cinsinden olacak şekilde "
+"oluşturulmalıdır. C++'ta tekerlek konumlarınızı temsil etmek için "
+":doc:`units library </docs/software/basic-programming/cpp-units>` "
+"kullanılmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:17
+msgid ""
+"The fourth optional argument is the starting pose of your robot on the field"
+" (as a ``Pose2d``). By default, the robot will start at ``x = 0, y = 0, "
+"theta = 0``."
+msgstr ""
+"Dördüncü isteğe bağlı argüman robotunuzun sahadaki başlangıç pozudur (bir "
+"``Pose2d`` olarak). Varsayılan olarak robot ``x = 0, y = 0, theta = 0`` "
+"konumunda başlar."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:19
+msgid ""
+"0 degrees / radians represents the robot angle when the robot is facing "
+"directly toward your opponent's alliance station. As your robot turns to the"
+" left, your gyroscope angle should increase.  Gyroscopes should supply a "
+"``getRotation2d``/``GetRotation2d`` method that you can use for this "
+"purpose. See :doc:`/docs/software/basic-programming/coordinate-system` for "
+"more information about the coordinate system."
+msgstr ""
+"0 derece / radyan, robot doğrudan rakip ittifak istasyonuna baktığındaki "
+"robot açısını temsil eder. Robotunuz sola döndükçe jiroskop açınız "
+"artmalıdır. Jiroskoplar bu amaçla kullanabileceğiniz bir "
+"``getRotation2d``/``GetRotation2d`` yöntemi sağlamalıdır. Koordinat sistemi "
+"hakkında daha fazla bilgi için bkz. :doc:`/docs/software/basic-"
+"programming/coordinate-system`."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:107
+msgid "Updating the robot pose"
+msgstr "Robot duruşunu güncelleme"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:108
+msgid ""
+"The ``update`` method of the odometry class updates the robot position on "
+"the field. The update method takes in the gyro angle of the robot, along "
+"with a ``MecanumDriveWheelPositions`` object representing the position of "
+"each of the 4 wheels on the robot. This ``update`` method must be called "
+"periodically, preferably in the ``periodic()`` method of a :ref:`Subsystem "
+"<docs/software/commandbased/commands-v2/subsystems:Subsystems>`. The "
+"``update`` method returns the new updated pose of the robot."
+msgstr ""
+"Odometri sınıfının ``update`` yöntemi robotun sahadaki konumunu günceller. "
+"update yöntemi robotun jiroskop açısını ve robottaki 4 tekerleğin her "
+"birinin konumunu temsil eden bir ``MecanumDriveWheelPositions`` nesnesini "
+"alır. Bu ``update`` yöntemi periyodik olarak, tercihen bir :ref:`Subsystem "
+"<docs/software/commandbased/commands-v2/subsystems:Subsystems>`'in "
+"``periodic()`` yönteminde çağrılmalıdır. ``update`` yöntemi robotun "
+"güncellenmiş yeni pozunu döndürür."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:158
+msgid "Resetting the Robot Pose"
+msgstr "Robot Duruşunu Sıfırlama"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:159
+msgid ""
+"The robot pose can be reset via the ``resetPosition`` method. This method "
+"accepts three arguments: the current gyro angle, the current wheel "
+"positions, and the new field-relative pose."
+msgstr ""
+"Robot pozu ``resetPosition`` yöntemiyle sıfırlanabilir. Bu yöntem üç argüman"
+" kabul eder: mevcut jiroskop açısı, mevcut tekerlek konumları ve sahaya göre"
+" yeni poz."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:161
+msgid ""
+"If at any time, you decide to reset your gyroscope or encoders, the "
+"``resetPosition`` method MUST be called with the new gyro angle and wheel "
+"positions."
+msgstr ""
+"Herhangi bir zamanda jiroskopunuzu veya enkoderlerinizi sıfırlamaya karar "
+"verirseniz, ``resetPosition`` yöntemi yeni jiroskop açısı ve tekerlek "
+"konumlarıyla MUTLAKA çağrılmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:163
+msgid ""
+"A full example of a mecanum drive robot with odometry is available here: "
+"`C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/MecanumBot>`__"
+" / `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumbot>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/MecanumBot>`__"
+msgstr ""
+"Odometriye sahip mecanum sürüşlü bir robotun tam örneği burada mevcuttur: "
+"`C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/MecanumBot>`__"
+" / `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumbot>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/MecanumBot>`__"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:165
+msgid ""
+"In addition, the ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) "
+"methods can be used to retrieve the current robot pose without an update."
+msgstr ""
+"Ayrıca ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) yöntemleri, "
+"güncelleme yapmadan mevcut robot pozunu almak için kullanılabilir."

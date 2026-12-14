@@ -3,16 +3,115 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:00+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:4
+msgid "Gyroscopes - Hardware"
+msgstr "Gyroscopes - Donanım"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:6
+msgid ""
+"This section covers gyro hardware.  For a software guide to gyros, see "
+":ref:`docs/software/hardware-apis/sensors/gyros-software:Gyroscopes - "
+"Software`."
+msgstr ""
+"Bu bölüm jiroskop donanımını ele alır. Jiroskoplara ilişkin yazılım rehberi "
+"için bkz. :ref:`docs/software/hardware-apis/sensors/gyros-"
+"software:Gyroscopes - Software`."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:8
+msgid ""
+"Gyroscopes (or \"gyros\", for short) are devices that measure rate-of-"
+"rotation.  These are particularly useful for stabilizing robot driving, or "
+"for measuring heading or tilt by integrating (adding-up) the rate "
+"measurements to get a measurement of total angular displacement."
+msgstr ""
+"Jiroskoplar (veya kısaca \"jiroskoplar\") dönme oranını ölçen cihazlardır. "
+"Bunlar özellikle robot sürüşünü stabilize etmek için veya toplam açısal yer "
+"değiştirme ölçümünü elde etmek için hız ölçümlerini entegre ederek "
+"(toplayarak) yönü veya eğimi ölçmek için kullanışlıdır."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:10
+msgid ""
+"Several popular FRC\\ |reg| devices known as :ref:`IMUs "
+"<docs/hardware/sensors/accelerometers-hardware:IMUs (Inertial Measurement "
+"Units)>` (Inertial Measurement Units) combine 3-axis gyros, accelerometers, "
+"and other position sensors into one device. Some  popular examples are:"
+msgstr ""
+":ref:`IMUs <docs/hardware/sensors/accelerometers-hardware:IMUs (Inertial "
+"Measurement Units)>` (Eylemsizlik Ölçüm Birimleri) olarak bilinen birkaç "
+"popüler FRC\\ |reg| cihazı, 3 eksenli jiroskopları, ivmeölçerleri ve diğer "
+"konum sensörlerini tek bir cihazda birleştirir. Bazı popüler örnekler "
+"şunlardır:"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:12
+msgid "`CTRE Pigeon 2.0 IMU <https://store.ctr-electronics.com/pigeon-2/>`__"
+msgstr "`CTRE Pigeon 2.0 IMU <https://store.ctr-electronics.com/pigeon-2/>`__"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:13
+msgid "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"
+msgstr "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:15
+msgid ""
+"The most common type of Gyros used in FRC are three-axis gyros, commonly "
+"included in IMUs."
+msgstr ""
+"FRC'de kullanılan en yaygın jiroskop türü, genellikle IMU'lara dahil olan üç"
+" eksenli jiroskoplardır."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:17
+msgid ""
+"Three-axis gyros measure rotation rate around all three spatial axes "
+"(typically labeled x, y, and z). The motion around these axes is called "
+"pitch, yaw, and roll."
+msgstr ""
+"Üç eksenli jiroskoplar üç uzaysal eksenin (genellikle x, y ve z olarak "
+"etiketlenir) tamamı etrafındaki dönüş hızını ölçer. Bu eksenler etrafındaki "
+"harekete yunuslama (pitch), yalpa (yaw) ve yuvarlanma (roll) denir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:19
+msgid ""
+"The 3 axis: yaw, pitch, and roll, and how they relate to robot movement."
+msgstr ""
+"3 eksen: yalpa, yunuslama ve yuvarlanma ile bunların robot hareketiyle "
+"ilişkisi."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:23
+msgid ""
+"The coordinate system shown above is often used for three axis gyros, as it "
+"is a convention in avionics. Note that other coordinate systems are used in "
+"mathematics and referenced throughout WPILib. Please refer to the "
+":ref:`Drive class axis diagram<docs/software/hardware-apis/motors/wpi-drive-"
+"classes:Axis Conventions>` for the axes referenced in software."
+msgstr ""
+"Yukarıda gösterilen koordinat sistemi, havacılıkta bir gelenek olduğu için "
+"üç eksenli jiroskoplarda sıklıkla kullanılır. Matematikte başka koordinat "
+"sistemlerinin kullanıldığını ve WPILib genelinde bunlara başvurulduğunu "
+"unutmayın. Yazılımda başvurulan eksenler için lütfen :ref:`Drive class axis "
+"diagram<docs/software/hardware-apis/motors/wpi-drive-classes:Axis "
+"Conventions>`'na bakın."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/gyros-hardware.rst:25
+msgid ""
+"Peripheral three-axis gyros typically communicate over the :ref:`CAN Bus "
+"<docs/hardware/sensors/serial-buses:CAN Bus>` to send data."
+msgstr ""
+"Çevresel üç eksenli jiroskoplar genellikle veri göndermek için :ref:`CAN Bus"
+" <docs/hardware/sensors/serial-buses:CAN Bus>` üzerinden iletişim kurar."

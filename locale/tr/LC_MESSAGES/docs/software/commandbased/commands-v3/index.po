@@ -3,16 +3,340 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:2
+msgid "Commands v3 Programming"
+msgstr "Commands v3 ile Programlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:20
+msgid ""
+"Command-based programming is a way of writing a program where actions can be"
+" defined and configured to execute in response to some event. We call these "
+"actions \"commands\" and the events \"triggers\". Commands may run other "
+"commands to perform more complex actions; these are called \"compositions\" "
+"and are a powerful tool for building sophisticated behavior from simple "
+"building blocks. Just like commands outside of compositions, commands inside"
+" of compositions can still be configured to run in response to a trigger, "
+"but can also be manually scheduled when direct control is desired."
+msgstr ""
+"Komut tabanlı programlama, eylemlerin tanımlanıp bir olaya yanıt olarak "
+"yürütülecek şekilde yapılandırılabildiği bir program yazma yoludur. Bu "
+"eylemlere \"komutlar\", olaylara ise \"tetikleyiciler\" diyoruz. Komutlar "
+"daha karmaşık eylemler yapmak için başka komutları çalıştırabilir; bunlara "
+"\"bileşimler\" denir ve basit yapı taşlarından gelişmiş davranışlar "
+"oluşturmak için güçlü bir araçtır. Bileşimler dışındaki komutlar gibi, "
+"bileşimlerin içindeki komutlar da bir tetikleyiciye yanıt olarak çalışacak "
+"şekilde yapılandırılabilir; ancak doğrudan kontrol istendiğinde elle de "
+"zamanlanabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:22
+msgid ""
+"Commands v3 command logic is written as ordinary Java code. If a command "
+"needs to do something repeatedly, it uses a loop. If it needs to wait for a "
+"sensor, it waits for the sensor. If it needs to run another command, it "
+"forks or awaits that command. This makes command code read much closer to "
+"the behavior you are trying to describe."
+msgstr ""
+"Commands v3'te komut mantığı sıradan Java kodu olarak yazılır. Bir komutun "
+"bir şeyi tekrar tekrar yapması gerekiyorsa döngü kullanır. Bir sensörü "
+"beklemesi gerekiyorsa sensörü bekler. Başka bir komutu çalıştırması "
+"gerekiyorsa o komutu fork eder veya bekler (await). Bu, komut kodunun "
+"tanımlamaya çalıştığınız davranışa çok daha yakın okunmasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:24
+msgid ""
+"Because multiple commands need to be able to run simultaneously, commands "
+"use a :term:`coroutine` to manage concurrency. Coroutines allow commands to "
+"say when they have reached a pause point in their work by calling "
+"``Coroutine.yield()``. This pauses the command and lets the scheduler run "
+"another command until *it* reaches a pause point, and so on until every "
+"running command has had a chance to make progress. Most importantly, "
+"coroutines let us write command logic using standard Java with ``while`` "
+"loops, ``if`` statements, local variables, and helper methods, with the "
+"addition of ``coroutine.yield()`` in loops to allow other commands to run."
+msgstr ""
+"Birden fazla komutun aynı anda çalışabilmesi gerektiğinden komutlar "
+"eşzamanlılığı yönetmek için bir :term:`coroutine` kullanır. Coroutine'ler, "
+"komutların ``Coroutine.yield()`` çağırarak işlerinde bir duraklama noktasına"
+" ulaştıklarını bildirmelerini sağlar. Bu, komutu duraklatır ve "
+"zamanlayıcının başka bir komutu *o* bir duraklama noktasına ulaşana kadar "
+"çalıştırmasına izin verir; bu, çalışan her komut ilerleme fırsatı bulana "
+"kadar böyle sürer. En önemlisi, coroutine'ler komut mantığını ``while`` "
+"döngüleri, ``if`` deyimleri, yerel değişkenler ve yardımcı yöntemlerle "
+"standart Java kullanarak yazmamızı sağlar; tek ek, diğer komutların "
+"çalışabilmesi için döngülerde ``coroutine.yield()`` çağrısıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:26
+msgid ""
+"Commands v3 relies on specific APIs in the Java language. It is only "
+"available for Java teams. Teams using C++ or Python can continue to use "
+"Commands v2. Future work may be done to bring v3 to C++ and Python using "
+"those language's specific coroutine APIs."
+msgstr ""
+"Commands v3, Java dilindeki belirli API'lere dayanır. Yalnızca Java "
+"takımları için kullanılabilir. C++ veya Python kullanan takımlar Commands "
+"v2'yi kullanmaya devam edebilir. İleride bu dillerin kendi coroutine "
+"API'leri kullanılarak v3'ü C++ ve Python'a taşımak için çalışmalar "
+"yapılabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:29
+msgid "Core APIs"
+msgstr "Temel API'ler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:31
+msgid ""
+"The commands library is built around three core concepts. Most robot code "
+"will use all three:"
+msgstr ""
+"Komut kütüphanesi üç temel kavram üzerine kuruludur. Çoğu robot kodu üçünü "
+"de kullanır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:33
+msgid ""
+"**Coroutines** manage concurrency and allow commands to pause and resume."
+msgstr ""
+"**Coroutine'ler** eşzamanlılığı yönetir ve komutların duraklayıp devam "
+"etmesini sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:34
+msgid "**Commands** define the actions to be performed."
+msgstr "**Komutlar** yapılacak eylemleri tanımlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:35
+msgid "**Mechanisms** represent robot hardware and manage resource ownership."
+msgstr ""
+"**Mekanizmalar** robot donanımını temsil eder ve kaynak sahipliğini yönetir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:38
+msgid "Coroutines"
+msgstr "Coroutine'ler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:40
+msgid ""
+"Coroutines are the core of the commands framework. They allow you to write "
+"asynchronous code that looks like synchronous code. When a command is "
+"running, it has access to a ``Coroutine`` object that can pause execution, "
+"wait for time to pass, wait for a condition to become true, or run child "
+"commands."
+msgstr ""
+"Coroutine'ler komut çerçevesinin çekirdeğidir. Senkron kod gibi görünen "
+"asenkron kod yazmanızı sağlarlar. Bir komut çalışırken; yürütmeyi "
+"duraklatabilen, belirli bir süre bekleyebilen, bir koşulun doğru olmasını "
+"bekleyebilen veya alt komutları çalıştırabilen bir ``Coroutine`` nesnesine "
+"erişimi vardır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:42
+msgid ""
+"The most important method on the ``Coroutine`` class is ``yield()``. This "
+"method pauses the current command and allows the scheduler to run other "
+"commands. When the scheduler returns to the paused command, it will resume "
+"from where it left off."
+msgstr ""
+"``Coroutine`` sınıfındaki en önemli yöntem ``yield()``'dir. Bu yöntem mevcut"
+" komutu duraklatır ve zamanlayıcının diğer komutları çalıştırmasına izin "
+"verir. Zamanlayıcı duraklatılmış komuta döndüğünde komut kaldığı yerden "
+"devam eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:44
+msgid "Other useful methods on the ``Coroutine`` class include:"
+msgstr "``Coroutine`` sınıfındaki diğer yararlı yöntemler şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:46
+msgid ""
+"``wait(Time duration)``: Pauses the command for a specific amount of time."
+msgstr "``wait(Time duration)``: Komutu belirli bir süre boyunca duraklatır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:47
+msgid ""
+"``waitUntil(BooleanSupplier condition)``: Pauses the command until a "
+"condition is met."
+msgstr ""
+"``waitUntil(BooleanSupplier condition)``: Komutu bir koşul sağlanana kadar "
+"duraklatır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:48
+msgid ""
+"``await(Command command)``: Starts another command and pauses until it "
+"completes."
+msgstr ""
+"``await(Command command)``: Başka bir komutu başlatır ve o komut tamamlanana"
+" kadar duraklar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:49
+msgid "``park()``: Pauses the command indefinitely until it is canceled."
+msgstr "``park()``: Komutu iptal edilene kadar süresiz olarak duraklatır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:51
+msgid ""
+"Coroutines are cooperative, not preemptive. A command only gives other "
+"commands time to run when it calls a yielding method such as ``yield()``, "
+"``wait()``, ``waitUntil()``, ``await()``, or ``park()``. A long calculation,"
+" blocking I/O operation, or infinite loop without a yield will stall the "
+"scheduler just as surely as it would stall any other periodic robot code."
+msgstr ""
+"Coroutine'ler iş birliğine dayalıdır, kesintili (preemptive) değildir. Bir "
+"komut, diğer komutlara yalnızca ``yield()``, ``wait()``, ``waitUntil()``, "
+"``await()`` veya ``park()`` gibi yield eden bir yöntemi çağırdığında çalışma"
+" zamanı verir. Uzun bir hesaplama, engelleyici bir G/Ç işlemi veya yield "
+"içermeyen sonsuz bir döngü, zamanlayıcıyı tıpkı diğer periyodik robot "
+"kodlarını durduracağı kadar kesin biçimde durdurur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:53
+msgid ""
+"Because the Java programming language does not have a concept of coroutines,"
+" the ``Coroutine`` class used in the commands library is a custom type "
+"created specifically for the library. It can only be used with commands and "
+"the command scheduler; it is *not* general-purpose."
+msgstr ""
+"Java programlama dilinde coroutine kavramı bulunmadığından, komut "
+"kütüphanesinde kullanılan ``Coroutine`` sınıfı kütüphane için özel olarak "
+"oluşturulmuş bir türdür. Yalnızca komutlar ve komut zamanlayıcıyla "
+"kullanılabilir; genel amaçlı *değildir*."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:56
+msgid "Commands"
+msgstr "Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:58
+msgid ""
+"A command is a named piece of robot behavior that can be scheduled now or "
+"configured to run later in response to a trigger. Most commands control one "
+"or more mechanisms, but a command may also require no hardware at all. For "
+"example, resetting odometry, setting a flag, printing a diagnostic message, "
+"or coordinating other commands can all be useful no-requirement commands."
+msgstr ""
+"Komut, hemen zamanlanabilen veya daha sonra bir tetikleyiciye yanıt olarak "
+"çalışacak şekilde yapılandırılabilen, adlandırılmış bir robot davranışı "
+"parçasıdır. Çoğu komut bir veya daha fazla mekanizmayı kontrol eder, ancak "
+"bir komut hiç donanım gerektirmeyebilir de. Örneğin odometriyi sıfırlamak, "
+"bir bayrak ayarlamak, bir tanılama mesajı yazdırmak veya diğer komutları "
+"koordine etmek, gereksinimsiz yararlı komutlar olabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:60
+msgid "All commands have three required attributes:"
+msgstr "Tüm komutların zorunlu üç özniteliği vardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:62
+msgid ""
+"**Requirements**. Commands must declare what mechanisms they control in "
+"order to avoid conflicting hardware requests."
+msgstr ""
+"**Gereksinimler**. Komutlar, çakışan donanım isteklerinden kaçınmak için "
+"hangi mekanizmaları kontrol ettiklerini bildirmelidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:63
+msgid "**Logic**. Commands must *do* something."
+msgstr "**Mantık**. Komutlar bir şey *yapmalıdır*."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:64
+msgid "**Name**. Names appear in telemetry and are crucial for debugging."
+msgstr ""
+"**Ad**. Adlar telemetride görünür ve hata ayıklama için çok önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:66
+msgid ""
+"The recommended way to create commands is with the staged builders on "
+"``Mechanism`` and ``Command``. The builders force each command to declare "
+"its requirements, provide logic, and end with a name, which catches "
+"incomplete command definitions at compile time instead of leaving unnamed or"
+" requirement-free commands hidden in a robot program."
+msgstr ""
+"Komut oluşturmanın önerilen yolu ``Mechanism`` ve ``Command`` üzerindeki "
+"aşamalı oluşturucuları (staged builder) kullanmaktır. Oluşturucular her "
+"komutu gereksinimlerini bildirmeye, mantık sağlamaya ve bir adla bitmeye "
+"zorlar; böylece adsız veya gereksinimsiz komutların robot programında gizli "
+"kalmasına izin vermek yerine eksik komut tanımlarını derleme zamanında "
+"yakalar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:69
+msgid "Simple Example"
+msgstr "Basit Örnek"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:71
+msgid ""
+"This simple command counts to ten. When the command scheduler runs this "
+"command, it will print the current value of the loop counter variable and "
+"then yield control back to the scheduler; thus, this command requires ten "
+"calls to ``Scheduler.run()`` in order to finish."
+msgstr ""
+"Bu basit komut ona kadar sayar. Komut zamanlayıcı bu komutu çalıştırdığında "
+"döngü sayacı değişkeninin mevcut değerini yazdırır ve ardından kontrolü "
+"zamanlayıcıya geri verir (yield); bu nedenle bu komutun bitmesi için "
+"``Scheduler.run()``'ın on kez çağrılması gerekir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:85
+msgid "Mechanisms"
+msgstr "Mekanizmalar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:87
+msgid ""
+"A mechanism is a piece of robot hardware that can only be used by one "
+"command at a time. Examples include a drivetrain, an arm, an intake, an LED "
+"strip, or a vision processor whose active pipeline should not be changed by "
+"two commands at once. Mechanism classes are responsible for owning their "
+"hardware objects and providing command factory methods for the actions that "
+"are safe to perform on that hardware."
+msgstr ""
+"Mekanizma, aynı anda yalnızca bir komut tarafından kullanılabilen bir robot "
+"donanımı parçasıdır. Örnekler arasında bir drivetrain, bir kol, bir intake, "
+"bir LED şerit veya etkin işlem hattının aynı anda iki komut tarafından "
+"değiştirilmemesi gereken bir görüntü işlemci sayılabilir. Mekanizma "
+"sınıfları kendi donanım nesnelerine sahip olmaktan ve o donanım üzerinde "
+"güvenle yapılabilecek eylemler için komut fabrika yöntemleri sunmaktan "
+"sorumludur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:89
+msgid ""
+"Commands prevent conflicting hardware requests from being made by using a "
+"requirements system. Every command requires some number of mechanisms, and "
+"only one running command may require a particular mechanism at a time. For "
+"example, if a running command requires an ``Arm`` mechanism, then no other "
+"commands may use the arm at the same time. If another command starts that "
+"needs the arm, then the existing command will be canceled to allow the new "
+"command to run."
+msgstr ""
+"Komutlar, bir gereksinim sistemi kullanarak çakışan donanım isteklerinin "
+"yapılmasını önler. Her komut belirli sayıda mekanizma gerektirir ve belirli "
+"bir mekanizmayı aynı anda yalnızca çalışan bir komut gerektirebilir. Örneğin"
+" çalışan bir komut bir ``Arm`` mekanizmasını gerektiriyorsa, aynı anda başka"
+" hiçbir komut kolu kullanamaz. Kola ihtiyaç duyan başka bir komut başlarsa, "
+"yeni komutun çalışabilmesi için mevcut komut iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/index.rst:91
+msgid ""
+"We recommend users define commands using the builders provided by the "
+"``Command`` and ``Mechanism`` classes. The builders keep command code dense,"
+" which typically helps readability, and allow user code to hide direct "
+"hardware access from other classes, which prevents another class from "
+"bypassing requirements and sending unsafe actuator commands directly. Users "
+"who prefer object-oriented programming may implement the ``Command`` "
+"interface directly, but such class-based commands need to handle "
+"requirements, names, priorities, and cancellation behavior with care."
+msgstr ""
+"Kullanıcıların komutları ``Command`` ve ``Mechanism`` sınıflarının sağladığı"
+" oluşturucularla tanımlamalarını öneririz. Oluşturucular komut kodunu yoğun "
+"tutar, bu da genellikle okunabilirliğe yardımcı olur; ayrıca kullanıcı "
+"kodunun doğrudan donanım erişimini diğer sınıflardan gizlemesini sağlar, "
+"böylece başka bir sınıfın gereksinimleri atlayıp doğrudan güvensiz eyleyici "
+"komutları göndermesi engellenir. Nesne yönelimli programlamayı tercih eden "
+"kullanıcılar ``Command`` arayüzünü doğrudan uygulayabilir, ancak bu tür "
+"sınıf tabanlı komutların gereksinimleri, adları, öncelikleri ve iptal "
+"davranışını dikkatle ele alması gerekir."

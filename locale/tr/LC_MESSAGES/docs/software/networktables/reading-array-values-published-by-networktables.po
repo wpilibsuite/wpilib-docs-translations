@@ -4,22 +4,42 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:04+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:2
+msgid "Reading Array Values Published by NetworkTables"
+msgstr "NetworkTables Tarafından Yayınlanan Dizi Değerlerini Okuma"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:3
+msgid ""
+"This article describes how to read values published by :term:`NetworkTables`"
+" using a program running on the robot. This is useful when using computer "
+"vision where the images are processed on your driver station laptop and the "
+"results stored into NetworkTables possibly using a separate vision processor"
+" like a raspberry pi, or a tool on the robot like a python program to do the"
+" image processing."
+msgstr ""
+"Bu makale, robotta çalışan bir program kullanarak :term:`NetworkTables` "
+"tarafından yayınlanan değerlerin nasıl okunacağını açıklar. Bu, görüntülerin"
+" sürücü istasyonu dizüstü bilgisayarınızda işlendiği ve sonuçların "
+"muhtemelen raspberry pi gibi ayrı bir görüntü işleme işlemcisi veya robotta "
+"görüntü işlemeyi yapan bir python programı gibi bir araç kullanılarak "
+"NetworkTables'a kaydedildiği bilgisayarlı görü uygulamalarında yararlıdır."
 
 #: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:5
 msgid ""
@@ -35,10 +55,71 @@ msgstr ""
 "döndürülür ve robot programı, daha sonraki işlemlerle döndürülen değerlerden"
 " hangisinin ilgi çekici olduğunu belirleyebilir."
 
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:8
+msgid "Verify the NetworkTables Topics Being Published"
+msgstr "Yayınlanan NetworkTables Topic'lerini Doğrulama"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:10
+msgid "Image of OutlineViewer with the NetworkTables topics"
+msgstr "NetworkTables topic'lerini gösteren OutlineViewer görüntüsü"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:13
+msgid ""
+"You can verify the names of the NetworkTables topics used for publishing the"
+" values by using the Outline Viewer application. It is a C++ program in your"
+" user directory in the wpilib/<YEAR>/tools folder. The application is "
+"started by selecting the \"WPILib\" menu in Visual Studio Code then Start "
+"Tool then \"OutlineViewer\"."
+msgstr ""
+"Değerleri yayınlamak için kullanılan NetworkTables topic'lerinin adlarını "
+"Outline Viewer uygulamasını kullanarak doğrulayabilirsiniz. Bu, kullanıcı "
+"dizininizdeki wpilib/<YEAR>/tools klasöründe bulunan bir C++ programıdır. "
+"Uygulama Visual Studio Code'da \"WPILib\" menüsü, ardından Start Tool ve "
+"ardından \"OutlineViewer\" seçilerek başlatılır."
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:15
+msgid ""
+"In this case the values are stored in a table called GRIP and a sub-table "
+"called myContoursReport. You can see that the values are in brackets and "
+"there are 2 values in this case for each topic. The NetworkTables topic "
+"names are centerX, centerY, area, height, and width."
+msgstr ""
+"Bu durumda değerler GRIP adlı bir tabloda ve myContoursReport adlı bir alt "
+"tabloda saklanır. Değerlerin köşeli parantez içinde olduğunu ve bu durumda "
+"her topic için 2 değer olduğunu görebilirsiniz. NetworkTables topic adları "
+"centerX, centerY, area, height ve width'tir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:17
+msgid ""
+"Both of the following examples are extremely simplified programs that just "
+"illustrate the use of NetworkTables. The initialization code is in the "
+"``Robot`` constructor so it's only run when the program starts up. In your "
+"programs, you would more likely get the values in code that is evaluating "
+"which direction to aim the robot in a command or a control loop during the "
+"autonomous or teleop periods."
+msgstr ""
+"Aşağıdaki örneklerin her ikisi de yalnızca NetworkTables kullanımını "
+"gösteren son derece basitleştirilmiş programlardır. Başlatma kodu ``Robot`` "
+"yapıcısındadır, bu yüzden yalnızca program başladığında çalışır. Kendi "
+"programlarınızda değerleri büyük olasılıkla otonom veya teleop dönemlerinde "
+"bir komutta ya da bir kontrol döngüsünde robotun hangi yöne nişan alacağını "
+"değerlendiren kodda alırsınız."
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:20
+msgid "Writing a Program to Access the Topics"
+msgstr "Topic'lere Erişmek için Program Yazma"
+
 #: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:72
 msgid ""
 "The steps to getting the values and, in this program, printing them are:"
 msgstr "Değerleri alma ve bu programda yazdırmanın adımları şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:74
+msgid ""
+"Declare the table variable that will hold the instance of the subtable that "
+"has the values."
+msgstr ""
+"Değerleri içeren alt tablonun örneğini tutacak tablo değişkenini bildirin."
 
 #: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:75
 msgid ""
@@ -47,3 +128,43 @@ msgid ""
 msgstr ""
 "Daha sonra değerleri almak için kullanılabilmesi için alt tablo örneğini "
 "başlatın."
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:76
+msgid ""
+"Read the array of values from NetworkTables. In the case of communicating "
+"programs, it's possible that the program producing the output being read "
+"here might not yet be available when the robot program starts up. To avoid "
+"issues of the data not being ready, a default array of values is supplied. "
+"This default value will be returned if the NetworkTables topic hasn't yet "
+"been published. This code will loop over the value of areas every 20ms."
+msgstr ""
+"Değer dizisini NetworkTables'tan okuyun. Haberleşen programlar söz konusu "
+"olduğunda, burada okunan çıktıyı üreten program robot programı başladığında "
+"henüz hazır olmayabilir. Verinin hazır olmaması sorunlarından kaçınmak için "
+"varsayılan bir değer dizisi sağlanır. NetworkTables topic'i henüz "
+"yayınlanmamışsa bu varsayılan değer döndürülür. Bu kod her 20 ms'de areas "
+"değeri üzerinde döngü yapar."
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:79
+msgid "Program Output"
+msgstr "Program Çıktısı"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:81
+msgid "Image of Riolog showing the values"
+msgstr "Değerleri gösteren Riolog görüntüsü"
+
+#: ../../wpilib-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:84
+msgid ""
+"In this case the program is only looking at the array of areas, but in a "
+"real example all the values would more likely be used. Using the Riolog in "
+"VS Code or the Driver Station log you can see the values as they are "
+"retrieved. This program is using a sample static image so the areas don't "
+"change, but you can imagine with a camera on your robot, the values would be"
+" changing constantly."
+msgstr ""
+"Bu durumda program yalnızca areas dizisine bakmaktadır, ancak gerçek bir "
+"örnekte büyük olasılıkla tüm değerler kullanılır. VS Code'daki Riolog'u veya"
+" Driver Station log'unu kullanarak değerleri alındıkları anda "
+"görebilirsiniz. Bu program örnek bir statik görüntü kullandığından alanlar "
+"değişmez, ancak robotunuzda bir kamera olduğunda değerlerin sürekli "
+"değişeceğini düşünebilirsiniz."

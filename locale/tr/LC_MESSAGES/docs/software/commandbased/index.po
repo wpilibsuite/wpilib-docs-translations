@@ -3,16 +3,59 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:02+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/index.rst:2
+msgid "Command-Based Programming"
+msgstr "Komut Tabanlı Programlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/index.rst:4
+msgid ""
+"This section serves as an introduction to and reference for the WPILib "
+"command-based frameworks. WPILib provides two command-based frameworks: the "
+"Commands v2 library, introduced in the 2020 FRC season, and the Commands v3 "
+"library, introduced in the 2027 FRC season."
+msgstr ""
+"Bu bölüm, WPILib komut tabanlı çerçevelerine bir giriş ve başvuru kaynağı "
+"niteliğindedir. WPILib iki komut tabanlı çerçeve sunar: 2020 FRC sezonunda "
+"tanıtılan Commands v2 kütüphanesi ve 2027 FRC sezonunda tanıtılan Commands "
+"v3 kütüphanesi."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/index.rst:6
+msgid ""
+"Both the v2 and v3 libraries will be supported side-by-side for several "
+"seasons. The v2 library will only be removed when usage reporting shows "
+"nearly zero usage."
+msgstr ""
+"Hem v2 hem de v3 kütüphaneleri birkaç sezon boyunca yan yana "
+"desteklenecektir. v2 kütüphanesi ancak kullanım raporları neredeyse sıfır "
+"kullanım gösterdiğinde kaldırılacaktır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/index.rst:8
+msgid ""
+"For a collection of example projects using the command-based frameworks, see"
+" :ref:`docs/software/examples-tutorials/wpilib-examples:Commands v2 "
+"Examples` and :ref:`docs/software/examples-tutorials/wpilib-"
+"examples:Commands v3 Examples`."
+msgstr ""
+"Komut tabanlı çerçeveleri kullanan örnek projelerden oluşan bir koleksiyon "
+"için :ref:`docs/software/examples-tutorials/wpilib-examples:Commands v2 "
+"Examples` ve :ref:`docs/software/examples-tutorials/wpilib-examples:Commands"
+" v3 Examples` bölümlerine bakın."

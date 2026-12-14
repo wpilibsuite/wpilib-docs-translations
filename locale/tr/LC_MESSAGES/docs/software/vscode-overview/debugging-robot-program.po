@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -70,6 +70,10 @@ msgstr ""
 msgid "Running the Debugger"
 msgstr "Hata Ayıklayıcının Çalıştırılması"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
+msgid "Running the debugger via the Command Palette."
+msgstr "Komut Paleti üzerinden hata ayıklayıcının çalıştırılması."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:18
 msgid ""
 "Press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or click on the "
@@ -77,11 +81,10 @@ msgid ""
 "populated. Type Debug and select the Debug Robot Code menu item to start "
 "debugging. The code will download to the roboRIO and begin debugging."
 msgstr ""
-"WPILib önceden doldurulmuş Komut paletini açmak için kbd: `Ctrl + Shift + P`"
-"  ye basın ve` WPILib` yazın veya  :guilabel:`WPILib Menu Item`  Menü "
-"Öğesi'ne tıklayın. Hata ayıklamayı başlatmak için Debug yazın ve Debug Robot"
-" Code menü öğesini seçin. Kod roboRIO'ya indirilecek ve hata ayıklamaya "
-"başlayacaktır."
+"WPILib önceden yazılmış hâlde Komut paletini açmak için :kbd:`Ctrl+Shift+P` "
+"tuşlarına basıp ``WPILib`` yazın ya da :guilabel:`WPILib Menu Item`'a "
+"tıklayın. Hata ayıklamayı başlatmak için Debug yazıp Debug Robot Code menü "
+"öğesini seçin. Kod roboRIO'ya indirilir ve hata ayıklama başlar."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
 msgid "Breakpoints"
@@ -111,6 +114,10 @@ msgstr ""
 msgid "Setting a Breakpoint"
 msgstr "Breakpoint-Duraksatma Noktası Belirleme"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:30
+msgid "Where to place the cursor to create a breakpoint."
+msgstr "Kesme noktası (breakpoint) oluşturmak için imlecin getirileceği yer."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
 msgid ""
 "Click in the left margin of the source code window (to the left of the line "
@@ -126,9 +133,72 @@ msgstr ""
 msgid "Debugging with Print Statements"
 msgstr "Baskı İfadeleri ile Hata Ayıklama"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:38
+msgid ""
+"Another way to debug your program is to use print statements in your code "
+"and view them using the RioLog in Visual Studio Code or the Driver Station."
+"  Print statements should be added with care as they are not very efficient,"
+" especially when used in high quantities.  They should be removed for "
+"competition as they can cause loop overruns."
+msgstr ""
+"Programınızda hata ayıklamanın bir başka yolu, kodunuzda print ifadeleri "
+"kullanmak ve bunları Visual Studio Code'daki RioLog'u veya Driver Station'ı "
+"kullanarak görüntülemektir. Print ifadeleri, özellikle yüksek miktarlarda "
+"kullanıldığında pek verimli olmadıkları için dikkatle eklenmelidir. Döngü "
+"aşımlarına neden olabilecekleri için yarışma öncesinde kaldırılmalıdırlar."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:53
+msgid "Debugging with NetworkTables"
+msgstr "NetworkTables ile Hata Ayıklama"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:55
+msgid ""
+":doc:`NetworkTables </docs/software/networktables/networktables-intro>` can "
+"be used to share robot information with your debugging computer.  "
+":term:`NetworkTables` can be viewed with your favorite Dashboard or "
+":ref:`OutlineViewer <docs/software/wpilib-"
+"tools/outlineviewer/index:OutlineViewer>`.  One advantage of NetworkTables "
+"is that tools like :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` can be used to "
+"graphically analyze the data over time. This is much more intuitive than "
+"simpler methods like printing to the console."
+msgstr ""
+":doc:`NetworkTables </docs/software/networktables/networktables-intro>`, "
+"robot bilgilerini hata ayıklama bilgisayarınızla paylaşmak için "
+"kullanılabilir. :term:`NetworkTables` en sevdiğiniz Dashboard veya "
+":ref:`OutlineViewer <docs/software/wpilib-"
+"tools/outlineviewer/index:OutlineViewer>` ile görüntülenebilir. "
+"NetworkTables'ın bir avantajı, verileri zaman içinde grafiksel olarak analiz"
+" etmek için :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` gibi araçların "
+"kullanılabilmesidir. Bu, konsola yazdırmak gibi daha basit yöntemlerden çok "
+"daha sezgiseldir."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
 msgid "Learn More"
 msgstr "Daha fazla bilgi edin"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:60
+msgid ""
+"To learn more about debugging with VS Code see this `link "
+"<https://code.visualstudio.com/docs/editor/debugging>`__."
+msgstr ""
+"VS Code ile hata ayıklama hakkında daha fazla bilgi için bu `bağlantıya "
+"<https://code.visualstudio.com/docs/editor/debugging>`__ bakın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:61
+msgid ""
+"Some of the features mentioned in this VS Code `article "
+"<https://code.visualstudio.com/docs/editor/editingevolved>`__ will help you "
+"understand and diagnose problems with your code.  The Quick Fix (yellow "
+"light bulb) feature can be very helpful with a variety of problems including"
+" what to import."
+msgstr ""
+"Bu VS Code `makalesinde "
+"<https://code.visualstudio.com/docs/editor/editingevolved>`__ bahsedilen "
+"özelliklerden bazıları, kodunuzla ilgili sorunları anlamanıza ve teşhis "
+"etmenize yardımcı olacaktır. Hızlı Onarım (sarı ampul) özelliği, neyin içe "
+"aktarılacağı dahil olmak üzere çeşitli sorunlarda çok yardımcı olabilir."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
 msgid ""

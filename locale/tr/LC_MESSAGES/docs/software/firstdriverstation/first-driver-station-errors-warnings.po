@@ -3,16 +3,92 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# duru hatipoğlu <melek.hatipoglu@tfo.k12.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-20 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:2
+msgid "Driver Station Errors/Warnings"
+msgstr "Driver Station Hataları / Uyarıları"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:4
+msgid ""
+"In an effort to provide both Teams and Volunteers (:term:`FTA` / :term:`CSA`"
+" / etc.) more information to use when diagnosing robot problems, a number of"
+" Warning and Error messages have been added to the FIRST Driver Station. "
+"These messages are displayed in the DS logs tab when they occur and are also"
+" included in the DS Log Files that can be viewed with the AdvantageScope web"
+" app (see :ref:`docs/software/firstdriverstation/first-driver-station-log-"
+"viewer:Driver Station Log File Viewer` for more information). This document "
+"discusses the messages produced by the DS (messages produced by WPILib can "
+"also appear in this box and logs)."
+msgstr ""
+"Hem takımlara hem de gönüllülere (:term:`FTA` / :term:`CSA` vb.) robot "
+"sorunlarını teşhis ederken kullanabilecekleri daha fazla bilgi sağlamak "
+"amacıyla FIRST Driver Station'a bir dizi uyarı ve hata mesajı eklenmiştir. "
+"Bu mesajlar oluştuklarında DS günlükler (logs) sekmesinde görüntülenir ve "
+"AdvantageScope web uygulamasıyla görüntülenebilen DS günlük dosyalarına da "
+"dahil edilir (daha fazla bilgi için bkz. "
+":ref:`docs/software/firstdriverstation/first-driver-station-log-"
+"viewer:Driver Station Log File Viewer`). Bu belge, DS tarafından üretilen "
+"mesajları ele alır (WPILib tarafından üretilen mesajlar da bu kutuda ve "
+"günlüklerde görünebilir)."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:7
+msgid "Joystick Unplugged"
+msgstr "Joystick Bağlı Değil"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:14
+msgid ""
+"This error is triggered when a Joystick is used in code, but not detected by"
+" the DS."
+msgstr ""
+"Bu hata, kodda bir joystick kullanıldığında ancak DS tarafından "
+"algılanmadığında tetiklenir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:17
+msgid "Ping Status"
+msgstr "Ping Durumu"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:23
+msgid ""
+"A Ping Status warning is generated each time the Ping Status to a device "
+"changes while the DS is not in communication with the Robot Controller. As "
+"communications is being established when the DS starts up, a few of these "
+"warnings will appear as the Ethernet link comes up, then the connection to "
+"the robot radio, then the Systemcore (with :term:`FMS` mixed in if "
+"applicable). If communications are later lost, the ping status change may "
+"help identify at which component the communication chain broke."
+msgstr ""
+"DS, Robot Controller ile iletişimde değilken bir cihaza ait Ping Durumu her "
+"değiştiğinde bir Ping Status uyarısı üretilir. DS açılırken iletişim "
+"kurulduğundan, önce Ethernet bağlantısı, ardından robot telsizine bağlantı, "
+"sonra da Systemcore (varsa :term:`FMS` ile birlikte) devreye girdikçe bu "
+"uyarılardan birkaçı görünür. İletişim daha sonra kesilirse, ping durumu "
+"değişikliği iletişim zincirinin hangi bileşende koptuğunu belirlemeye "
+"yardımcı olabilir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:25
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-errors-warnings.rst:25
+msgid "Add more errors/warnings when the DS docs are more fleshed out."
+msgstr ""
+"DS dokümantasyonu daha ayrıntılı hâle geldiğinde daha fazla hata/uyarı ekle."

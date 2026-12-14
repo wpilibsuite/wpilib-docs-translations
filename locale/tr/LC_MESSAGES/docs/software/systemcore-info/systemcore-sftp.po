@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2026-11-28 15:36+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -20,3 +20,108 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:2
+msgid "Systemcore SFTP"
+msgstr "Systemcore SFTP"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:4
+msgid ""
+"The Systemcore has SFTP enabled. This article describes how to use SFTP to "
+"access the Systemcore file system."
+msgstr ""
+"Systemcore'da SFTP etkindir. Bu makale Systemcore dosya sistemine erişmek "
+"için SFTP'nin nasıl kullanılacağını açıklar."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:7
+msgid "SFTP"
+msgstr "SFTP"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:8
+msgid ""
+"SFTP is the recommended way to access the Systemcore file system. Because "
+"you will be using the same account that your program will run under, files "
+"copied over should always have permissions compatible with your code."
+msgstr ""
+"SFTP, Systemcore dosya sistemine erişmenin önerilen yoludur. Programınızın "
+"altında çalışacağı hesabın aynısını kullanacağınız için, kopyalanan dosyalar"
+" her zaman kodunuzla uyumlu izinlere sahip olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:11
+msgid "Software"
+msgstr "Yazılım"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:12
+msgid ""
+"There are a number of freely available programs for SFTP. This article will "
+"discuss using FileZilla. You can either download and install `FileZilla "
+"<https://filezilla-project.org/download.php?show_all=1>`__ before proceeding"
+" or extrapolate the directions below to your SFTP client of choice."
+msgstr ""
+"SFTP için serbestçe kullanılabilen birçok program vardır. Bu makalede "
+"FileZilla kullanımı ele alınacaktır. Devam etmeden önce `FileZilla "
+"<https://filezilla-project.org/download.php?show_all=1>`__'yı indirip "
+"kurabilir ya da aşağıdaki yönergeleri tercih ettiğiniz SFTP istemcisine "
+"uyarlayabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:15
+msgid "Connecting to the Systemcore"
+msgstr "Systemcore'a Bağlanma"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:17
+msgid "Each part of the connection information at the top of FileZilla."
+msgstr "FileZilla'nın üst kısmındaki bağlantı bilgilerinin her bir bölümü."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:20
+msgid "To connect to your Systemcore:"
+msgstr "Systemcore'unuza bağlanmak için:"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:22
+msgid "Enter the mDNS name ``robot.local`` in the :guilabel:`Host` box"
+msgstr ":guilabel:`Host` kutusuna mDNS adı ``robot.local``'ı girin"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:23
+msgid ""
+"Enter ``systemcore`` in the :guilabel:`Username` box (this is the account "
+"your program runs under)"
+msgstr ""
+":guilabel:`Username` kutusuna ``systemcore`` girin (programınızın altında "
+"çalıştığı hesap budur)"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:24
+msgid "Enter ``systemcore`` in the :guilabel:`Password` box"
+msgstr ":guilabel:`Password` kutusuna ``systemcore`` girin"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:25
+msgid "Enter ``22`` in the :guilabel:`Port` box (the SFTP default port)"
+msgstr ":guilabel:`Port` kutusuna ``22`` girin (SFTP varsayılan portu)"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:26
+msgid "Click :guilabel:`Quickconnect`"
+msgstr ":guilabel:`Quickconnect`'e tıklayın"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:29
+msgid "Browsing the Systemcore filesystem"
+msgstr "Systemcore Dosya Sistemine Göz Atma"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:31
+msgid "User will use the right pane to browse the Linux file system."
+msgstr "Kullanıcı Linux dosya sistemine göz atmak için sağ paneli kullanır."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-sftp.rst:34
+msgid ""
+"After connecting to Systemcore, FileZilla will open to the "
+"``\\\\home\\\\systemcore`` directory. The right pane is the remote system "
+"(the Systemcore), the left pane is the local system (your computer). The top"
+" section of each pane shows you the hierarchy to the current directory you "
+"are browsing, the bottom pane shows contents of the directory. To transfer "
+"files, simply click and drag from one side to the other. To create "
+"directories on Systemcore, right click and select \"Create Directory\"."
+msgstr ""
+"Systemcore'a bağlandıktan sonra FileZilla ``\\\\home\\\\systemcore`` "
+"dizininde açılır. Sağ panel uzak sistem (Systemcore), sol panel yerel "
+"sistemdir (bilgisayarınız). Her panelin üst bölümü göz attığınız mevcut "
+"dizine kadar olan hiyerarşiyi, alt bölümü ise dizinin içeriğini gösterir. "
+"Dosya aktarmak için bir taraftan diğerine tıklayıp sürüklemeniz yeterlidir. "
+"Systemcore'da dizin oluşturmak için sağ tıklayıp \"Create Directory\"yi "
+"seçin."

@@ -3,16 +3,264 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2024-09-28 16:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:2
+msgid "Privacy Policy"
+msgstr "Gizlilik Politikası"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:4
+msgid ""
+"WPILib is a project developed by volunteers who are largely based in the "
+"United States.  We take privacy seriously and collect only the minimum "
+"amount of information needed to support our mission of providing user-"
+"friendly libraries and software tools to enable FIRST teams to be successful"
+" in writing software for their robots."
+msgstr ""
+"WPILib, büyük ölçüde Amerika Birleşik Devletleri'nde bulunan gönüllüler "
+"tarafından geliştirilen bir projedir. Gizliliği ciddiye alıyoruz ve FIRST "
+"takımlarının robotları için yazılım yazmada başarılı olmalarını sağlayacak "
+"kullanıcı dostu kütüphaneler ve yazılım araçları sağlama misyonumuzu "
+"desteklemek için gereken minimum bilgiyi topluyoruz."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:7
+msgid "Information We Collect"
+msgstr "Topladığımız Bilgiler"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:9
+msgid ""
+"WPILib-developed desktop applications do not collect personal information.  "
+"They do create and store logs of application errors and user interactions on"
+" the user's system, but this data is not shared online unless the user takes"
+" action to upload or share it."
+msgstr ""
+"WPILib tarafından geliştirilen masaüstü uygulamaları kişisel bilgi toplamaz."
+" Kullanıcının sisteminde uygulama hatalarına ve kullanıcı etkileşimlerine "
+"ilişkin log'lar oluşturup saklarlar, ancak bu veriler kullanıcı yüklemek "
+"veya paylaşmak için bir işlem yapmadıkça çevrimiçi olarak paylaşılmaz."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:11
+msgid ""
+"The WPILib libraries do not collect personal information.  When run on "
+"Systemcore, the libraries collect limited metrics data (“usage reporting”) "
+"regarding what pieces of the libraries are used by the deployed software "
+"(user-written code linked to the WPILib libraries).  Only when the robot "
+"code is running and connected to the competition field at a FIRST Robotics "
+"Competition event is this information shared with and stored by the Field "
+"Management System.  This information is associated solely with the FRC team "
+"and not with any individual.  An anonymized (team number removed) version of"
+" this metrics data is publicly shared by FIRST after each competition "
+"season, and is used to inform future development of library features."
+msgstr ""
+"WPILib kütüphaneleri kişisel bilgi toplamaz. Systemcore üzerinde "
+"çalıştırıldığında kütüphaneler, kütüphanelerin hangi parçalarının yüklenen "
+"yazılım (WPILib kütüphanelerine bağlı kullanıcı tarafından yazılmış kod) "
+"tarafından kullanıldığına ilişkin sınırlı metrik verileri (\"kullanım "
+"raporlaması\") toplar. Bu bilgi yalnızca robot kodu çalışırken ve bir FIRST "
+"Robotics Competition etkinliğinde yarışma sahasına bağlıyken Saha Yönetim "
+"Sistemi ile paylaşılır ve onun tarafından saklanır. Bu bilgi herhangi bir "
+"bireyle değil, yalnızca FRC takımıyla ilişkilendirilir. Bu metrik verilerin "
+"anonimleştirilmiş (takım numarası çıkarılmış) bir sürümü her yarışma "
+"sezonundan sonra FIRST tarafından herkese açık olarak paylaşılır ve "
+"kütüphane özelliklerinin gelecekteki gelişimine bilgi sağlamak için "
+"kullanılır."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:13
+msgid ""
+"`FIRST Privacy Policy <https://www.firstinspires.org/privacy-policy>`__."
+msgstr ""
+"`FIRST Privacy Policy <https://www.firstinspires.org/privacy-policy>`__."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:16
+msgid "Third-Party Data Collection"
+msgstr "Üçüncü Taraf Veri Toplama"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:18
+msgid ""
+"WPILib uses and installs a number of third-party applications, each of which"
+" has their own privacy policy.  We also use a variety of third-party "
+"services for distribution of WPILib software, each of which has their own "
+"privacy policy, detailed below."
+msgstr ""
+"WPILib, her biri kendi gizlilik politikasına sahip birçok üçüncü taraf "
+"uygulamayı kullanır ve kurar. WPILib yazılımının dağıtımı için de her biri "
+"aşağıda ayrıntıları verilen kendi gizlilik politikasına sahip çeşitli üçüncü"
+" taraf hizmetler kullanıyoruz."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:21
+msgid "GitHub"
+msgstr "GitHub"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:23
+msgid ""
+"The WPILib source code repositories are hosted by GitHub.  The WPILib Visual"
+" Studio Code extension also connects to GitHub for online browsing of vendor"
+" dependency updates."
+msgstr ""
+"WPILib kaynak kodu depoları GitHub tarafından barındırılır. WPILib Visual "
+"Studio Code uzantısı da tedarikçi bağımlılığı güncellemelerine çevrimiçi göz"
+" atmak için GitHub'a bağlanır."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:25
+msgid ""
+"`GitHub Privacy Policy <https://docs.github.com/en/site-policy/privacy-"
+"policies/github-general-privacy-statement>`__"
+msgstr ""
+"`GitHub Privacy Policy <https://docs.github.com/en/site-policy/privacy-"
+"policies/github-general-privacy-statement>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:28
+msgid "ReadTheDocs (docs.wpilib.org)"
+msgstr "ReadTheDocs (docs.wpilib.org)"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:30
+msgid "Our online documentation site is hosted by ReadTheDocs."
+msgstr "Çevrimiçi dokümantasyon sitemiz ReadTheDocs tarafından barındırılır."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:32
+msgid ""
+"`ReadTheDocs Privacy Policy <https://docs.readthedocs.io/en/stable/privacy-"
+"policy.html>`__"
+msgstr ""
+"`ReadTheDocs Privacy Policy <https://docs.readthedocs.io/en/stable/privacy-"
+"policy.html>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:35
+msgid "CloudFlare"
+msgstr "CloudFlare"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:37
+msgid "WPILib uses Cloudflare for distribution of the WPILib installer."
+msgstr "WPILib, WPILib yükleyicisinin dağıtımı için Cloudflare kullanır."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:39
+msgid ""
+"`Cloudflare Privacy Policy <https://www.cloudflare.com/privacypolicy/>`__"
+msgstr ""
+"`Cloudflare Privacy Policy <https://www.cloudflare.com/privacypolicy/>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:42
+msgid "JFrog Artifactory"
+msgstr "JFrog Artifactory"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:44
+msgid ""
+"WPILib uses a JFrog-hosted Artifactory instance for distribution of WPILib "
+"software components.  If a build is performed while connected to the "
+"Internet, Artifactory may be contacted to check for and download updates."
+msgstr ""
+"WPILib, WPILib yazılım bileşenlerinin dağıtımı için JFrog tarafından "
+"barındırılan bir Artifactory örneği kullanır. İnternete bağlıyken bir "
+"derleme yapılırsa, güncellemeleri kontrol etmek ve indirmek için Artifactory"
+" ile iletişim kurulabilir."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:46
+msgid "`JFrog Privacy Policy <https://jfrog.com/privacy-notice/>`__"
+msgstr "`JFrog Privacy Policy <https://jfrog.com/privacy-notice/>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:49
+msgid "Gradle"
+msgstr "Gradle"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:51
+msgid ""
+"WPILib uses Gradle to build robot projects.  If a build is performed while "
+"connected to the Internet, Gradle may check for updates to software "
+"components and will upload information about the build to its services."
+msgstr ""
+"WPILib, robot projelerini derlemek için Gradle kullanır. İnternete bağlıyken"
+" bir derleme yapılırsa Gradle yazılım bileşenleri için güncellemeleri "
+"kontrol edebilir ve derleme hakkındaki bilgileri kendi hizmetlerine yükler."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:53
+msgid "`Gradle Privacy Policy <https://gradle.com/legal/privacy/>`__"
+msgstr "`Gradle Privacy Policy <https://gradle.com/legal/privacy/>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:56
+msgid "Visual Studio Code"
+msgstr "Visual Studio Code"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:58
+msgid ""
+"Visual Studio Code is a desktop application that is separately distributed "
+"by Microsoft.  The WPILib installer prompts to download and install Visual "
+"Studio Code as part of the installation process.  Visual Studio Code auto-"
+"updates are disabled by the WPILib installer, but crash reporting and usage "
+"reporting are still enabled by default."
+msgstr ""
+"Visual Studio Code, Microsoft tarafından ayrı olarak dağıtılan bir masaüstü "
+"uygulamasıdır. WPILib yükleyicisi, kurulum sürecinin bir parçası olarak "
+"Visual Studio Code'u indirip kurmayı önerir. Visual Studio Code otomatik "
+"güncellemeleri WPILib yükleyicisi tarafından devre dışı bırakılır, ancak "
+"çökme raporlaması ve kullanım raporlaması varsayılan olarak hâlâ etkindir."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:60
+msgid ""
+"`Visual Studio Code Privacy Policy <https://code.visualstudio.com/docs>`__"
+msgstr ""
+"`Visual Studio Code Privacy Policy <https://code.visualstudio.com/docs>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:63
+msgid "AdvantageScope"
+msgstr "AdvantageScope"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:65
+msgid ""
+"The AdvantageScope desktop application is distributed and installed with the"
+" WPILib installer."
+msgstr ""
+"AdvantageScope masaüstü uygulaması WPILib yükleyicisiyle birlikte dağıtılır "
+"ve kurulur."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:67
+msgid ""
+"`AdvantageScope Privacy Policy "
+"<https://docs.advantagescope.org/legal/privacy-policy/>`__"
+msgstr ""
+"`AdvantageScope Privacy Policy "
+"<https://docs.advantagescope.org/legal/privacy-policy/>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:70
+msgid "Elastic"
+msgstr "Elastic"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:72
+msgid ""
+"The Elastic desktop application is distributed and installed with the WPILib"
+" installer."
+msgstr ""
+"Elastic masaüstü uygulaması WPILib yükleyicisiyle birlikte dağıtılır ve "
+"kurulur."
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:74
+msgid ""
+"`Elastic Privacy Policy <https://github.com/Gold872/elastic-"
+"dashboard/blob/main/PRIVACY.md>`__"
+msgstr ""
+"`Elastic Privacy Policy <https://github.com/Gold872/elastic-"
+"dashboard/blob/main/PRIVACY.md>`__"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:77
+msgid "Contact"
+msgstr "İletişim"
+
+#: ../../wpilib-docs/source/docs/legal/privacy-policy.rst:79
+msgid "Questions about this policy can be directed to wpilib@wpi.edu."
+msgstr "Bu politikayla ilgili sorular wpilib@wpi.edu adresine iletilebilir."

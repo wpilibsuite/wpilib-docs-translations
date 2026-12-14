@@ -6,17 +6,17 @@
 # Translators:
 # Alisa Kurun, 2022
 # Çağan Uslu, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-03-17 04:18+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,6 +28,32 @@ msgstr ""
 msgid "Using a Code Formatter"
 msgstr "Kod Biçimlendirici - Code Formatter Kullanımı"
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:4
+msgid ""
+"Code formatters exist to ensure that the style of code written is consistent"
+" throughout the entire codebase. This is used in many major projects; from "
+"Android to OpenCV. Teams may wish to add a formatter throughout their robot "
+"code to ensure that the codebase maintains readability and consistency "
+"throughout."
+msgstr ""
+"Kod biçimlendiriciler, yazılan kodun tarzının tüm kod tabanında tutarlı "
+"olmasını sağlamak için vardır. Android'den OpenCV'ye kadar birçok büyük "
+"projede kullanılırlar. Takımlar, kod tabanının baştan sona okunabilir ve "
+"tutarlı kalmasını sağlamak için robot kodlarına bir biçimlendirici eklemek "
+"isteyebilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:6
+msgid ""
+"For this article, we will highlight using `Spotless "
+"<https://github.com/diffplug/spotless>`__ for Java teams and `wpiformat "
+"<https://github.com/wpilibsuite/styleguide/blob/main/wpiformat/README.md>`__"
+" for C++ teams."
+msgstr ""
+"Bu yazıda Java takımları için `Spotless "
+"<https://github.com/diffplug/spotless>`__ ve C++ takımları için `wpiformat "
+"<https://github.com/wpilibsuite/styleguide/blob/main/wpiformat/README.md>`__"
+" kullanımına odaklanacağız."
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:9
 msgid "Spotless"
 msgstr "Spotless"
@@ -36,13 +62,70 @@ msgstr "Spotless"
 msgid "Configuration"
 msgstr "Yapılandırma"
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:14
+msgid ""
+"Necessary ``build.gradle`` changes are required to get Spotless functional. "
+"In the ``plugins {}`` block of your ``build.gradle``, add the Spotless "
+"plugin so it appears similar to the below."
+msgstr ""
+"Spotless'ın çalışması için ``build.gradle`` dosyasında bazı değişiklikler "
+"gereklidir. ``build.gradle`` dosyanızın ``plugins {}`` bloğuna Spotless "
+"eklentisini, aşağıdakine benzer görünecek şekilde ekleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:24
+msgid ""
+"Then ensure you add a required ``spotless {}`` block to correctly configure "
+"spotless. This can just get placed at the end of your ``build.gradle``."
+msgstr ""
+"Ardından spotless'ı doğru yapılandırmak için gerekli ``spotless {}`` bloğunu"
+" eklediğinizden emin olun. Bu blok ``build.gradle`` dosyanızın sonuna "
+"yerleştirilebilir."
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:72
 msgid "Running Spotless"
 msgstr "Spotless Çalıştırılması"
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:74
+msgid ""
+"Spotless can be run using ``./gradlew spotlessApply`` which will apply all "
+"formatting options. You can also specify a specific task by just adding the "
+"name of formatter. An example is ``./gradlew spotlessmiscApply``."
+msgstr ""
+"Spotless, tüm biçimlendirme seçeneklerini uygulayan ``./gradlew "
+"spotlessApply`` ile çalıştırılabilir. Biçimlendiricinin adını ekleyerek "
+"belirli bir görevi de belirtebilirsiniz. Bir örnek ``./gradlew "
+"spotlessmiscApply``'dir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:76
+msgid ""
+"In addition to formatting code, Spotless can also ensure the code is "
+"correctly formatted; this can be used by running ``./gradlew "
+"spotlessCheck``. Thus, Spotless can be used as a :doc:`CI check <robot-code-"
+"ci>`, as shown in the following GitHub Actions workflow:"
+msgstr ""
+"Spotless, kodu biçimlendirmenin yanı sıra kodun doğru biçimlendirilip "
+"biçimlendirilmediğini de kontrol edebilir; bunun için ``./gradlew "
+"spotlessCheck`` çalıştırılır. Böylece Spotless, aşağıdaki GitHub Actions iş "
+"akışında gösterildiği gibi bir :doc:`CI denetimi <robot-code-ci>` olarak "
+"kullanılabilir:"
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:99
 msgid "Explanation of Options"
 msgstr "Seçeneklerin Açıklaması"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:101
+msgid ""
+"Each ``format`` section highlights formatting of custom files in the "
+"project. The ``java`` and ``groovyGradle`` are natively supported by "
+"spotless, so they are defined differently."
+msgstr ""
+"Her ``format`` bölümü projedeki özel dosyaların biçimlendirmesini tanımlar. "
+"``java`` ve ``groovyGradle`` spotless tarafından yerel olarak "
+"desteklendiğinden farklı şekilde tanımlanır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:103
+msgid "Breaking this down, we can split this into multiple parts."
+msgstr "Bunu inceleyecek olursak, birkaç parçaya ayırabiliriz."
 
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:105
 msgid "Formatting Java"
@@ -60,13 +143,114 @@ msgstr "XML Dosyalarını Biçimlendirmek"
 msgid "Formatting Miscellaneous files"
 msgstr "Miscellaneous  - Çeşitli Dosyaları Biçimlendirmek"
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:110
+msgid ""
+"They are all similar, except for some small differences that will be "
+"explained. The below example will highlight the ``java {}`` block."
+msgstr ""
+"Açıklanacak bazı küçük farklar dışında hepsi birbirine benzer. Aşağıdaki "
+"örnek ``java {}`` bloğuna odaklanmaktadır."
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:126
 msgid "Let's explain what each of the options mean."
 msgstr "Seçeneklerin her birinin ne anlama geldiğini açıklayalım."
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:135
+msgid ""
+"The above example tells spotless where our Java classes are and to exclude "
+"the ``build`` directory. The rest of the options are fairly self-"
+"explanatory."
+msgstr ""
+"Yukardaki örnek spotless'a Java sınıflarımızın nerede olduğunu ve ``build`` "
+"dizinini görmezden gelmesini belirtmektedir. Geriye kalan seçenekler kendi "
+"başlarına gayet açık ve ek bir açıklama gerektirmemektedir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:137
+msgid ""
+"``toggleOffOn()`` adds the ability to have spotless ignore specific portions"
+" of a project. The usage looks like the following"
+msgstr ""
+"``toggleOffOn()`` spotless'a projenin belirli kısımlarını görmezden gelme "
+"özelliğini eklemektedir. Bu özelliğin kullanımı aşağıdaki şekildedir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:146
+msgid ""
+"``googleJavaFormat()`` tells spotless to format according to the `Google "
+"Style Guide <https://google.github.io/styleguide/javaguide.html>`__"
+msgstr ""
+"``googleJavaFormat()``, spotless'a biçimlendirmeyi `Google Stil Kılavuzuna "
+"<https://google.github.io/styleguide/javaguide.html>`__ göre yapmasını "
+"söyler"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:147
+msgid ""
+"``removeUnusedImports()`` will remove any unused imports from any of your "
+"Java classes"
+msgstr ""
+"``removeUnusedImports()`` Java sınıflarınızdan gelen, kullanılmayan herhangi"
+" bir içe aktarımı kaldıracaktır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:148
+msgid ""
+"``trimTrailingWhitespace()`` will remove any extra whitespace at the end of "
+"your lines"
+msgstr ""
+"``trimTrailingWhitespace()`` satır sonlarınızdaki fazladan herhangi bir "
+"boşluğu kaldıracaktır"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:149
+msgid ""
+"``endWithNewline()`` will add a newline character to the end of your classes"
+msgstr ""
+"``endWithNewline()`` sınıflarınızın sonuna bir satır başı karakteri "
+"ekleyecektir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:151
+msgid ""
+"In the ``groovyGradle`` block, there is a ``greclipse`` option. This is the "
+"formatter that spotless uses to format gradle files."
+msgstr ""
+"``groovyGradle`` bloğunda bir ``greclipse`` seçeneği vardır. Bu, spotless'ın"
+" gradle dosyalarını biçimlendirmek için kullandığı biçimlendiricidir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:153
+msgid ""
+"Additionally, there is an ``eclipseWtp`` option in the ``xml`` block. This "
+"stands for \"Gradle Web Tools Platform\" and is the formatter to format "
+"``xml`` files. Teams not using any XML files may wish to not include this "
+"configuration."
+msgstr ""
+"Ayrıca ``xml`` bloğunda bir ``eclipseWtp`` seçeneği vardır. Bu \"Gradle Web "
+"Tools Platform\" anlamına gelir ve ``xml`` dosyalarını biçimlendiren "
+"biçimlendiricidir. Hiç XML dosyası kullanmayan takımlar bu yapılandırmayı "
+"dahil etmemeyi tercih edebilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:155
+msgid ""
+"A full list of configurations is available on the `Spotless README "
+"<https://github.com/diffplug/spotless>`__"
+msgstr ""
+"Yapılandırmaların tam listesi `Spotless README "
+"<https://github.com/diffplug/spotless>`__ dosyasında bulunabilir"
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:158
 msgid "Issues with Line Endings"
 msgstr "Satır Sonları ile İlgili Sorunlar"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:160
+msgid ""
+"Spotless will attempt to apply line endings per-OS, which means Git diffs "
+"will be constantly changing if two users are on different OSes (Unix vs "
+"Windows). It's recommended that teams who contribute to the same repository "
+"from multiple OSes utilize a ``.gitattributes`` file. The following should "
+"suffice for handling line endings."
+msgstr ""
+"Spotless işletim sistemine göre satır sonları eklemeye çalışacaktır, diğer "
+"bir deyişle iki kullanıcı farklı işletim sistemleri (Unix - Windows) "
+"kullanıyorsa Git diff'ler sürekli değişim halinde olacaktır. Birçok işletim "
+"sistemi kullanarak tek bir veri havuzuna katkıda bulunan takımların bir "
+"``.gitattributes`` dosyası kullanması önerilmektedir. Aşağıdaki örnek, satır"
+" sonlarının yönetilmesi için yeterli olacaktır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:170
 msgid "wpiformat"
@@ -76,6 +260,63 @@ msgstr "wpiformat"
 msgid "Requirements"
 msgstr "Gereksinimler"
 
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:175
+msgid "`Python 3.11 or higher <https://www.python.org/>`__"
+msgstr "`Python 3.11 or higher <https://www.python.org/>`__"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:177
+msgid ""
+"You can install `wpiformat "
+"<https://github.com/wpilibsuite/styleguide/blob/main/wpiformat/README.md>`__"
+" by typing ``pip3 install wpiformat`` into a terminal or command prompt."
+msgstr ""
+"`wpiformat "
+"<https://github.com/wpilibsuite/styleguide/blob/main/wpiformat/README.md>`__"
+" aracını bir terminal veya komut istemine ``pip3 install wpiformat`` yazarak"
+" kurabilirsiniz."
+
 #: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:180
 msgid "Usage"
 msgstr "Kullanım"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:182
+msgid ""
+"wpiformat can be run by typing ``wpiformat`` in a console. This will format "
+"with ``clang-format``. There are three configuration files one can place in "
+"the project root: ``.clang-format`` (optional), ``.wpiformat`` (optional), "
+"and ``.wpiformat-license`` (required)."
+msgstr ""
+"wpiformat bir konsolda ``wpiformat`` yazılarak çalıştırılabilir. Bu, "
+"``clang-format`` ile biçimlendirir. Proje kök dizinine konabilecek üç "
+"yapılandırma dosyası vardır: ``.clang-format`` (isteğe bağlı), "
+"``.wpiformat`` (isteğe bağlı) ve ``.wpiformat-license`` (zorunlu)."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:184
+msgid ""
+"``.clang-format`` `style option docs "
+"<https://clang.llvm.org/docs/ClangFormatStyleOptions.html>`__"
+msgstr ""
+"``.clang-format`` `style option docs "
+"<https://clang.llvm.org/docs/ClangFormatStyleOptions.html>`__"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:185
+msgid ""
+"``.wpiformat`` `configuration docs "
+"<https://github.com/wpilibsuite/styleguide/tree/main/wpiformat#wpiformat-1>`__"
+msgstr ""
+"``.wpiformat`` `configuration docs "
+"<https://github.com/wpilibsuite/styleguide/tree/main/wpiformat#wpiformat-1>`__"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:187
+msgid "An example ``.wpiformat-license`` is shown below:"
+msgstr "Örnek bir ``.wpiformat-license`` aşağıda gösterilmiştir:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/code-formatting.rst:195
+msgid ""
+"You can turn this into a :doc:`CI check <robot-code-ci>` by running ``git "
+"--no-pager diff --exit-code HEAD``, as shown in the example GitHub Actions "
+"workflow below:"
+msgstr ""
+"Bunu, aşağıdaki örnek GitHub Actions iş akışında gösterildiği gibi ``git "
+"--no-pager diff --exit-code HEAD`` çalıştırarak bir :doc:`CI denetimine "
+"<robot-code-ci>` dönüştürebilirsiniz:"

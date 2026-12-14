@@ -3,16 +3,578 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2022-08-20 04:15+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:2
+msgid "Tuning a Turret Position Controller"
+msgstr "Taret Konum Kontrolcüsünü Ayarlama"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:4
+msgid ""
+"In this section, we will tune a simple position controller for a turret.  "
+"The tuning principles explained here will also work for almost any position-"
+"control scenarios under no external loading."
+msgstr ""
+"Bu bölümde bir taret için basit bir konum kontrolcüsü ayarlayacağız. Burada "
+"açıklanan ayarlama ilkeleri, dış yük olmayan neredeyse tüm konum kontrolü "
+"senaryolarında da işe yarar."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:7
+msgid "Turret Model Description"
+msgstr "Taret Modeli Tanımı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:9
+msgid ""
+"A turret rotates some mechanism side-to-side to position it for scoring "
+"gamepieces."
+msgstr ""
+"Bir taret, oyun parçalarını puanlamak üzere konumlandırmak için bir "
+"mekanizmayı bir yandan diğer yana döndürür."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:11
+msgid "Our \"turret\" consists of:"
+msgstr "\"Taretimiz\" şunlardan oluşur:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:13
+msgid "A rotating inertial mass (the turret)"
+msgstr "Dönen bir eylemsizlik kütlesi (taret)"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:14
+msgid "A motor and gearbox driving the mass"
+msgstr "Kütleyi süren bir motor ve dişli kutusu"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:16
+msgid ""
+"For the purposes of this tutorial, this plant is modeled with the same "
+"equation used by WPILib's :ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward`, with additional "
+"adjustment for sensor delay and gearbox inefficiency. The simulation assumes"
+" the plant is controlled by feedforward and feedback controllers, composed "
+"in this fashion:"
+msgstr ""
+"Bu eğitimde plant, WPILib'in :ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward` sınıfının "
+"kullandığı denklemle, sensör gecikmesi ve dişli kutusu verimsizliği için ek "
+"düzeltmelerle modellenmiştir. Simülasyon, plant'ın aşağıdaki şekilde "
+"birleştirilmiş feedforward ve geri besleme kontrolcüleri tarafından kontrol "
+"edildiğini varsayar:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:18
+msgid ""
+"Tuning Exercise Block Diagrams showing feedforward and feedback blocks, "
+"controlling a plant."
+msgstr ""
+"Bir plant'ı kontrol eden feedforward ve geri besleme bloklarını gösteren "
+"Ayarlama Alıştırması Blok Diyagramları."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:21
+msgid "Where:"
+msgstr "Burada:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:23
+msgid "The plant's :term:`output` :math:`y(t)` is the turret's position"
+msgstr "Plant'ın :term:`çıkış <output>` :math:`y(t)` taretin konumudur"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:24
+msgid ""
+"The controller's :term:`setpoint` :math:`r(t)` is the desired position of "
+"the turret"
+msgstr ""
+"Kontrolcünün :term:`ayar noktası <setpoint>` :math:`r(t)` taretin istenen "
+"konumudur"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:25
+msgid ""
+"The controller's :term:`control effort`, :math:`u(t)` is the voltage applied"
+" to the motor driving the turret"
+msgstr ""
+"Kontrolcünün :term:`kontrol çabası <control effort>`, :math:`u(t)` tareti "
+"süren motora uygulanan gerilimdir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:28
+msgid "Picking the Control Strategy for a Turret Position Controller"
+msgstr "Bir Taret Konum Kontrolcüsü için Kontrol Stratejisi Seçimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:30
+msgid ""
+"In general: the more voltage that is applied to the motor, the faster the "
+"motor (and turret) will spin. Once voltage is removed, friction and back-EMF"
+" slowly decrease the spinning until the turret stops.  We want to make the "
+"turret rotate to a given position."
+msgstr ""
+"Genel olarak: motora ne kadar çok gerilim uygulanırsa motor (ve taret) o "
+"kadar hızlı döner. Gerilim kaldırıldığında sürtünme ve karşı EMK, taret "
+"durana kadar dönüşü yavaşça azaltır. Taretin belirli bir konuma dönmesini "
+"istiyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:32
+msgid ""
+"The tutorials below will demonstrate the behavior of the system under pure "
+"feedforward, pure feedback (PID), and combined feedforward-feedback control "
+"strategies.  Follow the instructions to learn how to manually tune these "
+"controllers, and expand the \"tuning solution\" to view an optimal model-"
+"based set of tuning parameters.  Even though WPILib tooling can provide you "
+"with optimal gains, it is worth going through the manual tuning process to "
+"see how the different control strategies interact with the mechanism."
+msgstr ""
+"Aşağıdaki eğitimler sistemin saf feedforward, saf geri besleme (PID) ve "
+"birleşik feedforward-geri besleme kontrol stratejileri altındaki davranışını"
+" gösterecektir. Bu kontrolcüleri elle nasıl ayarlayacağınızı öğrenmek için "
+"talimatları izleyin ve en uygun model tabanlı ayar parametreleri kümesini "
+"görmek için \"ayarlama çözümü\"nü genişletin. WPILib araçları size en uygun "
+"kazançları sağlayabilse de, farklı kontrol stratejilerinin mekanizmayla "
+"nasıl etkileştiğini görmek için elle ayarlama sürecinden geçmeye değer."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:34
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:174
+msgid ""
+"This simulation does not include any motion profile generation, so "
+"acceleration setpoints are not very well-defined.  Accordingly, the `kA` "
+"term of the feedforward equation is not used by the controller.  This means "
+"there will be some amount of delay/lag inherent to the feedforward-only "
+"response."
+msgstr ""
+"Bu simülasyon hareket profili üretimi içermediğinden ivme ayar noktaları pek"
+" iyi tanımlı değildir. Buna bağlı olarak feedforward denkleminin `kA` terimi"
+" kontrolcü tarafından kullanılmaz. Bu, yalnızca feedforward yanıtında doğal "
+"olarak bir miktar gecikme olacağı anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:37
+msgid "Pure Feedforward Control"
+msgstr "Yalnızca Feedforward Kontrol"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:39
+msgid ""
+"Interact with the simulation below to examine how the turret system responds"
+" when controlled only by a feedforward controller."
+msgstr ""
+"Taret sisteminin yalnızca bir feedforward kontrolcüsüyle kontrol edildiğinde"
+" nasıl yanıt verdiğini incelemek için aşağıdaki simülasyonla etkileşime "
+"geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:41
+msgid ""
+"To change the turret setpoint, click on the desired angle along the "
+"perimeter of the turret.  To command smooth motion, click and drag the "
+"setpoint indicator."
+msgstr ""
+"Taretin ayar noktasını değiştirmek için taretin çevresi boyunca istenen "
+"açıya tıklayın. Düzgün bir hareket komut etmek için ayar noktası "
+"göstergesine tıklayıp sürükleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:61
+msgid "To tune the feedforward controller, perform the following:"
+msgstr "Feedforward kontrolcüsünü ayarlamak için şunları yapın:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:63
+msgid "Set :math:`K_v` to zero."
+msgstr ":math:`K_v`'yi sıfıra ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:64
+msgid ""
+"Increase the velocity feedforward gain :math:`K_v` until the turret tracks "
+"the setpoint during smooth, slow motion.  If the turret overshoots, reduce "
+"the gain."
+msgstr ""
+"Taret düzgün, yavaş hareket sırasında ayar noktasını izleyene kadar hız "
+"feedforward kazancı :math:`K_v`'yi artırın. Taret aşarsa kazancı azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:66
+msgid ""
+"Note that the turret may \"lag\" the commanded motion - this is normal, and "
+"is fine so long as it moves the correct amount in total."
+msgstr ""
+"Taretin komut edilen hareketin \"gerisinde kalabileceğine\" dikkat edin - bu"
+" normaldir ve toplamda doğru miktarda hareket ettiği sürece sorun değildir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:68
+msgid ""
+"Feedforward-only control is not a viable control scheme for turrets!  Do not"
+" be surprised if/when the simulation below does not behave well, even when "
+"the \"correct\" constants are used."
+msgstr ""
+"Yalnızca feedforward kontrolü taretler için uygulanabilir bir kontrol şeması"
+" değildir! \"Doğru\" sabitler kullanıldığında bile aşağıdaki simülasyon iyi "
+"davranmazsa şaşırmayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:72
+msgid ""
+"The exact gain used by the plant is :math:`K_v = 0.2`. Note that due to "
+"timing inaccuracy in browser simulations, the :math:`K_v` that works best in"
+" the simulation may be somewhat smaller than this."
+msgstr ""
+"Plant'ın kullandığı kesin kazanç :math:`K_v = 0.2`'dir. Tarayıcı "
+"simülasyonlarındaki zamanlama hataları nedeniyle simülasyonda en iyi çalışan"
+" :math:`K_v`'nin bundan biraz daha küçük olabileceğini unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:75
+msgid "Issues with Feed-Forward Control Alone"
+msgstr "Yalnızca Feedforward Kontrolünün Sorunları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:77
+msgid ""
+"As mentioned above, our simulated mechanism perfectly obeys the WPILib "
+":ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward` equation (as long "
+"as the \"system noise\" option is disabled).  We might then expect, like in "
+"the case of the :ref:`flywheel velocity controller <docs/software/advanced-"
+"controls/introduction/tuning-flywheel:Tuning a Flywheel Velocity "
+"Controller>`, that we should be able to achieve perfect convergence-to-"
+"setpoint with a feedforward loop alone."
+msgstr ""
+"Yukarıda belirtildiği gibi simüle edilen mekanizmamız WPILib "
+":ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward` denklemine "
+"(\"sistem gürültüsü\" seçeneği devre dışı olduğu sürece) tam olarak uyar. Bu"
+" durumda :ref:`flywheel velocity controller <docs/software/advanced-"
+"controls/introduction/tuning-flywheel:Tuning a Flywheel Velocity "
+"Controller>` örneğinde olduğu gibi yalnızca bir feedforward döngüsüyle ayar "
+"noktasına mükemmel yakınsama elde edebilmemiz gerektiğini bekleyebiliriz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:79
+msgid ""
+"However, our feedforward equation relates *velocity* and *acceleration* to "
+"voltage - it allows us to control the *instantaneous motion* of our "
+"mechanism with high accuracy, but it does not allow us direct control over "
+"the *position*.  This is a problem even in our simulation (in which the "
+"feedforward equation is the *actual* equation of motion), because unless we "
+"employ a :ref:`motion profile <docs/software/advanced-"
+"controls/controllers/trapezoidal-profiles:Trapezoidal Motion Profiles in "
+"WPILib>` to generate a sequence of velocity setpoints, we can ask the turret"
+" to jump immediately from one position to another.  This is impossible, even"
+" for our simulated turret."
+msgstr ""
+"Ancak feedforward denklemimiz *hız* ve *ivmeyi* gerilimle ilişkilendirir - "
+"mekanizmamızın *anlık hareketini* yüksek doğrulukla kontrol etmemizi sağlar,"
+" ancak *konum* üzerinde doğrudan kontrol sağlamaz. Bu, simülasyonumuzda bile"
+" (feedforward denkleminin *gerçek* hareket denklemi olduğu) bir sorundur; "
+"çünkü bir hız ayar noktaları dizisi üretmek için bir :ref:`motion profile "
+"<docs/software/advanced-controls/controllers/trapezoidal-"
+"profiles:Trapezoidal Motion Profiles in WPILib>` kullanmadıkça taretten bir "
+"konumdan diğerine anında atlamasını isteyebiliriz. Bu, simüle edilen "
+"taretimiz için bile imkânsızdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:81
+msgid ""
+"The resulting behavior from the feedforward controller is to output a single"
+" \"voltage spike\" when the position setpoint changes (corresponding to a "
+"single loop iteration of very high velocity), and then zero voltage (because"
+" it is assumed that the system has already reached the setpoint).  In "
+"practice, we can see in the simulation that this results in an initial "
+"\"impulse\" movement towards the target position, that stops at some "
+"indeterminate position in-between.  This kind of response is called a "
+"\"kick,\" and is generally seen as undesirable."
+msgstr ""
+"Feedforward kontrolcüsünün ortaya çıkan davranışı, konum ayar noktası "
+"değiştiğinde tek bir \"gerilim sıçraması\" (çok yüksek hızın tek bir döngü "
+"yinelemesine karşılık gelen) ve ardından sıfır gerilim (sistemin zaten ayar "
+"noktasına ulaştığı varsayıldığından) vermektir. Uygulamada simülasyonda "
+"bunun, hedef konuma doğru ilk bir \"dürtü\" hareketiyle sonuçlandığını ve bu"
+" hareketin arada belirsiz bir konumda durduğunu görebiliriz. Bu tür bir "
+"yanıta \"tekme\" (kick) denir ve genellikle istenmeyen bir durum olarak "
+"görülür."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:83
+msgid ""
+"You may notice that *smooth* motion below the turret's maximum achievable "
+"speed can be followed accurately in the simulation with feedforward alone.  "
+"This is misleading, however, because no real mechanism perfectly obeys its "
+"feedforward equation.  With the \"system noise\" option enabled, we can see "
+"that even smooth, slow motion eventually results in compounding position "
+"errors when only feedforward control is used.  To accurately converge to the"
+" setpoint, we need to use a feedback (PID) controller."
+msgstr ""
+"Taretin ulaşabileceği maksimum hızın altındaki *düzgün* hareketin "
+"simülasyonda yalnızca feedforward ile doğru şekilde izlenebildiğini fark "
+"edebilirsiniz. Ancak bu yanıltıcıdır, çünkü hiçbir gerçek mekanizma "
+"feedforward denklemine tam olarak uymaz. \"Sistem gürültüsü\" seçeneği "
+"etkinken, yalnızca feedforward kontrolü kullanıldığında düzgün, yavaş "
+"hareketin bile sonunda birikerek büyüyen konum hatalarıyla sonuçlandığını "
+"görebiliriz. Ayar noktasına doğru şekilde yakınsamak için bir geri besleme "
+"(PID) kontrolcüsü kullanmamız gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:86
+msgid "Pure Feedback Control"
+msgstr "Yalnızca Geri Besleme Kontrolü"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:88
+msgid ""
+"Interact with the simulation below to examine how the turret system responds"
+" when controlled only by a feedback (PID) controller."
+msgstr ""
+"Taret sisteminin yalnızca bir geri besleme (PID) kontrolcüsüyle kontrol "
+"edildiğinde nasıl yanıt verdiğini incelemek için aşağıdaki simülasyonla "
+"etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:108
+msgid "Perform the following:"
+msgstr "Şunları yapın:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:110
+msgid "Set :math:`K_p`, :math:`K_i`, :math:`K_d`, and :math:`K_v` to zero."
+msgstr ""
+":math:`K_p`, :math:`K_i`, :math:`K_d` ve :math:`K_v`'yi sıfıra ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:111
+msgid ""
+"Increase :math:`K_p` until the mechanism responds to a sudden change in "
+"setpoint by moving sharply to the new position.  If the controller "
+"oscillates too much around the setpoint, reduce `K_p` until it stops."
+msgstr ""
+"Mekanizma ayar noktasındaki ani bir değişikliğe yeni konuma keskin bir "
+"şekilde hareket ederek yanıt verene kadar :math:`K_p`'yi artırın. Kontrolcü "
+"ayar noktası etrafında çok fazla salınıyorsa, salınım durana kadar `K_p`'yi "
+"azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:112
+msgid ""
+"Increase :math:`K_d` to reduce the amount of \"lag\" when the controller "
+"tries to track a smoothly moving setpoint (reminder: click and drag the "
+"turret's directional indicator to move it smoothly).  If the controller "
+"starts to oscillate, reduce `K_d` until it stops."
+msgstr ""
+"Kontrolcü düzgün hareket eden bir ayar noktasını izlemeye çalışırken oluşan "
+"\"gecikme\" miktarını azaltmak için :math:`K_d`'yi artırın (hatırlatma: "
+"taretin yön göstergesini düzgün hareket ettirmek için tıklayıp sürükleyin). "
+"Kontrolcü salınmaya başlarsa, salınım durana kadar `K_d`'yi azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:116
+msgid ""
+"Gains of :math:`K_p = 0.3` and :math:`K_d = 0.05` yield rapid and stable "
+"convergence to the setpoint.  Other, similar gains will work nearly as well."
+msgstr ""
+":math:`K_p = 0.3` ve :math:`K_d = 0.05` kazançları ayar noktasına hızlı ve "
+"kararlı bir yakınsama sağlar. Diğer benzer kazançlar da neredeyse aynı "
+"derecede iyi çalışır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:120
+msgid "Issues with Feedback Control Alone"
+msgstr "Yalnızca Geri Besleme Kontrolünün Sorunları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:122
+msgid ""
+"Note that even with system noise enabled, the feedback controller is able to"
+" drive the turret to the setpoint in a stable manner over time.  However, it"
+" may not be possible to smoothly track a moving setpoint without lag using "
+"feedback alone, as the feedback controller can only respond to errors once "
+"they have built up.  To get the best of both worlds, we need to combine our "
+"feedback controller with a feedforward controller."
+msgstr ""
+"Sistem gürültüsü etkinken bile geri besleme kontrolcüsünün tareti zamanla "
+"kararlı bir şekilde ayar noktasına götürebildiğine dikkat edin. Ancak geri "
+"besleme kontrolcüsü hatalara ancak biriktikten sonra yanıt verebildiğinden, "
+"yalnızca geri beslemeyle hareket eden bir ayar noktasını gecikmesiz ve "
+"düzgün şekilde izlemek mümkün olmayabilir. Her iki dünyanın da en iyisini "
+"elde etmek için geri besleme kontrolcümüzü bir feedforward kontrolcüsüyle "
+"birleştirmemiz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:125
+msgid "Combined Feedforward and Feedback Control"
+msgstr "Feedforward ve Geri Besleme Kontrolünün Birlikte Kullanımı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:127
+msgid ""
+"Interact with the simulation below to examine how the turret system responds"
+" under simultaneous feedforward and feedback control."
+msgstr ""
+"Taret sisteminin eş zamanlı feedforward ve geri besleme kontrolü altında "
+"nasıl yanıt verdiğini incelemek için aşağıdaki simülasyonla etkileşime "
+"geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:147
+msgid ""
+"Tuning the combined turret controller is simple - we first tune the "
+"feedforward controller following the same procedure as in the feedforward-"
+"only section, and then we tune the PID controller following the same "
+"procedure as in the feedback-only section.  Notice that the PID portion of "
+"the controller is *much* easier to tune \"on top of\" an accurate "
+"feedforward."
+msgstr ""
+"Birleşik taret kontrolcüsünü ayarlamak basittir - önce feedforward "
+"kontrolcüsünü yalnızca feedforward bölümündekiyle aynı prosedürü izleyerek, "
+"ardından PID kontrolcüsünü yalnızca geri besleme bölümündekiyle aynı "
+"prosedürü izleyerek ayarlarız. Kontrolcünün PID kısmının doğru bir "
+"feedforward'un \"üzerine\" ayarlanmasının *çok* daha kolay olduğuna dikkat "
+"edin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:151
+msgid ""
+"The optimal gains for the combined controller are just the optimal gains for"
+" the individual controllers: gains of :math:`K_v = 0.15`, :math:`K_p = 0.3`,"
+" and :math:`K_d = 0.05` yield rapid and stable convergence to the setpoint "
+"and relatively accurate tracking of smooth motion.  Other, similar gains "
+"will work nearly as well."
+msgstr ""
+"Birleşik kontrolcü için en uygun kazançlar, tek tek kontrolcülerin en uygun "
+"kazançlarıdır: :math:`K_v = 0.15`, :math:`K_p = 0.3` ve :math:`K_d = 0.05` "
+"kazançları ayar noktasına hızlı ve kararlı yakınsama ve düzgün hareketin "
+"görece doğru izlenmesini sağlar. Diğer benzer kazançlar da neredeyse aynı "
+"derecede iyi çalışır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:153
+msgid ""
+"Once tuned properly, the combined controller should accurately track a "
+"smoothly moving setpoint, and also accurately converge to the setpoint over "
+"time after a \"jump\" command."
+msgstr ""
+"Düzgün ayarlandıktan sonra birleşik kontrolcü, düzgün hareket eden bir ayar "
+"noktasını doğru şekilde izlemeli ve bir \"sıçrama\" komutundan sonra da "
+"zamanla ayar noktasına doğru şekilde yakınsamalıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:156
+msgid "Tuning Conclusions"
+msgstr "Ayarlama Sonuçları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:159
+msgid "Choice of Control Strategies"
+msgstr "Kontrol Stratejilerinin Seçimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:161
+msgid ""
+"Like in the case of the :ref:`vertical arm <docs/software/advanced-"
+"controls/introduction/tuning-vertical-arm:Tuning a Vertical Arm Position "
+"Controller>`, and unlike the case of the :ref:`flywheel "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Tuning a "
+"Flywheel Velocity Controller>`, we are trying to control the *position* "
+"rather than the *velocity* of our mechanism."
+msgstr ""
+":ref:`vertical arm <docs/software/advanced-controls/introduction/tuning-"
+"vertical-arm:Tuning a Vertical Arm Position Controller>` örneğinde olduğu "
+"gibi ve :ref:`flywheel <docs/software/advanced-controls/introduction/tuning-"
+"flywheel:Tuning a Flywheel Velocity Controller>` örneğinden farklı olarak, "
+"mekanizmamızın *hızını* değil *konumunu* kontrol etmeye çalışıyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:163
+msgid ""
+"In the case of the flywheel *velocity* controller we could achieve good "
+"control performance with feedforward alone.  However, it is very hard to "
+"predict how much voltage will cause a certain total change in *position* "
+"(time can turn even small errors in velocity into very big errors in "
+"position).  In this case, we cannot rely on feedforward control alone - as "
+"with the vertical arm, we will need a feedback controller."
+msgstr ""
+"Volan *hız* kontrolcüsü durumunda yalnızca feedforward ile iyi bir kontrol "
+"performansı elde edebiliyorduk. Ancak ne kadar gerilimin *konumda* belirli "
+"bir toplam değişikliğe neden olacağını tahmin etmek çok zordur (zaman, "
+"hızdaki küçük hataları bile konumda çok büyük hatalara dönüştürebilir). Bu "
+"durumda yalnızca feedforward kontrolüne güvenemeyiz - dikey kolda olduğu "
+"gibi bir geri besleme kontrolcüsüne ihtiyacımız olacak."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:165
+msgid ""
+"Unlike in the case of the vertical arm, though, there is no voltage required"
+" to keep the mechanism at the setpoint once it's there.  As a consequence, "
+"it is often possible to effectively control a turret without any feedforward"
+" controller at all, relying only on the output of the feedback controller "
+"(if the mechanism has a lot of friction, this may not work well and both a "
+"feedforward and feedback controller may be needed).  Simple position control"
+" in the absence of external forces is one of the only cases in which pure "
+"feedback control works well."
+msgstr ""
+"Ancak dikey kol durumundan farklı olarak, mekanizma ayar noktasına "
+"ulaştıktan sonra onu orada tutmak için gerilim gerekmez. Sonuç olarak bir "
+"tareti hiçbir feedforward kontrolcüsü olmadan, yalnızca geri besleme "
+"kontrolcüsünün çıkışına dayanarak etkili bir şekilde kontrol etmek çoğu "
+"zaman mümkündür (mekanizmada çok fazla sürtünme varsa bu iyi çalışmayabilir "
+"ve hem feedforward hem de geri besleme kontrolcüsü gerekebilir). Dış "
+"kuvvetlerin olmadığı basit konum kontrolü, saf geri besleme kontrolünün iyi "
+"çalıştığı nadir durumlardan biridir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:167
+msgid ""
+"Controlling a mechanism with only feedback can produce reasonable results in"
+" cases where no :term:`control effort` is required to keep the "
+":term:`output` at the :term:`setpoint`. On a turret, this can work "
+"acceptably - however, it may still run into problems when trying to follow a"
+" moving setpoint, as it relies entirely on the controller transients to "
+"control the mechanism's intermediate motion between position setpoints."
+msgstr ""
+"Bir mekanizmayı yalnızca geri beslemeyle kontrol etmek, :term:`çıkışı "
+"<output>` :term:`ayar noktasında <setpoint>` tutmak için hiçbir "
+":term:`kontrol çabası <control effort>` gerekmeyen durumlarda makul sonuçlar"
+" verebilir. Bir tarette bu kabul edilebilir şekilde çalışabilir - ancak "
+"mekanizmanın konum ayar noktaları arasındaki ara hareketini kontrol etmek "
+"için tamamen kontrolcü geçici yanıtlarına dayandığından, hareket eden bir "
+"ayar noktasını izlemeye çalışırken yine de sorunlarla karşılaşabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:169
+msgid ""
+"We saw in the feedforward-only example above that an accurate feedforward "
+"can track slow, smooth velocity setpoints quite well.  Combining a "
+"feedforward controller with the feedback controller gives the smooth "
+"velocity-following of a feedforward controller with the stable long-term "
+"error elimination of a feedback controller."
+msgstr ""
+"Yukarıdaki yalnızca feedforward örneğinde doğru bir feedforward'un yavaş, "
+"düzgün hız ayar noktalarını oldukça iyi izleyebildiğini gördük. Bir "
+"feedforward kontrolcüsünü geri besleme kontrolcüsüyle birleştirmek, "
+"feedforward kontrolcüsünün düzgün hız izlemesini geri besleme kontrolcüsünün"
+" kararlı uzun vadeli hata gidermesiyle bir araya getirir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:172
+msgid "Reasons for Non-Ideal Performance"
+msgstr "İdeal Olmayan Performansın Nedenleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:177
+msgid "A Note on Feedforward and Static Friction"
+msgstr "Feedforward ve Statik Sürtünme Üzerine Bir Not"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:179
+msgid ""
+"For the sake of simplicity, the simulations above omit the :math:`K_s` term "
+"from the WPILib SimpleMotorFeedforward equation.  On actual mechanisms, "
+"however, this can be important - especially if there's a lot of friction in "
+"the mechanism gearing.  A turret with a lot of static friction will be very "
+"hard to control accurately with feedback alone - it will get \"stuck\" near "
+"(but not at) the setpoint when the loop output falls below :math:`K_s`."
+msgstr ""
+"Basitlik adına yukarıdaki simülasyonlar WPILib SimpleMotorFeedforward "
+"denklemindeki :math:`K_s` terimini atlar. Ancak gerçek mekanizmalarda bu "
+"önemli olabilir - özellikle mekanizma dişlilerinde çok fazla sürtünme varsa."
+" Çok fazla statik sürtünmesi olan bir taretin yalnızca geri beslemeyle doğru"
+" şekilde kontrol edilmesi çok zor olur - döngü çıkışı :math:`K_s`'nin altına"
+" düştüğünde ayar noktasının yakınında (ama tam üzerinde değil) \"takılıp "
+"kalır\"."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:181
+msgid ""
+"To measure :math:`K_s` manually, slowly increase the voltage to the "
+"mechanism until it starts to move.  The value of :math:`K_s` is the largest "
+"voltage applied before the mechanism begins to move."
+msgstr ""
+":math:`K_s`'yi elle ölçmek için mekanizmaya uygulanan gerilimi, mekanizma "
+"hareket etmeye başlayana kadar yavaşça artırın. :math:`K_s` değeri, "
+"mekanizma hareket etmeye başlamadan önce uygulanan en büyük gerilimdir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-turret.rst:183
+msgid ""
+"It can be mildly difficult to *apply* the measured :math:`K_s` to a position"
+" controller without motion profiling, as the WPILib SimpleMotorFeedforward "
+"class uses the velocity setpoint to determine the direction in which the "
+":math:`K_s` term should point.  To overcome this, either use a motion "
+"profile, or else add :math:`K_s` manually to the output of the controller "
+"depending on which direction the mechanism needs to move to get to the "
+"setpoint."
+msgstr ""
+"Ölçülen :math:`K_s`'yi hareket profili olmadan bir konum kontrolcüsüne "
+"*uygulamak* biraz zor olabilir, çünkü WPILib SimpleMotorFeedforward sınıfı "
+":math:`K_s` teriminin hangi yönü göstermesi gerektiğini belirlemek için hız "
+"ayar noktasını kullanır. Bunu aşmak için ya bir hareket profili kullanın ya "
+"da mekanizmanın ayar noktasına ulaşmak için hangi yönde hareket etmesi "
+"gerektiğine bağlı olarak :math:`K_s`'yi kontrolcünün çıkışına elle ekleyin."

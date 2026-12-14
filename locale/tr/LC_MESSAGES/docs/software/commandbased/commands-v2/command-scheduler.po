@@ -3,16 +3,406 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:2
+msgid "The Command Scheduler"
+msgstr "Komut Zamanlayıcı (Command Scheduler)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:4
+msgid ""
+"The ``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__)"
+" is the class responsible for actually running commands.  Each iteration "
+"(ordinarily once per 20ms), the scheduler polls all registered buttons, "
+"schedules commands for execution accordingly, runs the command bodies of all"
+" scheduled commands, and ends those commands that have finished or are "
+"interrupted."
+msgstr ""
+"``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__),"
+" komutları gerçekten çalıştırmaktan sorumlu sınıftır. Her döngüde (normalde "
+"her 20 ms'de bir) zamanlayıcı kayıtlı tüm düğmeleri yoklar, komutları buna "
+"göre yürütme için zamanlar, zamanlanmış tüm komutların gövdelerini "
+"çalıştırır ve bitmiş ya da kesintiye uğramış komutları sonlandırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:6
+msgid ""
+"The ``CommandScheduler`` also runs the ``periodic()`` method of each "
+"registered ``Subsystem``."
+msgstr ""
+"``CommandScheduler`` ayrıca kayıtlı her ``Subsystem``'in ``periodic()`` "
+"yöntemini de çalıştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:9
+msgid "Using the Command Scheduler"
+msgstr "Komut Zamanlayıcıyı Kullanma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:11
+msgid ""
+"The ``CommandScheduler`` is a *singleton*, meaning that it is a globally-"
+"accessible class with only one instance.  Accordingly, in order to access "
+"the scheduler, users must call the ``CommandScheduler.getInstance()`` "
+"command."
+msgstr ""
+"``CommandScheduler`` bir *singleton*'dur, yani yalnızca tek bir örneği olan "
+"ve her yerden erişilebilen bir sınıftır. Bu nedenle zamanlayıcıya erişmek "
+"için kullanıcıların ``CommandScheduler.getInstance()`` komutunu çağırması "
+"gerekir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:13
+msgid ""
+"For the most part, users do not have to call scheduler methods directly - "
+"almost all important scheduler methods have convenience wrappers elsewhere "
+"(e.g. in the ``Command`` and ``Subsystem`` classes)."
+msgstr ""
+"Çoğu durumda kullanıcıların zamanlayıcı yöntemlerini doğrudan çağırması "
+"gerekmez - önemli zamanlayıcı yöntemlerinin neredeyse hepsinin başka "
+"yerlerde (ör. ``Command`` ve ``Subsystem`` sınıflarında) kolaylık sağlayan "
+"sarmalayıcıları vardır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:15
+msgid ""
+"However, there is one exception: users *must* call "
+"``CommandScheduler.getInstance().run()`` from the ``robotPeriodic()`` method"
+" of their ``Robot`` class.  If this is not done, the scheduler will never "
+"run, and the command framework will not work.  The provided command-based "
+"project template has this call already included."
+msgstr ""
+"Bununla birlikte, bir istisna vardır: kullanıcılar, ``Robot`` sınıfının "
+"``robotPeriodic()`` yönteminden ``CommandScheduler.getInstance().run()`` "
+"çağrısı *yapmalıdır*. Bu yapılmazsa, zamanlayıcı asla çalışmaz ve komut "
+"çerçevesi çalışmaz. Sağlanan komut tabanlı proje şablonunda bu çağrı zaten "
+"dahil edilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:18
+msgid "The ``schedule()`` Method"
+msgstr "``schedule()`` Metodu"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:20
+msgid ""
+"To schedule a command, users call the ``schedule()`` method (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#schedule(org.wpilib.command2.Command...)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)."
+"  This method takes a command, and attempts to add it to list of currently-"
+"running commands, pending whether it is already running or whether its "
+"requirements are available.  If it is added, its ``initialize()`` method is "
+"called."
+msgstr ""
+"Bir komutu zamanlamak için kullanıcılar ``schedule()`` yöntemini (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#schedule(org.wpilib.command2.Command...)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" çağırır. Bu yöntem bir komut alır ve komutun zaten çalışıp çalışmadığına "
+"veya gereksinimlerinin müsait olup olmadığına bağlı olarak onu çalışan "
+"komutlar listesine eklemeye çalışır. Eklenirse komutun ``initialize()`` "
+"yöntemi çağrılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:22
+msgid "This method walks through the following steps:"
+msgstr "Bu yöntem şu adımları izler:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:24
+msgid "Verifies that the command isn't in a composition."
+msgstr "Komutun bir bileşimde olmadığını doğrular."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:25
+msgid ""
+":term:`No-op` if scheduler is disabled, command is already scheduled, or "
+"robot is disabled and command doesn't "
+":ref:`docs/software/commandbased/commands-v2/commands:runsWhenDisabled`."
+msgstr ""
+"Zamanlayıcı devre dışıysa, komut zaten zamanlanmışsa ya da robot devre "
+"dışıyken komut "
+":ref:`docs/software/commandbased/commands-v2/commands:runsWhenDisabled` "
+"değilse :term:`No-op`."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:26
+msgid "If requirements are in use:"
+msgstr "Gereksinimler kullanımdaysa:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:28
+msgid "If all conflicting commands are interruptible, cancel them."
+msgstr "Çakışan tüm komutlar kesilebilir (interruptible) ise onları iptal et."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:29
+msgid "If not, don't schedule the new command."
+msgstr "Değilse yeni komutu zamanlama."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:30
+msgid "Call ``initialize()``."
+msgstr "``initialize()`` çağır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:0
+msgid "C++ (Source)"
+msgstr "C++ (Kaynak)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:56
+msgid "The Scheduler Run Sequence"
+msgstr "Zamanlayıcının Çalışma Sırası"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:58
+msgid ""
+"The ``initialize()`` method of each ``Command`` is called when the command "
+"is scheduled, which is not necessarily when the scheduler runs (unless that "
+"command is bound to a button)."
+msgstr ""
+"Her ``Command``'ın ``initialize()`` metodu, komut zamanlandığında çağrılır; "
+"bu, zamanlayıcının çalıştığı an olmak zorunda değildir (komut bir düğmeye "
+"bağlı olmadıkça)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:60
+msgid ""
+"What does a single iteration of the scheduler's ``run()`` method (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#run()>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" actually do?  The following section walks through the logic of a scheduler "
+"iteration. For the full implementation, see the source code (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibNewCommands/src/main/java/edu/wpi/first/wpilibj2/command/CommandScheduler.java#L252-L331>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibNewCommands/src/main/native/cpp/frc2/command/CommandScheduler.cpp#L173-L253>`__)."
+msgstr ""
+"Zamanlayıcının ``run()`` yönteminin (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#run()>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" tek bir döngüsü aslında ne yapar? Aşağıdaki bölüm bir zamanlayıcı "
+"döngüsünün mantığını adım adım anlatır. Tam uygulama için kaynak koduna "
+"bakın (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibNewCommands/src/main/java/edu/wpi/first/wpilibj2/command/CommandScheduler.java#L252-L331>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibNewCommands/src/main/native/cpp/frc2/command/CommandScheduler.cpp#L173-L253>`__)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:63
+msgid "Step 1: Run Subsystem Periodic Methods"
+msgstr "Adım 1: Alt Sistem Periyodik Yöntemlerini Çalıştırın"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:65
+msgid ""
+"First, the scheduler runs the ``periodic()`` method of each registered "
+"``Subsystem``. In simulation, each subsystem's ``simulationPeriodic()`` "
+"method is called as well."
+msgstr ""
+"Önce zamanlayıcı, kayıtlı her ``Subsystem``'in ``periodic()`` yöntemini "
+"çalıştırır. Simülasyonda her alt sistemin ``simulationPeriodic()`` yöntemi "
+"de çağrılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:86
+msgid "Step 2: Poll Command Scheduling Triggers"
+msgstr "Adım 2: Komut Zamanlama Tetikleyicilerini Yoklayın"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:88
+msgid ""
+"For more information on how trigger bindings work, see :doc:`binding-"
+"commands-to-triggers`"
+msgstr ""
+"Tetikleyici bağlamalarının nasıl çalıştığı hakkında daha fazla bilgi için "
+"bkz. :doc:`binding-commands-to-triggers`"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:90
+msgid ""
+"Secondly, the scheduler polls the state of all registered triggers to see if"
+" any new commands that have been bound to those triggers should be "
+"scheduled.  If the conditions for scheduling a bound command are met, the "
+"command is scheduled and its ``initialize()`` method is run."
+msgstr ""
+"İkinci olarak zamanlayıcı, bu tetikleyicilere bağlanmış yeni komutların "
+"zamanlanması gerekip gerekmediğini görmek için kayıtlı tüm tetikleyicilerin "
+"durumunu yoklar. Bağlı bir komutu zamanlama koşulları sağlanırsa komut "
+"zamanlanır ve ``initialize()`` yöntemi çalıştırılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:92
+msgid ""
+"If a newly-scheduled command has requirement conflicts with a currently-"
+"running command, the currently-running command is interrupted first. The "
+"``end(true)`` method of the interrupted command is called **before** the "
+"``initialize()`` method of the new command."
+msgstr ""
+"Yeni zamanlanan bir komutun gereksinimleri, o anda çalışan bir komutla "
+"çakışıyorsa, önce çalışan komut kesintiye uğratılır. Kesintiye uğratılan "
+"komutun ``end(true)`` yöntemi, yeni komutun ``initialize()`` yönteminden "
+"**önce** çağrılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:113
+msgid "Step 3: Run/Finish Scheduled Commands"
+msgstr "Adım 3: Zamanlanmış Komutları Çalıştırın/Bitirin"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:115
+msgid ""
+"Thirdly, the scheduler calls the ``execute()`` method of each currently-"
+"scheduled command, and then checks whether the command has finished by "
+"calling the ``isFinished()`` method.  If the command has finished, the "
+"``end()`` method is also called, and the command is de-scheduled and its "
+"required subsystems are freed."
+msgstr ""
+"Üçüncüsü, zamanlayıcı, şu anda zamanlanmış olan her komutun ``execute()`` "
+"yöntemini çağırır ve ardından ``isFinished()`` yöntemini çağırarak komutun "
+"bitip bitmediğini kontrol eder. Komut bittiyse, ``end()`` yöntemi de "
+"çağrılır ve komutun zamanlaması kaldırılır ve gerekli alt sistemleri serbest"
+" bırakılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:117
+msgid ""
+"Note that this sequence of calls is done in order for each command - thus, "
+"one command may have its ``end()`` method called before another has its "
+"``execute()`` method called.  Commands are handled in the order they were "
+"scheduled."
+msgstr ""
+"Bu çağrı dizisinin her komut için sırayla yapıldığına dikkat edin; bu "
+"nedenle bir komutun ``end()`` metodu, başka bir komutun ``execute()`` metodu"
+" çağrılmadan önce çağrılabilir. Komutlar zamanlandıkları sırayla işlenir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:140
+msgid "Step 4: Schedule Default Commands"
+msgstr "Adım 4: Varsayılan Komutları Zamanlayın"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:142
+msgid ""
+"Finally, any registered ``Subsystem`` has its default command scheduled (if "
+"it has one).  Note that the ``initialize()`` method of the default command "
+"will be called at this time."
+msgstr ""
+"Son olarak, kayıtlı her ``Subsystem``'in varsayılan komutu (varsa) "
+"zamanlanır. Varsayılan komutun ``initialize()`` yönteminin bu anda "
+"çağrılacağını unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:163
+msgid "Disabling the Scheduler"
+msgstr "Zamanlayıcıyı Devre Dışı Bırakma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:165
+msgid ""
+"The scheduler can be disabled by calling "
+"``CommandScheduler.getInstance().disable()``.  When disabled, the "
+"scheduler's ``schedule()`` and ``run()`` commands will not do anything."
+msgstr ""
+"Zamanlayıcı, ``CommandScheduler.getInstance().disable()`` çağrılarak devre "
+"dışı bırakılabilir. Devre dışıyken zamanlayıcının ``schedule()`` ve "
+"``run()`` komutları hiçbir şey yapmaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:167
+msgid ""
+"The scheduler may be re-enabled by calling "
+"``CommandScheduler.getInstance().enable()``."
+msgstr ""
+"Zamanlayıcı, ``CommandScheduler.getInstance().enable()`` çağrılarak yeniden "
+"etkinleştirilebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:170
+msgid "Command Event Methods"
+msgstr "Komut Olay Yöntemleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:172
+msgid ""
+"Occasionally, it is desirable to have the scheduler execute a custom action "
+"whenever a certain command event (initialization, execution, or ending) "
+"occurs.  This can be done with the following methods:"
+msgstr ""
+"Bazen zamanlayıcının belirli bir komut olayı (başlatma, yürütme veya bitiş) "
+"gerçekleştiğinde özel bir eylem yürütmesi istenir. Bu, aşağıdaki yöntemlerle"
+" yapılabilir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:174
+msgid ""
+"``onCommandInitialize`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandInitialize(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" runs a specified action whenever a command is initialized."
+msgstr ""
+"``onCommandInitialize`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandInitialize(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__),"
+" bir komut her başlatıldığında belirtilen bir eylemi çalıştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:176
+msgid ""
+"``onCommandExecute`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandExecute(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" runs a specified action whenever a command is executed."
+msgstr ""
+"``onCommandExecute`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandExecute(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__),"
+" bir komut her yürütüldüğünde belirtilen bir eylemi çalıştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:178
+msgid ""
+"``onCommandFinish`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandFinish(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__)"
+" runs a specified action whenever a command finishes normally (i.e. the "
+"``isFinished()`` method returned true)."
+msgstr ""
+"``onCommandFinish`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandFinish(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#a772858c58eac2875eac7898002f78003>`__),"
+" bir komut her normal şekilde bittiğinde (yani ``isFinished()`` yöntemi true"
+" döndürdüğünde) belirtilen bir eylemi çalıştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:180
+msgid ""
+"``onCommandInterrupt`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandInterrupt(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#affaa5c53db71e448a49eeb5067cd6b6f>`__)"
+" runs a specified action whenever a command is interrupted (i.e. by being "
+"explicitly canceled or by another command that shares one of its "
+"requirements)."
+msgstr ""
+"``onCommandInterrupt`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html#onCommandInterrupt(java.util.function.Consumer)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html#affaa5c53db71e448a49eeb5067cd6b6f>`__),"
+" bir komut her kesintiye uğradığında (yani açıkça iptal edildiğinde veya "
+"gereksinimlerinden birini paylaşan başka bir komut tarafından) belirtilen "
+"bir eylemi çalıştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/command-scheduler.rst:182
+msgid ""
+"A typical use-case for these methods is adding markers in an event log "
+"whenever a command scheduling event takes place, as demonstrated in the "
+"following code from the HatchbotInlined example project (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotinlined>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/HatchbotInlined>`__):"
+msgstr ""
+"Bu yöntemlerin tipik bir kullanımı, HatchbotInlined örnek projesindeki "
+"(`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotinlined>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/HatchbotInlined>`__)"
+" aşağıdaki kodda gösterildiği gibi, her komut zamanlama olayı "
+"gerçekleştiğinde bir olay günlüğüne işaretçiler eklemektir:"

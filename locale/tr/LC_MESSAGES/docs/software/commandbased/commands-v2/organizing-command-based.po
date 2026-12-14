@@ -3,16 +3,675 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:2
+msgid "Organizing Command-Based Robot Projects"
+msgstr "Komut Tabanlı Robot Projelerini Düzenleme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:4
+msgid ""
+"As robot code becomes more complicated, navigating, understanding, and "
+"maintaining the code takes up more and more time and energy. Making changes "
+"to the code often becomes more difficult, sometimes for reasons that have "
+"very little to do with the actual complexity of the underlying logic. For a "
+"simplified example: putting the logic for many unrelated robot functions "
+"into a single 1000-line file makes it difficult to find a specific piece of "
+"code within that file, particularly under stress at a competition. But "
+"spreading out closely related logic across dozens of tiny files is often "
+"just as difficult to navigate."
+msgstr ""
+"Robot kodu karmaşıklaştıkça kodda gezinmek, onu anlamak ve sürdürmek giderek"
+" daha fazla zaman ve enerji alır. Kodda değişiklik yapmak, bazen alttaki "
+"mantığın gerçek karmaşıklığıyla pek ilgisi olmayan nedenlerle zorlaşır. "
+"Basitleştirilmiş bir örnek: birbiriyle ilgisiz birçok robot işlevinin "
+"mantığını 1000 satırlık tek bir dosyaya koymak, özellikle yarışmadaki stres "
+"altında, o dosyada belirli bir kod parçasını bulmayı zorlaştırır. Ama "
+"birbiriyle yakından ilişkili mantığı onlarca küçük dosyaya dağıtmak da çoğu "
+"zaman en az onun kadar zor bir gezinme deneyimi yaratır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:6
+msgid ""
+"This is not a problem unique to WPILib, and in fact, good organization only "
+"becomes more and more critical as software projects become bigger and "
+"bigger. The \"best\" organization system is a perennial topic of debate, "
+"much like the \"best\" programming language, but in the end, the choice (in "
+"both cases) comes down to the specific task at hand and the programmer (or "
+"programmers) implementing said task. Even in the relatively small space of "
+"WPILib robot programming, there is no right answer. The best choice for a "
+"given team will depend on the nature of the specific robot code, team "
+"structure, and pure personal preference."
+msgstr ""
+"Bu WPILib'e özgü bir sorun değildir; aslında yazılım projeleri büyüdükçe iyi"
+" düzenleme giderek daha da kritik hâle gelir. \"En iyi\" düzenleme sistemi, "
+"\"en iyi\" programlama dili gibi sürekli tartışılan bir konudur; ama sonunda"
+" seçim (her iki durumda da) eldeki işe ve o işi yapan programcıya (veya "
+"programcılara) bağlıdır. WPILib robot programlamanın görece küçük alanında "
+"bile tek bir doğru cevap yoktur. Bir takım için en iyi seçim, robot kodunun "
+"niteliğine, takım yapısına ve tamamen kişisel tercihe bağlı olacaktır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:8
+msgid ""
+"This article discusses various facets of command-based robot program design "
+"that advanced WPILib programmers may want to be aware of when writing code. "
+"It is not a prescriptive tutorial, though it presents some recommended best "
+"practices. If this level of choice seems daunting, however, many teams have "
+"been highly successful while sticking closely to WPILib's example code and "
+"guidelines. However, this discussion may be of interest to intermediate and "
+"advanced programmers who want to make their code not only effective, but "
+"flexible, easily changeable, and sometimes even beautiful."
+msgstr ""
+"Bu makale, ileri düzey WPILib programcılarının kod yazarken bilmek "
+"isteyebileceği, komut tabanlı robot programı tasarımının çeşitli yönlerini "
+"ele alır. Bazı önerilen en iyi uygulamaları sunsa da kuralcı bir eğitim "
+"değildir. Bu kadar seçenek göz korkutucu geliyorsa, pek çok takımın "
+"WPILib'in örnek kodlarına ve yönergelerine sadık kalarak oldukça başarılı "
+"olduğunu bilin. Yine de bu tartışma, kodlarını yalnızca etkili değil, aynı "
+"zamanda esnek, kolay değiştirilebilir ve hatta bazen güzel yapmak isteyen "
+"orta ve ileri düzey programcıların ilgisini çekebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:11
+msgid "Why Care About Organization?"
+msgstr "Düzenleme Neden Önemlidir?"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:12
+msgid ""
+"Good code organization will rarely make or break a team's competitive "
+"ability—but it does mean easier debugging, faster modifications, nicer-"
+"looking code, and happier programmers. While it's impossible to define "
+"\"good\" organization by way of what the code looks like from the inside, "
+"it's easier to define in terms of what the robot's software looks like from "
+"the outside."
+msgstr ""
+"İyi kod düzenlemesi bir takımın rekabet gücünü nadiren belirler - ama daha "
+"kolay hata ayıklama, daha hızlı değişiklik, daha güzel görünen kod ve daha "
+"mutlu programcılar demektir. \"İyi\" düzenlemeyi kodun içeriden nasıl "
+"göründüğüyle tanımlamak imkânsız olsa da, robotun yazılımının dışarıdan "
+"nasıl göründüğüyle tanımlamak daha kolaydır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:15
+msgid "What Good Organization Looks Like"
+msgstr "İyi Düzenleme Neye Benzer"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:17
+msgid ""
+"When code is well-designed and well-organized, the code's internal structure"
+" is intuitive and easily comprehensible. Cumbersome boilerplate is "
+"minimized, meaning that new robot functionality can often be added with just"
+" a few lines of code. When a constant value (such as the speed of the "
+"robot's intake) needs to be changed, it only needs to change in one place. "
+"If multiple programmers are working together, they can easily understand "
+"each others' work. Bugs are rare, since it is difficult to accidentally "
+"introduce unintended behavior (such as creating a command that does not "
+"require necessary subsystems). Implementing more advanced functions like "
+"unit tests is easier, since the code is abstracted away from the physical "
+"hardware. Programmers are happy (most of the time)."
+msgstr ""
+"Kod iyi tasarlanıp iyi düzenlendiğinde, kodun iç yapısı sezgisel ve kolay "
+"anlaşılır olur. Zahmetli kalıp kodlar (boilerplate) en aza iner; yani yeni "
+"robot işlevleri çoğu zaman yalnızca birkaç satır kodla eklenebilir. Sabit "
+"bir değerin (ör. robotun intake hızının) değiştirilmesi gerektiğinde "
+"yalnızca tek bir yerde değiştirilmesi yeterlidir. Birden fazla programcı "
+"birlikte çalışıyorsa birbirlerinin işini kolayca anlayabilir. Hatalar "
+"nadirdir, çünkü istenmeyen davranışlara (ör. gerekli alt sistemleri "
+"gerektirmeyen bir komut oluşturmak) yanlışlıkla yol açmak zordur. Kod "
+"fiziksel donanımdan soyutlandığı için birim testleri gibi daha gelişmiş "
+"işlevleri uygulamak daha kolaydır. Programcılar mutludur (çoğu zaman)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:20
+msgid "What Bad Organization Looks Like"
+msgstr "Kötü Düzenleme Neye Benzer"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:22
+msgid ""
+"Poorly organized code often has internal structure that makes little to no "
+"sense, even to whoever wrote it. When functionality has to be added or "
+"changed, it often breaks unrelated parts of the robot: adding automatic "
+"shooter control might introduce a bug in the climbing sequence for unclear "
+"reasons. Alternatively, the organizational framework might be so strict that"
+" it's impossible to implement necessary behavior, requiring nasty hacks or "
+"workarounds. Many lines of boilerplate code are needed for simple robot "
+"logic. Constants are scattered across the codebase, and changing basic "
+"behavior often requires making the same change to many different files. "
+"Collaboration among multiple programmers is difficult or impossible."
+msgstr ""
+"Kötü düzenlenmiş kodun iç yapısı genellikle, onu yazan kişi için bile pek "
+"anlamlı değildir. Bir işlev eklenmesi veya değiştirilmesi gerektiğinde, çoğu"
+" zaman robotun ilgisiz kısımları bozulur: otomatik atıcı kontrolü eklemek, "
+"anlaşılmaz nedenlerle tırmanma dizisinde bir hataya yol açabilir. Ya da "
+"düzenleme çerçevesi o kadar katıdır ki gerekli davranışı uygulamak "
+"imkânsızdır ve çirkin hilelere veya geçici çözümlere başvurmak gerekir. "
+"Basit robot mantığı için birçok satır kalıp kod gerekir. Sabitler kod "
+"tabanının her yerine dağılmıştır ve temel davranışı değiştirmek çoğu zaman "
+"aynı değişikliği birçok farklı dosyada yapmayı gerektirir. Birden fazla "
+"programcının iş birliği zor veya imkânsızdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:25
+msgid "Defining Commands"
+msgstr "Komutları Tanımlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:27
+msgid ""
+"In larger robot codebases, multiple copies of the same command need to be "
+"used in many different places. For instance, a command that runs a robot's "
+"intake might be used in teleop, bound to a certain button; as part of a "
+"complicated command group for an autonomous routine; and as part of a self-"
+"test sequence."
+msgstr ""
+"Büyük robot kod tabanlarında aynı komutun birden fazla kopyasının birçok "
+"farklı yerde kullanılması gerekir. Örneğin robotun intake'ini çalıştıran bir"
+" komut teleop'ta belirli bir düğmeye bağlı olarak, bir otonom rutin için "
+"karmaşık bir komut grubunun parçası olarak ve bir öz test dizisinin parçası "
+"olarak kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:29
+msgid ""
+"As an example, let's look at some ways to define a simple command that "
+"simply runs the robot's intake forward at full power until canceled."
+msgstr ""
+"Örnek olarak, robotun intake'ini iptal edilene kadar tam güçte ileri "
+"çalıştıran basit bir komutu tanımlamanın bazı yollarına bakalım."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:32
+msgid "Inline Commands"
+msgstr "Satır İçi Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:34
+msgid ""
+"The easiest and most expressive way to do this is with a "
+"``StartEndCommand``:"
+msgstr ""
+"Bunu yapmanın en kolay ve en anlatımlı yolu bir ``StartEndCommand`` "
+"kullanmaktır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:48
+msgid ""
+"This is sufficient for commands that are only used once. However, for a "
+"command like this that might get used in many different autonomous routines "
+"and button bindings, inline commands everywhere means a lot of repetitive "
+"code:"
+msgstr ""
+"Bu, yalnızca bir kez kullanılan komutlar için yeterlidir. Ancak birçok "
+"farklı otonom rutinde ve düğme bağlamasında kullanılabilecek bunun gibi bir "
+"komut için her yerde satır içi komut kullanmak çok fazla tekrar eden kod "
+"demektir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:77
+msgid ""
+"Creating one ``StartEndCommand`` instance and putting it in a variable won't"
+" work here, since once an instance of a command is added to a command group "
+"it is effectively \"owned\" by that command group and cannot be used in any "
+"other context."
+msgstr ""
+"Tek bir ``StartEndCommand`` örneği oluşturup bir değişkene koymak burada işe"
+" yaramaz, çünkü bir komut örneği bir komut grubuna eklendiğinde fiilen o "
+"komut grubunun \"sahipliğine\" geçer ve başka bir bağlamda kullanılamaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:80
+msgid "Instance Command Factory Methods"
+msgstr "Örnek (Instance) Komut Fabrika Metotları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:82
+msgid ""
+"One way to solve this quandary is using the \"factory method\" design "
+"pattern: a function that returns a new object every invocation, according to"
+" some specification. Using :ref:`command composition "
+"<docs/software/commandbased/commands-v2/command-compositions:Command "
+"Compositions>`, a factory method can construct a complex command object with"
+" merely a few lines of code."
+msgstr ""
+"Bu ikilemi çözmenin bir yolu \"fabrika yöntemi\" tasarım kalıbını "
+"kullanmaktır: her çağrıldığında belirli bir tanıma göre yeni bir nesne "
+"döndüren bir fonksiyon. :ref:`command composition "
+"<docs/software/commandbased/commands-v2/command-compositions:Command "
+"Compositions>` kullanarak bir fabrika yöntemi, karmaşık bir komut nesnesini "
+"yalnızca birkaç satır kodla oluşturabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:84
+msgid ""
+"For example, a command like the intake-running command is conceptually "
+"related to exactly one subsystem: the ``Intake``. As such, it makes sense to"
+" put a ``runIntakeCommand`` method as an instance method of the ``Intake`` "
+"class:"
+msgstr ""
+"Örneğin intake'i çalıştıran komut gibi bir komut kavramsal olarak tam olarak"
+" tek bir alt sistemle ilişkilidir: ``Intake``. Bu nedenle "
+"``runIntakeCommand`` yöntemini ``Intake`` sınıfının bir örnek yöntemi olarak"
+" koymak mantıklıdır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:86
+msgid ""
+"In this document we will name factory methods as ``lowerCamelCaseCommand``, "
+"but teams may decide on other conventions.  In general, it is recommended to"
+" end the method name with ``Command`` if it might otherwise be confused with"
+" an ordinary method (e.g. ``intake.run`` might be the name of a method that "
+"simply turns on the intake)."
+msgstr ""
+"Bu belgede fabrika yöntemlerini ``lowerCamelCaseCommand`` şeklinde "
+"adlandıracağız, ancak takımlar başka adlandırma kuralları belirleyebilir. "
+"Genel olarak, aksi hâlde sıradan bir yöntemle karıştırılabilecekse yöntem "
+"adının ``Command`` ile bitirilmesi önerilir (ör. ``intake.run``, intake'i "
+"yalnızca açan bir yöntemin adı olabilir)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:110
+msgid ""
+"Notice how since we are in the ``Intake`` class, we no longer refer to "
+"``intake``; instead, we use the ``this`` keyword to refer to the current "
+"instance."
+msgstr ""
+"``Intake`` sınıfının içinde olduğumuz için artık ``intake``'e "
+"başvurmadığımıza, bunun yerine mevcut örneğe başvurmak için ``this`` anahtar"
+" kelimesini kullandığımıza dikkat edin."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:112
+msgid ""
+"Since we are inside the ``Intake`` class, technically we can access "
+"``private`` variables and methods directly from within the "
+"``runIntakeCommand`` method, thus not needing intermediary methods. (For "
+"example, the ``runIntakeCommand`` method can directly interface with the "
+"motor controller objects instead of calling ``set()``.) On the other hand, "
+"these intermediary methods can reduce code duplication and increase "
+"encapsulation. Like many other choices outlined in this document, this "
+"tradeoff is a matter of personal preference on a case-by-case basis."
+msgstr ""
+"``Intake`` sınıfının içinde olduğumuz için teknik olarak ``private`` "
+"değişkenlere ve yöntemlere doğrudan ``runIntakeCommand`` yöntemi içinden "
+"erişebilir, böylece ara yöntemlere ihtiyaç duymayabiliriz. (Örneğin "
+"``runIntakeCommand`` yöntemi ``set()`` çağırmak yerine doğrudan motor "
+"sürücüsü nesneleriyle etkileşebilir.) Öte yandan bu ara yöntemler kod "
+"tekrarını azaltabilir ve kapsüllemeyi artırabilir. Bu belgede özetlenen "
+"diğer birçok seçim gibi, bu ödünleşim de duruma göre kişisel tercih "
+"meselesidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:114
+msgid ""
+"Using this new factory method in command groups and button bindings is "
+"highly expressive:"
+msgstr ""
+"Bu yeni fabrika yöntemini komut gruplarında ve düğme bağlamalarında "
+"kullanmak son derece anlatımlıdır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:140
+msgid ""
+"Adding a parameter to the ``runIntakeCommand`` method to provide the exact "
+"percentage to run the intake is easy and allows for even more flexibility."
+msgstr ""
+"``runIntakeCommand`` yöntemine intake'in çalışacağı yüzdeyi tam olarak "
+"belirten bir parametre eklemek kolaydır ve daha da fazla esneklik sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:159
+msgid ""
+"For instance, this code creates a command group that runs the intake "
+"forwards for two seconds, waits for two seconds, and then runs the intake "
+"backwards for five seconds."
+msgstr ""
+"Örneğin bu kod, intake'i iki saniye ileri çalıştıran, iki saniye bekleyen ve"
+" ardından intake'i beş saniye geri çalıştıran bir komut grubu oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:177
+msgid ""
+"This approach is recommended for commands that are conceptually related to "
+"only a single subsystem, and is very concise. However, it doesn't fare well "
+"with commands related to more than one subsystem: passing in other subsystem"
+" objects is unintuitive and can cause race conditions and circular "
+"dependencies, and thus should be avoided. Therefore, this approach is best "
+"suited for single-subsystem commands, and should be used only for those "
+"cases."
+msgstr ""
+"Bu yaklaşım, kavramsal olarak yalnızca tek bir alt sistemle ilişkili "
+"komutlar için önerilir ve çok özdür. Ancak birden fazla alt sistemle "
+"ilişkili komutlarda iyi sonuç vermez: başka alt sistem nesnelerini aktarmak "
+"sezgisel değildir ve yarış koşullarına (race condition) ve döngüsel "
+"bağımlılıklara yol açabilir; bu nedenle bundan kaçınılmalıdır. Dolayısıyla "
+"bu yaklaşım en çok tek alt sistemli komutlara uygundur ve yalnızca bu "
+"durumlarda kullanılmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:180
+msgid "Static Command Factories"
+msgstr "Statik Komut Fabrikaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:182
+msgid ""
+"Instance factory methods work great for single-subsystem commands.  However,"
+" complicated robot actions (like the ones often required during the "
+"autonomous period) typically need to coordinate multiple subsystems at once."
+"  When we want to define an inline command that uses multiple subsystems, it"
+" doesn't make sense for the command factory to live in any single one of "
+"those subsystems.  Instead, it can be cleaner to define the command factory "
+"methods statically in some external class:"
+msgstr ""
+"Örnek fabrika yöntemleri tek alt sistemli komutlar için harika çalışır. "
+"Ancak karmaşık robot eylemlerinin (genellikle otonom periyotta gerekenler "
+"gibi) çoğu zaman birden fazla alt sistemi aynı anda koordine etmesi gerekir."
+" Birden fazla alt sistem kullanan bir satır içi komut tanımlamak "
+"istediğimizde, komut fabrikasının bu alt sistemlerden herhangi birinde yer "
+"alması mantıklı değildir. Bunun yerine komut fabrika yöntemlerini harici bir"
+" sınıfta statik olarak tanımlamak daha temiz olabilir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:184
+msgid ""
+"The ``sequence`` and ``parallel`` static factories construct sequential and "
+"parallel command groups: this is equivalent to the ``andThen`` and "
+"``alongWith`` decorators, but can be more readable. Their use is a matter of"
+" personal preference."
+msgstr ""
+"``sequence`` ve ``parallel`` statik fabrikaları sıralı ve paralel komut "
+"grupları oluşturur: bu, ``andThen`` ve ``alongWith`` dekoratörlerine "
+"eşdeğerdir ama daha okunaklı olabilir. Hangisinin kullanılacağı kişisel "
+"tercih meselesidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:211
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:256
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:278
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:310
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:352
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:384
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:211
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:256
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:278
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:310
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:352
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:384
+msgid "implement C++ version of the above code"
+msgstr "yukarıdaki kodun C++ sürümünü uygula"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:214
+msgid "Non-Static Command Factories"
+msgstr "Statik Olmayan Komut Fabrikaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:215
+msgid ""
+"If we want to avoid the verbosity of adding required subsystems as "
+"parameters to our factory methods, we can instead construct an instance of "
+"our ``AutoRoutines`` class and inject our subsystems through the "
+"constructor:"
+msgstr ""
+"Gerekli alt sistemleri fabrika yöntemlerimize parametre olarak eklemenin "
+"uzunluğundan kaçınmak istiyorsak, bunun yerine ``AutoRoutines`` sınıfımızın "
+"bir örneğini oluşturup alt sistemlerimizi yapıcı aracılığıyla aktarabiliriz:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:258
+msgid ""
+"Then, elsewhere in our code, we can instantiate a single instance of this "
+"class and use it to produce several commands:"
+msgstr ""
+"Ardından kodumuzun başka bir yerinde bu sınıfın tek bir örneğini oluşturup "
+"birkaç komut üretmek için kullanabiliriz:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:281
+msgid "Capturing State in Inline Commands"
+msgstr "Satır İçi Komutlarda Durum Yakalama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:283
+msgid ""
+"Inline commands are extremely concise and expressive, but do not offer "
+"explicit support for commands that have their own internal state (such as a "
+"drivetrain trajectory following command, which may encapsulate an entire "
+"controller).  This is often accomplished by instead writing a Command class,"
+" which will be covered later in this article."
+msgstr ""
+"Satır içi komutlar son derece öz ve anlatımlıdır, ancak kendi iç durumu olan"
+" komutlar (ör. tüm bir denetleyiciyi kapsayabilen bir drivetrain yörünge "
+"takip komutu) için açık bir destek sunmaz. Bu genellikle bunun yerine bir "
+"Command sınıfı yazılarak yapılır; bu, makalenin ilerleyen kısımlarında ele "
+"alınacaktır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:285
+msgid ""
+"However, it is still possible to ergonomically write a stateful command "
+"composition using inline syntax, so long as we are working within a factory "
+"method.  To do so, we declare the state as a method local and \"capture\" it"
+" in our inline definition.  For example, consider the following instance "
+"command factory to turn a drivetrain to a specific angle with a PID "
+"controller:"
+msgstr ""
+"Ancak bir fabrika yöntemi içinde çalıştığımız sürece, satır içi sözdizimiyle"
+" durum barındıran bir komut bileşimini rahatça yazmak yine de mümkündür. "
+"Bunu yapmak için durumu yöntemde yerel bir değişken olarak bildirir ve satır"
+" içi tanımımızda \"yakalarız\". Örneğin bir drivetrain'i bir PID "
+"denetleyicisiyle belirli bir açıya döndürmek için aşağıdaki örnek komut "
+"fabrikasını inceleyin:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:287
+msgid ""
+"The ``Subsystem.run`` and ``Subsystem.runOnce`` factory methods sugar the "
+"creation of a ``RunCommand`` and an ``InstantCommand`` requiring ``this`` "
+"subsystem."
+msgstr ""
+"``Subsystem.run`` ve ``Subsystem.runOnce`` fabrika yöntemleri, ``this`` alt "
+"sistemini gerektiren bir ``RunCommand`` ve ``InstantCommand`` oluşturmayı "
+"kolaylaştırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:312
+msgid ""
+"This pattern works very well in Java so long as the captured state is "
+"\"effectively final\" - i.e., it is never reassigned.  This means that we "
+"cannot directly define and capture primitive types (e.g. `int`, `double`, "
+"`boolean`) - to circumvent this, we need to wrap any state primitives in a "
+"mutable container type (the same way `PIDController` wraps its internal "
+"`kP`, `kI`, and `kD` values)."
+msgstr ""
+"Bu kalıp, yakalanan durum \"fiilen final\" olduğu - yani hiçbir zaman "
+"yeniden atanmadığı - sürece Java'da çok iyi çalışır. Bu, ilkel türleri (ör. "
+"`int`, `double`, `boolean`) doğrudan tanımlayıp yakalayamayacağımız anlamına"
+" gelir - bunu aşmak için ilkel durum değişkenlerini değiştirilebilir bir kap"
+" türüne sarmalamamız gerekir (tıpkı `PIDController`'ın iç `kP`, `kI` ve `kD`"
+" değerlerini sarmalaması gibi)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:315
+msgid "Writing Command Classes"
+msgstr "Komut Sınıfları Yazma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:317
+msgid ""
+"Another possible way to define reusable commands is to write a class that "
+"represents the command.  This is typically done by subclassing either "
+"``Command`` or one of the ``CommandGroup`` classes."
+msgstr ""
+"Yeniden kullanılabilir komutlar tanımlamanın bir başka olası yolu, komutu "
+"temsil eden bir sınıf yazmaktır. Bu genellikle ``Command``'dan veya "
+"``CommandGroup`` sınıflarından birinden alt sınıf türetilerek yapılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:320
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:408
+msgid "Subclassing Command"
+msgstr "Command'dan Alt Sınıf Türetme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:322
+msgid ""
+"Returning to our simple intake command from earlier, we could do this by "
+"creating a new subclass of ``Command`` that implements the necessary "
+"``initialize`` and ``end`` methods."
+msgstr ""
+"Daha önceki basit intake komutumuza dönersek, bunu gerekli ``initialize`` ve"
+" ``end`` yöntemlerini uygulayan yeni bir ``Command`` alt sınıfı oluşturarak "
+"yapabiliriz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:354
+msgid ""
+"This, however, is just as cumbersome as the original repetitive code, if not"
+" more verbose. The only two lines that really matter in this entire file are"
+" the two calls to ``intake.set()``, yet there are over 20 lines of "
+"boilerplate code! Not to mention, doing this for a lot of robot actions "
+"quickly clutters up a robot project with dozens of small files. "
+"Nevertheless, this might feel more \"natural,\" particularly for programmers"
+" who prefer to stick closely to an object-oriented model."
+msgstr ""
+"Ancak bu, en az orijinal tekrarlı kod kadar zahmetlidir, hatta daha uzundur."
+" Bu dosyada gerçekten önemli olan tek iki satır ``intake.set()``'e yapılan "
+"iki çağrıdır, ama 20 satırdan fazla kalıp kod vardır! Üstelik bunu birçok "
+"robot eylemi için yapmak, robot projesini hızla onlarca küçük dosyayla "
+"doldurur. Yine de bu, özellikle nesne yönelimli bir modele sıkı sıkıya bağlı"
+" kalmayı tercih eden programcılar için daha \"doğal\" gelebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:356
+msgid ""
+"This approach should be used for commands with internal state (not subsystem"
+" state!), as the class can have fields to manage said state. It may also be "
+"more intuitive to write commands with complex logic as classes, especially "
+"for those less experienced with command composition. As the command is "
+"detached from any specific subsystem class and the required subsystem "
+"objects are injected through the constructor, this approach deals well with "
+"commands involving multiple subsystems."
+msgstr ""
+"Bu yaklaşım, iç durumu (alt sistem durumu değil!) olan komutlar için "
+"kullanılmalıdır, çünkü sınıf bu durumu yönetecek alanlara sahip olabilir. "
+"Ayrıca karmaşık mantığa sahip komutları sınıf olarak yazmak, özellikle komut"
+" bileşiminde daha az deneyimli olanlar için daha sezgisel olabilir. Komut "
+"herhangi bir alt sistem sınıfından ayrık olduğu ve gerekli alt sistem "
+"nesneleri yapıcı aracılığıyla aktarıldığı için bu yaklaşım birden fazla alt "
+"sistem içeren komutlarla iyi çalışır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:360
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:420
+msgid "Subclassing Command Groups"
+msgstr "Komut Gruplarından Alt Sınıf Türetme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:362
+msgid ""
+"If we wish to write composite commands as their own classes, we may write a "
+"constructor-only subclass of the most exterior group type. For example, an "
+"intake-then-outtake sequence (with single-subsystem commands defined as "
+"instance factory methods) can look like this:"
+msgstr ""
+"Bileşik komutları kendi sınıfları olarak yazmak istersek, en dıştaki grup "
+"türünün yalnızca yapıcıdan oluşan bir alt sınıfını yazabiliriz. Örneğin bir "
+"al-sonra-bırak (intake-then-outtake) dizisi (tek alt sistemli komutlar örnek"
+" fabrika yöntemleri olarak tanımlanmışken) şöyle görünebilir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:386
+msgid ""
+"This is relatively short and minimizes boilerplate. It is also comfortable "
+"to use in a purely object-oriented paradigm and may be more acceptable to "
+"novice programmers. However, it has some downsides. For one, it is not "
+"immediately clear exactly what type of command group this is from the "
+"constructor definition: it is better to define this in a more inline and "
+"expressive way, particularly when nested command groups start showing up. "
+"Additionally, it requires a new file for every single command group, even "
+"when the groups are conceptually related."
+msgstr ""
+"Bu görece kısadır ve kalıp kodu en aza indirir. Tamamen nesne yönelimli bir "
+"paradigmada kullanmak da rahattır ve acemi programcılar için daha kabul "
+"edilebilir olabilir. Ancak bazı dezavantajları vardır. Birincisi, yapıcı "
+"tanımından bunun tam olarak ne tür bir komut grubu olduğu hemen anlaşılmaz: "
+"özellikle iç içe komut grupları ortaya çıkmaya başladığında bunu daha satır "
+"içi ve anlatımlı bir şekilde tanımlamak daha iyidir. Ayrıca, gruplar "
+"kavramsal olarak ilişkili olsa bile her bir komut grubu için yeni bir dosya "
+"gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:388
+msgid ""
+"As with factory methods, state can be defined and captured within the "
+"command group subclass constructor, if necessary."
+msgstr ""
+"Fabrika yöntemlerinde olduğu gibi, gerekirse durum komut grubu alt sınıfının"
+" yapıcısı içinde tanımlanıp yakalanabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:391
+msgid "Summary"
+msgstr "Özet"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:396
+msgid "Approach"
+msgstr "Yaklaşım"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:397
+msgid "Primary Use Case"
+msgstr "Birincil Kullanım Alanı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:398
+msgid "Single-subsystem Commands"
+msgstr "Tek alt sistemli komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:399
+msgid "Multi-subsystem Commands"
+msgstr "Çok alt sistemli komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:400
+msgid "Stateful Commands"
+msgstr "Durum barındıran komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:401
+msgid "Complex Logic Commands"
+msgstr "Karmaşık mantıklı komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:402
+msgid "Instance Factory Methods"
+msgstr "Örnek Fabrika Yöntemleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:403
+msgid "Single-subsystem commands"
+msgstr "Tek alt sistemli komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:404
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:412
+msgid "Excels at them"
+msgstr "Bunda çok başarılıdır"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:405
+msgid "No"
+msgstr "Hayır"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:406
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:418
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:424
+msgid "Yes, but must obey capture rules"
+msgstr "Evet, ancak yakalama kurallarına uymalıdır"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:407
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:416
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:417
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:419
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:422
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:423
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:425
+msgid "Yes"
+msgstr "Evet"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:409
+msgid "Stateful commands"
+msgstr "Durum barındıran komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:410
+msgid "Very verbose"
+msgstr "Çok uzun"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:411
+msgid "Relatively verbose"
+msgstr "Görece uzun"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:413
+msgid "Yes; may be more natural than other approaches"
+msgstr "Evet; diğer yaklaşımlardan daha doğal olabilir"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:414
+msgid "Static and Instance Command Factories"
+msgstr "Statik ve Örnek Komut Fabrikaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:415
+msgid "Multi-subsystem commands"
+msgstr "Çok alt sistemli komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/organizing-command-based.rst:421
+msgid "Multi-subsystem command groups"
+msgstr "Çok alt sistemli komut grupları"

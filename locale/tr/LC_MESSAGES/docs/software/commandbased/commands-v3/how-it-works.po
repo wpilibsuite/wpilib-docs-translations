@@ -3,16 +3,277 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:2
+msgid "How the Scheduler Works"
+msgstr "Zamanlayıcı Nasıl Çalışır"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:4
+msgid ""
+"The ``Scheduler`` is the heart of the commands library. It manages the "
+"lifecycle of commands, processes triggers, tracks scopes, and ensures that "
+"mechanisms are only used by one command at a time. The scheduler runs "
+"periodically, typically every 20 ms from ``robotPeriodic()``, and follows a "
+"specific sequence of phases."
+msgstr ""
+"``Scheduler``, komut kütüphanesinin kalbidir. Komutların yaşam döngüsünü "
+"yönetir, tetikleyicileri işler, kapsamları (scope) takip eder ve "
+"mekanizmaların aynı anda yalnızca bir komut tarafından kullanılmasını "
+"sağlar. Zamanlayıcı periyodik olarak, genellikle ``robotPeriodic()``'den her"
+" 20 ms'de bir çalışır ve belirli bir aşama sırasını izler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:6
+msgid ""
+"The scheduler does not run commands on separate operating-system threads. "
+"Each command runs until it finishes or reaches a coroutine yield point. This"
+" keeps command behavior deterministic, but it also means command code must "
+"yield regularly so other commands, triggers, and periodic robot logic can "
+"run."
+msgstr ""
+"Zamanlayıcı komutları ayrı işletim sistemi iş parçacıklarında çalıştırmaz. "
+"Her komut bitene veya bir coroutine yield noktasına ulaşana kadar çalışır. "
+"Bu, komut davranışını deterministik tutar; ancak aynı zamanda diğer "
+"komutların, tetikleyicilerin ve periyodik robot mantığının çalışabilmesi "
+"için komut kodunun düzenli olarak yield etmesi gerektiği anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:8
+msgid ""
+"The commands framework is designed for single-threaded use. Commands should "
+"be scheduled and canceled from the same thread that runs the scheduler, and "
+"commands should not be run in virtual threads. Normal concurrency tools such"
+" as locks and atomics do not make coroutine commands safe to use from "
+"multiple threads."
+msgstr ""
+"Komut çerçevesi tek iş parçacıklı kullanım için tasarlanmıştır. Komutlar, "
+"zamanlayıcıyı çalıştıran iş parçacığından zamanlanmalı ve iptal edilmeli, "
+"sanal iş parçacıklarında çalıştırılmamalıdır. Kilitler ve atomik işlemler "
+"gibi olağan eşzamanlılık araçları, coroutine komutlarını birden fazla iş "
+"parçacığından kullanmayı güvenli hâle getirmez."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:11
+msgid "Scheduler Phases"
+msgstr "Zamanlayıcı Aşamaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:14
+msgid "Phase 1: Cleanup"
+msgstr "1. Aşama: Temizlik"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:16
+msgid ""
+"In the cleanup phase, the scheduler removes any trigger bindings or custom "
+"periodic functions that are no longer active. This happens when the "
+":doc:`scopes` in which they were created (such as a command or an opmode) "
+"has finished or exited."
+msgstr ""
+"Temizlik aşamasında zamanlayıcı, artık etkin olmayan tetikleyici "
+"bağlamalarını veya özel periyodik fonksiyonları kaldırır. Bu, "
+"oluşturuldukları :doc:`scopes` (ör. bir komut veya bir opmode) bittiğinde "
+"veya çıktığında olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:18
+msgid ""
+"Cleanup is what prevents old bindings from continuing to affect the robot "
+"after the context that created them is gone. When a scoped trigger binding "
+"is removed, the command attached to that binding is canceled as well."
+msgstr ""
+"Temizlik, eski bağlamaların, onları oluşturan bağlam ortadan kalktıktan "
+"sonra robotu etkilemeye devam etmesini önleyen şeydir. Kapsamlı bir "
+"tetikleyici bağlaması kaldırıldığında, o bağlamaya bağlı komut da iptal "
+"edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:21
+msgid "Phase 2: Sideloads"
+msgstr "2. Aşama: Sideload'lar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:23
+msgid ""
+"Sideloads are custom periodic functions that are registered with the "
+"scheduler but are not commands. These functions are run once every scheduler"
+" cycle. They are useful for tasks that need to happen regardless of which "
+"commands are running, such as updating telemetry or processing sensor data."
+msgstr ""
+"Sideload'lar, zamanlayıcıya kaydedilen ancak komut olmayan özel periyodik "
+"fonksiyonlardır. Bu fonksiyonlar her zamanlayıcı çevriminde bir kez "
+"çalıştırılır. Telemetriyi güncellemek veya sensör verilerini işlemek gibi "
+"hangi komutların çalıştığından bağımsız olarak yapılması gereken işler için "
+"kullanışlıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:25
+msgid ""
+"Because sideloads are not commands, they do not own mechanisms and should "
+"not be used as a back door for actuator control. Hardware-changing behavior "
+"belongs in commands so the requirement system can reason about conflicts."
+msgstr ""
+"Sideload'lar komut olmadığından mekanizmalara sahip olmazlar ve eyleyici "
+"kontrolü için bir arka kapı olarak kullanılmamalıdırlar. Donanımı değiştiren"
+" davranış, gereksinim sisteminin çakışmaları değerlendirebilmesi için "
+"komutlara aittir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:28
+msgid "Phase 3: Scheduling"
+msgstr "3. Aşama: Zamanlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:30
+msgid "The scheduling phase is where most of the decision making happens:"
+msgstr "Karar verme işinin çoğu zamanlama aşamasında gerçekleşir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:32
+msgid ""
+"**Poll Triggers**: The scheduler polls all active trigger bindings. "
+"Depending on the trigger state and the binding type (e.g., ``onTrue``, "
+"``whileTrue``), commands may be added to the pending set or running commands"
+" may be canceled."
+msgstr ""
+"**Tetikleyicileri Yokla**: Zamanlayıcı tüm etkin tetikleyici bağlamalarını "
+"yoklar. Tetikleyici durumuna ve bağlama türüne (ör. ``onTrue``, "
+"``whileTrue``) bağlı olarak komutlar bekleyen kümeye eklenebilir veya "
+"çalışan komutlar iptal edilebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:33
+msgid ""
+"**Schedule Default Commands**: For every mechanism that does not have a "
+"command currently requiring it, the scheduler adds its default command to "
+"the pending set."
+msgstr ""
+"**Varsayılan Komutları Zamanla**: O anda kendisini gerektiren bir komut "
+"olmayan her mekanizma için zamanlayıcı, o mekanizmanın varsayılan komutunu "
+"bekleyen kümeye ekler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:34
+msgid ""
+"**Promote Scheduled Commands**: The scheduler looks at all commands in the "
+"pending set and decides which ones should start running. If a pending "
+"command requires a mechanism currently owned by a running command, the "
+"scheduler compares their priorities:"
+msgstr ""
+"**Zamanlanmış Komutları Yükselt**: Zamanlayıcı bekleyen kümedeki tüm "
+"komutlara bakar ve hangilerinin çalışmaya başlaması gerektiğine karar verir."
+" Bekleyen bir komut, o anda çalışan bir komutun sahip olduğu bir mekanizmayı"
+" gerektiriyorsa zamanlayıcı öncelikleri karşılaştırır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:36
+msgid ""
+"If the pending command has **higher priority**, the running command is "
+"interrupted and the pending command starts."
+msgstr ""
+"Bekleyen komutun önceliği **daha yüksekse**, çalışan komut kesintiye "
+"uğratılır ve bekleyen komut başlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:37
+msgid ""
+"If they have the **same priority**, the pending command interrupts the "
+"running one; newly scheduled commands win ties."
+msgstr ""
+"Öncelikleri **eşitse**, bekleyen komut çalışanı kesintiye uğratır; eşitlik "
+"durumunda yeni zamanlanan komutlar kazanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:38
+msgid ""
+"If the pending command has **lower priority**, it is discarded and does not "
+"start."
+msgstr "Bekleyen komutun önceliği **daha düşükse**, atılır ve başlamaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:40
+msgid ""
+"Commands in the pending set have been requested, but they have not "
+"necessarily started. A command can be scheduled by a trigger and still fail "
+"to run if it loses a priority conflict. This distinction is useful when "
+"reading telemetry: \"scheduled\" means \"queued for consideration\", while "
+"\"mounted\" means \"started running\"."
+msgstr ""
+"Bekleyen kümedeki komutlar talep edilmiştir, ancak mutlaka başlamış "
+"değildir. Bir komut bir tetikleyici tarafından zamanlanabilir ve bir öncelik"
+" çakışmasını kaybederse yine de çalışmayabilir. Bu ayrım telemetriyi okurken"
+" yararlıdır: \"scheduled\" (zamanlanmış) \"değerlendirme için sıraya "
+"alınmış\", \"mounted\" (bağlanmış) ise \"çalışmaya başlamış\" demektir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:43
+msgid "Phase 4: Execution"
+msgstr "4. Aşama: Yürütme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:45
+msgid ""
+"In the final phase, the scheduler iterates through all running commands and "
+"gives each one a chance to execute."
+msgstr ""
+"Son aşamada zamanlayıcı çalışan tüm komutları dolaşır ve her birine yürütme "
+"fırsatı verir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:47
+msgid ""
+"**Mounting**: Before a command runs, its coroutine is mounted. This sets up "
+"the execution context and unthaws the coroutine's stack and register data."
+msgstr ""
+"**Bağlama (Mounting)**: Bir komut çalışmadan önce coroutine'i bağlanır. Bu, "
+"yürütme bağlamını kurar ve coroutine'in yığın ve yazmaç verilerini çözer."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:48
+msgid ""
+"**Running**: The command's logic executes until it either finishes or calls "
+"a yielding method (like ``coroutine.yield()`` or ``await()``)."
+msgstr ""
+"**Çalıştırma**: Komutun mantığı, bitene veya yield eden bir yöntemi "
+"(``coroutine.yield()`` veya ``await()`` gibi) çağırana kadar yürütülür."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:49
+msgid ""
+"**Completion**: If the command finishes, it is removed from the running set "
+"and its requirements are released."
+msgstr ""
+"**Tamamlanma**: Komut biterse çalışan kümeden çıkarılır ve gereksinimleri "
+"serbest bırakılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:50
+msgid ""
+"**Yielding**: If the command yields, it remains in the running set and will "
+"resume from the yield point in the next scheduler cycle."
+msgstr ""
+"**Yield**: Komut yield ederse çalışan kümede kalır ve sonraki zamanlayıcı "
+"çevriminde yield noktasından devam eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:52
+msgid ""
+"Commands are run in reverse order of their scheduling (from newest to "
+"oldest). This allows parent commands to resume in the same loop cycle that "
+"an awaited child command completes, minimizing latency in nested command "
+"structures."
+msgstr ""
+"Komutlar zamanlanma sıralarının tersine (en yeniden en eskiye) çalıştırılır."
+" Bu, beklenen bir alt komutun tamamlandığı aynı döngü çevriminde üst "
+"komutların devam etmesini sağlar ve iç içe komut yapılarındaki gecikmeyi en "
+"aza indirir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/how-it-works.rst:54
+msgid ""
+"If a command completes naturally, its requirements are released and a "
+"``Completed`` event is emitted. If it is canceled because a conflicting "
+"command took over a mechanism, an ``Interrupted`` event is emitted before "
+"the ``Canceled`` event. If command code throws an exception, the scheduler "
+"emits ``CompletedWithError`` and the exception still propagates; event "
+"listeners can log the failure, but they cannot suppress it, and the robot "
+"program will crash."
+msgstr ""
+"Bir komut doğal yoldan tamamlanırsa gereksinimleri serbest bırakılır ve bir "
+"``Completed`` olayı yayınlanır. Çakışan bir komut bir mekanizmayı devraldığı"
+" için iptal edilirse ``Canceled`` olayından önce bir ``Interrupted`` olayı "
+"yayınlanır. Komut kodu bir istisna fırlatırsa zamanlayıcı "
+"``CompletedWithError`` yayınlar ve istisna yine de yayılır; olay "
+"dinleyicileri hatayı günlüğe kaydedebilir ama bastıramaz ve robot programı "
+"çöker."

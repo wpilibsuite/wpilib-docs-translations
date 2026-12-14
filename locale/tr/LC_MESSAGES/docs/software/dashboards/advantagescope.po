@@ -5,21 +5,45 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2023-12-15 04:04+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:2
+msgid "AdvantageScope"
+msgstr "AdvantageScope"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:4
+msgid ""
+"AdvantageScope is a data visualization tool for :doc:`NetworkTables "
+"</docs/software/networktables/networktables-intro>`, :doc:`WPILib data logs "
+"</docs/software/telemetry/datalog>`, and :doc:`Driver Station logs "
+"</docs/software/firstdriverstation/first-driver-station-log-viewer>`. It is "
+"a programmer's tool (rather than a competition dashboard) and can be used to"
+" debug real or simulated robot code from a log file or live over the "
+"network."
+msgstr ""
+"AdvantageScope; :doc:`NetworkTables "
+"</docs/software/networktables/networktables-intro>`, :doc:`WPILib data logs "
+"</docs/software/telemetry/datalog>` ve :doc:`Driver Station logs "
+"</docs/software/firstdriverstation/first-driver-station-log-viewer>` için "
+"bir veri görselleştirme aracıdır. Bir programcı aracıdır (yarışma "
+"dashboard'u değil) ve gerçek veya simüle edilmiş robot kodunda bir log "
+"dosyasından ya da ağ üzerinden canlı olarak hata ayıklamak için "
+"kullanılabilir."
 
 #: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:6
 msgid ""
@@ -35,3 +59,64 @@ msgstr ""
 ":guilabel:`AdvantageScope`'u seçiniz. Ayrıca, desteklenen herhangi bir "
 "günlük dosyasını standart bir dosya gezgini kullanarak AdvantageScope'da  "
 "açabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:8
+msgid ""
+"Detailed documentation for AdvantageScope can be found `here "
+"<https://docs.advantagescope.org>`__. It is also available offline by "
+"clicking the book icon in the tab bar."
+msgstr ""
+"AdvantageScope'a dair detaylı dokümantasyona `buradan "
+"<https://docs.advantagescope.org>`__ ulaşabilirsiniz. Dokümantasyona sekme "
+"çubuğundaki kitap ikonuna tıklayarak çevrimdışı da erişebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:10
+msgid "The capabilities of AdvantageScope include:"
+msgstr "AdvantageScope aşağıdaki özellikleri içermektedir:"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:12
+msgid "Display of numeric, textual, and boolean data in graphs and tables"
+msgstr ""
+"Sayısal, metinsel ve boolean verilerin grafikler ve tablolarda gösterimi"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:13
+msgid ""
+"Visualization of pose and mechanism data in 2D and 3D, including custom 3D "
+"robot models"
+msgstr ""
+"Özel 3D robot modelleri dahil, pose ve mekanizma verilerinin 2D ve 3D olarak"
+" görselleştirilmesi"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:14
+msgid ""
+"Automatic synchronization of data sources, including various types of log "
+"files and match videos"
+msgstr ""
+"Çeşitli log dosyası türleri ve maç videoları dahil veri kaynaklarının "
+"otomatik senkronizasyonu"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:15
+msgid ""
+"Specialized displays for joysticks, swerve module states, and console text"
+msgstr ""
+"Joystick'ler, swerve modül durumları ve konsol metni için özel gösterimler"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:16
+msgid "Analysis of numeric fields using histograms and statistical measures"
+msgstr ""
+"Histogramlar ve istatistiksel ölçütler kullanarak sayısal alanların "
+"incelemesi"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:17
+msgid "Multiple export options, including CSV, and WPILib data logs"
+msgstr ""
+"CSV ve WPILib günlük dosyaları dahil olmak üzere çeşitli dışa aktarım "
+"seçenekleri"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/advantagescope.rst:19
+msgid ""
+"Screenshot of an AdvantageScope window displaying a line graph, a list of "
+"fields, and a series of miscellaneous tabs."
+msgstr ""
+"Bir çizgi grafiği, bir alanlar listesi ve çeşitli sekmeleri gösteren "
+"AdvantageScope penceresinin ekran görüntüsü."

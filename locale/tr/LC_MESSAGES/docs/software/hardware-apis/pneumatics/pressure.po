@@ -3,16 +3,158 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Ornek <ornekdenizz@gmail.com>, 2023
+# Çağan Uslu, 2023
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-08-27 04:06+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:2
+msgid "Generating and Storing Pressure"
+msgstr "Basınç Oluşturma ve Saklama"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:4
+msgid ""
+"Pressure is created using a pneumatic compressor and stored in pneumatic "
+"tanks. The compressor must be on the robot and powered by the robot's "
+"pneumatics module. The \"Closed Loop\" mode on the Compressor is enabled by "
+"default, and it is *not* recommended that teams change this setting. When "
+"closed loop control is enabled the pneumatic module will automatically turn "
+"the compressor on when the digital pressure switch is closed (below the "
+"pressure threshold) and turn it off when the pressure switch is open "
+"(~120PSI). When closed loop control is disabled the compressor will not be "
+"turned on. Using the ``Compressor`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/Compressor.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_compressor.html>`__)"
+" class, users can query the status of the compressor. The state (currently "
+"on or off), pressure switch state, and compressor current can all be queried"
+" from the Compressor object, as shown by the following code from the "
+"Solenoid example project (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/snippets/solenoid>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/snippets/Solenoid>`__):"
+msgstr ""
+"Basınç bir pnömatik kompresörle oluşturulur ve pnömatik tanklarda depolanır."
+" Kompresör robotun üzerinde olmalı ve robotun pnömatik modülü tarafından "
+"beslenmelidir. Kompresördeki \"Closed Loop\" modu varsayılan olarak etkindir"
+" ve takımların bu ayarı değiştirmesi *önerilmez*. Kapalı döngü kontrolü "
+"etkinken pnömatik modül, dijital basınç anahtarı kapalıyken (basınç eşiğinin"
+" altında) kompresörü otomatik olarak açar ve basınç anahtarı açıkken "
+"(~120PSI) kapatır. Kapalı döngü kontrolü devre dışıyken kompresör açılmaz. "
+"``Compressor`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/Compressor.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_compressor.html>`__)"
+" sınıfını kullanarak kullanıcılar kompresörün durumunu sorgulayabilir. Durum"
+" (şu anda açık veya kapalı), basınç anahtarı durumu ve kompresör akımı, "
+"Solenoid örnek projesindeki (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/snippets/solenoid>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/snippets/Solenoid>`__)"
+" aşağıdaki kodda gösterildiği gibi Compressor nesnesinden sorgulanabilir:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:6
+msgid ""
+"The Compressor object is only needed if you want the ability to turn off the"
+" compressor, change the pressure sensor (PH only), or query compressor "
+"status."
+msgstr ""
+"Compressor nesnesine yalnızca kompresörü kapatabilmek, basınç sensörünü "
+"değiştirmek (yalnızca PH) veya kompresör durumunu sorgulamak istiyorsanız "
+"ihtiyaç vardır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:8
+msgid "Construct a ``Compressor`` object:"
+msgstr "Bir ``Compressor`` nesnesi oluşturun:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:0
+msgid "REV Pneumatic Hub (PH)"
+msgstr "REV Pneumatic Hub (PH)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:0
+msgid "C++ (Header)"
+msgstr "C++ (Header)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:0
+msgid "CTRE Pneumatics Control Module (PCM)"
+msgstr "CTRE Pneumatics Control Module (PCM)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:46
+msgid "Querying compressor current and state:"
+msgstr "Kompresör akımını ve durumunu sorgulama:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:0
+msgid "C++ (Source)"
+msgstr "C++ (Kaynak)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:65
+msgid ""
+"Enable/disable digital closed-loop compressor control (enabled by default):"
+msgstr ""
+"Dijital kapalı döngü kompresör kontrolünü etkinleştirme/devre dışı bırakma "
+"(varsayılan olarak etkin):"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:83
+msgid ""
+"The Pneumatic Hub also has methods for enabling compressor control using the"
+" REV Analog Pressure Sensor:"
+msgstr ""
+"Pneumatic Hub'da ayrıca REV Analog Basınç Sensörü kullanarak kompresör "
+"kontrolünü etkinleştirmeye yönelik yöntemler vardır:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:103
+msgid "Pressure Transducers"
+msgstr "Basınç Sensörleri (Transducer)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:105
+msgid ""
+"A pressure transducer is a sensor where analog voltage is proportional to "
+"the measured pressure."
+msgstr ""
+"Basınç dönüştürücü (transducer), analog geriliminin ölçülen basınçla "
+"orantılı olduğu bir sensördür."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:108
+msgid "Pneumatic Hub"
+msgstr "Pneumatic Hub"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:110
+msgid ""
+"The Pneumatic Hub has analog inputs that may be used to read a pressure "
+"transducer using the Compressor class."
+msgstr ""
+"Pneumatic Hub'da, Compressor sınıfını kullanarak bir basınç dönüştürücüyü "
+"okumak için kullanılabilecek analog girişler vardır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:138
+msgid "roboRIO"
+msgstr "roboRIO"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/pressure.rst:140
+msgid ""
+"A pressure transducer can be connected to the Analog Input ports on the "
+"roboRIO, and can be read by the ``AnalogInput`` or ``AnalogPotentiometer`` "
+"classes in WPILib."
+msgstr ""
+"Bir basınç dönüştürücü roboRIO'daki Analog Giriş portlarına bağlanabilir ve "
+"WPILib'deki ``AnalogInput`` veya ``AnalogPotentiometer`` sınıflarıyla "
+"okunabilir."

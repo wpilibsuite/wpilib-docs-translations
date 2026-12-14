@@ -4,19 +4,19 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Doruk Akdoğan, 2022
 # Lal Serdaroğlu, 2022
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-22 04:24+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -38,6 +38,10 @@ msgstr ""
 "olarak yüklenir. Ana WPILibPi Web Kullanıcı Arayüzünün gezinme çubuğundaki "
 "Romi sekmesine tıklayarak erişilebilir."
 
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:6
+msgid "Accessing the Romi Web UI"
+msgstr "Romi Web Arayüzüne Erişim"
+
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:9
 msgid ""
 "The rest of this section will walk through the various parts of the Romi Web"
@@ -49,6 +53,10 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:12
 msgid "Background Service Status"
 msgstr "Arka Plan Hizmet Durumu"
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:14
+msgid "Romi Background Service Status"
+msgstr "Romi Arka Plan Hizmet Durumu"
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:17
 msgid ""
@@ -82,7 +90,7 @@ msgid ""
 "firmware on the Romi 32U4 board is compatible with the current version of "
 "the web service."
 msgstr ""
-"Bu bölüm, hizmet sürümü, pil voltajı ve Romi 32U4 kartında şu anda yüklü "
+"Bu bölüm, hizmet sürümü, akü voltajı ve Romi 32U4 kartında şu anda yüklü "
 "olan ürün yazılımının web hizmetinin mevcut sürümü ile uyumlu olup olmadığı "
 "dahil olmak üzere Romi hakkında bilgi sağlar."
 
@@ -91,8 +99,8 @@ msgid ""
 "If the firmware is not compatible, see the section on :doc:`Imaging your "
 "Romi </docs/romi-robot/imaging-romi>`"
 msgstr ""
-"Donanım yazılımı uyumlu değilse, şu bölüme bakın :doc:`Imaging your Romi "
-"</docs/romi-robot/imaging-romi>'nizi görüntüleme ''"
+"Donanım yazılımı uyumlu değilse :doc:`Romi'nize imaj yükleme </docs/romi-"
+"robot/imaging-romi>` bölümüne bakın."
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:32
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:34
@@ -107,6 +115,21 @@ msgid ""
 msgstr ""
 "Raspberry Pi'nin bu bölümün çalışması için **Writable- Yazılabilir ** "
 "modunda olması gerekir."
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:39
+msgid ""
+"The Romi WPILibPi image ships with the latest (at publication time) version "
+"of the Romi web service. To support upgrading to newer versions of the Romi "
+"web service, this section allows users to upload a pre-built bundle that can"
+" be obtained via the Romi web service `GitHub releases page "
+"<https://github.com/wpilibsuite/wpilib-ws-robot-romi/releases>`__."
+msgstr ""
+"Romi WPILibPi imajı, Romi web hizmetinin (yayın tarihindeki) en son "
+"sürümüyle birlikte gelir. Romi web hizmetinin daha yeni sürümlerine "
+"yükseltmeyi desteklemek için bu bölüm, kullanıcıların Romi web hizmetinin "
+"`GitHub sürümler sayfasından <https://github.com/wpilibsuite/wpilib-ws-"
+"robot-romi/releases>`__ edinilebilecek önceden derlenmiş bir paketi "
+"yüklemesine olanak tanır."
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:41
 msgid ""
@@ -134,6 +157,20 @@ msgid ""
 msgstr ""
 "Bu bölüm, kullanıcıların Romi üzerindeki 5 harici GPIO kanalını "
 "yapılandırmasına olanak tanır."
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:53
+msgid ""
+"To change the configuration of a GPIO channel, select an appropriate option "
+"from the dropdown lists. All channels (with the exception of EXT 0) support "
+"Digital IO, Analog In and :term:`PWM` as channel types. Once the appropriate"
+" selections are made, click on :guilabel:`Save External IO Configuration`. "
+"The web service will then restart and pick up the new IO configuration."
+msgstr ""
+"Bir GPIO kanalının yapılandırmasını değiştirmek için açılır listelerden "
+"uygun bir seçenek seçin. Tüm kanallar (EXT 0 hariç) kanal türü olarak "
+"Digital IO, Analog In ve :term:`PWM`'yi destekler. Uygun seçimler "
+"yapıldıktan sonra :guilabel:`Save External IO Configuration`'a tıklayın. Web"
+" hizmeti daha sonra yeniden başlar ve yeni IO yapılandırmasını alır."
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:55
 msgid ""
@@ -236,15 +273,27 @@ msgstr ""
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:91
 msgid "Enable :guilabel:`Writable` in the top menu."
-msgstr "Üst menüde :guilabel:`Yazılabilir` seçeneğini etkinleştirin."
+msgstr "Üst menüde :guilabel:`Writable` seçeneğini etkinleştirin."
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:93
+msgid "Enabling writable mode in the romi UI"
+msgstr "Romi kullanıcı arayüzünde yazılabilir modu etkinleştirme"
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:96
 msgid "Click on :guilabel:`Network Settings`."
-msgstr ":guilabel:`Ağ Ayarları`na tıklayın."
+msgstr ":guilabel:`Network Settings`'na tıklayın."
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:98
+msgid "Selecting Network Settings in the UI"
+msgstr "Kullanıcı Arayüzünde Ağ Ayarlarını Seçme"
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:101
 msgid "The following network settings must be applied:"
 msgstr "Aşağıdaki ağ ayarları uygulanmalıdır:"
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:103
+msgid "Picture of the necessary romi options listed below"
+msgstr "Aşağıda listelenen gerekli romi seçeneklerinin resmi"
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:106
 msgid "**Ethernet**: DHCP"
@@ -295,6 +344,16 @@ msgstr "Romi'ye Ethernet"
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:120
 msgid "Reimage the Romi"
 msgstr "Romi'yi yeniden şekillendirin"
+
+#: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:122
+msgid ""
+"Some restricted networks can interfere with the hostname of the Romi "
+"resolving, you can work around this by using `Angry IP Scanner "
+"<https://angryip.org/>`__ to find the IP address."
+msgstr ""
+"Bazı kısıtlı ağlar Romi'nin ana bilgisayar adının çözümlenmesini "
+"engelleyebilir; IP adresini bulmak için `Angry IP Scanner "
+"<https://angryip.org/>`__'ı kullanarak bu sorunu aşabilirsiniz."
 
 #: ../../wpilib-docs/source/docs/romi-robot/web-ui.rst:124
 msgid ""

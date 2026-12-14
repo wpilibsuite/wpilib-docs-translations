@@ -3,16 +3,261 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2023
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-10-13 16:07+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:2
+msgid "XRP Hardware, Assembly, and Imaging"
+msgstr "XRP Donanımı, Montajı ve Görüntü Yükleme"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:4
+msgid ""
+"To get started with the XRP, you will need to have the necessary hardware."
+msgstr "XRP ile başlamak için gerekli donanıma sahip olmanız gerekir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:6
+msgid ""
+"XRP Kit `from SparkFun <https://www.sparkfun.com/experiential-robotics-"
+"platform-xrp-kit.html>`__ or `from DigiKey "
+"<https://www.digikey.com/en/products/detail/sparkfun-"
+"electronics/28009/262663824>`__ - Available at a discount for educational "
+"institutions or FIRST teams. See individual vendors for details."
+msgstr ""
+"XRP Kiti `from SparkFun <https://www.sparkfun.com/experiential-robotics-"
+"platform-xrp-kit.html>`__ veya `from DigiKey "
+"<https://www.digikey.com/en/products/detail/sparkfun-"
+"electronics/28009/262663824>`__ - Eğitim kurumları veya FIRST takımları için"
+" indirimli olarak mevcuttur. Ayrıntılar için ilgili satıcılara bakın."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:7
+msgid ""
+"`USB-C cable <https://www.amazon.com/dp/B01GGKYN0A>`__. Beta versions of XRP"
+" use a `Micro-USB cable <https://www.amazon.com/dp/B07232M876>`__ - Ensure "
+"that this is a data cable"
+msgstr ""
+"`USB-C cable <https://www.amazon.com/dp/B01GGKYN0A>`__. XRP'nin beta "
+"sürümleri `Micro-USB cable <https://www.amazon.com/dp/B07232M876>`__ "
+"kullanır - Bunun bir veri kablosu olduğundan emin olun"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:8
+msgid ""
+"`4 AA batteries <https://www.amazon.com/gp/product/B07TW9T8JW/>`__ - "
+"Rechargeable (`example <https://www.amazon.com/AmazonBasics-AA-High-"
+"Capacity-Rechargeable-4-Pack/dp/B081FF82RK>`__) is best (don't forget the "
+"charger)"
+msgstr ""
+"`4 AA batteries <https://www.amazon.com/gp/product/B07TW9T8JW/>`__ - Şarj "
+"edilebilir olanlar (`example <https://www.amazon.com/AmazonBasics-AA-High-"
+"Capacity-Rechargeable-4-Pack/dp/B081FF82RK>`__) en iyisidir (şarj cihazını "
+"unutmayın)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:11
+msgid "Assembly"
+msgstr "Montaj"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:15
+msgid ""
+"See the assembly instructions on the `XRP User Guide "
+"<https://xrpusersguide.readthedocs.io/en/latest/course/building.html>`__."
+msgstr ""
+"`XRP User Guide "
+"<https://xrpusersguide.readthedocs.io/en/latest/course/building.html>`__'ndaki"
+" montaj talimatlarına bakın."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:17
+msgid ""
+"You should follow the instructions up to and including the point where the "
+"XRP arm is mounted to the servo."
+msgstr ""
+"Talimatları, XRP kolunun servoya monte edildiği noktaya kadar (bu nokta "
+"dahil) izlemelisiniz."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:20
+msgid "Imaging your XRP"
+msgstr "XRP'nize Görüntü Yükleme"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:22
+msgid ""
+"The XRP uses a Raspberry Pi Pico W as its main processor. A special firmware"
+" will need to be installed so that the robot operates properly."
+msgstr ""
+"XRP ana işlemci olarak bir Raspberry Pi Pico W kullanır. Robotun düzgün "
+"çalışması için özel bir firmware'in kurulması gerekir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:25
+msgid "Download"
+msgstr "İndirme"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:27
+msgid ""
+"There are different firmware versions for each version of the XRP robot. Use"
+" `this link "
+"<https://docs.sparkfun.com/SparkFun_XRP_Controller/introduction/>`__ to "
+"identify which one you have."
+msgstr ""
+"XRP robotunun her sürümü için farklı firmware sürümleri vardır. Hangisine "
+"sahip olduğunuzu belirlemek için `this link "
+"<https://docs.sparkfun.com/SparkFun_XRP_Controller/introduction/>`__ "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:29
+msgid ""
+"The XRP firmware must be downloaded and written to the Pico W. Click on "
+"``Assets`` at the bottom of the description to see the available image "
+"files:"
+msgstr ""
+"XRP firmware'i indirilip Pico W'ye yazılmalıdır. Mevcut görüntü dosyalarını "
+"görmek için açıklamanın altındaki ``Assets``'e tıklayın:"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:31
+msgid ""
+"`XRP-WPILib Firmware <https://github.com/wpilibsuite/xrp-wpilib-"
+"firmware/releases>`__"
+msgstr ""
+"`XRP-WPILib Firmware <https://github.com/wpilibsuite/xrp-wpilib-"
+"firmware/releases>`__"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:33
+msgid ""
+"Beta versions of the XRP have 'Beta' in the name of the file. V1 releases do"
+" not. If you choose the wrong one it will simply not be installed, just "
+"return and download the correct one."
+msgstr ""
+"XRP'nin beta sürümlerinin dosya adında 'Beta' bulunur. V1 sürümlerinde "
+"bulunmaz. Yanlış olanı seçerseniz basitçe kurulmaz; geri dönüp doğru olanı "
+"indirmeniz yeterlidir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:36
+msgid "Imaging"
+msgstr "İmaj Atma"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:38
+msgid "To image the XRP, perform the following steps:"
+msgstr "XRP'ye görüntü yüklemek için şu adımları uygulayın:"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:40
+msgid ""
+"Plug the XRP into your computer with a Micro-USB cable. You should see a red"
+" power LED that lights up."
+msgstr ""
+"XRP'yi bir Micro-USB kablosuyla bilgisayarınıza takın. Yanan kırmızı bir güç"
+" LED'i görmelisiniz."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:42
+msgid ""
+"While holding the ``BOOTSEL`` button (the white button on the green Pico W, "
+"near the USB connector), quickly press the reset button (circled below), and"
+" then release the ``BOOTSEL`` button."
+msgstr ""
+"``BOOTSEL`` düğmesini (yeşil Pico W üzerinde, USB konektörünün yakınındaki "
+"beyaz düğme) basılı tutarken reset düğmesine (aşağıda daire içine alınmış) "
+"hızlıca basın ve ardından ``BOOTSEL`` düğmesini bırakın."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:44
+msgid "XRP Reset button"
+msgstr "XRP Reset düğmesi"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:47
+msgid ""
+"The board will temporarily disconnect from your computer, and then reconnect"
+" as a USB storage device named ``RPI-RP2``."
+msgstr ""
+"Kart geçici olarak bilgisayarınızla bağlantısını keser ve ardından ``RPI-"
+"RP2`` adlı bir USB depolama cihazı olarak yeniden bağlanır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:49
+msgid ""
+"Drag the ``.uf2`` firmware file into the ``RPI-RP2`` drive, and it will "
+"automatically update the firmware."
+msgstr ""
+"``.uf2`` firmware dosyasını ``RPI-RP2`` sürücüsüne sürükleyin; firmware "
+"otomatik olarak güncellenir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:51
+msgid ""
+"Once complete, the ``RPI-RP2`` USB storage device will disconnect. At this "
+"point, you can disconnect the XRP board from your computer and run it off "
+"battery power."
+msgstr ""
+"Tamamlandığında ``RPI-RP2`` USB depolama cihazının bağlantısı kesilir. Bu "
+"noktada XRP kartını bilgisayarınızdan ayırıp akü gücüyle "
+"çalıştırabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:54
+msgid "First Boot"
+msgstr "İlk Açılış"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:56
+msgid "Perform the following steps to get your XRP ready for use:"
+msgstr "XRP'nizi kullanıma hazırlamak için şu adımları uygulayın:"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:58
+msgid "Ensure that you have 4 AA batteries installed"
+msgstr "4 adet AA pilin takılı olduğundan emin olun"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:60
+msgid ""
+"Turn the XRP on by sliding the power switch (circled below) on the XRP board"
+" to the on position. A red power LED will turn on."
+msgstr ""
+"XRP kartındaki güç anahtarını (aşağıda daire içine alınmış) açık konuma "
+"kaydırarak XRP'yi açın. Kırmızı bir güç LED'i yanar."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:62
+msgid "XRP Power switch"
+msgstr "XRP Güç anahtarı"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:65
+msgid ""
+"Using your computer, connect to the XRP WiFi network using the SSID "
+"``XRP-<IDENT>`` (where ``<IDENT>`` is based on the unique ID of the Pico W) "
+"with the WPA2 passphrase ``xrp-wpilib``."
+msgstr ""
+"Bilgisayarınızı kullanarak ``XRP-<IDENT>`` SSID'si (``<IDENT>``, Pico W'nin "
+"benzersiz kimliğine dayanır) ve ``xrp-wpilib`` WPA2 parolasıyla XRP WiFi "
+"ağına bağlanın."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:67
+msgid ""
+"If powering on the XRP in an environment with multiple other XRPs, the SSID "
+"can also be found by connecting the XRP to a computer, navigating to the USB"
+" storage device (``PICODISK``) that appears and opening the ``xrp-"
+"status.txt`` file."
+msgstr ""
+"XRP'yi birden fazla başka XRP'nin bulunduğu bir ortamda açıyorsanız, SSID "
+"ayrıca XRP'yi bir bilgisayara bağlayıp görünen USB depolama cihazına "
+"(``PICODISK``) giderek ve ``xrp-status.txt`` dosyasını açarak da "
+"bulunabilir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:69
+msgid ""
+"Open a web browser and connect to the web UI at "
+"``http://192.168.42.1:5000``. If the page loads, you have established "
+"connectivity with the XRP."
+msgstr ""
+"Bir web tarayıcısı açın ve ``http://192.168.42.1:5000`` adresindeki web "
+"arayüzüne bağlanın. Sayfa yüklenirse XRP ile bağlantı kurmuşsunuz demektir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:71
+msgid ""
+"More information about the Web UI and configuration can be found in the "
+":doc:`Web UI section</docs/xrp-robot/web-ui>`."
+msgstr ""
+"Web Arayüzü ve yapılandırma hakkında daha fazla bilgi :doc:`Web UI "
+"section</docs/xrp-robot/web-ui>` içinde bulunabilir."

@@ -3,16 +3,200 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:2
+msgid "Making Commands Run"
+msgstr "Komutları Çalıştırma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:4
+msgid ""
+"There are three ways to make a command run: using a ``Trigger`` to set up a "
+"command to automatically run when some event occurs in the future; running a"
+" command from inside another command via ``Coroutine.fork(Command)`` or "
+"``Coroutine.await(Command)``; and configuring a :term:`Mechanism` with a "
+"default command to execute when it would otherwise be idle."
+msgstr ""
+"Bir komutu çalıştırmanın üç yolu vardır: gelecekte bir olay gerçekleştiğinde"
+" komutun otomatik olarak çalışmasını ayarlamak için bir ``Trigger`` "
+"kullanmak; ``Coroutine.fork(Command)`` veya ``Coroutine.await(Command)`` ile"
+" bir komutu başka bir komutun içinden çalıştırmak; ve bir "
+":term:`Mechanism`'yı aksi hâlde boşta kalacağı zamanlarda yürütülecek bir "
+"varsayılan komutla yapılandırmak."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:6
+msgid ""
+"Each approach describes a different kind of intent. Triggers say \"when this"
+" signal changes, run this command.\" Forking says \"this command should "
+"start now, and the parent should keep going.\" Awaiting says \"this command "
+"should start now, and the parent should wait for it.\" Default commands say "
+"\"when nobody else owns this mechanism, keep it in this safe or useful "
+"state.\""
+msgstr ""
+"Her yaklaşım farklı bir niyeti ifade eder. Tetikleyiciler \"bu sinyal "
+"değiştiğinde bu komutu çalıştır\" der. Fork etmek \"bu komut şimdi başlamalı"
+" ve üst komut devam etmeli\" der. Await etmek \"bu komut şimdi başlamalı ve "
+"üst komut onu beklemeli\" der. Varsayılan komutlar \"bu mekanizmaya başka "
+"kimse sahip değilken onu bu güvenli veya yararlı durumda tut\" der."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:9
+msgid "Triggers"
+msgstr "Tetikleyiciler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:11
+msgid ""
+"Triggers allow you to set up automated behavior that runs in response to "
+"external events, such as a button press or a sensor reaching a threshold. "
+"They are the primary way to start commands outside of compositions. A "
+"trigger is checked when its event loop is polled; for the default event "
+"loop, this happens during ``Scheduler.run()``."
+msgstr ""
+"Tetikleyiciler, düğmeye basılması veya bir sensörün bir eşiğe ulaşması gibi "
+"dış olaylara yanıt olarak çalışan otomatik davranışlar kurmanızı sağlar. "
+"Bileşimler dışında komut başlatmanın birincil yoludur. Bir tetikleyici, olay"
+" döngüsü yoklandığında kontrol edilir; varsayılan olay döngüsü için bu "
+"``Scheduler.run()`` sırasında olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:32
+msgid ""
+"For more detailed information on trigger types, combining triggers, and "
+"advanced behavior, see the :doc:`triggers` page."
+msgstr ""
+"Tetikleyici türleri, tetikleyicileri birleştirme ve gelişmiş davranışlar "
+"hakkında daha ayrıntılı bilgi için :doc:`triggers` sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:35
+msgid "Manually running a command"
+msgstr "Bir komutu elle çalıştırma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:37
+msgid ""
+"While triggers are the most common way to start commands in response to "
+"external events, you often need to start a command directly from within "
+"another command or when an OpMode starts. This is done using the "
+"``Coroutine.fork()`` or ``Coroutine.await()`` methods, or rarely a direct "
+"call to ``Scheduler.getDefault().schedule()``. Regardless of the method "
+"used, the scheduler will ensure that the command does not outlive the "
+":doc:`scope <scopes>` that scheduled it."
+msgstr ""
+"Tetikleyiciler dış olaylara yanıt olarak komut başlatmanın en yaygın yolu "
+"olsa da, çoğu zaman bir komutu doğrudan başka bir komutun içinden veya bir "
+"OpMode başladığında başlatmanız gerekir. Bu, ``Coroutine.fork()`` veya "
+"``Coroutine.await()`` yöntemleriyle ya da nadiren doğrudan "
+"``Scheduler.getDefault().schedule()`` çağrısıyla yapılır. Hangi yöntem "
+"kullanılırsa kullanılsın zamanlayıcı, komutun onu zamanlayan :doc:`scope "
+"<scopes>`'tan daha uzun yaşamamasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:40
+msgid "Forking (Asynchronous)"
+msgstr "Fork (Asenkron)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:42
+msgid ""
+"``Coroutine.fork(Command)`` starts a command and returns immediately. The "
+"forked command runs concurrently with the command that started it. If the "
+"parent command is canceled, all of its forked commands are also canceled. "
+"Forking a command that conflicts with a higher-priority running command will"
+" fail; the higher-priority command continues to run and the parent command "
+"immediately continues to the next statement."
+msgstr ""
+"``Coroutine.fork(Command)`` bir komutu başlatır ve hemen geri döner. Fork "
+"edilen komut, onu başlatan komutla eşzamanlı çalışır. Üst komut iptal "
+"edilirse fork ettiği tüm komutlar da iptal edilir. Daha yüksek öncelikli "
+"çalışan bir komutla çakışan bir komutu fork etmek başarısız olur; yüksek "
+"öncelikli komut çalışmaya devam eder ve üst komut hemen bir sonraki deyime "
+"geçer."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:60
+msgid "Awaiting (Synchronous)"
+msgstr "Await (Senkron)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:62
+msgid ""
+"``Coroutine.await(Command)`` starts a command and pauses the current command"
+" until the child command completes. Awaiting is useful for step-by-step "
+"routines because the code reads in the same order the robot should act."
+msgstr ""
+"``Coroutine.await(Command)`` bir komutu başlatır ve alt komut tamamlanana "
+"kadar mevcut komutu duraklatır. Await, adım adım rutinler için yararlıdır, "
+"çünkü kod robotun hareket etmesi gereken sırayla okunur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:77
+msgid "Scheduling Already Running Commands"
+msgstr "Zaten Çalışan Komutları Zamanlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:79
+msgid ""
+"If a command is already running, attempting to schedule it again will have "
+"no effect. The command will simply continue to run from its current point of"
+" execution; it will **not** be restarted or interrupted. ``fork`` and "
+"``await`` can be combined to start running a command in the background and "
+"then wait for it to complete at a later point (assuming that it hadn't "
+"finished by then - otherwise ``await`` would start it over again)."
+msgstr ""
+"Bir komut zaten çalışıyorsa onu yeniden zamanlamaya çalışmanın hiçbir etkisi"
+" olmaz. Komut mevcut yürütme noktasından çalışmaya devam eder; yeniden "
+"**başlatılmaz** veya kesintiye uğratılmaz. ``fork`` ve ``await`` "
+"birleştirilerek bir komut arka planda çalışmaya başlatılıp daha sonraki bir "
+"noktada tamamlanması beklenebilir (o zamana kadar bitmemiş olduğu "
+"varsayılarak - aksi hâlde ``await`` komutu yeniden başlatır)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:104
+msgid ""
+"This applies only to command *objects*. If two identical commands are "
+"scheduled - even if they both implement Java's ``equals()`` method - the "
+"scheduler still treats them as different commands, and the second command "
+"will interrupt and cancel the first:"
+msgstr ""
+"Bu yalnızca komut *nesneleri* için geçerlidir. İki özdeş komut zamanlanırsa "
+"- ikisi de Java'nın ``equals()`` yöntemini uygulasa bile - zamanlayıcı "
+"onları yine farklı komutlar olarak ele alır ve ikinci komut birincisini "
+"kesintiye uğratıp iptal eder:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:119
+msgid "Default Commands"
+msgstr "Varsayılan Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:121
+msgid ""
+"Every mechanism can have a **default command** that runs whenever no other "
+"command is requiring it. This is useful for ensuring that hardware is always"
+" in a safe state. A drivetrain default command might read joysticks, an "
+"elevator default command might hold position, and an intake default command "
+"might stop the motor."
+msgstr ""
+"Her mekanizmanın, başka hiçbir komut onu gerektirmediğinde çalışan bir "
+"**varsayılan komutu** olabilir. Bu, donanımın her zaman güvenli bir durumda "
+"olmasını sağlamak için yararlıdır. Bir drivetrain varsayılan komutu "
+"joystickleri okuyabilir, bir asansör varsayılan komutu konumu koruyabilir, "
+"bir intake varsayılan komutu da motoru durdurabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/making-commands-run.rst:123
+msgid ""
+"Default commands are scheduled during the scheduler's normal scheduling "
+"phase. Setting a default command changes what the scheduler will choose next"
+" time the mechanism is idle; it is not an immediate call to start the "
+"command's logic. See the :doc:`mechanisms` page for more details."
+msgstr ""
+"Varsayılan komutlar zamanlayıcının olağan zamanlama aşamasında zamanlanır. "
+"Varsayılan komut ayarlamak, mekanizma bir sonraki boşta kaldığında "
+"zamanlayıcının neyi seçeceğini değiştirir; komutun mantığını hemen başlatan "
+"bir çağrı değildir. Daha fazla ayrıntı için :doc:`mechanisms` sayfasına "
+"bakın."

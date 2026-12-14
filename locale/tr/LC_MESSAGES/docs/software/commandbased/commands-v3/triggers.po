@@ -3,16 +3,478 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:2
+msgid "Command Triggers"
+msgstr "Komut Tetikleyicileri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:4
+msgid ""
+"Triggers are the primary way to start commands in response to external "
+"events, such as a button press, a sensor value reaching a threshold, or a "
+"specific robot state. Triggers are checked (or \"polled\") at the start of "
+"every ``Scheduler.run()`` method call ( :doc:`how-it-works` goes over the "
+"specific phases in more detail)."
+msgstr ""
+"Tetikleyiciler, bir düğmeye basılması, bir sensör değerinin bir eşiğe "
+"ulaşması veya belirli bir robot durumu gibi harici olaylara yanıt olarak "
+"komut başlatmanın birincil yoludur. Tetikleyiciler her ``Scheduler.run()`` "
+"yöntem çağrısının başında kontrol edilir (veya \"yoklanır\") (belirli "
+"aşamalar :doc:`how-it-works` bölümünde daha ayrıntılı anlatılır)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:6
+msgid ""
+"Triggers cache their signal when they are polled. Calling ``getAsBoolean()``"
+" reads the most recently polled value, not necessarily the live value of the"
+" underlying button or sensor at that exact instant. This is what lets "
+"triggers reliably detect rising and falling edges within a scheduler cycle "
+"and have consistency in telemetry."
+msgstr ""
+"Tetikleyiciler yoklandıklarında sinyallerini önbelleğe alır. "
+"``getAsBoolean()`` çağrısı, alttaki düğmenin veya sensörün o anki canlı "
+"değerini değil, en son yoklanan değeri okur. Bu, tetikleyicilerin bir "
+"zamanlayıcı çevrimi içinde yükselen ve düşen kenarları güvenilir şekilde "
+"tespit etmesini ve telemetride tutarlılık sağlamasını mümkün kılar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:9
+msgid "Creating Triggers"
+msgstr "Tetikleyici Oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:11
+msgid ""
+"A ``Trigger`` is created by providing a ``BooleanSupplier`` (a :doc:`lambda "
+"function <lambda-functions>` that returns ``true`` or ``false``) or by "
+"combining existing triggers."
+msgstr ""
+"Bir ``Trigger``, bir ``BooleanSupplier`` (``true`` veya ``false`` döndüren "
+"bir :doc:`lambda function <lambda-functions>`) sağlanarak veya mevcut "
+"tetikleyiciler birleştirilerek oluşturulur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:25
+msgid "Trigger Bindings"
+msgstr "Tetikleyici Bağlamaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:27
+msgid ""
+"Once you have a trigger, you can bind commands to it. There are several "
+"types of bindings that determine how the command responds to changes in the "
+"trigger's state."
+msgstr ""
+"Bir tetikleyiciniz olduğunda ona komutlar bağlayabilirsiniz. Komutun "
+"tetikleyicinin durumundaki değişikliklere nasıl yanıt vereceğini belirleyen "
+"birkaç bağlama türü vardır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:30
+msgid "State-Based Bindings"
+msgstr "Durum Tabanlı Bağlamalar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:32
+msgid ""
+"Triggers implement the Java ``BooleanSupplier`` interface, making them "
+"compatible with any method that accepts a boolean condition, such as "
+"``Coroutine.waitUntil``. The binding methods below schedule or cancel "
+"commands based on the trigger's cached signal and its previous cached "
+"signal."
+msgstr ""
+"Tetikleyiciler Java ``BooleanSupplier`` arayüzünü uygular; bu da onları "
+"``Coroutine.waitUntil`` gibi bir boolean koşul kabul eden her yöntemle "
+"uyumlu yapar. Aşağıdaki bağlama yöntemleri, tetikleyicinin önbelleğe alınmış"
+" sinyaline ve önceki önbelleğe alınmış sinyaline göre komutları zamanlar "
+"veya iptal eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:34
+msgid ""
+"``onTrue(Command)``: Schedules the command when the trigger transitions from"
+" ``false`` to ``true`` (a *rising edge*). The command runs until it finishes"
+" or is interrupted, even if the trigger signal becomes ``false``."
+msgstr ""
+"``onTrue(Command)``: Tetikleyici ``false``'tan ``true``'ya geçtiğinde (bir "
+"*yükselen kenar*) komutu zamanlar. Komut, tetikleyici sinyali ``false`` olsa"
+" bile bitene veya kesintiye uğratılana kadar çalışır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:35
+msgid ""
+"``onFalse(Command)``: Schedules the command when the trigger transitions "
+"from ``true`` to ``false`` (a *falling edge*). The command runs until it "
+"finishes or is interrupted, even if the trigger signal becomes ``true``."
+msgstr ""
+"``onFalse(Command)``: Tetikleyici ``true``'dan ``false``'a geçtiğinde (bir "
+"*düşen kenar*) komutu zamanlar. Komut, tetikleyici sinyali ``true`` olsa "
+"bile bitene veya kesintiye uğratılana kadar çalışır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:36
+msgid ""
+"``whileTrue(Command)``: Schedules the command on a rising edge and cancels "
+"it on a falling edge. If the command stops while the trigger is still "
+"``true``, it is **not** restarted."
+msgstr ""
+"``whileTrue(Command)``: Komutu yükselen kenarda zamanlar ve düşen kenarda "
+"iptal eder. Komut, tetikleyici hâlâ ``true`` iken durursa yeniden "
+"**başlatılmaz**."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:37
+msgid ""
+"``whileFalse(Command)``: Schedules the command on a falling edge and cancels"
+" it on a rising edge. If the command stops while the trigger is still "
+"``false``, it is **not** restarted."
+msgstr ""
+"``whileFalse(Command)``: Komutu düşen kenarda zamanlar ve yükselen kenarda "
+"iptal eder. Komut, tetikleyici hâlâ ``false`` iken durursa yeniden "
+"**başlatılmaz**."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:39
+msgid ""
+"Use ``onTrue`` and ``onFalse`` for commands that should run until they "
+"finish and use ``whileTrue`` and ``whileFalse`` for commands whose lifetime "
+"should be tied to the signal. For example, \"move while the bumper is held\""
+" is a ``whileTrue`` binding, while \"start an intake sequence when the "
+"bumper is pressed\" is usually an ``onTrue`` binding."
+msgstr ""
+"Bitene kadar çalışması gereken komutlar için ``onTrue`` ve ``onFalse``, ömrü"
+" sinyale bağlı olması gereken komutlar için ``whileTrue`` ve ``whileFalse`` "
+"kullanın. Örneğin \"tampon düğmesi basılı tutulurken hareket et\" bir "
+"``whileTrue`` bağlamasıdır; \"tampon düğmesine basıldığında bir intake "
+"dizisi başlat\" ise genellikle bir ``onTrue`` bağlamasıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:41
+msgid ""
+"Most triggers for operator control should use ``whileTrue``. This lets "
+"drivers easily halt a command just by letting go of the button it's bound "
+"to."
+msgstr ""
+"Operatör kontrolüne yönelik tetikleyicilerin çoğu ``whileTrue`` "
+"kullanmalıdır. Bu, sürücülerin bir komutu yalnızca bağlı olduğu düğmeyi "
+"bırakarak kolayca durdurmasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:44
+msgid "Continuous/Retry Bindings"
+msgstr "Sürekli/Yeniden Deneme Bağlamaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:46
+msgid ""
+"``retryWhileTrue(Command)``: Like ``whileTrue``, but if the command finishes"
+" while the trigger is still ``true``, it is immediately restarted."
+msgstr ""
+"``retryWhileTrue(Command)``: ``whileTrue`` gibidir, ancak komut tetikleyici "
+"hâlâ ``true`` iken biterse hemen yeniden başlatılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:47
+msgid ""
+"``retryWhileFalse(Command)``: Like ``whileFalse``, but restarts if the "
+"command finishes while the trigger is still ``false``."
+msgstr ""
+"``retryWhileFalse(Command)``: ``whileFalse`` gibidir, ancak komut "
+"tetikleyici hâlâ ``false`` iken biterse yeniden başlatılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:49
+msgid ""
+"Retry bindings continuously attempt to schedule their command while the "
+"signal remains in the requested state. If the command ends naturally, it "
+"will be started again. If it was interrupted by another same-priority "
+"command that requires the same mechanism, the retry binding may immediately "
+"schedule it again and interrupt the would-be interrupter. Use retry bindings"
+" when repeated attempts are intentional, not as a default replacement for "
+"``whileTrue``."
+msgstr ""
+"Yeniden deneme bağlamaları, sinyal istenen durumda kaldığı sürece "
+"komutlarını sürekli zamanlamaya çalışır. Komut doğal olarak biterse yeniden "
+"başlatılır. Aynı mekanizmayı gerektiren aynı öncelikli başka bir komut "
+"tarafından kesintiye uğratıldıysa, yeniden deneme bağlaması onu hemen "
+"yeniden zamanlayıp kesintiye uğratmaya çalışan komutu kesintiye uğratabilir."
+" Yeniden deneme bağlamalarını ``whileTrue`` için varsayılan bir yedek olarak"
+" değil, tekrarlanan denemeler kasıtlı olduğunda kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:51
+msgid ""
+"Retry bindings are particularly useful for suspend-like behavior when "
+"combined with command priorities. Multiple retry bindings for the same "
+"mechanism can be created at once; higher priority commands will take "
+"precedence over lower priority ones. This approach can  be simpler than a "
+":doc:`state machine <state-machines>` when states don't interact with each "
+"other."
+msgstr ""
+"Yeniden deneme bağlamaları, komut öncelikleriyle birleştirildiğinde askıya "
+"alma benzeri davranışlar için özellikle yararlıdır. Aynı mekanizma için aynı"
+" anda birden fazla yeniden deneme bağlaması oluşturulabilir; daha yüksek "
+"öncelikli komutlar daha düşük öncelikli olanlara göre öncelik kazanır. Bu "
+"yaklaşım, durumlar birbiriyle etkileşmediğinde bir :doc:`state machine "
+"<state-machines>`'nden daha basit olabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:53
+msgid ""
+"For example, if a robot has an LED strip to indicate robot state and error "
+"conditions to the drivers or spectators, the commands for indicating more "
+"severe errors can have higher priorities than those for less severe errors. "
+"The triggers and bindings for coordinating the LED state can be configured "
+"in a single command:"
+msgstr ""
+"Örneğin bir robotun, sürücülere veya seyircilere robot durumunu ve hata "
+"koşullarını göstermek için bir LED şeridi varsa, daha ciddi hataları "
+"gösteren komutlar daha az ciddi hataları gösterenlerden daha yüksek önceliğe"
+" sahip olabilir. LED durumunu koordine eden tetikleyiciler ve bağlamalar tek"
+" bir komutta yapılandırılabilir:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:78
+msgid "Toggle Bindings"
+msgstr "Aç/Kapa Bağlamaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:80
+msgid ""
+"``toggleOnTrue(Command)``: Schedules the command on a ``false`` to ``true`` "
+"transition, and cancels it on the next ``false`` to ``true`` transition."
+msgstr ""
+"``toggleOnTrue(Command)``: Komutu ``false``'tan ``true``'ya geçişte zamanlar"
+" ve sonraki ``false``'tan ``true``'ya geçişte iptal eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:81
+msgid ""
+"``toggleOnFalse(Command)``: Schedules the command on a ``true`` to ``false``"
+" transition, and cancels it on the next ``true`` to ``false`` transition."
+msgstr ""
+"``toggleOnFalse(Command)``: Komutu ``true``'dan ``false``'a geçişte zamanlar"
+" ve sonraki ``true``'dan ``false``'a geçişte iptal eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:83
+msgid ""
+"Toggle bindings are best for operator controls where the driver explicitly "
+"switches a behavior on and off. They are usually a poor fit for safety "
+"behavior because the command's lifetime depends on remembering how many "
+"edges have occurred."
+msgstr ""
+"Aç/kapa bağlamaları, sürücünün bir davranışı açıkça açıp kapattığı operatör "
+"kontrolleri için en uygunudur. Komutun ömrü kaç kenar oluştuğunu hatırlamaya"
+" bağlı olduğundan, güvenlik davranışları için genellikle pek uygun değildir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:86
+msgid "Multi-Press Bindings"
+msgstr "Çoklu Basma Bağlamaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:88
+msgid ""
+"The ``multiPress(int, Time)`` modifier allows commands to be bound when a "
+"trigger signal has had a minimum number of rising edges within a specific "
+"time period."
+msgstr ""
+"``multiPress(int, Time)`` değiştiricisi, bir tetikleyici sinyalinde belirli "
+"bir süre içinde en az belirli sayıda yükselen kenar oluştuğunda komutların "
+"bağlanmasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:90
+msgid ""
+"For example, ``driverController.a().multiPress(2, Seconds.of(1.5))`` will go"
+" high when there have been **at least** two rising edges on the driver's "
+"\"A\" button within the last 1.5 seconds, and will go low when there are "
+"fewer. This can be used with ``onTrue`` to respond to a double-press. The "
+"multi-press trigger remains high as long as enough presses are still inside "
+"the time window; it is not only high on the final button press."
+msgstr ""
+"Örneğin ``driverController.a().multiPress(2, Seconds.of(1.5))``, son 1,5 "
+"saniye içinde sürücünün \"A\" düğmesinde **en az** iki yükselen kenar "
+"olduğunda yüksek, daha az olduğunda düşük olur. Bu, çift basmaya yanıt "
+"vermek için ``onTrue`` ile kullanılabilir. Çoklu basma tetikleyicisi, zaman "
+"penceresi içinde yeterli basma olduğu sürece yüksek kalır; yalnızca son "
+"düğme basışında yüksek olmaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:93
+msgid "Combining Triggers"
+msgstr "Tetikleyicileri Birleştirme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:95
+msgid ""
+"Triggers can be combined using standard boolean operators to create more "
+"complex conditions. These operations create new trigger objects and do not "
+"modify the originals."
+msgstr ""
+"Tetikleyiciler, daha karmaşık koşullar oluşturmak için standart boolean "
+"operatörleriyle birleştirilebilir. Bu işlemler yeni tetikleyici nesneleri "
+"oluşturur ve orijinalleri değiştirmez."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:97
+msgid "``Trigger.and(BooleanSupplier)``: High when **both** signals are high."
+msgstr ""
+"``Trigger.and(BooleanSupplier)``: **Her iki** sinyal de yüksek olduğunda "
+"yüksektir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:98
+msgid "``Trigger.or(BooleanSupplier)``: High when **either** signal is high."
+msgstr ""
+"``Trigger.or(BooleanSupplier)``: Sinyallerden **herhangi biri** yüksek "
+"olduğunda yüksektir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:99
+msgid "``Trigger.negate()``: High when the original signal is low."
+msgstr "``Trigger.negate()``: Orijinal sinyal düşük olduğunda yüksektir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:108
+msgid "Modifying Trigger Behavior"
+msgstr "Tetikleyici Davranışını Değiştirme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:110
+msgid ""
+"You can also modify how a trigger responds to the underlying condition:"
+msgstr ""
+"Bir tetikleyicinin alttaki koşula nasıl yanıt vereceğini de "
+"değiştirebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:112
+msgid ""
+"``debounce(Time duration)``: Creates a trigger that only becomes ``true`` if"
+" the original condition is ``true`` for at least the specified duration."
+msgstr ""
+"``debounce(Time duration)``: Yalnızca orijinal koşul en az belirtilen süre "
+"boyunca ``true`` olursa ``true`` olan bir tetikleyici oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:113
+msgid ""
+"``risingEdge()``: Creates a trigger that is only ``true`` for a single loop "
+"cycle when the original condition transitions from ``false`` to ``true``."
+msgstr ""
+"``risingEdge()``: Orijinal koşul ``false``'tan ``true``'ya geçtiğinde "
+"yalnızca tek bir döngü çevrimi boyunca ``true`` olan bir tetikleyici "
+"oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:114
+msgid ""
+"``fallingEdge()``: Creates a trigger that is only ``true`` for a single loop"
+" cycle when the original condition transitions from ``true`` to ``false``."
+msgstr ""
+"``fallingEdge()``: Orijinal koşul ``true``'dan ``false``'a geçtiğinde "
+"yalnızca tek bir döngü çevrimi boyunca ``true`` olan bir tetikleyici "
+"oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:116
+msgid ""
+"Because ``risingEdge()`` and ``fallingEdge()`` are only high for a single "
+"scheduler cycle, bind commands to them with ``onTrue``. A ``whileTrue`` "
+"binding on a one-cycle edge trigger will schedule the command and then "
+"cancel it on the next cycle."
+msgstr ""
+"``risingEdge()`` ve ``fallingEdge()`` yalnızca tek bir zamanlayıcı çevrimi "
+"boyunca yüksek olduğundan, komutları onlara ``onTrue`` ile bağlayın. Tek "
+"çevrimlik bir kenar tetikleyicisine yapılan ``whileTrue`` bağlaması komutu "
+"zamanlar ve sonraki çevrimde iptal eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:119
+msgid "Scopes"
+msgstr "Kapsamlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:121
+msgid ""
+"Trigger bindings exist in *scopes*. When a scope exits, any trigger binding "
+"that was created in that scope will be removed and the commands attached to "
+"that binding will be canceled. This is a critical safety feature of the "
+"library to prevent commands being triggered at unexpected moments."
+msgstr ""
+"Tetikleyici bağlamaları *kapsamlar* içinde var olur. Bir kapsam sona "
+"erdiğinde, o kapsamda oluşturulan her tetikleyici bağlaması kaldırılır ve o "
+"bağlamaya bağlı komutlar iptal edilir. Bu, komutların beklenmedik anlarda "
+"tetiklenmesini önleyen kütüphanenin kritik bir güvenlik özelliğidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:123
+msgid ""
+"A scoped trigger is only polled while its scope is active. If a scoped "
+"trigger is cached and referenced outside the scope where it was created, it "
+"will always return the value it had at the moment its scope exited."
+msgstr ""
+"Kapsamlı bir tetikleyici yalnızca kapsamı etkinken yoklanır. Kapsamlı bir "
+"tetikleyici önbelleğe alınıp oluşturulduğu kapsamın dışında başvurulursa, "
+"her zaman kapsamının sona erdiği andaki değerini döndürür."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:125
+msgid ""
+"**Global Scope**: Bindings created in the ``Robot`` constructor or methods "
+"called by it. These are always active."
+msgstr ""
+"**Global Kapsam**: ``Robot`` yapıcısında veya onun çağırdığı yöntemlerde "
+"oluşturulan bağlamalar. Bunlar her zaman etkindir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:126
+msgid ""
+"**OpMode Scope**: Bindings created while a specific OpMode is running. These"
+" are automatically removed when the OpMode ends."
+msgstr ""
+"**OpMode Kapsamı**: Belirli bir OpMode çalışırken oluşturulan bağlamalar. "
+"Bunlar OpMode sona erdiğinde otomatik olarak kaldırılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:127
+msgid ""
+"**Command Scope**: Bindings created inside a running command. These are "
+"removed when the command finishes or is canceled."
+msgstr ""
+"**Komut Kapsamı**: Çalışan bir komutun içinde oluşturulan bağlamalar. Bunlar"
+" komut bittiğinde veya iptal edildiğinde kaldırılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:129
+msgid "See :doc:`scopes` for more information about scopes."
+msgstr ""
+"Kapsamlar hakkında daha fazla bilgi için :doc:`scopes` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:169
+msgid "Game Controller Triggers"
+msgstr "Oyun Kumandası Tetikleyicileri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:171
+msgid ""
+"The ``org.wpilib.command3.button`` package provides specialized classes for "
+"creating triggers from game controllers, such as Xbox and PS5 (DualSense) "
+"controllers. These classes provide methods that return ``Trigger`` objects "
+"for every button, d-pad direction, and trigger on the controller. Prefer "
+"these named methods over raw button numbers when possible; the resulting "
+"robot code is easier to read and easier to audit during an event."
+msgstr ""
+"``org.wpilib.command3.button`` paketi, Xbox ve PS5 (DualSense) kumandaları "
+"gibi oyun kumandalarından tetikleyici oluşturmak için özelleşmiş sınıflar "
+"sunar. Bu sınıflar, kumandadaki her düğme, d-pad yönü ve tetik için "
+"``Trigger`` nesneleri döndüren yöntemler sağlar. Mümkün olduğunda ham düğme "
+"numaraları yerine bu adlandırılmış yöntemleri tercih edin; ortaya çıkan "
+"robot kodu daha kolay okunur ve bir etkinlik sırasında daha kolay "
+"denetlenir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:173
+msgid ""
+"For a full list of available controller classes and their methods, see the "
+"`org.wpilib.command3.button "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/button/package-"
+"summary.html>`__ Javadoc."
+msgstr ""
+"Kullanılabilir kumanda sınıflarının ve yöntemlerinin tam listesi için "
+"`org.wpilib.command3.button "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/button/package-"
+"summary.html>`__ Javadoc'una bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:176
+msgid "Advanced Controller Triggers"
+msgstr "Gelişmiş Kumanda Tetikleyicileri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/triggers.rst:178
+msgid ""
+"You can also use axis values (like the analog sticks or analog triggers) to "
+"create triggers by using the ``axisGreaterThan``, ``axisLessThan``, or "
+"``axisMagnitudeGreaterThan`` methods, or by providing a custom "
+"``BooleanSupplier``. Axis-based triggers usually need a threshold and "
+"sometimes a debounce so small joystick noise does not repeatedly schedule "
+"and cancel commands."
+msgstr ""
+"Eksen değerlerini (analog çubuklar veya analog tetikler gibi) kullanarak da "
+"``axisGreaterThan``, ``axisLessThan`` veya ``axisMagnitudeGreaterThan`` "
+"yöntemleriyle ya da özel bir ``BooleanSupplier`` sağlayarak tetikleyici "
+"oluşturabilirsiniz. Eksen tabanlı tetikleyiciler, küçük joystick "
+"gürültüsünün komutları tekrar tekrar zamanlayıp iptal etmemesi için "
+"genellikle bir eşiğe ve bazen bir debounce'a ihtiyaç duyar."

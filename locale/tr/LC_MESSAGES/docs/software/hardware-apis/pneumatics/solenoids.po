@@ -3,16 +3,160 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-08-27 04:06+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:4
+msgid "Operating Pneumatic Cylinders"
+msgstr "Pnömatik Silindirleri Çalıştırma"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:6
+msgid ""
+"FRC teams can use a :term:`solenoid valve` as part of performing a variety "
+"of tasks, including shifting gearboxes and moving robot mechanisms. A "
+"solenoid valve is used to electronically switch a pressurized air line "
+"\"on\" or \"off\". Solenoids are controlled by a robot's Pneumatics Control "
+"Module, or Pneumatic Hub, which is in turn connected to the robot's roboRIO "
+"via :term:`CAN`. The easiest way to see a solenoid's state is via the LEDs "
+"on the PCM or PH (which indicates if the valve is \"on\" or not). When un-"
+"powered, solenoids can be manually actuated with the small button on the "
+"valve body."
+msgstr ""
+"FRC takımları, dişli kutularında vites değiştirme ve robot mekanizmalarını "
+"hareket ettirme dahil çeşitli görevleri gerçekleştirmenin bir parçası olarak"
+" :term:`solenoid valve` kullanabilir. Bir solenoid valf, basınçlı hava "
+"hattını elektronik olarak \"açmak\" veya \"kapatmak\" için kullanılır. "
+"Solenoidler robotun Pnömatik Kontrol Modülü veya Pneumatic Hub'ı tarafından "
+"kontrol edilir; bunlar da robotun roboRIO'suna :term:`CAN` üzerinden "
+"bağlıdır. Bir solenoidin durumunu görmenin en kolay yolu PCM veya PH "
+"üzerindeki LED'lerdir (valfin \"açık\" olup olmadığını gösterir). "
+"Beslenmediklerinde solenoidler valf gövdesindeki küçük düğmeyle elle "
+"çalıştırılabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:8
+msgid ""
+"Single acting solenoids apply or vent pressure from a single output port. "
+"They are typically used either when an external force will provide the "
+"return action of the cylinder (spring, gravity, separate mechanism) or in "
+"pairs to act as a double solenoid. A double solenoid switches air flow "
+"between two output ports (many also have a center position where neither "
+"output is vented or connected to the input). Double solenoid valves are "
+"commonly used when you wish to control both the extend and retract actions "
+"of a cylinder using air pressure. Double solenoid valves have two electrical"
+" inputs which connect back to two separate channels on the solenoid "
+"breakout."
+msgstr ""
+"Tek etkili solenoidler, tek bir çıkış portundan basınç uygular veya tahliye "
+"eder. Tipik olarak, bir dış kuvvetin silindirin geri dönüş hareketini "
+"sağlaması durumunda (yay, yerçekimi, ayrı mekanizma) veya çiftler halinde "
+"bir double solenoid olarak hareket etmek için kullanılırlar. Double "
+"solenoid, iki çıkış portu arasındaki hava akışını değiştirir (çoğu aynı "
+"zamanda, hiçbir çıkışın tahliye edilmediği veya girişe bağlı olmadığı bir "
+"merkez konuma sahiptir). Double solenoid valfler, hava basıncını kullanarak "
+"bir silindirin hem uzatma hem de geri çekme hareketlerini kontrol etmek "
+"istediğinizde yaygın olarak kullanılır. Double solenoid valfler, solenoid "
+"devresi üzerindeki iki ayrı kanala bağlanan iki elektrik girişine sahiptir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:11
+msgid "Single Solenoids in WPILib"
+msgstr "WPILib'de Tekli Solenoidler"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:13
+msgid ""
+"Single solenoids in WPILib are controlled using the ``Solenoid`` class "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/Solenoid.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_solenoid.html>`__)."
+" To construct a Solenoid object, simply pass the desired port number "
+"(assumes default CAN ID) and pneumatics module type or CAN ID, pneumatics "
+"module type, and port number to the constructor. To set the value of the "
+"solenoid call ``set(true)`` to enable or ``set(false)`` to disable the "
+"solenoid output."
+msgstr ""
+"WPILib'de tekli solenoidler ``Solenoid`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/Solenoid.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_solenoid.html>`__)"
+" kullanılarak kontrol edilir. Bir Solenoid nesnesi oluşturmak için yapıcıya "
+"istenen port numarasını (varsayılan CAN kimliğini varsayar) ve pnömatik "
+"modül türünü ya da CAN kimliğini, pnömatik modül türünü ve port numarasını "
+"vermeniz yeterlidir. Solenoidin değerini ayarlamak için solenoid çıkışını "
+"etkinleştirmek üzere ``set(true)``, devre dışı bırakmak üzere ``set(false)``"
+" çağırın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:0
+msgid "C++ (Header)"
+msgstr "C++ (Header)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:0
+msgid "C++ (Source)"
+msgstr "C++ (Kaynak)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:47
+msgid "Double Solenoids in WPILib"
+msgstr "WPILib'de Double Solenoidler"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:49
+msgid ""
+"Double solenoids are controlled by the ``DoubleSolenoid`` class in WPILib "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/DoubleSolenoid.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_double_solenoid.html>`__)."
+" These are constructed similarly to the single solenoid but there are now "
+"two port numbers to pass to the constructor, a forward channel (first) and a"
+" reverse channel (second). The state of the valve can then be set to "
+"``kOff`` (neither output activated), ``kForward`` (forward channel enabled) "
+"or ``kReverse`` (reverse channel enabled). Additionally, the CAN ID can be "
+"passed to the DoubleSolenoid if teams have a non-default CAN ID."
+msgstr ""
+"Çift solenoidler WPILib'de ``DoubleSolenoid`` sınıfıyla (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/pneumatic/DoubleSolenoid.html>`__"
+" / `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_double_solenoid.html>`__)"
+" kontrol edilir. Bunlar tekli solenoide benzer şekilde oluşturulur, ancak "
+"artık yapıcıya verilecek iki port numarası vardır: bir ileri kanal (ilk) ve "
+"bir geri kanal (ikinci). Valfin durumu daha sonra ``kOff`` (hiçbir çıkış "
+"etkin değil), ``kForward`` (ileri kanal etkin) veya ``kReverse`` (geri kanal"
+" etkin) olarak ayarlanabilir. Ayrıca takımların varsayılan olmayan bir CAN "
+"kimliği varsa CAN kimliği DoubleSolenoid'e verilebilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:84
+msgid "Toggling Solenoids"
+msgstr "Solenoidlerin Durumunu Değiştirme (Toggle)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:86
+msgid ""
+"Solenoids can be switched from one output to the other (known as toggling) "
+"by using the ``.toggle()`` method."
+msgstr ""
+"Solenoidler ``.toggle()`` yöntemi kullanılarak bir çıkıştan diğerine "
+"geçirilebilir (toggle)."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/solenoids.rst:89
+msgid ""
+"Since a DoubleSolenoid defaults to off, you will have to set it before it "
+"can be toggled."
+msgstr ""
+"Bir DoubleSolenoid varsayılan olarak kapalı olduğundan, geçiş yapılabilmesi "
+"için önce ayarlanması gerekir."

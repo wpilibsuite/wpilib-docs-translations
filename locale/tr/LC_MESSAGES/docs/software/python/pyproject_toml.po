@@ -3,16 +3,116 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2024-01-08 16:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:2
+msgid "pyproject.toml usage"
+msgstr "pyproject.toml kullanımı"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:4
+msgid ""
+"RobotPy projects are not required to have a ``pyproject.toml``, but when you"
+" run ``robotpy sync`` one will automatically be created for you."
+msgstr ""
+"RobotPy projelerinin bir ``pyproject.toml`` dosyasına sahip olması gerekmez,"
+" ancak ``robotpy sync`` çalıştırdığınızda sizin için otomatik olarak bir "
+"tane oluşturulur."
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:6
+msgid ""
+"``pyproject.toml`` has become a standard way to store build and tooling "
+"configuration for Python projects. The ``[tool.XXX]`` section(s) of the "
+"`TOML <https://toml.io>`__ file is a place where tools can store their "
+"configuration information."
+msgstr ""
+"``pyproject.toml``, Python projeleri için derleme ve araç yapılandırmasını "
+"saklamanın standart bir yolu hâline gelmiştir. `TOML <https://toml.io>`__ "
+"dosyasının ``[tool.XXX]`` bölüm(ler)i, araçların yapılandırma bilgilerini "
+"saklayabileceği bir yerdir."
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:8
+msgid ""
+"Currently RobotPy only stores deployment related information in "
+"``pyproject.toml``, in the ``[tool.robotpy]`` section. Users can customize "
+"the other sections however they want, and ``robotpy`` will ignore them."
+msgstr ""
+"RobotPy şu anda ``pyproject.toml`` içinde ``[tool.robotpy]`` bölümünde "
+"yalnızca yükleme ile ilgili bilgileri saklar. Kullanıcılar diğer bölümleri "
+"istedikleri gibi özelleştirebilir ve ``robotpy`` bunları yok sayar."
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:10
+msgid "The ``pyproject.toml`` file looks something like this:"
+msgstr "``pyproject.toml`` dosyası aşağı yukarı şöyle görünür:"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:35
+msgid ""
+"Each of the following will instruct the deploy process to install packages "
+"to the roboRIO:"
+msgstr ""
+"Aşağıdakilerin her biri yükleme işlemine roboRIO'ya paket kurmasını söyler:"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:37
+msgid ""
+"``robotpy_version`` is the version of the ``robotpy`` PyPI package that this"
+" robot code depends on."
+msgstr ""
+"``robotpy_version``, bu robot kodunun bağlı olduğu ``robotpy`` PyPI "
+"paketinin sürümüdür."
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:39
+msgid ""
+"``components`` defines extra RobotPy components that can be installed, as "
+"only the core RobotPy libraries are installed by default."
+msgstr ""
+"``components``, varsayılan olarak yalnızca temel RobotPy kütüphaneleri "
+"kurulduğundan kurulabilecek ek RobotPy bileşenlerini tanımlar."
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:41
+msgid "``components`` is equivalent to ``robotpy_extras`` in prior years"
+msgstr "``components``, önceki yıllardaki ``robotpy_extras``'a eşdeğerdir"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:43
+msgid ""
+"``requires`` is a list of strings, and each item is equivalent to a line of "
+"a `requirements.txt <https://pip.pypa.io/en/stable/reference/requirements-"
+"file-format/>`__ file. You can install any pure python packages on the "
+"roboRIO and they will likely work, but any packages that have binary "
+"dependencies must be cross-compiled for the roboRIO. For example, if you "
+"needed to use ``numpy`` in your robot code:"
+msgstr ""
+"``requires`` bir dize listesidir ve her öğe bir `requirements.txt "
+"<https://pip.pypa.io/en/stable/reference/requirements-file-format/>`__ "
+"dosyasının bir satırına eşdeğerdir. roboRIO'ya herhangi bir saf python "
+"paketini kurabilirsiniz ve büyük olasılıkla çalışırlar, ancak ikili "
+"bağımlılıkları olan paketlerin roboRIO için çapraz derlenmesi gerekir. "
+"Örneğin robot kodunuzda ``numpy`` kullanmanız gerekiyorsa:"
+
+#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:51
+msgid ""
+"Binary packages that can be installed are stored on the `WPILib Artifactory "
+"server <https://wpilib.jfrog.io/ui/native/wpilib-python-release-2026/>`__. "
+"If you find that you need a package that isn't available on artifactory, "
+"consult the `roborio-wheels <https://github.com/robotpy/roborio-wheels>`__ "
+"repository."
+msgstr ""
+"Kurulabilecek ikili paketler `WPILib Artifactory server "
+"<https://wpilib.jfrog.io/ui/native/wpilib-python-release-2026/>`__'nda "
+"saklanır. Artifactory'de bulunmayan bir pakete ihtiyacınız olduğunu fark "
+"ederseniz `roborio-wheels <https://github.com/robotpy/roborio-wheels>`__ "
+"deposuna başvurun."

@@ -6,15 +6,16 @@
 # Translators:
 # Alisa Kurun, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:08+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,6 +26,33 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:2
 msgid "Path Planning"
 msgstr "Yol Planlaması"
+
+#: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:4
+msgid ""
+"Path Planning is the process of creating and following trajectories. These "
+"paths use the WPILib trajectory APIs for generation and a :ref:`LTV Unicycle"
+" Controller <docs/software/advanced-controls/trajectories/ltv:LTV Unicycle "
+"Controller>` for following. This section highlights the process of "
+"characterizing your robot for system identification, trajectory following, "
+"and usage of PathWeaver. Users may also want to read the :ref:`generic "
+"trajectory following documents <docs/software/advanced-"
+"controls/trajectories/index:Trajectory Generation and Following with "
+"WPILib>` for additional information about the API and non-command-based "
+"usage."
+msgstr ""
+"Yol Planlama, yörünge oluşturma ve izleme sürecidir. Bu yollar üretim için "
+"WPILib yörünge API'lerini, izleme için ise bir :ref:`LTV Unicycle Controller"
+" <docs/software/advanced-controls/trajectories/ltv:LTV Unicycle Controller>`"
+" kullanır. Bu bölüm, robotunuzu sistem tanılama için karakterize etme, "
+"yörünge izleme ve PathWeaver kullanımı süreçlerini ele alır. Kullanıcılar "
+"API ve komut tabanlı olmayan kullanım hakkında ek bilgi için :ref:`generic "
+"trajectory following documents <docs/software/advanced-"
+"controls/trajectories/index:Trajectory Generation and Following with "
+"WPILib>` de okumak isteyebilir."
+
+#: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:7
+msgid "Notice on Swerve Support"
+msgstr "Swerve Desteğine İlişkin Bilgilendirme"
 
 #: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:9
 msgid ""
@@ -41,6 +69,19 @@ msgid ""
 msgstr ""
 "WPILib şu anda simülasyonda swerve desteklememektedir, lütfen bkz. `bu "
 "<https://github.com/wpilibsuite/allwpilib/pull/3374>`__ pull istemi."
+
+#: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:13
+msgid ""
+"Trajectory following currently does not incorporate independent heading. "
+"Path following using the WPILib trajectory framework on swerve will be the "
+"same as a DifferentialDrive robot. Both :doc:`Choreo <choreo/index>` and "
+"`PathPlanner <https://github.com/mjansen4857/pathplanner>`__ have swerve "
+"support."
+msgstr ""
+"Yörünge izleme şu anda bağımsız yönelimi içermez. Swerve üzerinde WPILib "
+"yörünge çerçevesini kullanarak yol izleme, bir DifferentialDrive robotuyla "
+"aynı olacaktır. Hem :doc:`Choreo <choreo/index>` hem de `PathPlanner "
+"<https://github.com/mjansen4857/pathplanner>`__ swerve desteğine sahiptir."
 
 #: ../../wpilib-docs/source/docs/software/pathplanning/index.rst:15
 msgid "We are sorry for the inconvenience."

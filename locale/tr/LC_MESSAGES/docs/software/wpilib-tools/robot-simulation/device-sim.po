@@ -5,22 +5,26 @@
 # 
 # Translators:
 # Elif Akın, 2022
-# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-03-19 04:25+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:2
+msgid "Device Simulation"
+msgstr "Cihaz Simülasyonu"
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:4
 msgid ""
@@ -30,6 +34,213 @@ msgstr ""
 "WPILib, SimDevice API biçiminde simülasyon cihazı verilerini yönetmenin bir "
 "yolunu sağlar."
 
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:7
+msgid "Simulating Core WPILib Device Classes"
+msgstr "Çekirdek WPILib Cihaz Sınıflarını Simüle Etme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:9
+msgid ""
+"Core WPILib device classes (i.e ``Encoder``, ``Joystick``, etc.) have "
+"simulation classes named ``EncoderSim``, ``JoystickSim``, and so on. These "
+"classes allow interactions with the device data that wouldn't be possible or"
+" valid outside of simulation. Constructing them outside of simulation likely"
+" won't interfere with your code, but calling their functions and the like is"
+" undefined behavior - in the best case they will do nothing, worse cases "
+"might crash your code! Place functional simulation code in simulation-only "
+"functions (such as ``simulationPeriodic()``) or wrap them with "
+"``RobotBase.isReal()``/ ``RobotBase::IsReal()`` checks (which are "
+"``constexpr`` in C++)."
+msgstr ""
+"Temel WPILib cihaz sınıflarının (ör. ``Encoder``, ``Joystick`` vb.) "
+"``EncoderSim``, ``JoystickSim`` gibi adlara sahip simülasyon sınıfları "
+"vardır. Bu sınıflar, simülasyon dışında mümkün veya geçerli olmayacak "
+"şekilde cihaz verileriyle etkileşime olanak tanır. Bunları simülasyon "
+"dışında oluşturmak muhtemelen kodunuzu etkilemez, ancak fonksiyonlarını "
+"çağırmak ve benzeri işlemler tanımsız davranıştır - en iyi durumda hiçbir "
+"şey yapmazlar, daha kötü durumlarda kodunuzu çökertebilirler! İşlevsel "
+"simülasyon kodunu yalnızca simülasyona özgü fonksiyonlara "
+"(``simulationPeriodic()`` gibi) koyun veya ``RobotBase.isReal()``/ "
+"``RobotBase::IsReal()`` denetimleriyle (C++'ta ``constexpr``'dir) sarın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:11
+msgid ""
+"This example will use the ``EncoderSim`` class as an example. Use of other "
+"simulation classes will be almost identical."
+msgstr ""
+"Bu örnekte ``EncoderSim`` sınıfı kullanılacaktır. Diğer simülasyon "
+"sınıflarının kullanımı neredeyse aynıdır."
+
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:14
 msgid "Creating Simulation Device objects"
 msgstr "Simülasyon Cihazı Nesneleri Oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:16
+msgid "A simulation device object can be constructed in two ways:"
+msgstr "Bir simülasyon cihaz nesnesi iki şekilde oluşturulabilir:"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:18
+msgid "a constructor that accepts the regular hardware object."
+msgstr "normal donanım nesnesini kabul eden bir yapıcı."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:19
+msgid ""
+"a constructor or factory method that accepts the port/index/channel number "
+"that the device is connected to. These would be the same number that was "
+"used to construct the regular hardware object. This is especially useful for"
+" :doc:`unit testing <unit-testing>`."
+msgstr ""
+"aygıtın bağlı olduğu port/index/channel number'ı kabul eden bir kurucu veya "
+"fabrika yöntemi. Bunlar, normal donanım nesnesini kurmak için kullanılan "
+"port/index/channel number ile aynı olacaktır. Bu, özellikle şunlar için çok "
+"yararlıdır :doc:`unit testing <unit-testing>` ."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:39
+msgid "Reading and Writing Device Data"
+msgstr "Cihaz Verisini Okumak ve Yazmak"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:41
+msgid ""
+"Each simulation class has getter (``getXxx()``/``GetXxx()``) and setter "
+"(``setXxx(value)``/``SetXxx(value)``) functions for each field ``Xxx``. The "
+"getter functions will return the same as the getter of the regular device "
+"class."
+msgstr ""
+"Her simülasyon sınıfında her ``Xxx`` alanı için alıcı "
+"(``getXxx()``/``GetXxx()``) ve ayarlayıcı "
+"(``setXxx(value)``/``SetXxx(value)``) fonksiyonları bulunur. Alıcı "
+"fonksiyonlar, normal cihaz sınıfının alıcısıyla aynı değeri döndürür."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:59
+msgid "Registering Callbacks"
+msgstr "Geri Çağırmaları (Callback) Kaydetme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:61
+msgid ""
+"In addition to the getters and setters, each field also has a "
+"``registerXxxCallback()`` function that registers a callback to be run "
+"whenever the field value changes and returns a ``CallbackStore`` object. The"
+" callbacks accept a string parameter of the name of the field and a "
+"``HALValue`` object containing the new value. Before retrieving values from "
+"a ``HALValue``, check the type of value contained. Possible types are "
+"``HALValue.kBoolean``/``HAL_BOOL``, ``HALValue.kDouble``/``HAL_DOUBLE``, "
+"``HALValue.kEnum``/``HAL_ENUM``, ``HALValue.kInt``/``HAL_INT``, "
+"``HALValue.kLong``/``HAL_LONG``."
+msgstr ""
+"Alıcı ve ayarlayıcılara ek olarak her alanın, alan değeri her değiştiğinde "
+"çalışacak bir geri çağırma (callback) kaydeden ve bir ``CallbackStore`` "
+"nesnesi döndüren ``registerXxxCallback()`` fonksiyonu vardır. Geri "
+"çağırmalar, alan adını içeren bir dize parametresi ve yeni değeri içeren bir"
+" ``HALValue`` nesnesi alır. Bir ``HALValue``'dan değer almadan önce içerdiği"
+" değerin türünü kontrol edin. Olası türler: "
+"``HALValue.kBoolean``/``HAL_BOOL``, ``HALValue.kDouble``/``HAL_DOUBLE``, "
+"``HALValue.kEnum``/``HAL_ENUM``, ``HALValue.kInt``/``HAL_INT``, "
+"``HALValue.kLong``/``HAL_LONG``."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:63
+msgid ""
+"In Java, call ``close()`` on the ``CallbackStore`` object to cancel the "
+"callback. Keep a reference to the object so it doesn't get garbage-collected"
+" - otherwise the callback will be canceled by GC. To provide arbitrary data "
+"to the callback, capture it in the lambda or use a method reference."
+msgstr ""
+"Java'da geri çağırmayı iptal etmek için ``CallbackStore`` nesnesinde "
+"``close()`` çağırın. Nesnenin çöp toplayıcı (GC) tarafından temizlenmemesi "
+"için ona bir referans tutun; aksi halde geri çağırma GC tarafından iptal "
+"edilir. Geri çağırmaya istediğiniz veriyi sağlamak için veriyi lambda içinde"
+" yakalayın veya bir metot referansı kullanın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:65
+msgid ""
+"In C++, save the ``CallbackStore`` object in the right scope - the callback "
+"will be canceled when the object goes out of scope and is destroyed. "
+"Arbitrary data can be passed to the callbacks via the ``param`` parameter."
+msgstr ""
+"C++'da ``CallbackStore`` nesnesini doğru kapsamda saklayın - nesne kapsam "
+"dışına çıkıp yok edildiğinde geri çağırma iptal edilir. Geri çağırmalara "
+"``param`` parametresi aracılığıyla istenen veri aktarılabilir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:67
+msgid ""
+"Attempting to retrieve a value of a type from a ``HALValue`` containing a "
+"different type is undefined behavior."
+msgstr ""
+"Farklı bir tür içeren ``HALValue``'dan bir türün değerini almaya çalışmak "
+"tanımsız bir davranıştır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:93
+msgid "Simulating Other Devices - The SimDeviceSim Class"
+msgstr "Diğer Cihazları Simüle Etme - SimDeviceSim Sınıfı"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:95
+msgid ""
+"Vendors might implement their connection to the SimDevice API slightly "
+"different than described here. They might also provide a simulation class "
+"specific for their device class. See your vendor's documentation for more "
+"information as to what they support and how."
+msgstr ""
+"Satıcılar, SimDevice API'sine bağlantılarını burada açıklanandan biraz "
+"farklı şekilde uygulayabilir. Cihaz sınıflarına özel bir simülasyon sınıfı "
+"da sağlayabilirler. Neyi ve nasıl destekledikleri hakkında daha fazla bilgi "
+"için satıcınızın dokümantasyonuna bakın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:97
+msgid ""
+"The ``SimDeviceSim`` (**not** ``SimDevice``!) class is a general device "
+"simulation object for devices that aren't core WPILib devices and therefore "
+"don't have specific simulation classes - such as vendor devices. These "
+"devices will show up in the :guilabel:`Other Devices` tab of the "
+":ref:`SimGUI<docs/software/wpilib-tools/robot-simulation/simulation-"
+"gui:Modifying ADXRS450 Inputs>`."
+msgstr ""
+"``SimDeviceSim`` (``SimDevice`` **değil**!) sınıfı, çekirdek WPILib cihazı "
+"olmayan ve bu yüzden kendine özgü simülasyon sınıfları bulunmayan cihazlar "
+"(ör. üretici cihazları) için genel bir cihaz simülasyon nesnesidir. Bu "
+"cihazlar :ref:`SimGUI'nin <docs/software/wpilib-tools/robot-"
+"simulation/simulation-gui:Modifying ADXRS450 Inputs>` :guilabel:`Other "
+"Devices` sekmesinde görünür."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:99
+msgid ""
+"The ``SimDeviceSim`` object is created using a string key identical to the "
+"key the vendor used to construct the underlying ``SimDevice`` in their "
+"device class. This key is the one that the device shows up with in the "
+":guilabel:`Other Devices` tab, and is typically of the form ``Prefix:Device "
+"Name[index]``. If the key contains ports/index/channel numbers, they can be "
+"passed as separate arguments to the ``SimDeviceSim`` constructor. The key "
+"contains a prefix that is hidden by default in the SimGUI, it can be shown "
+"by selecting the :guilabel:`Show prefix` option. Not including this prefix "
+"in the key passed to ``SimDeviceSim`` will not match the device!"
+msgstr ""
+"``SimDeviceSim`` nesnesi, üreticinin kendi cihaz sınıfında temeldeki "
+"``SimDevice``'ı oluştururken kullandığı anahtarla birebir aynı olan bir "
+"string anahtar kullanılarak oluşturulur. Bu anahtar, cihazın "
+":guilabel:`Other Devices` sekmesinde göründüğü addır ve genellikle "
+"``Prefix:Device Name[index]`` biçimindedir. Anahtar port/indeks/kanal "
+"numaraları içeriyorsa, bunlar ``SimDeviceSim`` yapıcısına ayrı argümanlar "
+"olarak aktarılabilir. Anahtar, SimGUI'de varsayılan olarak gizlenen bir önek"
+" içerir; bu önek :guilabel:`Show prefix` seçeneği seçilerek gösterilebilir. "
+"``SimDeviceSim``'e aktarılan anahtarda bu önek bulunmazsa cihazla eşleşmez!"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/device-sim.rst:112
+msgid ""
+"Once we have the ``SimDeviceSim``, we can get ``SimValue`` objects "
+"representing the device's fields. Type-specific ``SimDouble``, ``SimInt``, "
+"``SimLong``, ``SimBoolean``, and ``SimEnum`` subclasses also exist, and "
+"should be used instead of the type-unsafe ``SimValue`` class. These are "
+"constructed from the ``SimDeviceSim`` using a string key identical to the "
+"one the vendor used to define the field. This key is the one the field "
+"appears as in the SimGUI. Attempting to retrieve a ``SimValue`` object "
+"outside of simulation or when either the device or field keys are unmatched "
+"will return ``null`` - this can cause ``NullPointerException`` in Java or "
+"undefined behavior in C++."
+msgstr ""
+"``SimDeviceSim`` nesnesini elde ettikten sonra cihazın alanlarını temsil "
+"eden ``SimValue`` nesnelerini alabiliriz. Türe özgü ``SimDouble``, "
+"``SimInt``, ``SimLong``, ``SimBoolean`` ve ``SimEnum`` alt sınıfları da "
+"vardır ve tür güvenliği olmayan ``SimValue`` sınıfı yerine bunlar "
+"kullanılmalıdır. Bunlar, üreticinin alanı tanımlarken kullandığıyla aynı "
+"dize anahtarıyla ``SimDeviceSim``'den oluşturulur. Bu anahtar, alanın "
+"SimGUI'de göründüğü addır. Simülasyon dışında ya da cihaz veya alan "
+"anahtarları eşleşmezken bir ``SimValue`` nesnesi almaya çalışmak ``null`` "
+"döndürür - bu, Java'da ``NullPointerException``'a, C++'da ise tanımsız "
+"davranışa yol açabilir."

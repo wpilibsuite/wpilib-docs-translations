@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:05+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -59,13 +59,78 @@ msgstr ""
 "vermeleri için büyük bir esneklik sağlar. Bu makale, mevcut birçok seçenek "
 "ve değiş tokuş hakkında size fikir vermeye çalışacaktır."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:10
+msgid "Different vision workflows in FRC."
+msgstr "FRC'deki farklı görüntü işleme iş akışları."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:14
 msgid "OpenCV Computer Vision Library"
 msgstr "OpenCV Computer Vision Kitaplığı"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:16
+msgid ""
+"**OpenCV** is an open source computer vision library that is widely used "
+"throughout academia and industry. It has support from hardware manufacturers"
+" providing GPU accelerated processing, it has bindings for a number of "
+"languages including C++, Java, and Python. It is also well documented with "
+"many web sites, books, videos, and training courses so there are lots of "
+"resources available to help learn how to use it. The C++ and Java versions "
+"of WPILib include the OpenCV libraries, there is support in the library for "
+"capturing, processing, and viewing video, and tools to help you create your "
+"vision algorithms. For more information about OpenCV see https://opencv.org."
+msgstr ""
+"**OpenCV**, akademide ve endüstride yaygın olarak kullanılan açık kaynaklı "
+"bir bilgisayarlı görü kütüphanesidir. GPU hızlandırmalı işleme sağlayan "
+"donanım üreticilerinden destek alır ve C++, Java ve Python dahil birçok dil "
+"için bağlamalara sahiptir. Ayrıca birçok web sitesi, kitap, video ve eğitim "
+"kursuyla iyi belgelenmiştir; bu yüzden nasıl kullanılacağını öğrenmeye "
+"yardımcı olacak çok sayıda kaynak vardır. WPILib'in C++ ve Java sürümleri "
+"OpenCV kütüphanelerini içerir; kütüphanede video yakalama, işleme ve "
+"görüntüleme desteği ile görüntü işleme algoritmalarınızı oluşturmanıza "
+"yardımcı olacak araçlar bulunur. OpenCV hakkında daha fazla bilgi için bkz. "
+"https://opencv.org."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:19
 msgid "Vision Code on roboRIO"
 msgstr "RoboRIO'da Görüntü Kodu"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:21
+msgid ""
+"The chain from a USB Webcam to roboRIO to Ethernet Switch over a video "
+"stream to the driver station computer."
+msgstr ""
+"Bir USB Web kamerasından roboRIO'ya, oradan Ethernet Anahtarına ve bir video"
+" akışıyla sürücü istasyonu bilgisayarına uzanan zincir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:24
+msgid ""
+"Vision code can be embedded into the main robot program on the roboRIO. "
+"Building and running the vision code is straightforward because it is built "
+"and deployed along with the robot program. The vision code can be written in"
+" C++, Java, or Python. The disadvantage of this approach is that having "
+"vision code running on the same processor as the robot program can cause "
+"performance issues. This is something you will have to evaluate depending on"
+" the requirements for your robot and vision program."
+msgstr ""
+"Görüntü işleme kodu roboRIO'daki ana robot programına gömülebilir. Görüntü "
+"işleme kodunu derlemek ve çalıştırmak basittir, çünkü robot programıyla "
+"birlikte derlenir ve yüklenir. Görüntü işleme kodu C++, Java veya Python ile"
+" yazılabilir. Bu yaklaşımın dezavantajı, görüntü işleme kodunun robot "
+"programıyla aynı işlemcide çalışmasının performans sorunlarına yol "
+"açabilmesidir. Bu, robotunuzun ve görüntü işleme programınızın "
+"gereksinimlerine bağlı olarak değerlendirmeniz gereken bir şeydir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:26
+msgid ""
+"In this approach, the vision code simply produces results that the robot "
+"code directly uses. Be careful about synchronization issues when writing "
+"robot code that is getting values from a vision thread. The VisionRunner "
+"class in WPILib makes this easier."
+msgstr ""
+"Bu yaklaşımda görüntü işleme kodu yalnızca robot kodunun doğrudan kullandığı"
+" sonuçları üretir. Bir görüntü işleme iş parçacığından değer alan robot kodu"
+" yazarken senkronizasyon sorunlarına dikkat edin. WPILib'deki VisionRunner "
+"sınıfı bunu kolaylaştırır."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:28
 msgid ""
@@ -85,9 +150,60 @@ msgstr ""
 msgid "Vision Code on DS Computer"
 msgstr "DS Bilgisayarda Görüntü Kodu"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:33
+msgid ""
+"Same as the above diagram but the Driver Station computer must process that "
+"video and send NetworkTables updates back to the roboRIO."
+msgstr ""
+"Yukarıdaki diyagramla aynı, ancak Driver Station bilgisayarının videoyu "
+"işleyip NetworkTables güncellemelerini roboRIO'ya geri göndermesi gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:36
+msgid ""
+"When vision code is running on the DS computer, the video is streamed back "
+"to the Driver Station laptop for processing. Even the older Classmate "
+"laptops are substantially faster at vision processing than the roboRIO. You "
+"can write your own vision program using a language of your choosing. Python "
+"makes a good choice since there is a native NetworkTables implementation and"
+" the OpenCV bindings are very good."
+msgstr ""
+"Görüntü işleme kodu DS bilgisayarında çalışırken video işlenmek üzere Driver"
+" Station dizüstü bilgisayarına geri yayınlanır. Eski Classmate dizüstü "
+"bilgisayarlar bile görüntü işlemede roboRIO'dan çok daha hızlıdır. Kendi "
+"görüntü işleme programınızı seçtiğiniz bir dilde yazabilirsiniz. Yerel bir "
+"NetworkTables uygulaması olduğu ve OpenCV bağlamaları çok iyi olduğu için "
+"Python iyi bir seçimdir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:38
+msgid ""
+"After the images are processed, the key values such as the target position, "
+"distance, or anything else you need can be sent back to the robot with "
+"NetworkTables. This approach generally has higher latency, as delay is added"
+" due to the images needing to be sent to the laptop. Bandwidth limitations "
+"also limit the maximum resolution and FPS of the images used for processing."
+msgstr ""
+"Görüntüler işlendikten sonra hedef konumu, mesafe veya ihtiyacınız olan "
+"diğer anahtar değerler NetworkTables ile robota geri gönderilebilir. "
+"Görüntülerin dizüstü bilgisayara gönderilmesi gerektiğinden gecikme "
+"eklendiği için bu yaklaşımın gecikmesi genellikle daha yüksektir. Bant "
+"genişliği sınırlamaları da işleme için kullanılan görüntülerin maksimum "
+"çözünürlüğünü ve FPS'sini sınırlar."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:40
+msgid "The video stream can be displayed on Shuffleboard or SmartDashboard."
+msgstr "Video akışı Shuffleboard veya SmartDashboard'da gösterilebilir."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:43
 msgid "Vision Code on Coprocessor"
 msgstr "Yardımcı İşlemcide Görüntü Kodu"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:45
+msgid ""
+"Coprocessor is on same network as the roboRIO so it offloads the compute "
+"without having the latency of going to the Driver Station and back."
+msgstr ""
+"Yardımcı işlemci roboRIO ile aynı ağdadır; böylece Driver Station'a gidip "
+"gelmenin gecikmesi olmadan hesaplama yükünü üstlenir."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:48
 msgid ""
@@ -104,8 +220,8 @@ msgid ""
 "knowledge."
 msgstr ""
 "Raspberry Pi gibi yardımcı işlemciler, görüntü kodunu desteklemek için "
-"idealdir (bkz: ref: `docs / software / vision-processing / wpilibpi / using-"
-"the-raspberry-pi-for-frc: Raspberry Pi for FRC`). Avantajı, tam hızda "
+"idealdir (bkz. :ref:`docs/software/vision-processing/wpilibpi/using-the-"
+"raspberry-pi-for-frc:Using the Raspberry Pi for FRC`). Avantajı, tam hızda "
 "çalışabilmeleri ve robot programına müdahale etmemeleridir. Bu durumda, "
 "kamera muhtemelen yardımcı işlemciye veya (Ethernet kameraları olması "
 "durumunda) robot üzerindeki bir Ethernet anahtarına bağlıdır. Program "
@@ -156,3 +272,15 @@ msgstr ""
 "görüntü çözünürlüğü alınan görüntülerin kalitesini etkiler, ancak çok yüksek"
 " etkili işleme süresi ayarlandığında ve sürücü istasyonuna gönderilirse, "
 "sahadaki mevcut bant genişliğini aşabilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:59
+msgid ""
+"The CameraServer class in C++ and Java is used to interface with cameras "
+"connected to the robot. It retrieves frames for local processing through a "
+"Source object and sends the stream to your driver station for viewing or "
+"processing there."
+msgstr ""
+"C++ ve Java'daki CameraServer sınıfı robota bağlı kameralarla arayüz "
+"oluşturmak için kullanılır. Yerel işleme için kareleri bir Source nesnesi "
+"aracılığıyla alır ve akışı orada görüntülemek veya işlemek için sürücü "
+"istasyonunuza gönderir."

@@ -5,19 +5,19 @@
 # 
 # Translators:
 # ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Doruk Akdoğan, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:20+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -33,6 +33,29 @@ msgstr "Romi'nize Imaj atmak"
 msgid "The Romi has 2 microprocessor boards:"
 msgstr "Romi'nin 2 mikroişlemci kartı vardır:"
 
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:6
+msgid ""
+"A **Raspberry Pi** that handles high-level communication with the robot "
+"program running on the desktop and"
+msgstr ""
+"Masaüstünde çalışan robot programıyla üst düzey iletişimi gerçekleştiren bir"
+" **Raspberry Pi** ve"
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:7
+msgid ""
+"A **Romi 32U4 Control Board** that handles low-level motor and sensor "
+"operation."
+msgstr ""
+"Alt düzey motor ve sensör işlemlerinden sorumlu bir **Romi 32U4 Control "
+"Board**."
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:9
+msgid ""
+"Both boards need to have firmware installed so that the robot operates "
+"properly."
+msgstr ""
+"Robotun doğru çalışması için her iki karta da aygıt yazılımı yüklenmelidir."
+
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:12
 msgid "Raspberry Pi"
 msgstr "Raspberry Pi"
@@ -40,6 +63,16 @@ msgstr "Raspberry Pi"
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:15
 msgid "Download"
 msgstr "İndirme"
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:17
+msgid ""
+"The Raspberry Pi firmware is based on WPILibPi and must be downloaded and "
+"written to the Raspberry Pi micro SD card. Click on ``Assets`` at the bottom"
+" of the description to see the available image files:"
+msgstr ""
+"Raspberry Pi firmware'i WPILibPi tabanlıdır ve indirilip Raspberry Pi micro "
+"SD kartına yazılmalıdır. Mevcut görüntü dosyalarını görmek için açıklamanın "
+"altındaki ``Assets``'e tıklayın:"
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:19
 msgid "`Romi WPILibPi <https://github.com/wpilibsuite/WPILibPi/releases>`__"
@@ -52,8 +85,12 @@ msgid ""
 "for an example."
 msgstr ""
 "WPILibPi'nin standart sürümünü değil, Romi sürümünü indirdiğinizden emin "
-"olun. Romi versiyonunun sonuna `` -Romi`` eklenmiştir. Örnek için aşağıdaki "
+"olun. Romi versiyonunun sonuna ``-Romi`` eklenmiştir. Örnek için aşağıdaki "
 "resme bakın."
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:23
+msgid "GitHub Romi Release"
+msgstr "GitHub Romi Sürümü"
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:27
 msgid "Imaging"
@@ -99,9 +136,9 @@ msgid ""
 "``WPILibPi-<number>`` (where ``<number>`` is based on the Raspberry Pi "
 "serial number) with the WPA2 passphrase ``WPILib2021!``."
 msgstr ""
-"Bilgisayarınızı kullanarak, WPA2 parolası `` WPILib2021! '' İle SSID "
-"``WPILibPi- <number>`` (burada ``<number>`` Raspberry Pi seri numarasına "
-"dayalıdır) kullanarak Romi WiFi ağına bağlanın."
+"Bilgisayarınızdan ``WPILibPi-<number>`` SSID'li (``<number>``, Raspberry Pi "
+"seri numarasına göre belirlenir) Romi WiFi ağına ``WPILib2021!`` WPA2 "
+"parolasıyla bağlanın."
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:40
 msgid ""
@@ -115,9 +152,8 @@ msgstr ""
 "Raspberry Pi'yi birden fazla WPILibPi çalıştıran Raspberry Pis'in bulunduğu "
 "bir ortamda çalıştırıyorsanız, belirli bir Raspberry Pi'nin SSID'si de "
 "kulaklık bağlantı noktası aracılığıyla sesli olarak duyurulur. Varsayılan "
-"SSID, SD kartı (okuyucu aracılığıyla) bir bilgisayara takıp ``boot-"
-"önyükleme``  bölümünü açarak okunabilen ``/boot/default-ssid.txt`` dosyasına"
-" da yazılır."
+"SSID, SD kartı (okuyucu aracılığıyla) bir bilgisayara takıp ``boot``  "
+"bölümünü açarak okunabilen ``/boot/default-ssid.txt`` dosyasına da yazılır."
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:42
 msgid ""
@@ -159,6 +195,14 @@ msgstr ""
 "Değişiklikleri kaydetmek için sayfanın altındaki :guilabel:`Save` düğmesine "
 "basın."
 
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:52
+msgid ""
+"Change the network SSID to a unique name if you plan on operating your Romi "
+"on a wireless network with other Romis."
+msgstr ""
+"Romi'nizi başka Romi'lerin de bulunduğu bir kablosuz ağda kullanmayı "
+"planlıyorsanız ağ SSID'sini benzersiz bir adla değiştirin."
+
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:54
 msgid "Reconnect to the Romi's WiFi network with the new password you set."
 msgstr "Belirlediğiniz yeni şifre ile Romi'nin WiFi ağına yeniden bağlanın."
@@ -168,8 +212,12 @@ msgid ""
 "Be sure to set the Dashboard to ``Read-only`` when all the changes have been"
 " completed."
 msgstr ""
-"Tüm değişiklikler tamamlandığında Gösterge Panosunu ``Read-only- Salt "
-"Okunur`` olarak ayarladığınızdan emin olun."
+"Tüm değişiklikler tamamlandığında Gösterge Panosunu ``Read-only`` olarak "
+"ayarladığınızdan emin olun."
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:58
+msgid "Romi web dashboard network settings"
+msgstr "Romi web dashboard'u ağ ayarları"
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:62
 msgid "32U4 Control Board"
@@ -196,6 +244,14 @@ msgstr ""
 "üzerindeki mikro USB bağlantı noktasına bir USB A - mikro-B kablosu "
 "bağlayın."
 
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:68
+msgid ""
+"Turn on the Romi and connect to its Wi-Fi network and open the web dashboard"
+" as in the previous steps."
+msgstr ""
+"Önceki adımlarda olduğu gibi Romi'yi açın, Wi-Fi ağına bağlanın ve web "
+"panosunu açın."
+
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:69
 msgid ""
 "On the ``Romi`` configuration page, press the :guilabel:`Update Firmware` "
@@ -203,6 +259,10 @@ msgid ""
 msgstr ""
 "``Romi`` konfigürasyon sayfasında, :guilabel:`Update Firmware` düğmesine "
 "basın."
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:71
+msgid "The firmware update button before updating firmware"
+msgstr "Aygıt yazılımı güncellenmeden önce aygıt yazılımı güncelleme düğmesi"
 
 #: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:74
 msgid ""
@@ -213,3 +273,9 @@ msgstr ""
 "Aygıt yazılımı dağıtım işleminin günlüğünü gösteren bir konsol görünecektir."
 " Firmware 32U4 Kontrol Panosuna dağıtıldıktan sonra,``avrdude done. Thank "
 "you.``görünecek."
+
+#: ../../wpilib-docs/source/docs/romi-robot/imaging-romi.rst:76
+msgid "The firmware update log showing the completed firmware update"
+msgstr ""
+"Aygıt yazılımı güncellenmesinin başarıyla tamamlandığını gösteren aygıt "
+"yazılımı güncelleme kayıtları"

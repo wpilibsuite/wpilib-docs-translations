@@ -3,16 +3,293 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2022
+# Lal Serdaroğlu, 2024
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:07+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:2
+msgid "Introduction to Robot Simulation"
+msgstr "Robot Simülasyonuna Giriş"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:4
+msgid ""
+"Often a team may want to test their code without having an actual robot "
+"available. WPILib provides teams with the ability to simulate various robot "
+"features using simple gradle commands."
+msgstr ""
+"Genellikle bir takım, gerçek bir robotu olmadan kodunu test etmek "
+"isteyebilir. WPILib, ekiplere basit derecelendirme komutlarını kullanarak "
+"çeşitli robot özelliklerini simüle etme yeteneği sağlar."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:0
+msgid "Java/C++"
+msgstr "Java/C++"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:10
+msgid ""
+"Use of the Desktop Simulator requires Desktop Support to be enabled. This "
+"can be done by checking the \"Enable Desktop Support Checkbox\" when "
+"creating your robot project or by running \"WPILib: Change Desktop Support "
+"Enabled Setting\" from the Visual Studio Code command palette."
+msgstr ""
+"Masaüstü Simülatörünün kullanılması Masaüstü Desteğinin etkinleştirilmesini "
+"gerektirir. Bu, robot projenizi oluştururken \"Enable Desktop Support "
+"Checkbox\" işaretleyerek veya Visual Studio Code komut paletinden \"WPILib: "
+"Change Desktop Support Enabled Setting\" i çalıştırarak yapılabilir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:12
+msgid "Enabling desktop support through VS Code"
+msgstr "VS Code üzerinden masaüstü desteğini etkinleştirme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:16
+msgid "Manually enabling desktop support through VS Code command-palette"
+msgstr "VS Code komut paleti üzerinden masaüstü desteğini elle etkinleştirme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:19
+msgid ""
+"Desktop support can also be enabled by manually editing your "
+"``build.gradle`` file located at the root of your robot project. Simply "
+"change ``includeDesktopSupport = false`` to ``includeDesktopSupport = true``"
+msgstr ""
+"Masaüstü desteği, robot projenizin kök dizininde bulunan ``build.gradle`` "
+"dosyanızı manuel olarak düzenleyerek de etkinleştirilebilir. Basitçe "
+"``includeDesktopSupport = false`` u ``includeDesktopSupport = true`` olarak "
+"değiştirin"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:21
+msgid ""
+"It is important to note that enabling desktop/simulation support can have "
+"unintended consequences. Not all vendors will support this option, and code "
+"that uses their libraries may even crash when attempting to run simulation!"
+msgstr ""
+"Masaüstü/simülasyon desteğinin etkinleştirilmesinin istenmeyen sonuçlara yol"
+" açabileceğine dikkat etmek önemlidir. Tüm üreticiler bu seçeneği "
+"desteklemez ve kitaplıklarını kullanan kod, simülasyonu çalıştırmaya "
+"çalışırken bile çökebilir!"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:23
+msgid ""
+"If at any point in time you want to disable Desktop Support, simply re-run "
+"the \"WPILib: Change Desktop Support Enabled Setting\" from the command "
+"palette or change ``includeDesktopSupport`` to false in build.gradle."
+msgstr ""
+"Herhangi bir zamanda Masaüstü Desteğini devre dışı bırakmak isterseniz komut"
+" paletinden \"WPILib: Change Desktop Support Enabled Setting\" komutunu "
+"yeniden çalıştırmanız veya build.gradle'da ``includeDesktopSupport``'u false"
+" yapmanız yeterlidir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:27
+msgid ""
+"C++ robot simulation requires that a native compiler to be installed. For "
+"Windows, this would be `Visual Studio 2026 "
+"<https://visualstudio.microsoft.com/vs/>`__ (**not** VS Code), macOS "
+"requires `Xcode 15.3 or later "
+"<https://apps.apple.com/us/app/xcode/id497799835>`__, and Linux requires GCC"
+" 14, on Ubuntu/Debian it is provided by the ``g++-14`` package."
+msgstr ""
+"C++ robot simülasyonu yerel bir derleyicinin kurulu olmasını gerektirir. "
+"Windows için bu `Visual Studio 2026 "
+"<https://visualstudio.microsoft.com/vs/>`__ (VS Code **değil**), macOS için "
+"`Xcode 15.3 or later <https://apps.apple.com/us/app/xcode/id497799835>`__ "
+"gerekir; Linux ise GCC 14 gerektirir, Ubuntu/Debian'da bu ``g++-14`` "
+"paketiyle sağlanır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:29
+msgid ""
+"Ensure the :guilabel:`Desktop Development with C++` option is checked in the"
+" Visual Studio installer for simulation support."
+msgstr ""
+"Simülasyon desteği için Visual Studio yükleyicisinde :guilabel:`Desktop "
+"Development with C++` seçeneğinin işaretli olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:31
+msgid "Screenshot of the Visual Studio build tools option"
+msgstr ""
+"Visual Studio derleme araçları (build tools) seçeneğinin ekran görüntüsü"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:35
+msgid "**Running Robot Simulation**"
+msgstr "**Robot Simülasyonunu Çalıştırma**"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:37
+msgid ""
+"Basic robot simulation can be run using VS Code. This can be done by using "
+"VS Code's command palette :guilabel:`WPILib: Simulate Robot Code` as shown "
+"below."
+msgstr ""
+"Temel robot simülasyonu VS Code kullanılarak çalıştırılabilir. Bu, aşağıda "
+"gösterildiği gibi VS Code'un komut paletindeki :guilabel:`WPILib: Simulate "
+"Robot Code` kullanılarak yapılabilir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:39
+msgid "Running robot simulation through VS Code"
+msgstr "VS Code üzerinden robot simülasyonunu çalıştırma"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:42
+msgid "Picking Sim GUI simulation extension"
+msgstr "Sim GUI simülasyon uzantısını seçme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:45
+msgid ""
+"The :guilabel:`Sim GUI` option will be selected by default. This will launch"
+" the :doc:`Simulation GUI <simulation-gui>`. You can also launch simulation "
+"without a GUI by unchecking :guilabel:`Sim GUI` in which case your console "
+"output in Visual Studio Code should look like the below."
+msgstr ""
+":guilabel:`Sim GUI` seçeneği varsayılan olarak seçili olur. Bu, "
+":doc:`Simulation GUI <simulation-gui>`'yi başlatır. Simülasyonu "
+":guilabel:`Sim GUI` işaretini kaldırarak GUI olmadan da başlatabilirsiniz; "
+"bu durumda Visual Studio Code'daki konsol çıktınız aşağıdaki gibi "
+"görünmelidir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:55
+msgid ""
+"If you would like to prevent the pop up and only use build.gradle to "
+"configure your simulation settings you can add the following in your vscode "
+"settings.json file."
+msgstr ""
+"Açılır pencereyi engellemek ve simülasyon ayarlarınızı yalnızca build.gradle"
+" ile yapılandırmak isterseniz vscode settings.json dosyanıza aşağıdakini "
+"ekleyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:62
+msgid ""
+"You may see a run button next to the WPILib button. This button does not set"
+" up simulation appropriately and should not be used. Instead, the menu item "
+"shown above :guilabel:`WPILib: Simulate Robot Code` should be used."
+msgstr ""
+"WPILib düğmesinin yanında bir çalıştır düğmesi görebilirsiniz. Bu düğme "
+"simülasyonu uygun şekilde kurmaz ve kullanılmamalıdır. Bunun yerine yukarıda"
+" gösterilen :guilabel:`WPILib: Simulate Robot Code` menü öğesi "
+"kullanılmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:64
+msgid "Run button to the left of the WPIlib Button"
+msgstr "WPILib Düğmesinin solundaki çalıştır düğmesi"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:67
+msgid ""
+"Simulation can also be run outside of VS Code using ``./gradlew runa`` for "
+"Java or ``./gradlew simulateNative`` for C++."
+msgstr ""
+"Simülasyon VS Code dışında da Java için ``./gradlew runa`` veya C++ için "
+"``./gradlew simulateNative`` kullanılarak çalıştırılabilir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:69
+msgid ""
+"Some vendors support attaching hardware to your PC and using the hardware in"
+" desktop simulation (e.g. CANivore). See :doc:`vendor documentation "
+"</docs/software/vscode-overview/wpilib-commands-vscode>` for more "
+"information about the command `WPILib: Hardware Sim Robot Code`."
+msgstr ""
+"Bazı üreticiler, donanımı bilgisayarınıza bağlayıp masaüstü simülasyonunda "
+"kullanmayı destekler (ör. CANivore). `WPILib: Hardware Sim Robot Code` "
+"komutu hakkında daha fazla bilgi için :doc:`vendor documentation "
+"</docs/software/vscode-overview/wpilib-commands-vscode>`'na bakın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:0
+msgid "Python"
+msgstr "Python"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:73
+msgid ""
+"GUI simulation support is installed by default when you install RobotPy."
+msgstr ""
+"RobotPy'yi kurduğunuzda GUI simülasyon desteği varsayılan olarak kurulur."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:75
+msgid ""
+"There is a ``robotpy`` subcommand that you can execute to run your code in "
+"simulation:"
+msgstr ""
+"Kodunuzu simülasyonda çalıştırmak için çalıştırabileceğiniz bir ``robotpy`` "
+"alt komutu vardır:"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:0
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:0
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:0
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:104
+msgid "Running Robot Dashboards"
+msgstr "Robot Gösterge Panellerini Çalıştırma"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:106
+msgid ""
+"Glass, Elastic, and AdvantageScope can be used with WPILib simulation when "
+"they are configured to connect to the local computer (i.e. ``localhost``)."
+msgstr ""
+"Glass, Elastic ve AdvantageScope, yerel bilgisayara (yani ``localhost``) "
+"bağlanacak şekilde yapılandırıldıklarında WPILib simülasyonuyla "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:109
+msgid "Glass"
+msgstr "Glass"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:111
+msgid ""
+"Glass is automatically configured to look for a NetworkTables instance from "
+"the Systemcore, but **not from other sources**. To connect to a simulation, "
+"open :guilabel:`NetworkTables Settings` under the :guilabel:`NetworkTables` "
+"menu and in the :guilabel:`Team/IP` field, enter the IP address or hostname "
+"of the NetworkTables host. For a standard simulation configuration, use "
+"``localhost``."
+msgstr ""
+"Glass otomatik olarak Systemcore'dan bir NetworkTables örneği arayacak "
+"şekilde yapılandırılmıştır, ancak **başka kaynaklardan değil**. Bir "
+"simülasyona bağlanmak için :guilabel:`NetworkTables` menüsü altında "
+":guilabel:`NetworkTables Settings`'ı açın ve :guilabel:`Team/IP` alanına "
+"NetworkTables ana bilgisayarının IP adresini veya ana bilgisayar adını "
+"girin. Standart bir simülasyon yapılandırması için ``localhost`` kullanın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:113
+msgid "Glass NetworkTables Preferences showing Team/IP set to localhost."
+msgstr ""
+"Team/IP değeri localhost olarak ayarlanmış Glass NetworkTables Tercihleri."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:118
+msgid "AdvantageScope"
+msgstr "AdvantageScope"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:120
+msgid ""
+"No configuration is required to connect to a NetworkTables instance running "
+"on the local computer. To connect to a simulation, click :guilabel:`Connect "
+"to Simulator` under the :guilabel:`File` menu or press :kbd:`Ctrl+Shift+K`."
+msgstr ""
+"Yerel bilgisayarda çalışan bir NetworkTables örneğine bağlanmak için "
+"yapılandırma gerekmez. Bir simülasyona bağlanmak için :guilabel:`File` "
+"menüsü altında :guilabel:`Connect to Simulator`'a tıklayın veya "
+":kbd:`Ctrl+Shift+K` tuşlarına basın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/introduction.rst:122
+msgid ""
+"AdvantageScope file menu with the \"Connect to Simulator\" option "
+"highlighted."
+msgstr ""
+"\"Connect to Simulator\" seçeneği vurgulanmış AdvantageScope dosya menüsü."

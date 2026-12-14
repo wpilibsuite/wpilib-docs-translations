@@ -3,16 +3,204 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Arda Sak, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:2
+msgid "What Is \"Command-Based\" Programming?"
+msgstr "\"Komut Tabanlı\" Programlama Nedir?"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:4
+msgid ""
+"WPILib supports a robot programming methodology called \"command-based\" "
+"programming. In general, \"command-based\" can refer to both the general "
+"programming paradigm, and to the set of WPILib library resources included to"
+" facilitate it."
+msgstr ""
+"WPILib, \"komut tabanlı\" (command-based) programlama adı verilen bir robot "
+"programlama yöntemini destekler. Genel olarak \"komut tabanlı\" ifadesi hem "
+"genel programlama paradigmasını hem de onu kolaylaştırmak için sunulan "
+"WPILib kütüphane kaynaklarını ifade edebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:6
+msgid ""
+"\"Command-based\" programming is one possible :term:`design pattern` for "
+"robot software. It is not the only way to write a robot program, but it is a"
+" very effective one. Command-based robot code tends to be clean, extensible,"
+" and (with some tricks) easy to reuse from year to year."
+msgstr ""
+"\"Komut tabanlı\" programlama, robot yazılımı için olası :term:`design "
+"pattern` yaklaşımlarından biridir. Robot programı yazmanın tek yolu "
+"değildir, ama çok etkili bir yoldur. Komut tabanlı robot kodu genellikle "
+"temiz, genişletilebilir ve (birkaç püf noktasıyla) yıldan yıla kolayca "
+"yeniden kullanılabilir olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:8
+msgid ""
+"The command-based paradigm is also an example of :term:`declarative "
+"programming`. The command-based library allows users to define desired robot"
+" behaviors while minimizing the amount of iteration-by-iteration robot logic"
+" that they must write. For example, in the command-based program, a user can"
+" specify that \"the robot should perform an action when a condition is "
+"true\" (note the use of a :ref:`lambda "
+"<docs/software/commandbased/commands-v2/index:Lambda Expressions (Java)>`):"
+msgstr ""
+"Komut tabanlı paradigma aynı zamanda bir :term:`declarative programming` "
+"örneğidir. Komut tabanlı kütüphane, kullanıcıların yazması gereken döngü "
+"döngü robot mantığı miktarını en aza indirirken istenen robot davranışlarını"
+" tanımlamalarını sağlar. Örneğin komut tabanlı programda kullanıcı \"bir "
+"koşul doğru olduğunda robotun bir eylem yapmasını\" belirtebilir (bir "
+":ref:`lambda <docs/software/commandbased/commands-v2/index:Lambda "
+"Expressions (Java)>` kullanımına dikkat edin):"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:27
+msgid ""
+"In contrast, without using command-based, the user would need to check the "
+"button state every iteration, and perform the appropriate action based on "
+"the state of the button."
+msgstr ""
+"Buna karşılık komut tabanlı yapı kullanılmadan, kullanıcının her döngüde "
+"düğme durumunu kontrol etmesi ve düğmenin durumuna göre uygun eylemi yapması"
+" gerekirdi."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:66
+msgid "Subsystems and Commands"
+msgstr "Alt Sistemler ve Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:68
+msgid "image of subsystems and commands"
+msgstr "alt sistemler ve komutlar görseli"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:71
+msgid ""
+"The command-based pattern is based around two core abstractions: "
+"**commands**, and **subsystems.**"
+msgstr ""
+"Komut tabanlı model iki temel soyutlamaya dayanır: **komutlar (commands)** "
+"ve **alt sistemler (subsystems).**"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:73
+msgid ""
+"**Commands** represent actions the robot can take. Commands run when "
+"scheduled, until they are interrupted or their end condition is met. "
+"Commands are very recursively composable: commands can be composed to "
+"accomplish more-complicated tasks. See "
+":ref:`docs/software/commandbased/commands-v2/commands:Commands` for more "
+"info."
+msgstr ""
+"**Komutlar**, robotun yapabileceği eylemleri temsil eder. Komutlar "
+"zamanlandıklarında çalışır ve kesintiye uğrayana ya da bitiş koşulları "
+"sağlanana kadar çalışmaya devam eder. Komutlar özyinelemeli olarak bileşime "
+"katılabilir: daha karmaşık görevleri yerine getirmek için komutlar "
+"birleştirilebilir. Daha fazla bilgi için bkz. "
+":ref:`docs/software/commandbased/commands-v2/commands:Commands`."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:75
+msgid ""
+"**Subsystems** represent independently-controlled collections of robot "
+"hardware (such as motor controllers, sensors, pneumatic actuators, etc.) "
+"that operate together. Subsystems back the resource-management system of "
+"command-based: only one command can use a given subsystem at the same time. "
+"Subsystems allow users to \"hide\" the internal complexity of their actual "
+"hardware from the rest of their code - this both simplifies the rest of the "
+"robot code, and allows changes to the internal details of a subsystem's "
+"hardware without also changing the rest of the robot code."
+msgstr ""
+"**Alt sistemler**, birlikte çalışan, bağımsız olarak kontrol edilen robot "
+"donanımı topluluklarını (motor sürücüleri, sensörler, pnömatik eyleyiciler "
+"vb.) temsil eder. Alt sistemler, komut tabanlı yapının kaynak yönetimi "
+"sisteminin temelidir: belirli bir alt sistemi aynı anda yalnızca bir komut "
+"kullanabilir. Alt sistemler, kullanıcıların gerçek donanımlarının iç "
+"karmaşıklığını kodlarının geri kalanından \"gizlemesini\" sağlar - bu hem "
+"robot kodunun geri kalanını basitleştirir hem de robot kodunun geri kalanını"
+" değiştirmeden bir alt sistemin donanımının iç ayrıntılarında değişiklik "
+"yapılmasına olanak tanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:78
+msgid "How Commands Are Run"
+msgstr "Komutlar Nasıl Çalıştırılır?"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:80
+msgid "For a more detailed explanation, see :doc:`command-scheduler`."
+msgstr "Daha ayrıntılı açıklama için :doc:`command-scheduler` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:82
+msgid ""
+"Commands are run by the ``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__,"
+" :external:py:class:`Python <commands2.CommandScheduler>`) singleton, which "
+"polls triggers (such as buttons) for commands to schedule, preventing "
+"resource conflicts, and executing scheduled commands. The scheduler's "
+"``run()`` method must be called; it is generally recommended to call it from"
+" the ``robotPeriodic()`` method of the ``Robot`` class, which is run at a "
+"default frequency of 50Hz (once every 20ms)."
+msgstr ""
+"Komutlar, zamanlanacak komutlar için tetikleyicileri (ör. düğmeleri) "
+"yoklayan, kaynak çakışmalarını önleyen ve zamanlanmış komutları yürüten "
+"tekil (singleton) ``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__,"
+" :external:py:class:`Python <commands2.CommandScheduler>`) tarafından "
+"çalıştırılır. Zamanlayıcının ``run()`` yöntemi çağrılmalıdır; genellikle "
+"varsayılan olarak 50 Hz frekansında (her 20 ms'de bir) çalışan ``Robot`` "
+"sınıfının ``robotPeriodic()`` yönteminden çağrılması önerilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:84
+msgid ""
+"Multiple commands can run concurrently, as long as they do not require the "
+"same resources on the robot. Resource management is handled on a per-"
+"subsystem basis: commands specify which subsystems they interact with, and "
+"the scheduler will ensure that no more than one command requiring a given "
+"subsystem is scheduled at a time. This ensures that, for example, users will"
+" not end up with two different pieces of code attempting to set the same "
+"motor controller to different output values."
+msgstr ""
+"Robotta aynı kaynakları gerektirmedikleri sürece birden fazla komut aynı "
+"anda çalışabilir. Kaynak yönetimi alt sistem bazında yapılır: komutlar hangi"
+" alt sistemlerle etkileştiklerini belirtir ve zamanlayıcı, belirli bir alt "
+"sistemi gerektiren birden fazla komutun aynı anda zamanlanmamasını sağlar. "
+"Bu, örneğin kullanıcıların aynı motor sürücüsünü farklı çıkış değerlerine "
+"ayarlamaya çalışan iki farklı kod parçasıyla karşılaşmamasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:87
+msgid "Command Compositions"
+msgstr "Komut Kompozisyonları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:89
+msgid ""
+"It is often desirable to build complex commands from simple pieces. This is "
+"achievable by creating a :term:`composition` of commands. The command-based "
+"library provides several types of :doc:`command compositions <command-"
+"compositions>` for teams to use, and users may write their own. As command "
+"compositions are commands themselves, they may be used in a :term:`recursive"
+" composition`. That is to say - one can create command compositions from "
+"multiple command compositions. This provides an extremely powerful way of "
+"building complex robot actions from simple components."
+msgstr ""
+"Karmaşık komutları basit parçalardan oluşturmak çoğu zaman istenir. Bu, "
+"komutlardan bir :term:`composition` oluşturularak yapılabilir. Komut tabanlı"
+" kütüphane, takımların kullanması için çeşitli :doc:`command compositions "
+"<command-compositions>` türleri sunar; kullanıcılar kendi bileşimlerini de "
+"yazabilir. Komut bileşimleri de birer komut olduğundan bir :term:`recursive "
+"composition` içinde kullanılabilir. Yani birden fazla komut bileşiminden "
+"komut bileşimleri oluşturulabilir. Bu, karmaşık robot eylemlerini basit "
+"bileşenlerden oluşturmanın son derece güçlü bir yolunu sunar."

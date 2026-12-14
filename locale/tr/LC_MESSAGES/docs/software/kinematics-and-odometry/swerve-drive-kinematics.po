@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # ceren oktemer <ceren.oktemer@gmail.com>, 2021
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -34,10 +34,19 @@ msgid ""
 "contains velocities and angles for each swerve module of a swerve drive "
 "robot."
 msgstr ""
-"`` SwerveDriveKinematics`` sınıfı, bir `` ChassisSpeeds`` nesnesi ile bir "
-"swerve sürücü robotunun her bir dönüş modülü için hızları ve açıları içeren "
-"birkaç `` SwerveModuleState`` nesnesi arasında dönüşüm sağlayan kullanışlı "
-"bir araçtır."
+"``SwerveDriveKinematics`` sınıfı, bir ``ChassisSpeeds`` nesnesi ile swerve "
+"sürüşlü bir robotun her swerve modülü için hız ve açıları içeren birkaç "
+"``SwerveModuleState`` nesnesi arasında dönüşüm yapan kullanışlı bir araçtır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:5
+msgid ""
+"Swerve drive kinematics uses a common coordinate system. You may wish to "
+"reference the :doc:`/docs/software/basic-programming/coordinate-system` "
+"section for details."
+msgstr ""
+"Swerve sürüş kinematiği ortak bir koordinat sistemi kullanır. Ayrıntılar "
+"için :doc:`/docs/software/basic-programming/coordinate-system` bölümüne "
+"başvurmak isteyebilirsiniz."
 
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:8
 msgid "The swerve module state class"
@@ -54,6 +63,16 @@ msgstr ""
 " açısı hakkında bilgi içerir. Bir ``SwerveModuleState`` in constructor'ı iki"
 " argüman alır: modüldeki çarkın hızı ve modülün açısı."
 
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:11
+msgid ""
+"In Java / Python, the velocity of the wheel must be in meters per second. In"
+" C++, the units library can be used to provide the velocity using any linear"
+" velocity unit."
+msgstr ""
+"Java / Python'da tekerleğin hızı saniyede metre cinsinden olmalıdır. C++'ta "
+"herhangi bir doğrusal hız birimiyle hız vermek için units kütüphanesi "
+"kullanılabilir."
+
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:12
 msgid "An angle of 0 corresponds to the modules facing forward."
 msgstr "0 açı, öne bakan modüllere karşılık gelir."
@@ -62,9 +81,36 @@ msgstr "0 açı, öne bakan modüllere karşılık gelir."
 msgid "Constructing the kinematics object"
 msgstr "Kinematik Nesnesinin Oluşturulması"
 
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:16
+msgid ""
+"The ``SwerveDriveKinematics`` class accepts a variable number of constructor"
+" arguments, with each argument being the location of a swerve module "
+"relative to the robot center (as a ``Translation2d``). The number of "
+"constructor arguments corresponds to the number of swerve modules."
+msgstr ""
+"``SwerveDriveKinematics`` sınıfı değişken sayıda yapıcı argümanı kabul eder;"
+" her argüman bir swerve modülünün robot merkezine göre konumudur (bir "
+"``Translation2d`` olarak). Yapıcı argümanlarının sayısı swerve modüllerinin "
+"sayısına karşılık gelir."
+
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:18
 msgid "A swerve drive must have 2 or more modules."
 msgstr "Swerve sürücüsünün 2 veya daha fazla modülü olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:20
+msgid ""
+"In C++, the class is templated on the number of modules. Therefore, when "
+"constructing a ``SwerveDriveKinematics`` object as a member variable of a "
+"class, the number of modules must be passed in as a template argument. For "
+"example, for a typical swerve drive with four modules, the kinematics object"
+" must be constructed as follows: ``wpi::SwerveDriveKinematics<4> "
+"m_kinematics{...}``."
+msgstr ""
+"C++'ta sınıf modül sayısına göre şablonlanmıştır. Bu nedenle bir "
+"``SwerveDriveKinematics`` nesnesini bir sınıfın üye değişkeni olarak "
+"oluştururken modül sayısı şablon argümanı olarak verilmelidir. Örneğin dört "
+"modüllü tipik bir swerve sürüş için kinematik nesnesi şu şekilde "
+"oluşturulmalıdır: ``wpi::SwerveDriveKinematics<4> m_kinematics{...}``."
 
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:22
 msgid ""
@@ -79,6 +125,21 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:69
 msgid "Converting chassis speeds to module states"
 msgstr "Şase hızlarını modül durumlarına dönüştürme"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:70
+msgid ""
+"The ``toSwerveModuleStates(ChassisSpeeds speeds)`` (Java / Python) / "
+"``ToSwerveModuleStates(ChassisSpeeds speeds)`` (C++) method should be used "
+"to convert a ``ChassisSpeeds`` object to an array of ``SwerveModuleState`` "
+"objects. This is useful in situations where you have to convert a forward "
+"velocity, sideways velocity, and an angular velocity into individual module "
+"states."
+msgstr ""
+"Bir ``ChassisSpeeds`` nesnesini bir ``SwerveModuleState`` nesneleri dizisine"
+" dönüştürmek için ``toSwerveModuleStates(ChassisSpeeds speeds)`` (Java / "
+"Python) / ``ToSwerveModuleStates(ChassisSpeeds speeds)`` (C++) yöntemi "
+"kullanılmalıdır. Bu, ileri hızı, yan hızı ve açısal hızı tek tek modül "
+"durumlarına dönüştürmeniz gereken durumlarda yararlıdır."
 
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:72
 msgid ""
@@ -132,9 +193,66 @@ msgstr ""
 "döngünüzde ayar noktası olarak kullanabileceğiniz yeni optimize edilmiş "
 "durumu döndürecektir."
 
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:145
+msgid "Cosine compensation"
+msgstr "Kosinüs telafisi"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:146
+msgid ""
+"Cosine compensation is a technique that reduces the speed of a module when "
+"it is not pointing in the desired direction. This is done by multiplying the"
+" desired speed of the module by the cosine of the angle error."
+msgstr ""
+"Kosinüs telafisi, bir modül istenen yönü göstermediğinde hızını azaltan bir "
+"tekniktir. Bu, modülün istenen hızının açı hatasının kosinüsüyle "
+"çarpılmasıyla yapılır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:148
+msgid ""
+"If the wheel is pointing straight in the desired direction, then the speed "
+"remains unchanged as :math:`\\cos(0^\\circ) = 1`."
+msgstr ""
+"Tekerlek doğrudan istenen yönü gösteriyorsa, :math:`\\cos(0^\\circ) = 1` "
+"olduğundan hız değişmeden kalır."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:149
+msgid ""
+"If the wheel is perpendicular to the desired direction of motion, then the "
+"speed is reduced to 0 as :math:`\\cos(90^\\circ) = 0`."
+msgstr ""
+"Tekerlek istenen hareket yönüne dikse, :math:`\\cos(90^\\circ) = 0` "
+"olduğundan hız 0'a düşürülür."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:150
+msgid "Everything in between follows the cosine curve."
+msgstr "Aradaki her şey kosinüs eğrisini izler."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:152
+msgid ""
+"Cosine compensation has been shown to reduce the amount of \"skew\" a swerve"
+" drive experiences when changing direction."
+msgstr ""
+"Kosinüs telafisinin, bir swerve sürüşün yön değiştirirken yaşadığı \"kayma\""
+" miktarını azalttığı gösterilmiştir."
+
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:179
 msgid "Field-oriented drive"
 msgstr "Field-oriented / Saha-odaklı sürüş"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:180
+msgid ""
+":ref:`Recall <docs/software/kinematics-and-odometry/intro-and-chassis-"
+"velocities:Creating a Robot-Relative ChassisVelocities Object from Field-"
+"Relative Velocities>` that a ``ChassisSpeeds`` object can be created from a "
+"set of desired field-oriented speeds. This feature can be used to get module"
+" states from a set of desired field-oriented speeds."
+msgstr ""
+"Bir ``ChassisSpeeds`` nesnesinin istenen sahaya yönelik hızlar kümesinden "
+"oluşturulabileceğini :ref:`Recall <docs/software/kinematics-and-"
+"odometry/intro-and-chassis-velocities:Creating a Robot-Relative "
+"ChassisVelocities Object from Field-Relative Velocities>`. Bu özellik, "
+"istenen sahaya yönelik hızlar kümesinden modül durumlarını elde etmek için "
+"kullanılabilir."
 
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:227
 msgid "Using custom centers of rotation"
@@ -149,12 +267,12 @@ msgid ""
 " wheel locations, the ``Translation2d`` representing the center of rotation "
 "should be relative to the robot center."
 msgstr ""
-"Bazen, belirli kaçamak manevralar için belirli bir köşenin etrafında dönmek "
+"Bazen belirli kaçış manevraları için belirli bir köşe etrafında dönmek "
 "istenebilir. Bu tür davranış WPILib sınıfları tarafından da desteklenir. "
-"Aynı `` ToSwerveModuleStates ()`` yöntemi, dönüş merkezi için ikinci bir "
-"parametre kabul eder (`` Translation2d`` olarak). Tıpkı tekerlek "
-"konumlarında olduğu gibi, dönme merkezini temsil eden `` Translation2d`` de "
-"robot merkezine göre olmalıdır."
+"Aynı ``ToSwerveModuleStates()`` yöntemi, dönüş merkezi için ikinci bir "
+"parametre (``Translation2d`` olarak) kabul eder. Tekerlek konumlarında "
+"olduğu gibi, dönüş merkezini temsil eden ``Translation2d`` de robot "
+"merkezine göre olmalıdır."
 
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:230
 msgid ""
@@ -183,3 +301,57 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:235
 msgid "Converting module states to chassis speeds"
 msgstr "Modül durumlarını şase hızlarına dönüştürme"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:236
+msgid ""
+"One can also use the kinematics object to convert an array of "
+"``SwerveModuleState`` objects to a singular ``ChassisSpeeds`` object. The "
+"``toChassisSpeeds(SwerveModuleState... states)`` (Java / Python) / "
+"``ToChassisSpeeds(SwerveModuleState... states)`` (C++) method can be used to"
+" achieve this."
+msgstr ""
+"Kinematik nesnesi, bir ``SwerveModuleState`` nesneleri dizisini tek bir "
+"``ChassisSpeeds`` nesnesine dönüştürmek için de kullanılabilir. Bunu yapmak "
+"için ``toChassisSpeeds(SwerveModuleState... states)`` (Java / Python) / "
+"``ToChassisSpeeds(SwerveModuleState... states)`` (C++) yöntemi "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:289
+msgid "Module state visualization with AdvantageScope"
+msgstr "AdvantageScope ile modül durumu görselleştirme"
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:290
+msgid ""
+"By recording a set of swerve module states using :ref:`NetworkTables "
+"<docs/software/networktables/networktables-intro:What is NetworkTables>` or "
+":ref:`WPILib data logs <docs/software/telemetry/datalog:On-Robot Telemetry "
+"Recording Into Data Logs>`, :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` can be used to "
+"visualize the state of a swerve drive. The code below shows how a set of "
+"``SwerveModuleState`` objects can be published to NetworkTables."
+msgstr ""
+":ref:`NetworkTables <docs/software/networktables/networktables-intro:What is"
+" NetworkTables>` veya :ref:`WPILib data logs "
+"<docs/software/telemetry/datalog:On-Robot Telemetry Recording Into Data "
+"Logs>` kullanarak bir swerve modül durumları kümesini kaydederek, bir swerve"
+" sürüşün durumunu görselleştirmek için :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` kullanılabilir. "
+"Aşağıdaki kod bir ``SwerveModuleState`` nesneleri kümesinin NetworkTables'a "
+"nasıl yayınlanabileceğini gösterir."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:353
+msgid ""
+"See the documentation for the `swerve <https://docs.advantagescope.org/tab-"
+"reference/swerve>`__ tab for more details on visualizing this data using "
+"AdvantageScope."
+msgstr ""
+"Bu verileri AdvantageScope kullanarak görselleştirme hakkında daha fazla "
+"ayrıntı için `swerve <https://docs.advantagescope.org/tab-"
+"reference/swerve>`__ sekmesinin dokümantasyonuna bakın."
+
+#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:355
+msgid ""
+"Screenshot of an AdvantageScope window displaying a swerve visualization."
+msgstr ""
+"Swerve görselleştirmesi gösteren bir AdvantageScope penceresinin ekran "
+"görüntüsü."

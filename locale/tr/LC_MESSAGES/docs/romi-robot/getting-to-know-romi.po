@@ -5,21 +5,20 @@
 # 
 # Translators:
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
-# ceren oktemer <ceren.oktemer@gmail.com>, 2021
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
 # Melis Uysal, 2022
 # Lal Serdaroğlu, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-22 04:24+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -52,8 +51,8 @@ msgid ""
 "In all Romi documentation, references to driving forward use the above "
 "definition of \"front\"."
 msgstr ""
-"Tüm Romi belgelerinde, ileriye doğru girmeye yönelik atıflar yukarıdaki \"ön"
-" - front\" tanımını kullanmaktadır."
+"Tüm Romi dokümantasyonunda, ileriye doğru girmeye yönelik atıflar yukarıdaki"
+" \"ön - front\" tanımını kullanmaktadır."
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:14
 msgid "Romi Forward Driving Direction"
@@ -98,7 +97,7 @@ msgstr "Zil şu anda WPILib tarafından desteklenmemektedir. "
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:32
 msgid "Motors, Wheels, and Encoders"
-msgstr "Motorlar, Tekerlekler ve Kodlayıcılar"
+msgstr "Motorlar, Tekerlekler ve Enkoderler"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:34
 msgid ""
@@ -169,11 +168,11 @@ msgid ""
 "robot code."
 msgstr ""
 "Pozitif çıktı uygulandığında sağ motor ters yöne dönecektir. Bu nedenle, "
-"ilgili motor kontrolörünün robot kodunda ters çevrilmesi gerekmektedir."
+"ilgili motor sürücüsünün robot kodunda ters çevrilmesi gerekmektedir."
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:52
 msgid "The encoder channels are listed in the table below."
-msgstr "Kodlayıcı kanallar aşağıdaki tabloda sıralanmıştır. "
+msgstr "Enkoder kanallar aşağıdaki tabloda sıralanmıştır. "
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:57
 msgid "DIO 4"
@@ -181,7 +180,7 @@ msgstr "DIO 4"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:57
 msgid "Left Encoder Quadrature Channel A"
-msgstr "Sol Kodlayıcı Dörtlü Kanal A"
+msgstr "Sol Enkoder Dörtlü Kanal A"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:59
 msgid "DIO 5"
@@ -197,7 +196,7 @@ msgstr "DIO 6"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:61
 msgid "Right Encoder Quadrature Channel A"
-msgstr "Sağ Kodlayıcı Dörtlü Kanal A"
+msgstr "Sağ Enkoder Dörtlü Kanal A"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:63
 msgid "DIO 7"
@@ -205,11 +204,11 @@ msgstr "DIO 7"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:63
 msgid "Right Encoder Quadrature Channel B"
-msgstr "Sağ Kodlayıcı Dörtlü Kanal B"
+msgstr "Sağ Enkoder Dörtlü Kanal B"
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:66
 msgid "By default, the encoders count up when the Romi moves forward."
-msgstr "Varsayılan olarak, kodlayıcılar Romi ileri gittiğinde sayar."
+msgstr "Varsayılan olarak, enkoderler Romi ileri gittiğinde sayar."
 
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:69
 msgid "Inertial Measurement Unit"
@@ -293,6 +292,10 @@ msgstr "DIO 3"
 msgid "Yellow LED (output only)"
 msgstr "Sarı LED (yalnızca çıkış)"
 
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:97
+msgid "Writes to DIO 0, 4, 5, 6, and 7 will result in a :term:`no-op`."
+msgstr "DIO 0, 4, 5, 6 ve 7'ye yazmalar :term:`no-op` ile sonuçlanır."
+
 #: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:100
 msgid "Configurable GPIO Pins"
 msgstr "Ayarlanabilir GPIO Pinleri "
@@ -305,3 +308,109 @@ msgstr ""
 "Kontrol panosunda, kullanıcılara Romi'ye harici sensör ve aktüatörler "
 "bağlama olanağı tanığan (EXT0'dan EXT4'e kadar) 5 adet yapılandırılabilir "
 "GPIO pini bulunmaktadır."
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:104
+msgid "Romi External GPIO Channels"
+msgstr "Romi Harici GPIO Kanalları"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:107
+msgid ""
+"All 5 pins support the following modes: Digital IO, Analog In, and PWM (with"
+" the exception of EXT 0, which only supports Digital IO and PWM). The mode "
+"of the ports can be configured with :ref:`The Romi Web UI <docs/romi-"
+"robot/web-ui:External IO Configuration>`."
+msgstr ""
+"5 pinin tamamı şu modları destekler: Dijital IO, Analog Giriş ve PWM "
+"(yalnızca Dijital IO ve PWM'i destekleyen EXT 0 hariç). Portların modu "
+":ref:`Romi Web Arayüzü <docs/romi-robot/web-ui:External IO Configuration>` "
+"ile yapılandırılabilir."
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:109
+msgid ""
+"The GPIO channels are exposed via a 3-pin, servo style interface, with "
+"connections for Ground, Power, and Signal (with the Ground connection being "
+"closest to the edge of the board, and the signal being closest to the inside"
+" of the board)."
+msgstr ""
+"GPIO kanalları; Toprak, Güç ve Sinyal bağlantılarına sahip 3 pinli, servo "
+"tipi bir arayüzle dışarıya sunulur (Toprak bağlantısı kartın kenarına, "
+"sinyal ise kartın iç tarafına en yakın olandır)."
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:111
+msgid ""
+"The power connections for the GPIO pins are initially left unconnected but "
+"can be hooked into the Romi's on-board 5V supply by using a jumper to "
+"connect the 5V pin to the power bus (as seen in the image above). "
+"Additionally, if more power than the Romi can provide is needed, the user "
+"can provide their own 5V power supply and connect it directly to power bus "
+"and ground pins."
+msgstr ""
+"GPIO pinlerinin güç bağlantıları başlangıçta boş bırakılmıştır, ancak 5V "
+"pinini güç hattına (power bus) bağlayan bir jumper kullanılarak Romi'nin "
+"kart üzerindeki 5V kaynağına bağlanabilir (yukarıdaki resimde görüldüğü "
+"gibi). Ayrıca Romi'nin sağlayabileceğinden daha fazla güç gerekiyorsa, "
+"kullanıcı kendi 5V güç kaynağını doğrudan güç hattı ve toprak pinlerine "
+"bağlayabilir."
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:114
+msgid "GPIO Default Configuration"
+msgstr "GPIO Varsayılan Yapılandırması"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:116
+msgid ""
+"The table below shows the default configuration of the GPIO pins (EXT0 "
+"through EXT4). :ref:`The Romi Web UI <docs/romi-robot/web-ui:External IO "
+"Configuration>` allows the user to customize the functions of the 5 "
+"configurable GPIO pins. The UI will also provide the appropriate WPILib "
+"channel/device mappings on screen once the IO configuration is complete."
+msgstr ""
+"Aşağıdaki tablo (EXT0'dan EXT4'e kadar) GPIO pinlerinin varsayılan "
+"yapılandırılmasını göstermektedir. :ref:`Romi Web Arayüzü <docs/romi-"
+"robot/web-ui:External IO Configuration>` kullanıcının 5 yapılandırılabilir "
+"GPIO pinini kişiselleştirmesine olanak tanımaktadır. Ayrıca arayüz, IO "
+"yapılandırması tamamlandığı zaman uygun WPILib kanal/cihaz eşleştirmelerini "
+"ekranda gösterecektir."
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:119
+msgid "Ext Pin"
+msgstr "Harici Pin"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:121
+msgid "DIO 8"
+msgstr "DIO 8"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:121
+msgid "EXT0"
+msgstr "EXT0"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:123
+msgid "Analog In 0"
+msgstr "Analog Giriş 0"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:123
+msgid "EXT1"
+msgstr "EXT1"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:125
+msgid "Analog In 1"
+msgstr "Analog Giriş 1"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:125
+msgid "EXT2"
+msgstr "EXT2"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:127
+msgid "PWM 2"
+msgstr "PWM 2"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:127
+msgid "EXT3"
+msgstr "EXT3"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:129
+msgid "PWM 3"
+msgstr "PWM 3"
+
+#: ../../wpilib-docs/source/docs/romi-robot/getting-to-know-romi.rst:129
+msgid "EXT4"
+msgstr "EXT4"

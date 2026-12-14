@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2023
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,26 +26,304 @@ msgstr ""
 msgid "Gyroscopes - Software"
 msgstr "Jiroskoplar - Yazılım"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:6
+msgid ""
+"This section covers gyros in software.  For a hardware guide to gyros, see "
+":ref:`docs/hardware/sensors/gyros-hardware:Gyroscopes - Hardware`."
+msgstr ""
+"Bu bölüm yazılımdaki jiroskopları kapsar. Jiroskoplarla ilgili bir donanım "
+"kılavuzu için bkz. :ref:`docs/hardware/sensors/gyros-hardware:Gyroscopes - "
+"Hardware`."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:8
+msgid ""
+"A gyroscope, or \"gyro,\" is an angular rate sensor typically used in "
+"robotics to measure and/or stabilize robot headings.  WPILib natively "
+"provides specific support for the ADXRS450 gyro available in the kit of "
+"parts, as well as more general support for a wider variety of analog gyros "
+"through the `AnalogGyro`_ class."
+msgstr ""
+"Bir jiroskop veya \"gyro\", genellikle robotikte robot yönelimini (heading) "
+"ölçmek ve/veya stabilize etmek için kullanılan bir açısal hız sensörüdür. "
+"WPILib, parça kitinde bulunan ADXRS450 jiroskopu için yerleşik özel destek "
+"ve `AnalogGyro`_ sınıfı aracılığıyla daha geniş çeşitlilikteki analog "
+"jiroskoplar için daha genel destek sağlar."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:10
+msgid ""
+"There are getters for the current angular rate and heading and functions for"
+" zeroing the current heading and calibrating the gyro."
+msgstr ""
+"Mevcut açısal hız ve yönelim için getter'lar ile mevcut yönelimi sıfırlama "
+"ve jiroskopu kalibre etme fonksiyonları vardır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:12
+msgid ""
+"It is crucial that the robot remain stationary while calibrating a gyro."
+msgstr "Bir jiroskopu kalibre ederken robotun sabit kalması çok önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:14
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:14
+msgid "Add OnboardIMU"
+msgstr "OnboardIMU ekle"
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:17
 msgid "ADIS16448"
 msgstr "ADIS16448"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:19
+msgid "Systemcore does not support the ADIS16448 IMU."
+msgstr "Systemcore, ADIS16448 IMU'yu desteklemez."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:22
 msgid "ADIS16470"
 msgstr "ADIS16470"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:24
+msgid "Systemcore does not support the ADIS16470 IMU."
+msgstr "Systemcore, ADIS16470 IMU'yu desteklemez."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:27
 msgid "ADXRS450_Gyro"
 msgstr "ADXRS450_Gyro"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:29
+msgid "Systemcore does not support the ADXRS450 gyro."
+msgstr "Systemcore, ADXRS450 jiroskopunu desteklemez."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:32
 msgid "AnalogGyro"
 msgstr "AnalogGyro"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:34
+msgid "Systemcore does not support analog gyros."
+msgstr "Systemcore, analog jiroskopları desteklemez."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:37
 msgid "navX"
 msgstr "navX"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:39
+msgid ""
+"The navX uses the :code:`AHRS` class.  See the `navX documentation "
+"<https://pdocs.kauailabs.com/navx-mxp/guidance/selecting-an-interface/>`__ "
+"for additional connection types."
+msgstr ""
+"navX, :code:`AHRS` sınıfını kullanmaktadır. Daha fazla bağlantı türü için "
+"bkz.  `navX dokümantasyonu <https://pdocs.kauailabs.com/navx-"
+"mxp/guidance/selecting-an-interface/>`__."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:63
 msgid "Pigeon 2"
 msgstr "Pigeon 2"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:65
+msgid ""
+"The Pigeon should use the :code:`Pigeon2` class.  The Pigeon can either be "
+"connected with CAN or by data cable to a TalonSRX.  The `Pigeon IMU User's "
+"Guide <https://ctre.download/files/user-"
+"manual/Pigeon2%20User's%20Guide.pdf>`__ contains full details on using the "
+"Pigeon."
+msgstr ""
+"Pigeon, :code:`Pigeon2` sınıfını kullanmalıdır. Pigeon ya CAN ya da bir veri"
+" kablosu ile bir TalonSRX'e bağlanabilmektedir. `Pigeon IMU Kullanım "
+"Kılavuzu <https://ctre.download/files/user-"
+"manual/Pigeon2%20User's%20Guide.pdf>`__ Pigeon'ın kullanımına dair tüm "
+"detayları içermektedir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:90
+msgid "Using gyros in code"
+msgstr "Using gyros in code"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:92
+msgid ""
+"As gyros measure rate rather than position, position is inferred by "
+"integrating (adding up) the rate signal to get the total change in angle.  "
+"Thus, gyro angle measurements are always relative to some arbitrary zero "
+"angle (determined by the angle of the gyro when either the robot was turned "
+"on or a zeroing method was called), and are also subject to accumulated "
+"errors (called \"drift\") that increase in magnitude the longer the gyro is "
+"used.  The amount of drift varies with the type of gyro."
+msgstr ""
+"Jiroskoplar konumu değil hızı ölçtüğü için konum, açıdaki toplam değişimi "
+"elde etmek üzere hız sinyalinin integrali alınarak (toplanarak) hesaplanır. "
+"Bu nedenle jiroskop açı ölçümleri her zaman keyfi bir sıfır açıya göredir "
+"(robot açıldığında veya bir sıfırlama metodu çağrıldığında jiroskopun "
+"açısıyla belirlenir) ve jiroskop ne kadar uzun kullanılırsa büyüklüğü o "
+"kadar artan birikmiş hatalara (\"drift\" denir) tabidir. Drift miktarı "
+"jiroskopun türüne göre değişir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:94
+msgid ""
+"Gyros are extremely useful in FRC for both measuring and controlling robot "
+"heading.  Since FRC matches are generally short, total gyro drift over the "
+"course of an FRC match tends to be manageably small (on the order of a "
+"couple of degrees for a good-quality gyro).  Moreover, not all useful gyro "
+"applications require the absolute heading measurement to remain accurate "
+"over the course of the entire match."
+msgstr ""
+"Jiroskoplar, FRC'de robot yönelimini hem ölçmek hem de kontrol etmek için "
+"son derece kullanışlıdır. FRC maçları genellikle kısa olduğundan, bir FRC "
+"maçı boyunca toplam jiroskop kayması idare edilebilir derecede küçük olma "
+"eğilimindedir (kaliteli bir jiroskop için birkaç derece düzeyinde). Dahası, "
+"tüm yararlı jiroskop uygulamaları, mutlak yönelim ölçümünün tüm maç boyunca "
+"doğru kalmasını gerektirmez."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:97
+msgid "Displaying the robot heading on the dashboard"
+msgstr "Robot yöneliminin dashboard'da görüntülenmesi"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:99
+msgid ""
+"Shuffleboard includes a widget for displaying heading data from a gyro in "
+"the form of a compass.  This can be helpful for viewing the robot heading "
+"when sight lines to the robot are obscured:"
+msgstr ""
+"Shuffleboard, bir jiroskoptan gelen yönelim verilerini pusula biçiminde "
+"gösteren bir widget içerir. Bu, robota olan görüş hatları engellendiğinde "
+"robotun yönelimini görmek için yararlı olabilir:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:132
+msgid "Stabilizing heading while driving"
+msgstr "Sürüş sırasında yönelimi sabitleme"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:134
+msgid ""
+"A very common use for a gyro is to stabilize robot heading while driving, so"
+" that the robot drives straight.  This is especially important for holonomic"
+" drives such as mecanum and swerve, but is extremely useful for tank drives "
+"as well."
+msgstr ""
+"Jiroskopun çok yaygın bir kullanımı, robotun düz gitmesi için sürüş "
+"sırasında robot yönelimini sabitlemektir. Bu özellikle mecanum ve swerve "
+"gibi holonomik sürüşler için önemlidir, ancak tank sürüşleri için de son "
+"derece kullanışlıdır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:136
+msgid ""
+"This is typically achieved by closing a PID controller on either the turn "
+"rate or the heading, and piping the output of the loop to one's turning "
+"control (for a tank drive, this would be a speed differential between the "
+"two sides of the drive)."
+msgstr ""
+"Bu genellikle dönüş hızı veya yönelim üzerinde bir PID kontrolcüsüyle "
+"döngüyü kapatıp döngünün çıkışını dönüş kontrolüne aktararak yapılır (tank "
+"sürüşü için bu, sürüşün iki tarafı arasındaki hız farkı olur)."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:138
+msgid ""
+"Like with all control loops, users should be careful to ensure that the "
+"sensor direction and the turning direction are consistent.  If they are not,"
+" the loop will be unstable and the robot will turn wildly."
+msgstr ""
+"Tüm kontrol döngülerinde olduğu gibi, kullanıcılar sensör yönünün ve dönüş "
+"yönünün tutarlı olmasını sağlamak için dikkatli olmalıdır. Aksi takdirde, "
+"döngü kararsız olacak ve robot çılgınca dönecektir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:141
+msgid "Example: Tank drive stabilization using turn rate"
+msgstr "Örnek: Dönüş hızını kullanarak tank sürüşünde yönelim sabitleme"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:143
+msgid ""
+"The following example shows how to stabilize heading using a simple P loop "
+"closed on the turn rate.  Since a robot that is not turning should have a "
+"turn rate of zero, the setpoint for the loop is implicitly zero, making this"
+" method very simple."
+msgstr ""
+"Aşağıdaki örnek, dönüş hızı üzerinde kapatılan basit bir P döngüsü "
+"kullanılarak yönelimin nasıl dengeleneceğini gösterir. Dönmeyen bir robotun "
+"dönüş hızı sıfır olması gerektiğinden, döngünün ayar noktası örtük olarak "
+"sıfırdır; bu da bu yöntemi çok basit hâle getirir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:237
+msgid ""
+"More-advanced implementations can use a more-complicated control loop.  When"
+" closing the loop on the turn rate for heading stabilization, PI loops are "
+"particularly effective."
+msgstr ""
+"Daha gelişmiş uygulamalar daha karmaşık bir kontrol döngüsü kullanabilir. "
+"Yönelim sabitleme için döngü dönüş hızı üzerinde kapatıldığında PI döngüleri"
+" özellikle etkilidir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:240
+msgid "Example: Tank drive stabilization using heading"
+msgstr "Örnek: Yönelimi kullanarak tank sürüşünde yönelim sabitleme"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:242
+msgid ""
+"The following example shows how to stabilize heading using a simple P loop "
+"closed on the heading.  Unlike in the turn rate example, we will need to set"
+" the setpoint to the current heading before starting motion, making this "
+"method slightly more-complicated."
+msgstr ""
+"Aşağıdaki örnek, yönelim üzerinde kapatılan basit bir P döngüsü kullanılarak"
+" yönelimin nasıl dengeleneceğini gösterir. Dönüş hızı örneğinden farklı "
+"olarak, harekete başlamadan önce ayar noktasını mevcut yönelime ayarlamamız "
+"gerekir; bu da bu yöntemi biraz daha karmaşık hâle getirir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:343
+msgid ""
+"More-advanced implementations can use a more-complicated control loop.  When"
+" closing the loop on the heading for heading stabilization, PD loops are "
+"particularly effective."
+msgstr ""
+"Daha gelişmiş uygulamalar daha karmaşık bir kontrol döngüsü kullanabilir. "
+"Yönelim sabitleme için döngü yönelim üzerinde kapatıldığında PD döngüleri "
+"özellikle etkilidir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:346
+msgid "Turning to a set heading"
+msgstr "Belirli bir yönelime dönme"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:348
+msgid ""
+"Another common and highly-useful application for a gyro is turning a robot "
+"to face a specified direction.  This can be a component of an autonomous "
+"driving routine, or can be used during teleoperated control to help align a "
+"robot with field elements."
+msgstr ""
+"Bir jiroskop için diğer yaygın ve oldukça kullanışlı bir uygulama, bir "
+"robotu belirli bir yöne bakacak şekilde döndürmektir. Bu, otonom bir sürüş "
+"rutininin bir bileşeni olabilir veya bir robotu saha öğeleriyle hizalamaya "
+"yardımcı olmak için teleoperasyon (sürücü kontrolü) sırasında "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:350
+msgid ""
+"Much like with heading stabilization, this is often accomplished with a PID "
+"loop - unlike with stabilization, however, the loop can only be closed on "
+"the heading.  The following example code will turn the robot to face 90 "
+"degrees with a simple P loop:"
+msgstr ""
+"Yönelim sabitlemede olduğu gibi bu da genellikle bir PID döngüsüyle yapılır;"
+" ancak sabitlemeden farklı olarak döngü yalnızca yönelim üzerinde "
+"kapatılabilir. Aşağıdaki örnek kod, basit bir P döngüsüyle robotu 90 "
+"dereceye bakacak şekilde döndürür:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:435
+msgid ""
+"As before, more-advanced implementations can use more-complicated control "
+"loops."
+msgstr ""
+"Daha önce olduğu gibi, daha gelişmiş uygulamalar daha karmaşık kontrol "
+"döngüleri kullanabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:437
+msgid ""
+"Turn-to-angle loops can be tricky to tune correctly due to static friction "
+"in the drivetrain, especially if a simple P loop is used.  There are a "
+"number of ways to account for this; one of the most common/effective is to "
+"add a \"minimum output\" to the output of the control loop.  Another "
+"effective strategy is to cascade to well-tuned velocity controllers on each "
+"side of the drive."
+msgstr ""
+"Özellikle basit bir P döngüsü kullanılıyorsa, güç drivetrain'deki statik "
+"sürtünme nedeniyle açıya dönüş döngülerinin doğru şekilde ayarlanması zor "
+"olabilir. Bunu açıklamanın birkaç yolu vardır; en yaygın/etkili olanlardan "
+"biri, kontrol döngüsünün çıkışına bir \"minimum çıktı\" eklemektir. Diğer "
+"bir etkili strateji, sürücünün her iki tarafında iyi ayarlanmış hız "
+"kontrolörlerine kademeli olarak yerleştirmektir."

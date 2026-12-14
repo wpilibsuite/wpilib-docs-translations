@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2022
-# Lal Serdaroğlu, 2023
+# Lal Serdaroğlu, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Lal Serdaroğlu, 2023\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,13 +26,77 @@ msgstr ""
 msgid "Introduction to PID"
 msgstr "PID'ye Giriş"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:6
+msgid ""
+"For a guide on implementing PID control with WPILib, see "
+":ref:`docs/software/advanced-controls/controllers/pidcontroller:PID Control "
+"in WPILib`."
+msgstr ""
+"WPILib ile PID kontrolünün uygulanmasına dair bir kılavuz için "
+":ref:`docs/software/advanced-controls/controllers/pidcontroller:PID Control "
+"in WPILib` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:8
+msgid ""
+"This page explains the conceptual and mathematical workings of a PID "
+"controller. :ref:`A video explanation from WPI is also available "
+"<docs/software/advanced-controls/introduction/pid-video:PID Introduction "
+"Video by WPI>`."
+msgstr ""
+"Bu sayfa, PID kontrolünün kavramsal ve matematiksel çalışma prensiplerini "
+"açıklar. Ayrıca, WPI'dan :ref:`bir video açıklaması da mevcuttur "
+"<docs/software/advanced-controls/introduction/pid-video:PID Introduction "
+"Video by WPI>`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:11
+msgid "What is a PID Controller?"
+msgstr "PID Kontrolcüsü Nedir?"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:13
+msgid ""
+"The PID controller is a common :ref:`feedback "
+"controller<docs/software/advanced-controls/introduction/picking-control-"
+"strategy:Feedback Control: Correcting for Errors and Disturbances>` "
+"consisting of proportional, integral, and derivative terms, hence the name. "
+"This article will build up the definition of a PID controller term by term "
+"while trying to provide some intuition for how each term behaves."
+msgstr ""
+"PID kontrolü, oransal, integral ve türev terimlerden oluşan ve yaygın bir "
+":ref:`geri besleme denetleyicisidir <docs/software/advanced-"
+"controls/introduction/picking-control-strategy:Feedback Control: Correcting "
+"for Errors and Disturbances>`. Bu makale, her terimi açıklamaya çalışarak "
+"PID kontrolcüsünün tanımını adım adım oluşturacaktır ve her bir terimin "
+"davranışı hakkında bazı sezgi sağlamaya çalışacaktır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:15
+msgid ""
+"First, we'll get some nomenclature for PID controllers out of the way. In a "
+"PID context, we use the term :term:`reference` or :term:`setpoint` to mean "
+"the desired state of the mechanism, and the term :term:`output` or "
+":term:`process variable` to refer to the measured state of the mechanism. "
+"Below are some common variable naming conventions for relevant quantities."
+msgstr ""
+"Önce PID kontrolcülerine ait bazı terimleri netleştirelim. PID bağlamında "
+":term:`reference` veya :term:`setpoint` terimini mekanizmanın istenen "
+"durumunu, :term:`output` veya :term:`process variable` terimini ise "
+"mekanizmanın ölçülen durumunu ifade etmek için kullanırız. Aşağıda ilgili "
+"büyüklükler için yaygın değişken adlandırma kuralları yer almaktadır."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:18
 msgid ":math:`r(t)`"
 msgstr ":math:`r(t)`"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:18
+msgid ":term:`setpoint`, :term:`reference`"
+msgstr ":term:`setpoint`, :term:`reference`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:18
 msgid ":math:`u(t)`"
 msgstr ":math:`u(t)`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:18
+msgid ":term:`control effort`"
+msgstr ":term:`control effort`"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:19
 msgid ":math:`e(t)`"
@@ -46,9 +110,99 @@ msgstr ":term:`error`"
 msgid ":math:`y(t)`"
 msgstr ":math:`y(t)`"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:19
+msgid ":term:`output`, :term:`process variable`"
+msgstr ":term:`output`, :term:`process variable`"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:22
+msgid ""
+"The :term:`error` :math:`e(t)` is the difference between the "
+":term:`reference` and the :term:`output`, :math:`r(t) - y(t)`."
+msgstr ""
+":term:`Hata <error>` :math:`e(t)`, :term:`referans <reference>` ile "
+":term:`çıktı <output>` arasındaki farktır: :math:`r(t) - y(t)`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:24
+msgid ""
+"For those already familiar with PID control, this interpretation may not be "
+"consistent with the classical explanation of the P, I, and D terms "
+"corresponding to response to \"past\", \"present\", and \"future\" errors. "
+"While that model has merit, we will instead be approaching PID control from "
+"the viewpoint of modern control theory, as proportional controllers applied "
+"to different physical quantities we care about. This will provide a more "
+"complete explanation of the derivative term's behavior for constant and "
+"moving :term:`setpoints <setpoint>`."
+msgstr ""
+"PID kontrolüne zaten aşina olanlar için bu yorum, P, I ve D terimlerinin "
+"\"geçmiş\", \"şimdiki\" ve \"gelecek\" hatalara verilen yanıta karşılık "
+"geldiğine dair klasik açıklamayla tutarlı olmayabilir. Bu modelin değeri "
+"olsa da biz PID kontrolüne modern kontrol teorisi bakış açısıyla, "
+"önemsediğimiz farklı fiziksel büyüklüklere uygulanan orantısal kontrolcüler "
+"olarak yaklaşacağız. Bu, türev teriminin sabit ve hareketli :term:`ayar "
+"noktaları <setpoint>` için davranışının daha eksiksiz bir açıklamasını "
+"sağlayacaktır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:26
+msgid ""
+"Roughly speaking: the proportional term drives the position error to zero, "
+"the derivative term drives the velocity error to zero, and the integral term"
+" drives the total accumulated error-over-time to zero.  All three terms are "
+"added together to produce the :term:`control signal`. We'll go into more "
+"detail on each of these below."
+msgstr ""
+"Kabaca söylemek gerekirse: orantısal terim konum hatasını sıfıra, türev "
+"terimi hız hatasını sıfıra, integral terimi ise zaman içinde birikmiş toplam"
+" hatayı sıfıra götürür. Üç terim :term:`kontrol sinyalini <control signal>` "
+"üretmek için toplanır. Aşağıda her birini daha ayrıntılı ele alacağız."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:29
+msgid ""
+"Throughout the WPILib documentation, you'll see two ways of writing the "
+"tunable constants of the PID controller."
+msgstr ""
+"WPILib dokümantasyonu boyunca PID kontrolcüsünün ayarlanabilir sabitlerinin "
+"iki şekilde yazıldığını göreceksiniz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:31
+msgid "For example, for the proportional gain:"
+msgstr "Örneğin oransal kazanç için:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:32
+msgid ""
+":math:`K_p` is the standard math-equation-focused way to notate the "
+"constant."
+msgstr ""
+":math:`K_p`, sabiti göstermenin standart, matematiksel denklem odaklı "
+"yoludur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:33
+msgid "``kP`` is a common way to see it written as a variable in software."
+msgstr ""
+"``kP``, yazılımda bir değişken olarak yazılmış hâlini görmenin yaygın bir "
+"yoludur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:35
+msgid ""
+"Despite the differences in capitalization, the two formats refer to the same"
+" concept."
+msgstr ""
+"Büyük/küçük harf farklılıklarına rağmen iki biçim aynı kavramı ifade eder."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:38
 msgid "Proportional Term"
 msgstr "Proportional Term - Oransal terimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:40
+msgid ""
+"The *Proportional* term attempts to drive the position error to zero by "
+"contributing to the control signal proportionally to the current position "
+"error.  Intuitively, this tries to move the :term:`output` towards the "
+":term:`reference`."
+msgstr ""
+"*Orantısal* terim, kontrol sinyaline mevcut konum hatasıyla orantılı katkıda"
+" bulunarak konum hatasını sıfıra götürmeye çalışır. Sezgisel olarak bu, "
+":term:`çıkışı <output>` :term:`referansa <reference>` doğru hareket "
+"ettirmeye çalışır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:42
 msgid ""
@@ -73,6 +227,10 @@ msgid ""
 msgstr ""
 "Aşağıdaki şekil, bir P kontrolörü tarafından kontrol edilen bir  "
 ":term:`system`  için bir blok diyagramı göstermektedir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:48
+msgid "Diagram with a P controller"
+msgstr "P kontrolcülü diyagram"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:52
 msgid ""
@@ -109,13 +267,25 @@ msgid ""
 ":term:`system's <system>` :term:`output` toward the :term:`setpoint` is "
 "proportional to the :term:`error`, just like a spring."
 msgstr ""
-"dolayısıyla orantısal denetleyicinin :term:`systemin <system>` "
-":term:`output` u : term:`setpoint` yönünde çektiği \"kuvvet\", bir yay gibi"
-"  :term:`error` ile orantılıdır."
+"dolayısıyla orantısal denetleyicinin :term:`sistemin <system>` "
+":term:`çıktısını <output>` :term:`ayar noktasına <setpoint>` doğru çektiği "
+"\"kuvvet\", tıpkı bir yaydaki gibi :term:`hatayla <error>` orantılıdır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:61
 msgid "Derivative Term"
 msgstr "Derivative-  Türev Terimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:63
+msgid ""
+"The *Derivative* term attempts to drive the derivative of the error to zero "
+"by contributing to the control signal proportionally to the derivative of "
+"the error.  Intuitively, this tries to make the :term:`output` move at the "
+"same rate as the :term:`reference`."
+msgstr ""
+"*Türev* terimi, kontrol sinyaline hatanın türeviyle orantılı katkıda "
+"bulunarak hatanın türevini sıfıra götürmeye çalışır. Sezgisel olarak bu, "
+":term:`çıkışın <output>` :term:`referans <reference>` ile aynı hızda hareket"
+" etmesini sağlamaya çalışır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:65
 msgid ""
@@ -141,6 +311,10 @@ msgstr ""
 "Aşağıdaki şekil, bir PD kontrolörü tarafından kontrol edilen bir "
 ":term:`system`  için bir blok diyagramı göstermektedir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:72
+msgid "Diagram with a PD controller"
+msgstr "PD kontrolcülü diyagram"
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:76
 msgid ""
 "A PD controller has a proportional controller for position (:math:`K_p`) and"
@@ -163,6 +337,19 @@ msgstr ""
 "u_k = K_p e_k + K_d \\frac{e_k - e_{k-1}}{dt}\n"
 "\n"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:81
+msgid ""
+"where :math:`u_k` is the :term:`control effort` at timestep :math:`k` and "
+":math:`e_k` is the :term:`error` at timestep :math:`k`. :math:`e_k` is "
+"defined as :math:`e_k = r_k - x_k` where :math:`r_k` is the :term:`setpoint`"
+" and :math:`x_k` is the current :term:`state` at timestep :math:`k`."
+msgstr ""
+"burada :math:`u_k`, :math:`k` zaman adımındaki :term:`kontrol çabası "
+"<control effort>` ve :math:`e_k`, :math:`k` zaman adımındaki :term:`hatadır "
+"<error>`. :math:`e_k`, :math:`e_k = r_k - x_k` olarak tanımlanır; burada "
+":math:`r_k` :term:`ayar noktası <setpoint>` ve :math:`x_k` ise :math:`k` "
+"zaman adımındaki mevcut :term:`durumdur <state>`."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:83
 msgid ""
 "u_k &= K_p (r_k - x_k) + K_d \\frac{(r_k - x_k) - (r_{k-1} - x_{k-1})}{dt} \\\\\n"
@@ -181,6 +368,20 @@ msgstr ""
 "  \\frac{x_k - x_{k-1}}{dt}\\right)\n"
 "\n"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:91
+msgid ""
+"Notice how :math:`\\frac{r_k - r_{k-1}}{dt}` is the velocity of the "
+":term:`setpoint`. For the same reason, :math:`\\frac{x_k - x_{k-1}}{dt}` is "
+"the :term:`system's <system>` velocity at a given timestep. That means the "
+":math:`K_d` term of the PD controller is driving the estimated velocity to "
+"the :term:`setpoint` velocity."
+msgstr ""
+":math:`\\frac{r_k - r_{k-1}}{dt}` ifadesinin :term:`ayar noktasının "
+"<setpoint>` hızı olduğuna dikkat edin. Aynı nedenle :math:`\\frac{x_k - "
+"x_{k-1}}{dt}`, belirli bir zaman adımında :term:`sistemin <system>` hızıdır."
+" Bu, PD kontrolcüsünün :math:`K_d` teriminin tahmini hızı :term:`ayar "
+"noktası <setpoint>` hızına götürdüğü anlamına gelir."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:93
 msgid ""
 "If the :term:`setpoint` is constant, the implicit velocity :term:`setpoint` "
@@ -197,6 +398,36 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:96
 msgid "Integral Term"
 msgstr "İntegral Terimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:98
+msgid ""
+"Integral gain is generally not recommended for FRC\\ |reg| & FTC\\ |reg| "
+"use. It is almost always better to use a feedforward controller to eliminate"
+" steady-state error.  If you do employ integral gain, it is crucial to "
+"provide some protection against :ref:`integral windup "
+"<docs/software/advanced-controls/introduction/common-control-issues:Integral"
+" Term Windup>`."
+msgstr ""
+"İntegral kazancı genellikle FRC\\ |reg| & FTC\\ |reg| kullanımı için "
+"önerilmez. Kalıcı durum hatasını gidermek için bir feedforward kontrolcüsü "
+"kullanmak neredeyse her zaman daha iyidir. İntegral kazancı kullanıyorsanız "
+":ref:`integral windup <docs/software/advanced-controls/introduction/common-"
+"control-issues:Integral Term Windup>`'a karşı bir miktar koruma sağlamanız "
+"çok önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:100
+msgid ""
+"The *Integral* term attempts to drive the total accumulated error to zero by"
+" contributing to the control signal proportionally to the sum of all past "
+"errors.  Intuitively, this tries to drive the *average* of all past "
+":term:`output` values towards the *average* of all past :term:`reference` "
+"values."
+msgstr ""
+"*İntegral* terimi, kontrol sinyaline tüm geçmiş hataların toplamıyla "
+"orantılı katkıda bulunarak toplam birikmiş hatayı sıfıra götürmeye çalışır. "
+"Sezgisel olarak bu, tüm geçmiş :term:`çıkış <output>` değerlerinin "
+"*ortalamasını* tüm geçmiş :term:`referans <reference>` değerlerinin "
+"*ortalamasına* doğru götürmeye çalışır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:102
 msgid ""
@@ -216,6 +447,18 @@ msgstr ""
 ":math:`e(t)` geçerli zamandaki hatadır :math:`t` ve  :math:`\\tau` "
 "entegrasyon değişkenidir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:107
+msgid ""
+"The Integral integrates from time :math:`0` to the current time :math:`t`. "
+"We use :math:`\\tau` for the integration because we need a variable to take "
+"on multiple values throughout the integral, but we can't use :math:`t` "
+"because we already defined that as the current time."
+msgstr ""
+"İntegral, :math:`0` zamanından mevcut :math:`t` zamanına kadar alınır. "
+"İntegral boyunca birden çok değer alacak bir değişkene ihtiyacımız "
+"olduğundan integrasyon için :math:`\\tau` kullanırız; :math:`t`'yi "
+"kullanamayız çünkü onu zaten mevcut zaman olarak tanımladık."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:109
 msgid ""
 "The below figure shows a block diagram for a :term:`system` controlled by a "
@@ -223,6 +466,54 @@ msgid ""
 msgstr ""
 "Aşağıdaki şekil, bir PI kontrolörü tarafından kontrol edilen bir "
 ":term:`system` için bir blok diyagramı gösterir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:111
+msgid "Block diagram of a PI controller"
+msgstr "Bir PI kontrolcüsünün blok diyagramı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:115
+msgid ""
+"When the :term:`system` is close to the :term:`setpoint` in steady-state, "
+"the proportional term may be too small to pull the :term:`output` all the "
+"way to the :term:`setpoint`, and the derivative term is zero. This can "
+"result in :term:`steady-state error` as shown in figure 2.4"
+msgstr ""
+"Kalıcı durumda :term:`sistem <system>` :term:`ayar noktasına <setpoint>` "
+"yakın olduğunda, orantısal terim :term:`çıkışı <output>` :term:`ayar "
+"noktasına <setpoint>` kadar çekmek için çok küçük kalabilir ve türev terimi "
+"sıfırdır. Bu, şekil 2.4'te gösterildiği gibi :term:`kalıcı durum hatasına "
+"<steady-state error>` yol açabilir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:117
+msgid "PI controller with steady-state"
+msgstr "Kalıcı durumlu PI kontrolcüsü"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:121
+msgid ""
+"A common way of eliminating :term:`steady-state error` is to integrate the "
+":term:`error` and add it to the :term:`control effort`. This increases the "
+":term:`control effort` until the :term:`system` converges. Figure 2.4 shows "
+"an example of :term:`steady-state error` for a flywheel, and figure 2.5 "
+"shows how an integrator added to the flywheel controller eliminates it. "
+"However, too high of an integral gain can lead to overshoot, as shown in "
+"figure 2.6."
+msgstr ""
+":term:`kalıcı durum hatasını <steady-state error>` gidermenin yaygın bir "
+"yolu, :term:`hatanın <error>` integralini alıp :term:`kontrol çabasına "
+"<control effort>` eklemektir. Bu, :term:`sistem <system>` yakınsayana kadar "
+":term:`kontrol çabasını <control effort>` artırır. Şekil 2.4 bir volan için "
+":term:`kalıcı durum hatası <steady-state error>` örneğini, şekil 2.5 ise "
+"volan kontrolcüsüne eklenen bir integratörün bunu nasıl giderdiğini "
+"gösterir. Ancak şekil 2.6'da gösterildiği gibi çok yüksek bir integral "
+"kazancı aşmaya (overshoot) yol açabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:123
+msgid "Figures 2.5 and 2.6 graphs"
+msgstr "Şekil 2.5 ve 2.6 grafikleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:128
+msgid "Putting It All Together"
+msgstr "Hepsini Bir Araya Getirmek"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:130
 msgid ""
@@ -233,6 +524,14 @@ msgstr ""
 "WPILib tarafından sağlanan PIDController'ı kullanma hakkında bilgi için bkz "
 ":ref:`ilgili makale <docs/software/advanced-"
 "controls/controllers/pidcontroller:PID Control in WPILib>`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:132
+msgid ""
+"When these terms are combined by summing them all together, one gets the "
+"typical definition for a PID controller."
+msgstr ""
+"Bu terimler hepsi toplanarak birleştirildiğinde, bir PID kontrolcüsünün "
+"tipik tanımı elde edilir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:134
 msgid ""
@@ -256,6 +555,10 @@ msgstr ""
 msgid "The below figure shows a block diagram for a PID controller."
 msgstr ""
 "Aşağıdaki şekil, bir PID kontrolörü için bir blok diyagramı göstermektedir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:141
+msgid "Block diagram of a PID controller"
+msgstr "Bir PID kontrolcüsünün blok diyagramı"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:146
 msgid "Response Types"
@@ -290,6 +593,10 @@ msgstr ""
 "*Yetersiz sönümlenmiş-underdamped* bir yanıt, oturmadan önce "
 ":term:`reference` etrafında salınır. *Aşırı sönümlenmiş-overdamped* bir "
 "yanıt"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:154
+msgid "PID controller response types"
+msgstr "PID kontrolcüsü yanıt türleri"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/introduction-to-pid.rst:158
 msgid ""

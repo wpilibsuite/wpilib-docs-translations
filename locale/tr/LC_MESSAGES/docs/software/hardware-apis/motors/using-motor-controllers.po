@@ -3,16 +3,171 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:07+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:2
+msgid "Using Motor Controllers in Code"
+msgstr "Kodda Motor Sürücüleri Kullanmak"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:4
+msgid ""
+"Motor controllers come in two main flavors: :term:`CAN` and :term:`PWM`. A "
+"CAN controller can send more detailed status information back to the "
+"roboRIO, whereas a PWM controller can only be set to a value. For "
+"information on using these motors with the WPILib drivetrain classes, see "
+":doc:`wpi-drive-classes`."
+msgstr ""
+"Motor sürücüleri iki temel türe ayrılmaktadır: :term:`CAN` ve :term:`PWM`. "
+"CAN sürücüsü roboRIO'ya daha ayrıntılı bilgiler gönderebilirken bir PWM "
+"sürücüsü için sadece değer belirlenmektedir. WPILib drivetrain sınıflarıtla "
+"bu motorların kullanımı için bkz. :doc:`wpi-drive-classes`."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:7
+msgid "Using PWM Motor Controllers"
+msgstr "PWM Motor Sürücülerinin Kullanımı"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:9
+msgid ""
+"For a more detailed background on *how* PWM motor controllers work, see "
+":doc:`pwm-controllers`. To use a PWM motor controller, simply use the "
+"appropriate motor controller class provided by WPILib and supply it the port"
+" the motor controller(s) are plugged into on the roboRIO.  All approved "
+"motor controllers have WPILib classes provided for them."
+msgstr ""
+"PWM motor sürücülerinin *nasıl* çalıştığına dair daha ayrıntılı arka plan "
+"bilgisi için bkz. :doc:`pwm-controllers`. Bir PWM motor sürücüsü kullanmak "
+"için WPILib'in sağladığı uygun motor sürücüsü sınıfını kullanmanız ve ona "
+"motor sürücüsünün/sürücülerinin roboRIO'da takılı olduğu portu vermeniz "
+"yeterlidir. Onaylı tüm motor sürücüleri için WPILib sınıfları sağlanmıştır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:11
+msgid ""
+"The ``Spark`` and ``VictorSP`` classes are used here as an example; other "
+"PWM motor controller classes have exactly the same API."
+msgstr ""
+"Burada ``Spark`` ve ``VictorSP`` sınıfları örnek olarak kullanılmıştır, "
+"başka PWM motor sürücü sınıfları birebir aynı API'a sahiptir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:13
+msgid "The ``set()`` method accepts values from **-1.0 to 1.0**, where:"
+msgstr ""
+"``set()`` yöntemi **-1.0 ile 1.0** arasındaki değerleri kabul eder; burada:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:15
+msgid "**-1.0** = full speed reverse"
+msgstr "**-1.0** = tam hızda geri"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:16
+msgid "**0.0** = stopped"
+msgstr "**0.0** = durmuş"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:17
+msgid "**1.0** = full speed forward"
+msgstr "**1.0** = tam hızda ileri"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:20
+msgid "Where to Put This Code"
+msgstr "Bu Kod Nereye Konmalı"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:22
+msgid "**In Command-Based programs:**"
+msgstr "**Komut Tabanlı programlarda:**"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:24
+msgid ""
+"Motor controllers should be declared as member variables in your subsystem "
+"class. Create them in the subsystem constructor, and use them in command "
+"methods."
+msgstr ""
+"Motor sürücüleri alt sistem sınıfınızda üye değişkenler olarak "
+"bildirilmelidir. Bunları alt sistem yapıcısında oluşturun ve komut "
+"yöntemlerinde kullanın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:76
+msgid "**In Timed Robot programs:**"
+msgstr "**Timed Robot programlarında:**"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:78
+msgid ""
+"Motor controllers should be declared as member variables in your ``Robot`` "
+"class. Create them in the ``Robot`` constructor, and use them in periodic "
+"methods or autonomous/teleop methods."
+msgstr ""
+"Motor sürücüleri ``Robot`` sınıfınızda üye değişkenler olarak "
+"bildirilmelidir. Bunları ``Robot`` yapıcısında oluşturun ve periyodik "
+"yöntemlerde veya otonom/teleop yöntemlerinde kullanın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:143
+msgid "Common Use Cases"
+msgstr "Yaygın Kullanım Senaryoları"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:145
+msgid "Motor controllers are used throughout the robot for many mechanisms:"
+msgstr "Motor sürücüleri robot genelinde birçok mekanizmada kullanılır:"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:147
+msgid "**Intakes**: Spin wheels to collect game pieces"
+msgstr "**Intake'ler**: Oyun parçalarını toplamak için tekerlekleri döndürür"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:148
+msgid "**Shooters**: Spin flywheels to launch game pieces"
+msgstr "**Atıcılar**: Oyun parçalarını fırlatmak için volanları döndürür"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:149
+msgid "**Conveyors**: Move game pieces through the robot"
+msgstr "**Konveyörler**: Oyun parçalarını robotun içinde taşır"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:150
+msgid ""
+"**Arms/Elevators**: Raise and lower mechanisms (often with position control)"
+msgstr ""
+"**Kollar/Asansörler**: Mekanizmaları kaldırır ve indirir (genellikle konum "
+"kontrolüyle)"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:151
+msgid "**Climbers**: Extend or retract climbing mechanisms"
+msgstr "**Tırmanıcılar**: Tırmanma mekanizmalarını uzatır veya geri çeker"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:153
+msgid ""
+"For drivetrain usage, see :doc:`wpi-drive-classes`. For more complete "
+"examples, see :doc:`/docs/software/examples-tutorials/wpilib-examples`."
+msgstr ""
+"Drivetrain kullanımı için bkz. :doc:`wpi-drive-classes`. Daha eksiksiz "
+"örnekler için bkz. :doc:`/docs/software/examples-tutorials/wpilib-examples`."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:156
+msgid "CAN Motor Controllers"
+msgstr "CAN Motor Sürücüleri"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:158
+msgid ""
+"CAN motor controllers are available through vendors such as CTR Electronics "
+"(Talon FX), REV Robotics (SPARK MAX/FLEX), and others. See "
+":doc:`/docs/software/can-devices/third-party-devices`, "
+":doc:`/docs/software/vscode-overview/3rd-party-libraries`, and "
+":doc:`/docs/software/examples-tutorials/third-party-examples` for more "
+"information."
+msgstr ""
+"CAN motor sürücüleri CTR Electronics (Talon FX), REV Robotics (SPARK "
+"MAX/FLEX) ve diğerleri gibi tedarikçilerden temin edilebilir. Daha fazla "
+"bilgi için :doc:`/docs/software/can-devices/third-party-devices`, "
+":doc:`/docs/software/vscode-overview/3rd-party-libraries` ve "
+":doc:`/docs/software/examples-tutorials/third-party-examples` bölümlerine "
+"bakın."

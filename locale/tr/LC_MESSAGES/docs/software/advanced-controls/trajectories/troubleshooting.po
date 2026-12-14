@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -133,11 +133,11 @@ msgstr "Robotum çok uzağa gidiyor."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:35
 msgid "Are your encoder unit conversions set up correctly?"
-msgstr "Kodlayıcı birimi dönüştürmeleriniz doğru ayarlanmış mı?"
+msgstr "Enkoder birimi dönüştürmeleriniz doğru ayarlanmış mı?"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:36
 msgid "Are your encoders connected?"
-msgstr "Kodlayıcılarınız bağlı mı?"
+msgstr "Enkoderleriniz bağlı mı?"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:38
 msgid "My robot mostly does the right thing, but it's a little inaccurate."
@@ -204,6 +204,16 @@ msgstr ""
 "listelenmiştir; Farklı adımların etkilerini birbirinden ayırabilmeniz için "
 "bu sırayı takip etmeniz önemlidir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:53
+msgid ""
+"The below examples put diagnostic values onto :term:`NetworkTables`. The "
+"easiest way to graph these values is to :doc:`use AdvantageScope's graphing "
+"capabilities </docs/software/dashboards/advantagescope>`."
+msgstr ""
+"Aşağıdaki örnekler tanılama değerlerini :term:`NetworkTables`'a koyar. Bu "
+"değerleri grafiğe dökmenin en kolay yolu :doc:`use AdvantageScope's graphing"
+" capabilities </docs/software/dashboards/advantagescope>`."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:56
 msgid "Verify Odometry"
 msgstr "Odometriyi Doğrula"
@@ -217,6 +227,17 @@ msgstr ""
 "Odometreniz kötüyse, Ramsete kontrol cihazınız yanlış davranabilir, çünkü "
 "robotunuzun hedef hızlarını, odometrenizin robotun nerede olduğunu "
 "düşündüğüne bağlı olarak değiştirir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:59
+msgid ""
+":doc:`Sending your robot pose and trajectory to field2d "
+"</docs/software/dashboards/glass/field2d-widget>` can help verify that your "
+"robot is driving correctly relative to the robot trajectory."
+msgstr ""
+":doc:`Sending your robot pose and trajectory to field2d "
+"</docs/software/dashboards/glass/field2d-widget>`, robotunuzun robot "
+"yörüngesine göre doğru şekilde sürülüp sürülmediğini doğrulamaya yardımcı "
+"olabilir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:61
 msgid ""
@@ -237,9 +258,39 @@ msgstr ""
 "yerleştirin ve baştan başlayın, robotunuzu X ekseni boyunca bir metre ve Y "
 "ekseni boyunca bir metre kaba bir yay çizerek itin."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:96
+msgid ""
+"Compare X and Y reported by the robot to actual X and Y. If X is off by more"
+" than 5 centimeters in the first test then you should check that you "
+"measured your wheel diameter correctly, and that your wheels are not worn "
+"down. If the second test is off by more than 5 centimeters in either X or Y "
+"then your track width (distance from the center of the left wheel to the "
+"center of the right wheel) may be incorrect; if you're sure that you "
+"measured the track width correctly with a tape measure then your robot's "
+"wheels may be slipping in a way that is not accounted for by track width, so"
+" try increasing the track width number or measuring it programmatically."
+msgstr ""
+"Robotun bildirdiği X ve Y'yi gerçek X ve Y ile karşılaştırın. İlk testte X 5"
+" santimetreden fazla sapıyorsa tekerlek çapınızı doğru ölçtüğünüzü ve "
+"tekerleklerinizin aşınmadığını kontrol etmelisiniz. İkinci testte X veya "
+"Y'de 5 santimetreden fazla sapma varsa iz genişliğiniz (sol tekerleğin "
+"merkezinden sağ tekerleğin merkezine olan mesafe) hatalı olabilir; iz "
+"genişliğini şerit metreyle doğru ölçtüğünüzden eminseniz robotunuzun "
+"tekerlekleri iz genişliğiyle açıklanamayan bir şekilde kayıyor olabilir; bu "
+"durumda iz genişliği değerini artırmayı veya programatik olarak ölçmeyi "
+"deneyin."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:99
 msgid "Verify Feedforward"
 msgstr "Feedforward - ileribesleme'yi Doğrula"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:101
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:101
+msgid "Migrate from RAMSETE to LTV"
+msgstr "RAMSETE'den LTV'ye Geçiş"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:103
 msgid ""
@@ -254,6 +305,61 @@ msgstr ""
 "hızlanmasını doğru bir şekilde sınırlamayacaktır. İleriye doğru ilerlemeyi "
 "izole edip test edebilmek için çoğunlukla tekerlek P kontrol cihazlarını "
 "kapatmak istiyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:105
+msgid ""
+"First, we must disable the P controller for each wheel. Set the ``P`` gain "
+"to 0 for every controller. In the ``RamseteCommand`` example, you would set "
+"``kPDriveVel`` to 0:"
+msgstr ""
+"Önce her tekerlek için P kontrolcüsünü devre dışı bırakmamız gerekir. Her "
+"kontrolcü için ``P`` kazancını 0'a ayarlayın. ``RamseteCommand`` örneğinde "
+"``kPDriveVel``'i 0'a ayarlarsınız:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:119
+msgid ""
+"Next, we want to disable the Ramsete controller to make it easier to isolate"
+" our problematic behavior. To do so, simply call ``setEnabled(false)`` on "
+"the ``RamseteController`` passed into your ``RamseteCommand``:"
+msgstr ""
+"Ardından, sorunlu davranışımızı izole etmeyi kolaylaştırmak için Ramsete "
+"kontrolcüsünü devre dışı bırakmak istiyoruz. Bunun için "
+"``RamseteCommand``'ınıza aktarılan ``RamseteController`` üzerinde "
+"``setEnabled(false)`` çağırmanız yeterlidir:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:149
+msgid ""
+"Finally, we need to log desired wheel velocity and actual wheel velocity "
+"(you should put actual and desired velocities on the same graph if you're "
+"using AdvantageScope, or if your graphing software has that capability):"
+msgstr ""
+"Son olarak istenen tekerlek hızını ve gerçek tekerlek hızını kaydetmemiz "
+"gerekir (AdvantageScope kullanıyorsanız veya grafik yazılımınızda bu özellik"
+" varsa, gerçek ve istenen hızları aynı grafiğe koymalısınız):"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:216
+msgid ""
+"Run the robot on a variety of trajectories (curved and straight line), and "
+"check to see if the actual velocity tracks the desired velocity by looking "
+"at graphs from NetworkTables."
+msgstr ""
+"Robotu çeşitli yörüngelerde (eğri ve düz çizgi) çalıştırın ve "
+"NetworkTables'tan gelen grafiklere bakarak gerçek hızın istenen hızı izleyip"
+" izlemediğini kontrol edin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:217
+msgid ""
+"If the desired and actual are off by *a lot* then you should check if the "
+"wheel diameter and ``encoderEPR`` you used for system identification were "
+"correct. If you've verified that your units and conversions are correct, "
+"then you should try recharacterizing on the same floor that you're testing "
+"on to see if you can get better data."
+msgstr ""
+"İstenen ve gerçek değerler *çok* farklıysa, sistem tanılama için "
+"kullandığınız tekerlek çapının ve ``encoderEPR``'nin doğru olup olmadığını "
+"kontrol etmelisiniz. Birimlerinizin ve dönüşümlerinizin doğru olduğunu "
+"doğruladıysanız, daha iyi veri elde edip edemeyeceğinizi görmek için test "
+"ettiğiniz zeminde yeniden karakterize etmeyi denemelisiniz."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:220
 msgid "Verify P Gain"
@@ -272,6 +378,16 @@ msgstr ""
 "kontrol cihazlarınızın iyi ayarlanmış olduğunu doğrulayacağız. Java "
 "kullanıyorsanız, Ramsete'yi kapatmak istiyoruz, böylece PF "
 "denetleyicilerimizi kendi başlarına görüntüleyebilelim."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:223
+msgid ""
+"You must reuse all the code from the previous step that logs actual vs. "
+"desired velocity (and the code that disables Ramsete, if you're using Java),"
+" except that **the P gain must be set back to its previous nonzero value.**"
+msgstr ""
+"Önceki adımdaki gerçek ve istenen hızı kaydeden kodun tamamını (ve Java "
+"kullanıyorsanız Ramsete'yi devre dışı bırakan kodu) yeniden kullanmalısınız;"
+" ancak **P kazancı önceki sıfır olmayan değerine geri ayarlanmalıdır.**"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:224
 msgid ""
@@ -340,6 +456,14 @@ msgstr ""
 "Robotunuz çok yavaş hızlanırsa, bu kısıtlama için maksimum voltajın çok "
 "düşük olması mümkündür."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:238
+msgid ""
+"If your robot doesn't reach the end of the path then your system "
+"identification data may be problematic."
+msgstr ""
+"Robotunuz yolun sonuna ulaşamıyorsa sistem tanılama verileriniz sorunlu "
+"olabilir."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:240
 msgid "``DifferentialDriveKinematicsConstraint``:"
 msgstr "``DifferentialDriveKinematicsConstraint``:"
@@ -350,9 +474,9 @@ msgid ""
 "drivetrain side speed is too low, or that it's too high. The only way to "
 "tell is to tune the max speed and to see what happens."
 msgstr ""
-"Robotunuz yanlış istikamette biterse, maksimum aktarma organı yan hızının "
-"çok düşük veya çok yüksek olması mümkündür. Bunu söylemenin tek yolu "
-"maksimum hızı ayarlamak ve ne olacağını görmektir."
+"Robotunuz yanlış istikamette biterse, maksimum drivetrain yan hızının çok "
+"düşük veya çok yüksek olması mümkündür. Bunu söylemenin tek yolu maksimum "
+"hızı ayarlamak ve ne olacağını görmektir."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/troubleshooting.rst:244
 msgid "``CentripetalAccelerationConstraint``:"

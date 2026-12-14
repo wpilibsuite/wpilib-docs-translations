@@ -3,16 +3,428 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Melis Uysal, 2023
+# Lal Serdaroğlu, 2023
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2023
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-10-13 16:07+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:2
+msgid "Getting to know your XRP"
+msgstr "XRP'nizi Tanıyın"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:5
+msgid "Booting up the XRP"
+msgstr "XRP'yi Başlatma"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:7
+msgid ""
+"Upon start up (when power is applied to the XRP either via battery or USB), "
+"the following will happen:"
+msgstr ""
+"Başlatma sırasında (XRP'ye akü veya USB ile güç verildiğinde) şunlar olur:"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:9
+msgid ""
+"The IMU will calibrate itself. This lasts approximately 3-5 seconds, and "
+"will be indicated by the green LED blinking rapidly. Ideally, the XRP should"
+" be placed on a flat surface prior to power up, and if necessary, users can "
+"hit the reset button to restart the firmware and IMU calibration process."
+msgstr ""
+"IMU kendini kalibre eder. Bu yaklaşık 3-5 saniye sürer ve yeşil LED'in hızla"
+" yanıp sönmesiyle gösterilir. İdeal olarak XRP güç verilmeden önce düz bir "
+"yüzeye yerleştirilmelidir; gerekirse kullanıcılar firmware'i ve IMU "
+"kalibrasyon sürecini yeniden başlatmak için reset düğmesine basabilir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:11
+msgid ""
+"The network will be configured, depending on the configuration settings. See"
+" the section on :doc:`the Web UI </docs/xrp-robot/web-ui>` for more "
+"information on how to configure the network settings. By default the XRP "
+"will broadcast its own WiFi Access Point."
+msgstr ""
+"Ağ, yapılandırma ayarlarına bağlı olarak yapılandırılır. Ağ ayarlarının "
+"nasıl yapılandırılacağı hakkında daha fazla bilgi için :doc:`the Web UI "
+"</docs/xrp-robot/web-ui>` bölümüne bakın. Varsayılan olarak XRP kendi WiFi "
+"Erişim Noktasını yayınlar."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:13
+msgid "After this, the XRP is ready for use."
+msgstr "Bundan sonra XRP kullanıma hazırdır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:16
+msgid "Hardware, Sensors, and GPIO"
+msgstr "Donanım, Sensörler ve GPIO"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:18
+msgid "The XRP has the following built-in hardware/peripherals:"
+msgstr "XRP aşağıdaki yerleşik donanım/çevre birimlerine sahiptir:"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:20
+msgid "2x geared drive motors with encoders"
+msgstr "Enkoderli 2 adet redüktörlü sürüş motoru"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:21
+msgid ""
+"2x additional geared motor connectors with encoder support (marked Motor3 "
+"and Motor4)"
+msgstr ""
+"Enkoder destekli 2 adet ek redüktörlü motor konektörü (Motor3 ve Motor4 "
+"olarak işaretli)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:22
+msgid "2x Servo connectors (marked Servo1 and Servo2)"
+msgstr "2 adet Servo konektörü (Servo1 ve Servo2 olarak işaretli)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:23
+msgid "1x Inertial Measurement Unit (IMU)"
+msgstr "1x Atalet Ölçüm Birimi (IMU)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:24
+msgid "1x LED (green)"
+msgstr "1 adet LED (yeşil)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:25
+msgid "1x pushbutton (marked USER)"
+msgstr "1 adet buton (USER olarak işaretli)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:26
+msgid "1x Line following sensor (exposed as 2 Analog inputs)"
+msgstr "1 adet Çizgi izleme sensörü (2 Analog giriş olarak sunulur)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:27
+msgid ""
+"1x Ultrasonic PING style rangefinder (uses 2 digital IO pins, exposed as an "
+"analog input)"
+msgstr ""
+"1 adet Ultrasonik PING tarzı mesafe ölçer (2 dijital IO pini kullanır, "
+"analog giriş olarak sunulur)"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:30
+msgid "Motors, Wheels, and Encoders"
+msgstr "Motorlar, tekerlekler ve enkoderler"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:32
+msgid ""
+"The motors used on the XRP have a 48.75:1 gear reduction and a no-load "
+"output speed of 90 RPM at 4.5V."
+msgstr ""
+"XRP'de kullanılan motorların 48,75:1 dişli redüksiyonu ve 4,5V'ta 90 RPM "
+"yüksüz çıkış hızı vardır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:34
+msgid ""
+"The wheels have a diameter of 60mm (2.3622\"). They have a trackwidth of "
+"155mm (6.1\")."
+msgstr ""
+"Tekerleklerin çapı 60mm'dir (2,3622\"). İz genişlikleri 155mm'dir (6,1\")."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:36
+msgid ""
+"The encoders are connected directly to the motor output shaft and have 12 "
+"Counts Per Revolution (CPR). With the provided gear ratio, this nets 585 "
+"counts per wheel revolution."
+msgstr ""
+"Enkoderler doğrudan motor çıkış miline bağlıdır ve Tur Başına 12 Sayıma "
+"(CPR) sahiptir. Verilen dişli oranıyla bu, tekerlek turu başına 585 sayım "
+"eder."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:38
+msgid "The motor channels are listed in the table below."
+msgstr "Motor kanalları aşağıdaki tabloda listelenmiştir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:40
+msgid ""
+"We use \"motor channels\" here instead of \"PWM channels\" as the XRP "
+"requires the use of a special ``XRPMotor`` object in WPILib code to interact"
+" with the hardware."
+msgstr ""
+"XRP, donanımla etkileşim için WPILib kodunda özel bir ``XRPMotor`` "
+"nesnesinin kullanılmasını gerektirdiğinden burada \"PWM kanalları\" yerine "
+"\"motor kanalları\" kullanıyoruz."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:43
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:61
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:71
+msgid "Channel"
+msgstr "Kanal"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:43
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:61
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:71
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:105
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:120
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:133
+msgid "XRP Hardware Component"
+msgstr "XRP Donanım Bileşeni"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:45
+msgid "XRPMotor 0"
+msgstr "XRPMotor 0"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:45
+msgid "Left Motor"
+msgstr "Sol Motor"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:47
+msgid "XRPMotor 1"
+msgstr "XRPMotor 1"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:47
+msgid "Right Motor"
+msgstr "Sağ Motor"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:49
+msgid "XRPMotor 2"
+msgstr "XRPMotor 2"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:49
+msgid "Motor 3"
+msgstr "Motor 3"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:51
+msgid "XRPMotor 3"
+msgstr "XRPMotor 3"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:51
+msgid "Motor 4"
+msgstr "Motor 4"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:54
+msgid ""
+"The right motor will spin in a backward direction when positive output is "
+"applied. Thus the corresponding motor controller needs to be inverted in "
+"robot code."
+msgstr ""
+"Pozitif çıkış uygulandığında sağ motor geri yönde döner. Bu nedenle ilgili "
+"motor sürücüsünün robot kodunda ters çevrilmesi gerekir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:56
+msgid "The servo channels are listed in the table below."
+msgstr "Servo kanalları aşağıdaki tabloda listelenmiştir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:58
+msgid ""
+"We use \"servo channels\" here instead of \"PWM channels\" as the XRP "
+"requires the use of a special ``XRPServo`` object in WPILib code to interact"
+" with the hardware."
+msgstr ""
+"XRP, donanımla etkileşim için WPILib kodunda özel bir ``XRPServo`` "
+"nesnesinin kullanılmasını gerektirdiğinden burada \"PWM kanalları\" yerine "
+"\"servo kanalları\" kullanıyoruz."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:63
+msgid "XRPServo 4"
+msgstr "XRPServo 4"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:63
+msgid "Servo 1"
+msgstr "Servo 1"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:65
+msgid "XRPServo 5"
+msgstr "XRPServo 5"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:65
+msgid "Servo 2"
+msgstr "Servo 2"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:68
+msgid "The encoder channels are listed in the table below."
+msgstr "Enkoder kanallar aşağıda listelenmiştir. "
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:73
+msgid "DIO 4"
+msgstr "DIO 4"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:73
+msgid "Left Encoder Quadrature Channel A"
+msgstr "Sol Enkoder Dörtlü Kanal A"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:75
+msgid "DIO 5"
+msgstr "DIO 5"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:75
+msgid "Left Encoder Quadrature Channel B"
+msgstr "Sol Enkoder Quadrature Kanal B"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:77
+msgid "DIO 6"
+msgstr "DIO 6"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:77
+msgid "Right Encoder Quadrature Channel A"
+msgstr "Sağ Enkoder Dörtlü Kanal A"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:79
+msgid "DIO 7"
+msgstr "DIO 7"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:79
+msgid "Right Encoder Quadrature Channel B"
+msgstr "Sağ Enkoder Dörtlü Kanal B"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:81
+msgid "DIO 8"
+msgstr "DIO 8"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:81
+msgid "Motor3 Encoder Quadrature Channel A"
+msgstr "Motor3 Enkoder Quadrature Kanal A"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:83
+msgid "DIO 9"
+msgstr "DIO 9"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:83
+msgid "Motor3 Encoder Quadrature Channel B"
+msgstr "Motor3 Enkoder Quadrature Kanal B"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:85
+msgid "DIO 10"
+msgstr "DIO 10"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:85
+msgid "Motor4 Encoder Quadrature Channel A"
+msgstr "Motor4 Enkoder Quadrature Kanal A"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:87
+msgid "DIO 11"
+msgstr "DIO 11"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:87
+msgid "Motor4 Encoder Quadrature Channel B"
+msgstr "Motor4 Enkoder Quadrature Kanal B"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:90
+msgid "By default, the encoders count up when the XRP moves forward."
+msgstr "Varsayılan olarak XRP ileri gittiğinde enkoderler yukarı sayar."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:93
+msgid "Inertial Measurement Unit"
+msgstr "Atalet Ölçüm Birimi"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:95
+msgid ""
+"The XRP includes an STMicroelectronics LSM6DSOX Inertial Measurement Unit "
+"(IMU) which contains a 3-axis gyro and a 3-axis accelerometer."
+msgstr ""
+"XRP, 3 eksenli bir jiroskop ve 3 eksenli bir ivmeölçer içeren bir "
+"STMicroelectronics LSM6DSOX Eylemsizlik Ölçüm Birimi (IMU) içerir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:97
+msgid ""
+"The XRP will calibrate the gyro and accelerometer upon each boot (the "
+"onboard LED will quickly flash for about 3-5 seconds at startup time)."
+msgstr ""
+"XRP her açılışta jiroskopu ve ivmeölçeri kalibre eder (başlangıçta yerleşik "
+"LED yaklaşık 3-5 saniye hızla yanıp söner)."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:100
+msgid "Onboard LED and Push Button"
+msgstr "Yerleşik LED ve Buton"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:102
+msgid ""
+"The XRP has a push button (labeled USER) and a green LED onboard that are "
+"exposed as Digital IO (DIO) channels to robot code."
+msgstr ""
+"XRP'de robot koduna Dijital IO (DIO) kanalları olarak sunulan bir buton "
+"(USER etiketli) ve yerleşik yeşil bir LED vardır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:105
+msgid "DIO Channel"
+msgstr "DIO Kanalı"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:107
+msgid "DIO 0"
+msgstr "DIO 0"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:107
+msgid "USER Button"
+msgstr "USER Butonu"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:109
+msgid "DIO 1"
+msgstr "DIO 1"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:109
+msgid "Green LED"
+msgstr "Yeşil LED"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:112
+msgid "DIO 2 and 3 are reserved for future system use."
+msgstr "DIO 2 ve 3 gelecekteki sistem kullanımı için ayrılmıştır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:115
+msgid "Line Following (Reflectance) Sensor"
+msgstr "Çizgi İzleme (Yansıma) Sensörü"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:117
+msgid ""
+"When assembled according to the instructions, the XRP supports a line "
+"following sensor with 2 sensing elements. Each sensing element measures "
+"reflectance and exposes the readings as AnalogInput channels to robot code. "
+"The returned values range from 0V (pure white) to 5V (pure black)."
+msgstr ""
+"Talimatlara göre monte edildiğinde XRP, 2 algılama elemanına sahip bir çizgi"
+" izleme sensörünü destekler. Her algılama elemanı yansımayı ölçer ve "
+"okumaları robot koduna AnalogInput kanalları olarak sunar. Döndürülen "
+"değerler 0V (saf beyaz) ile 5V (saf siyah) arasındadır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:120
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:133
+msgid "AnalogInput Channel"
+msgstr "AnalogInput Kanalı"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:122
+msgid "AnalogInput 0"
+msgstr "AnalogInput 0"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:122
+msgid "Left Reflectance Sensor"
+msgstr "Sol Yansıma Sensörü"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:124
+msgid "AnalogInput 1"
+msgstr "AnalogInput 1"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:124
+msgid "Right Reflectance Sensor"
+msgstr "Sağ Yansıma Sensörü"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:128
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:135
+msgid "Ultrasonic Rangefinder"
+msgstr "Ultrasonik Mesafe Ölçer"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:130
+msgid ""
+"When assembled according to the instructions, the XRP supports an "
+"ultrasonic, PING style, rangefinder. This is exposed as an AnalogInput "
+"channel to robot code. The returned values range from 0V (20mm) to 5V "
+"(4000mm)."
+msgstr ""
+"Talimatlara göre monte edildiğinde XRP, ultrasonik, PING tarzı bir mesafe "
+"ölçeri destekler. Bu, robot koduna bir AnalogInput kanalı olarak sunulur. "
+"Döndürülen değerler 0V (20mm) ile 5V (4000mm) arasındadır."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:135
+msgid "AnalogInput 2"
+msgstr "AnalogInput 2"

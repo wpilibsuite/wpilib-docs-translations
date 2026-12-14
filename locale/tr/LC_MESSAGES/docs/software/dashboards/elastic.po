@@ -5,18 +5,91 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2024-12-01 16:05+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:2
+msgid "Elastic"
+msgstr "Elastic"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:4
+msgid ""
+"Elastic is a simple and modern dashboard made by Team 353. It is meant to be"
+" used behind the glass as a competition driver dashboard, but it can also be"
+" used for testing. It was built with the goal of being a drag & drop "
+"dashboard with an easy setup and elegant UI designed for a high pressure "
+"competition environment."
+msgstr ""
+"Elastic, Team 353 tarafından yapılmış basit ve modern bir dashboard'dur. "
+"Camın arkasında yarışma sürücü dashboard'u olarak kullanılmak üzere "
+"tasarlanmıştır, ancak test için de kullanılabilir. Yüksek baskılı bir "
+"yarışma ortamı için tasarlanmış kolay kuruluma ve şık bir arayüze sahip "
+"sürükle-bırak bir dashboard olma hedefiyle geliştirilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:6
+msgid ""
+"In Visual Studio Code, press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or "
+"click the WPILib logo in the top right to launch the WPILib Command Palette."
+" Select :guilabel:`Start Tool`, then select :guilabel:`Elastic`."
+msgstr ""
+"Visual Studio Code'da WPILib Komut Paletini başlatmak için "
+":kbd:`Ctrl+Shift+P` tuşlarına basıp ``WPILib`` yazın veya sağ üstteki WPILib"
+" logosuna tıklayın. :guilabel:`Start Tool`'u, ardından :guilabel:`Elastic`'i"
+" seçin."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:8
+msgid ""
+"Detailed documentation for Elastic can be found `here <https://frc-"
+"elastic.gitbook.io/docs>`__."
+msgstr ""
+"Elastic için ayrıntılı dokümantasyon `here <https://frc-"
+"elastic.gitbook.io/docs>`__ bulunabilir."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:10
+msgid "The capabilities of Elastic include:"
+msgstr "Elastic'in yetenekleri şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:12
+msgid "Viewing data from different NT4 topics and widgets"
+msgstr "Farklı NT4 topic'lerinden ve widget'lardan veri görüntüleme"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:13
+msgid "Draggable and resizable card widgets"
+msgstr "Sürüklenebilir ve yeniden boyutlandırılabilir kart widget'ları"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:14
+msgid "Customizable color scheme with over 20 variants"
+msgstr "20'den fazla varyantı olan özelleştirilebilir renk şeması"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:15
+msgid ""
+"Optimized camera streams which automatically deactivate when not in use"
+msgstr ""
+"Kullanılmadığında otomatik olarak devre dışı kalan optimize edilmiş kamera "
+"yayınları"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:16
+msgid "Automatic IP retrieval from the FRC Driver Station"
+msgstr "FRC Driver Station'dan otomatik IP alma"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/elastic.rst:18
+msgid ""
+"Screenshot of an Elastic window showing field trajectory, match time, and "
+"several other widgets"
+msgstr ""
+"Saha yörüngesi, maç süresi ve diğer birkaç widget'ı gösteren bir Elastic "
+"penceresinin ekran görüntüsü"

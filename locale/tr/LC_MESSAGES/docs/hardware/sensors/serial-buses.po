@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Tuna Özer, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Tuna Özer, 2022\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -35,6 +35,20 @@ msgstr ""
 "RoboRIO, :doc:`digital <digital-inputs-hardware>`  ve :doc:`analog <analog-"
 "inputs-hardware>` girişlerine ek olarak, çevre aygıtlarıyla çeşitli seri "
 "iletişim yöntemleri de sunar."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:8
+msgid ""
+"Both the digital and analog inputs are highly limited in the amount of data "
+"that can be sent over them.  Serial buses allow users to make use of far "
+"more-robust and higher-bandwidth communications protocols with sensors that "
+"collect large amounts of data, such as inertial measurement units (IMUs) or "
+"2D LIDAR sensors."
+msgstr ""
+"Hem dijital hem de analog girişler üzerlerinden gönderilebilecek veri "
+"miktarı açısından oldukça sınırlıdır. Seri veri yolları, kullanıcıların "
+"eylemsizlik ölçüm birimleri (IMU) veya 2B LIDAR sensörleri gibi büyük "
+"miktarda veri toplayan sensörlerle çok daha sağlam ve daha yüksek bant "
+"genişliğine sahip iletişim protokollerinden yararlanmasını sağlar."
 
 #: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:11
 msgid "Types of supported serial buses"
@@ -60,6 +74,30 @@ msgstr "`CAN Bus`_"
 msgid "I2C"
 msgstr "I2C"
 
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:23
+msgid "The I2C port on the roboRIO."
+msgstr "roboRIO üzerindeki I2C portu."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:26
+msgid "I2C roboRIO port pin specifications."
+msgstr "I2C roboRIO portu pin özellikleri."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:29
+msgid ""
+"To communicate to peripheral devices over :term:`I2C`, each pin should be "
+"wired to its corresponding pin on the device.  I2C allows users to wire a "
+"\"chain\" of slave devices to a single port, so long as those devices have "
+"separate IDs set."
+msgstr ""
+":term:`I2C` üzerinden çevre birimleriyle iletişim kurmak için her pin "
+"cihazdaki karşılık gelen pine kablolanmalıdır. I2C, kullanıcıların ayrı "
+"kimlikleri ayarlanmış olduğu sürece tek bir porta bir \"zincir\" köle "
+"(slave) cihaz kablolamasına olanak tanır."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:32
+msgid "USB Client"
+msgstr "USB İstemcisi"
+
 #: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:34
 msgid ""
 "One of the USB ports on the roboRIO is a USB-B, or USB client port.  This "
@@ -74,9 +112,45 @@ msgstr ""
 msgid "USB Host"
 msgstr "USB Host"
 
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:39
+msgid "Location of the two USB ports on the roboRIO at top center."
+msgstr "roboRIO üzerinde, üst ortadaki iki USB portunun konumu."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:42
+msgid ""
+"Two of the USB ports on the roboRIO are USB-A, or USB host ports.  These can"
+" be connected to devices, such as cameras or sensors, with a standard USB "
+"cable."
+msgstr ""
+"roboRIO'daki USB portlarından ikisi USB-A veya USB ana bilgisayar portudur. "
+"Bunlar standart bir USB kablosuyla kameralar veya sensörler gibi cihazlara "
+"bağlanabilir."
+
 #: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:45
 msgid "CAN Bus"
 msgstr "CAN Bus Veri Yolu"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:47
+msgid ""
+"Show the location of the CAN bus terminals in the top left corner of the "
+"roboRIO."
+msgstr ""
+"roboRIO'nun sol üst köşesindeki CAN bus terminallerinin konumunu gösterir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:50
+msgid ""
+"One of the advantages of using the CAN bus protocol is that devices can be "
+"daisy-chained, as shown below. If power is removed from any device in the "
+"chain, data signals will still be able to reach all devices in the chain."
+msgstr ""
+"CAN veri yolu protokolünü kullanmanın avantajlarından biri, cihazların "
+"aşağıda gösterildiği gibi zincirleme (daisy-chain) bağlanabilmesidir. "
+"Zincirdeki herhangi bir cihazın gücü kesilirse veri sinyalleri yine de "
+"zincirdeki tüm cihazlara ulaşabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:52
+msgid "A CAN bus topology between motor controllers."
+msgstr "Motor sürücüleri arasında bir CAN bus topolojisi."
 
 #: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:55
 msgid "Several sensors primarily use the CAN bus. Some examples include:"
@@ -91,6 +165,33 @@ msgid ""
 msgstr ""
 "`Playwithfusion.com'dan CAN Tabanlı Uçuş Süresi / Mesafe Sensörü  "
 "<https://www.playingwithfusion.com/productview.php?pdid=96&catid=1009>`__"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:58
+msgid ""
+"TalonSRX-based sensors, such as the `Gadgeteer Pigeon IMU  "
+"<https://store.ctr-electronics.com/gadgeteer-pigeon-imu/>`__ and the `SRX "
+"MAG Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
+msgstr ""
+"`Gadgeteer Pigeon IMU  <https://store.ctr-electronics.com/gadgeteer-pigeon-"
+"imu/>`__ ve `SRX MAG Encoder <https://store.ctr-electronics.com/srx-mag-"
+"encoder/>`__ gibi TalonSRX tabanlı sensörler"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:59
+msgid "`CANifier <https://store.ctr-electronics.com/canifier/>`__"
+msgstr "`CANifier <https://store.ctr-electronics.com/canifier/>`__"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:60
+msgid ""
+"Power monitoring sensors built into the :ref:`CTRE Power Distribution Panel "
+"(PDP) <docs/controls-overviews/control-system-hardware:CTRE Power "
+"Distribution Panel>` and the :ref:`REV Power Distribution Hub (PDH) "
+"<docs/controls-overviews/control-system-hardware:REV Power Distribution "
+"Hub>`"
+msgstr ""
+":ref:`CTRE Power Distribution Panel (PDP) <docs/controls-overviews/control-"
+"system-hardware:CTRE Power Distribution Panel>` ve :ref:`REV Power "
+"Distribution Hub (PDH) <docs/controls-overviews/control-system-hardware:REV "
+"Power Distribution Hub>` içine yerleşik güç izleme sensörleri"
 
 #: ../../wpilib-docs/source/docs/hardware/sensors/serial-buses.rst:62
 msgid ""

@@ -3,16 +3,2306 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
+# Alp Ünal, 2022
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-11-03 16:30+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:4
+msgid "New for 2027"
+msgstr "2027'de Yenilikler"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:6
+msgid ""
+"The change from the roboRIO to Systemcore is the biggest control system "
+"update since the introduction of the cRIO. A number of improvements have "
+"been made to WPILib to take advantage of Systemcore. This article will "
+"describe and provide a brief overview of the new changes and features as "
+"well as a more complete changelog for Java/C++ WPILib changes. This document"
+" only includes the most relevant changes for end users, the full list of "
+"changes can be viewed on the various `WPILib "
+"<https://github.com/wpilibsuite/>`__ GitHub repositories. There's more "
+"information about Systemcore in the :doc:`/docs/software/systemcore-"
+"info/systemcore-introduction`."
+msgstr ""
+"roboRIO'dan Systemcore'a geçiş, cRIO'nun tanıtılmasından bu yana en büyük "
+"kontrol sistemi güncellemesidir. WPILib'de Systemcore'dan yararlanmak için "
+"birçok iyileştirme yapılmıştır. Bu makale yeni değişiklikleri ve özellikleri"
+" açıklayıp kısa bir genel bakış sunacak, ayrıca Java/C++ WPILib "
+"değişikliklerinin daha eksiksiz bir değişiklik günlüğünü verecektir. Bu "
+"belge yalnızca son kullanıcılar için en ilgili değişiklikleri içerir; "
+"değişikliklerin tam listesi çeşitli `WPILib "
+"<https://github.com/wpilibsuite/>`__ GitHub depolarında görüntülenebilir. "
+"Systemcore hakkında daha fazla bilgi :doc:`/docs/software/systemcore-"
+"info/systemcore-introduction` içinde bulunmaktadır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:8
+msgid ""
+"It's recommended to also review the list of :doc:`known issues <known-"
+"issues>`."
+msgstr ""
+":doc:`Bilinen sorunlar <known-issues>` listesinin de incelenmesi önerilir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:11
+msgid "Importing Projects from Previous Years"
+msgstr "Önceki Yıllardaki Projeleri İçe Aktarmak"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:13
+msgid ""
+"Due to internal GradleRIO changes, it is necessary to update projects from "
+"previous years. After :doc:`Installing WPILib for 2027 </docs/zero-to-"
+"robot/step-2/wpilib-setup>`, any 2026 projects must be :doc:`imported "
+"</docs/software/vscode-overview/importing-last-years-robot-code>` to be "
+"compatible."
+msgstr ""
+"Dahili GradleRIO değişiklikleri nedeniyle önceki yıllara ait projelerin "
+"güncellenmesi gerekir. :doc:`Installing WPILib for 2027 </docs/zero-to-"
+"robot/step-2/wpilib-setup>` sonra, tüm 2026 projelerinin uyumlu olması için "
+":doc:`imported </docs/software/vscode-overview/importing-last-years-robot-"
+"code>` gerekir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:16
+msgid "Major Changes (Java/C++/Python)"
+msgstr "Büyük Değişiklikler (Java/C++/Python)"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:18
+msgid ""
+"In order to more closely track C++ compiler feature support, the supported "
+"Linux distribution has changed to only the latest Ubuntu LTS. See "
+":ref:`Supported Operating Systems and Architectures <docs/software/what-is-"
+"wpilib:Platform Support>` for more information."
+msgstr ""
+"C++ derleyici özellik desteğini daha yakından takip etmek için desteklenen "
+"Linux dağıtımı yalnızca en son Ubuntu LTS olacak şekilde değiştirilmiştir. "
+"Daha fazla bilgi için :ref:`Supported Operating Systems and Architectures "
+"<docs/software/what-is-wpilib:Platform Support>`'ne bakın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:20
+msgid ""
+"`Windows 10 support from Microsoft ended in October 2025 "
+"<https://www.microsoft.com/en-us/windows/end-of-support>`__. While we will "
+"not explicitly block Windows 10 from being used, future releases may "
+"inadvertently break compatibility with Windows 10. We will not postpone "
+"these changes in order to maintain Windows 10 compatibility, and Windows 10 "
+"support may break as a result."
+msgstr ""
+"`Windows 10 support from Microsoft ended in October 2025 "
+"<https://www.microsoft.com/en-us/windows/end-of-support>`__. Windows 10'un "
+"kullanımını açıkça engellemeyecek olsak da gelecekteki sürümler istemeden "
+"Windows 10 uyumluluğunu bozabilir. Windows 10 uyumluluğunu korumak için bu "
+"değişiklikleri ertelemeyeceğiz ve sonuç olarak Windows 10 desteği "
+"bozulabilir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:22
+msgid ""
+"Use Java 25 and C++ 23. Visual Studio 2026 on Windows and GCC 14.x on Linux "
+"are required for C++ teams for simulation."
+msgstr ""
+"Java 25 ve C++ 23 kullanılır. C++ takımları için simülasyonda Windows'ta "
+"Visual Studio 2026, Linux'ta GCC 14.x gereklidir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:23
+msgid ""
+"Alpha 5: Add Commands v3 framework for Java. Documentation is in work. In "
+"the meantime, see the `Commands v3 Conference "
+"<https://www.chiefdelphi.com/t/wpilib-commands-v3-championship-"
+"conference/519702>`__, `Design Document "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/design-"
+"docs/commands-v3.md>`__ and the port of the `Hatchbot example to Commands v3"
+" "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotcmdv3>`__."
+msgstr ""
+"Alpha 5: Java için Commands v3 çerçevesi eklendi. Dokümantasyon üzerinde "
+"çalışılıyor. Bu arada `Commands v3 Conference "
+"<https://www.chiefdelphi.com/t/wpilib-commands-v3-championship-"
+"conference/519702>`__'na, `Design Document "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/design-"
+"docs/commands-v3.md>`__'na ve `Hatchbot example to Commands v3 "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotcmdv3>`__'na"
+" bakın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:24
+msgid ""
+"Alpha 5: Add OpMode framework, similar to FTC. See "
+":doc:`/docs/software/basic-programming/opmodes` for documentation."
+msgstr ""
+"Alpha 5: FTC'ye benzer OpMode çerçevesi eklendi. Dokümantasyon için bkz. "
+":doc:`/docs/software/basic-programming/opmodes`."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:25
+msgid ""
+"Alpha 6: Support for the `2027 FIRST Driver Station "
+"<https://wpilib.org/blog/the-2027-first-driver-station>`__ bringing multi-"
+"platform support."
+msgstr ""
+"Alpha 6: Çoklu platform desteği getiren `2027 FIRST Driver Station "
+"<https://wpilib.org/blog/the-2027-first-driver-station>`__ desteği."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:26
+msgid ""
+"Alpha 5: Reorganize java packages from ``edu.wpi.first`` to ``org.wpilib`` "
+"and c++ namespaces from ``frc::`` to ``wpi::`` and create new subpackages "
+"for better organization. The :doc:`VS Code importer </docs/software/vscode-"
+"overview/importing-last-years-robot-code>` will attempt to update code for "
+"these changes as part of the import process."
+msgstr ""
+"Alpha 5: Java paketleri ``edu.wpi.first``'ten ``org.wpilib``'e, C++ ad "
+"alanları ``frc::``'den ``wpi::``'ye yeniden düzenlendi ve daha iyi "
+"organizasyon için yeni alt paketler oluşturuldu. :doc:`VS Code importer "
+"</docs/software/vscode-overview/importing-last-years-robot-code>`, içe "
+"aktarma sürecinin bir parçası olarak kodu bu değişikliklere göre "
+"güncellemeye çalışacaktır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:27
+msgid ""
+"Alpha 2: Systemcore has different hardware support. Support multiple CAN "
+"buses, Smart IO, onboard IMU, Expansion Hub. Removed relay, analog output, "
+"SPI and SPI IMUs (ADIS16448, ADIS16470, ADXL345, ADXRS450), analog gyro, "
+"DMA, built-in accelerometer, Digital Glitch Filter, interrupts, counter, "
+"ultrasonic, analog trigger, Nidec Brushless, Servo, Jaguar"
+msgstr ""
+"Alpha 2: Systemcore'un donanım desteği farklıdır. Birden fazla CAN veri "
+"yolu, Smart IO, yerleşik IMU ve Expansion Hub desteklenir. Röle, analog "
+"çıkış, SPI ve SPI IMU'ları (ADIS16448, ADIS16470, ADXL345, ADXRS450), analog"
+" jiroskop, DMA, yerleşik ivmeölçer, Digital Glitch Filter, kesmeler, sayaç, "
+"ultrasonik, analog tetikleyici, Nidec Brushless, Servo ve Jaguar kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:28
+msgid ""
+"Alpha 2: Removed Network Tables v3 support. See the :doc:`Network Tables v4 "
+"migration guide </docs/software/networktables/nt4-migration-guide>` for "
+"details on how to update your code from Network Tables v3 to v4. Users of "
+"pynetworktables will need to update to pyntcore."
+msgstr ""
+"Alpha 2: Network Tables v3 desteği kaldırıldı. Kodunuzu Network Tables "
+"v3'ten v4'e güncelleme ayrıntıları için :doc:`Network Tables v4 migration "
+"guide </docs/software/networktables/nt4-migration-guide>`'na bakın. "
+"pynetworktables kullanıcılarının pyntcore'a güncellemesi gerekecektir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:29
+msgid ""
+"Alpha 6: Python functions and variables have been renamed to use snake_case "
+"instead of camelCase for consistency with Python naming conventions."
+msgstr ""
+"Alpha 6: Python adlandırma kurallarıyla tutarlılık için Python fonksiyonları"
+" ve değişkenleri camelCase yerine snake_case kullanacak şekilde yeniden "
+"adlandırıldı."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:30
+msgid ""
+"Alpha 6: Many of the simple examples were moved to snippets to de-clutter "
+"the VS Code examples. The snippets are available here: `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/snippets>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/snippets>`__."
+" We're thinking of ways to make these easier to discover."
+msgstr ""
+"Alpha 6: VS Code örneklerini sadeleştirmek için basit örneklerin çoğu kod "
+"parçacıklarına (snippets) taşındı. Kod parçacıkları burada mevcuttur: `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/snippets>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/snippets>`__."
+" Bunları daha kolay bulunur hâle getirmenin yollarını düşünüyoruz."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:31
+msgid ""
+"Alpha 7: SmartDashboard, SendableChooser, and Sendable APIs have been "
+"replaced with Telemetry and Tunables APIs.  The new version of "
+"SendableChooser is called Selectable.  While wpilib-docs has not yet been "
+"updated, API documentation and initial migration guides from the 2026 APIs "
+"are available for `telemetry "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/telemetry/doc/telemetry.md#migration-"
+"from-wpilib-2026>`__ and `tunables "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/tunables/doc/tunables.md#migration-"
+"from-wpilib-2026>`__"
+msgstr ""
+"Alpha 7: SmartDashboard, SendableChooser ve Sendable API'leri Telemetry ve "
+"Tunables API'leriyle değiştirildi. SendableChooser'ın yeni sürümünün adı "
+"Selectable'dır. wpilib-docs henüz güncellenmemiş olsa da API dokümantasyonu "
+"ve 2026 API'lerinden ilk geçiş rehberleri `telemetry "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/telemetry/doc/telemetry.md#migration-"
+"from-wpilib-2026>`__ ve `tunables "
+"<https://github.com/wpilibsuite/allwpilib/blob/main/tunables/doc/tunables.md#migration-"
+"from-wpilib-2026>`__ için mevcuttur"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:32
+msgid ""
+"Alpha 7: All constants (including enumerated values) have been changed to "
+"ALL_CAPS style"
+msgstr ""
+"Alpha 7: Tüm sabitler (sayılandırılmış değerler dahil) ALL_CAPS stiline "
+"değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:33
+msgid ""
+"Alpha 7: Catch2 is now the default test framework for C++ (instead of "
+"GoogleTest)"
+msgstr ""
+"Alpha 7: Catch2 artık C++ için varsayılan test çerçevesidir (GoogleTest "
+"yerine)"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:34
+msgid ""
+"The WPILib AprilTag and CameraServer libraries have been moved to "
+"vendordeps. ``AprilTagFields`` is now part of an integrated ``Fields`` class"
+msgstr ""
+"WPILib AprilTag ve CameraServer kütüphaneleri vendordep'lere taşındı. "
+"``AprilTagFields`` artık entegre bir ``Fields`` sınıfının parçasıdır"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:37
+msgid "WPILib"
+msgstr "WPILib"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:39
+msgid ""
+"As the 2026 and 2027 development happened in parallel, some of these changes"
+" are new to 2027 Alpha 5 compared to earlier alphas, but not new compared to"
+" 2026."
+msgstr ""
+"2026 ve 2027 geliştirmeleri paralel yürütüldüğünden, bu değişikliklerden "
+"bazıları önceki alfalara göre 2027 Alpha 5'te yenidir, ancak 2026'ya göre "
+"yeni değildir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:42
+msgid "General Library"
+msgstr "Genel Kütüphane"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:44
+msgid "2027 Alpha 2: Update POV to use enums"
+msgstr "2027 Alpha 2: POV enum kullanacak şekilde güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:45
+msgid "2027 Alpha 2: Use steady clock directly on Systemcore"
+msgstr "2027 Alpha 2: Systemcore'da doğrudan steady clock kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:46
+msgid "2027 Alpha 5: Replace libprotobuf with upb for dynamic decode"
+msgstr ""
+"2027 Alpha 5: Dinamik çözümleme için libprotobuf, upb ile değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:47
+msgid ""
+"2027 Alpha 5: Remove ``robotInit()``. Use the ``Robot()`` constructor "
+"instead."
+msgstr ""
+"2027 Alpha 5: ``robotInit()`` kaldırıldı. Bunun yerine ``Robot()`` "
+"yapıcısını kullanın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:48
+msgid "2027 Alpha 5: Add a few unit overloads"
+msgstr "2027 Alpha 5: Birkaç birim aşırı yüklemesi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:49
+msgid "2027 Alpha 5: Remove deprecated ``MotorControllerGroup``"
+msgstr ""
+"2027 Alpha 5: Kullanımdan kaldırılmış ``MotorControllerGroup`` kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:50
+msgid ""
+"2027 Alpha 5: Replace individual gamepad classes (e.g. ``XboxController``, "
+"``PS4Controller``, ``PS5Controller``, ``StadiaController``) with a single "
+"``Gamepad`` class. Alpha 7 adds back support for individual gamepad classes."
+msgstr ""
+"2027 Alpha 5: Tek tek gamepad sınıfları (ör. ``XboxController``, "
+"``PS4Controller``, ``PS5Controller``, ``StadiaController``) tek bir "
+"``Gamepad`` sınıfıyla değiştirildi. Alpha 7 tek tek gamepad sınıflarının "
+"desteğini geri ekler."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:51
+msgid "2027 Alpha 5: Add Touchpad support for gamepads"
+msgstr "2027 Alpha 5: Gamepad'ler için Touchpad desteği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:52
+msgid ""
+"2027 Alpha 5: Remove ``MotorController::StopMotor()``. Use "
+"``MotorController::Disable()`` instead."
+msgstr ""
+"2027 Alpha 5: ``MotorController::StopMotor()`` kaldırıldı. Bunun yerine "
+"``MotorController::Disable()`` kullanın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:53
+msgid "2027 Alpha 5: Switch to new game data"
+msgstr "2027 Alpha 5: Yeni oyun verisine geçildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:54
+msgid ""
+"2027 Alpha 5: Make joystick unplugged warning better in cases of out of "
+"range axis/button"
+msgstr ""
+"2027 Alpha 5: Aralık dışı eksen/düğme durumlarında joystick takılı değil "
+"uyarısı iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:55
+msgid "2027 Alpha 5: Preferences Listener should not depend on mutable fields"
+msgstr ""
+"2027 Alpha 5: Preferences Listener değiştirilebilir alanlara bağlı olmamalı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:56
+msgid ""
+"2027 Alpha 5: Replace Speeds with Velocities in method signatures where "
+"appropriate"
+msgstr ""
+"2027 Alpha 5: Uygun yerlerde yöntem imzalarında Speeds yerine Velocities "
+"kullanıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:57
+msgid "2027 Alpha 5: Rename FPGA clock to monotonic clock"
+msgstr "2027 Alpha 5: FPGA saati monotonic saat olarak yeniden adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:58
+msgid "2027 Alpha 5: Rename constants to all caps style"
+msgstr "2027 Alpha 5: Sabitler büyük harf stiline yeniden adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:59
+msgid "2027 Alpha 5: Fix HSV to RGB conversion off-by-one error"
+msgstr ""
+"2027 Alpha 5: HSV'den RGB'ye dönüşümdeki bir eksik/fazla hata düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:60
+msgid ""
+"2027 Alpha 5: Rename ``MotorController`` ``set()`` to ``setThrottle()``"
+msgstr ""
+"2027 Alpha 5: ``MotorController`` ``set()``, ``setThrottle()`` olarak "
+"yeniden adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:61
+msgid "2027 Alpha 5: Add FTC fields"
+msgstr "2027 Alpha 5: FTC sahaları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:62
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:232
+msgid ""
+"2027 Alpha 5: Make swerve and differential kinematics functions immutable"
+msgstr ""
+"2027 Alpha 5: Swerve ve diferansiyel kinematik fonksiyonları değiştirilemez "
+"yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:63
+msgid ""
+"2027 Alpha 5: Rename \"Test\" robot mode to \"Utility\" to emphasize that it"
+" can be used for more than just testing"
+msgstr ""
+"2027 Alpha 5: Yalnızca test için değil daha fazlası için kullanılabileceğini"
+" vurgulamak amacıyla \"Test\" robot modu \"Utility\" olarak yeniden "
+"adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:64
+msgid ""
+"2027 Alpha 5: Split ``DriverStation`` into smaller classes, ``MatchState`` "
+"and ``RobotState`` primarily."
+msgstr ""
+"2027 Alpha 5: ``DriverStation`` daha küçük sınıflara, başlıca ``MatchState``"
+" ve ``RobotState``'e bölündü."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:65
+msgid "2027 Alpha 6: Fix crash when using OpMode robot on Systemcore."
+msgstr ""
+"2027 Alpha 6: Systemcore'da OpMode robotu kullanılırken oluşan çökme "
+"düzeltildi."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:66
+msgid ""
+"2027 Alpha 7: More package moves in Java and header moves in C++.  Some "
+"geometry classes moved to shape, Preferences moved to preferences"
+msgstr ""
+"2027 Alpha 7: Java'da daha fazla paket taşıması ve C++'ta başlık taşıması "
+"yapıldı. Bazı geometri sınıfları shape'e, Preferences ise preferences'a "
+"taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:67
+msgid ""
+"2027 Alpha 7: ``DriverStationDisplay`` has been added--this is a text "
+"display integrated into the DS that supports ANSI escape codes"
+msgstr ""
+"2027 Alpha 7: ``DriverStationDisplay`` eklendi--bu, DS'ye entegre, ANSI "
+"kaçış kodlarını destekleyen bir metin ekranıdır"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:68
+msgid ""
+"2027 Alpha 7: Integer (raw) timestamps are now nanoseconds instead of "
+"microseconds.  Datalog and NT still use microseconds in files/network comms."
+msgstr ""
+"2027 Alpha 7: Tamsayı (ham) zaman damgaları artık mikrosaniye yerine "
+"nanosaniyedir. Datalog ve NT dosyalarda/ağ iletişiminde hâlâ mikrosaniye "
+"kullanır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:69
+msgid ""
+"2027 Alpha 7: Alert moved to wpiutil and has added functionality; usage "
+"reporting also moved to wpiutil. Joystick warnings are now alerts"
+msgstr ""
+"2027 Alpha 7: Alert wpiutil'e taşındı ve işlevselliği genişletildi; kullanım"
+" raporlaması da wpiutil'e taşındı. Joystick uyarıları artık alert'tir"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:70
+msgid "2027 Alpha 7: ExpansionHub Follower Fixes"
+msgstr "2027 Alpha 7: ExpansionHub Follower düzeltmeleri"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:71
+msgid ""
+"2027 Alpha 7: Rename gamepad face-button trigger APIs to directional names "
+"(faceUp/Down/Left/Right)"
+msgstr ""
+"2027 Alpha 7: Gamepad ön yüz düğmesi tetikleyici API'leri yön adlarıyla "
+"(faceUp/Down/Left/Right) yeniden adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:72
+msgid "2027 Alpha 7: Add a default deadband to all gamepads"
+msgstr ""
+"2027 Alpha 7: Tüm gamepad'lere varsayılan bir ölü bölge (deadband) eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:73
+msgid "2027 Alpha 7: Cache HID wrappers"
+msgstr "2027 Alpha 7: HID sarmalayıcıları önbelleğe alınıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:74
+msgid "2027 Alpha 7: Remove OpMode UserControls"
+msgstr "2027 Alpha 7: OpMode UserControls kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:75
+msgid "2027 Alpha 7: Add new generation for gamepads"
+msgstr "2027 Alpha 7: Gamepad'ler için yeni üretim eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:76
+msgid "2027 Alpha 7: Remove Axis from Gamepad Triggers"
+msgstr "2027 Alpha 7: Gamepad Tetiklerinden Axis kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:77
+msgid ""
+"2027 Alpha 7: Change ``DriverStationSim`` to use ``wpi::hal::RobotMode``"
+msgstr ""
+"2027 Alpha 7: ``DriverStationSim``, ``wpi::hal::RobotMode`` kullanacak "
+"şekilde değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:78
+msgid ""
+"2027 Alpha 7: Crash robot program if an exception occurs during opmode "
+"construction"
+msgstr ""
+"2027 Alpha 7: Opmode oluşturulurken bir istisna oluşursa robot programı "
+"çökertiliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:79
+msgid ""
+"2027 Alpha 7: Change ``DriverStationSim`` to use a C++ enum for alliance "
+"station"
+msgstr ""
+"2027 Alpha 7: ``DriverStationSim``, ittifak istasyonu için bir C++ enum "
+"kullanacak şekilde değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:80
+msgid "2027 Alpha 7: Fix incorrect robot name in reported error"
+msgstr "2027 Alpha 7: Bildirilen hatadaki yanlış robot adı düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:81
+msgid "2027 Alpha 7: Add ``DSGamepadChooser``"
+msgstr "2027 Alpha 7: ``DSGamepadChooser`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:82
+msgid "2027 Alpha 7: Rename ``FMSInfo`` table to ``DriverStation``"
+msgstr ""
+"2027 Alpha 7: ``FMSInfo`` tablosu ``DriverStation`` olarak yeniden "
+"adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:83
+msgid "2027 Alpha 7: Switch robot construction back to supplier"
+msgstr "2027 Alpha 7: Robot oluşturma yeniden supplier'a döndürüldü"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:84
+msgid ""
+"2027 Alpha 7: Refactor ``ExpansionHubMotor`` to introduce ``NeutralMode`` "
+"for motor control"
+msgstr ""
+"2027 Alpha 7: Motor kontrolü için ``NeutralMode``'u getirmek amacıyla "
+"``ExpansionHubMotor`` yeniden düzenlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:85
+msgid ""
+"2027 Alpha 7: ``OpModeRobot`` Don't initialize classes during scan for "
+"opmodes"
+msgstr ""
+"2027 Alpha 7: ``OpModeRobot`` opmode taraması sırasında sınıfları "
+"başlatmıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:86
+msgid "2027 Alpha 7: Fix opmode reset and callback handling"
+msgstr "2027 Alpha 7: Opmode sıfırlama ve geri çağırma işleme düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:87
+msgid "2027 Alpha 7: Use alerts for joystick warnings"
+msgstr "2027 Alpha 7: Joystick uyarıları için alert'ler kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:88
+msgid "2027 Alpha 7: Add Timer.createStarted() convenience factory"
+msgstr "2027 Alpha 7: Timer.createStarted() kolaylık fabrikası eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:89
+msgid ""
+"2027 Alpha 7: Put the ``OpModeRobot#addOpMode`` class/lambda arguments at "
+"the end"
+msgstr ""
+"2027 Alpha 7: ``OpModeRobot#addOpMode`` sınıf/lambda argümanları sona alındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:90
+msgid ""
+"2027 Alpha 7: Add option to varargs string array for ``DSGamepadChooser``"
+msgstr ""
+"2027 Alpha 7: ``DSGamepadChooser`` için değişken sayıda argümanlı dize "
+"dizisi seçeneği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:91
+msgid "2027 Alpha 7: Move Preferences from util to preferences package"
+msgstr ""
+"2027 Alpha 7: Preferences, util paketinden preferences paketine taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:92
+msgid "2027 Alpha 7: Remove useless AutoCloseable implementations"
+msgstr "2027 Alpha 7: Gereksiz AutoCloseable uygulamaları kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:93
+msgid "2027 Alpha 7: Add raw rumble API"
+msgstr "2027 Alpha 7: Ham titreşim (rumble) API'si eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:94
+msgid "2027 Alpha 7: Use nanoseconds for timestamps"
+msgstr "2027 Alpha 7: Zaman damgaları için nanosaniye kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:96
+msgid ""
+"Silent Breaking: The change to nanoseconds affects ``RobotController`` "
+"``getTime`` and ``getMonotonicTime`` and ``wpi::Now()``, ``nt::Now()``, and "
+"the cscore timestamp functions."
+msgstr ""
+"Sessiz Uyumsuzluk: Nanosaniyeye geçiş ``RobotController`` ``getTime`` ve "
+"``getMonotonicTime`` ile ``wpi::Now()``, ``nt::Now()`` ve cscore zaman "
+"damgası fonksiyonlarını etkiler."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:98
+msgid "2027 Alpha 8: Upgrade to Catch2 3.16.0"
+msgstr "2027 Alpha 8: Catch2 3.16.0'a yükseltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:99
+msgid "2027 Alpha 8: Upgrade to Sleipnir 0.6.6"
+msgstr "2027 Alpha 8: Sleipnir 0.6.6'ya yükseltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:100
+msgid "2027 Alpha 8: fix ``getTeamNumber()``"
+msgstr "2027 Alpha 8: ``getTeamNumber()`` düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:101
+msgid "2027 Alpha 8: Keep Watchdog times in integer nanoseconds"
+msgstr "2027 Alpha 8: Watchdog süreleri tamsayı nanosaniye olarak tutuluyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:102
+msgid "2027 Alpha 8: Upgrade to LLVM 23.1.3"
+msgstr "2027 Alpha 8: LLVM 23.1.3'e yükseltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:105
+msgid "Commands v2"
+msgstr "Commands v2"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:107
+msgid "Remove RamseteCommand"
+msgstr "RamseteCommand kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:108
+msgid "Remove control commands and subsystems"
+msgstr "Kontrol komutları ve alt sistemleri kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:109
+msgid "2027 Alpha 2: Deprecate ``Command.schedule()``"
+msgstr ""
+"2027 Alpha 2: ``Command.schedule()`` kullanımdan kaldırıldı (deprecated)"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:110
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:214
+msgid "2027 Alpha 5: Remove ``Mecanum``/``SwerveControllerCommand``"
+msgstr "2027 Alpha 5: ``Mecanum``/``SwerveControllerCommand`` kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:111
+msgid "2027 Alpha 5: Add ``Subsystem.idle()``"
+msgstr "2027 Alpha 5: ``Subsystem.idle()`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:112
+msgid "2027 Alpha 5: Fix ``WaitUntilCommand`` for match time counting down"
+msgstr ""
+"2027 Alpha 5: Geri sayan maç süresi için ``WaitUntilCommand`` düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:113
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:136
+msgid "2027 Alpha 8: Trigger: add ``ifTrue``"
+msgstr "2027 Alpha 8: Trigger: ``ifTrue`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:116
+msgid "Commands v3"
+msgstr "Commands v3"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:118
+msgid "2027 Alpha 5: Add ``CommandGamepad`` for V3 commands"
+msgstr "2027 Alpha 5: V3 komutları için ``CommandGamepad`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:119
+msgid ""
+"2027 Alpha 5: Add compile-time checks for unsafe or incorrect coroutine "
+"usage"
+msgstr ""
+"2027 Alpha 5: Güvensiz veya hatalı coroutine kullanımı için derleme zamanı "
+"denetimleri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:120
+msgid "2027 Alpha 6: Add rising and falling edge trigger factories"
+msgstr "2027 Alpha 6: Yükselen ve düşen kenar tetikleyici fabrikaları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:121
+msgid ""
+"2027 Alpha 6: Add a declarative state machine API on top of commands v3"
+msgstr ""
+"2027 Alpha 6: Commands v3 üzerine bildirimsel bir durum makinesi API'si "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:122
+msgid "2027 Alpha 7: Mechanism is now an interface instead of a class"
+msgstr "2027 Alpha 7: Mechanism artık bir sınıf değil bir arayüzdür"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:123
+msgid "2027 Alpha 7: Make sideload functions scoped and improve docs"
+msgstr ""
+"2027 Alpha 7: Sideload fonksiyonları kapsamlı yapıldı ve dokümanlar "
+"iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:124
+msgid "2027 Alpha 7: Add trigger multi press and continuous bindings"
+msgstr "2027 Alpha 7: Tetikleyici çoklu basma ve sürekli bağlamalar eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:125
+msgid ""
+"2027 Alpha 7: Add example and template projects for commands v3 and make "
+"hatchbot example idiomatic"
+msgstr ""
+"2027 Alpha 7: Commands v3 için örnek ve şablon projeler eklendi ve hatchbot "
+"örneği deyimsel hâle getirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:126
+msgid "2027 Alpha 7: Add Coroutine.waitUntil overload with timeout"
+msgstr ""
+"2027 Alpha 7: Zaman aşımlı Coroutine.waitUntil aşırı yüklemesi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:127
+msgid "2027 Alpha 7: Multiple periodic callbacks in the same scope"
+msgstr "2027 Alpha 7: Aynı kapsamda birden fazla periyodik geri çağırma"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:128
+msgid "2027 Alpha 7: Fix Untils not Including \"Until Condition\""
+msgstr "2027 Alpha 7: Until'lerin \"Until Condition\"ı içermemesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:129
+msgid "2027 Alpha 7: Allow fork/await failures to be handled by user code"
+msgstr ""
+"2027 Alpha 7: Fork/await hatalarının kullanıcı kodu tarafından ele "
+"alınmasına izin verildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:130
+msgid "2027 Alpha 8: Add robot mode scopes"
+msgstr "2027 Alpha 8: Robot modu kapsamları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:131
+msgid "2027 Alpha 8: Do not track command-scoped bindings for cleanup"
+msgstr "2027 Alpha 8: Komut kapsamlı bağlamalar temizlik için takip edilmiyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:132
+msgid ""
+"2027 Alpha 8: Prevent new states from being added to state machines after "
+"no-arg ``switchFromAny()`` calls"
+msgstr ""
+"2027 Alpha 8: Argümansız ``switchFromAny()`` çağrılarından sonra durum "
+"makinelerine yeni durumların eklenmesi engellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:133
+msgid "2027 Alpha 8: Prevent unsafe commands from running during disabled"
+msgstr "2027 Alpha 8: Güvensiz komutların devre dışıyken çalışması engellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:134
+msgid ""
+"2027 Alpha 8: Allow triggers to be garbage collected when their creation "
+"scope exits"
+msgstr ""
+"2027 Alpha 8: Oluşturma kapsamları sona erdiğinde tetikleyicilerin çöp "
+"toplanmasına izin verildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:135
+msgid ""
+"2027 Alpha 8: Add ``onExit`` command callback to always run when a command "
+"stops running"
+msgstr ""
+"2027 Alpha 8: Bir komut çalışmayı bıraktığında her zaman çalışan ``onExit`` "
+"komut geri çağırması eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:137
+msgid "2027 Alpha 8: Add Commands v3-compatible SysIdRoutine"
+msgstr "2027 Alpha 8: Commands v3 uyumlu SysIdRoutine eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:138
+msgid "2027 Alpha 8: Fix awaitCompletion"
+msgstr "2027 Alpha 8: awaitCompletion düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:139
+msgid "2027 Alpha 8: Performance improvement for ``schedule()``"
+msgstr "2027 Alpha 8: ``schedule()`` için performans iyileştirmesi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:140
+msgid "2027 Alpha 8: Make Hatchbot cmdv3 examples idiomatic"
+msgstr "2027 Alpha 8: Hatchbot cmdv3 örnekleri deyimsel hâle getirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:141
+msgid "2027 Alpha 8: Use MatchState in Rebuilt cmdv3 example"
+msgstr "2027 Alpha 8: Rebuilt cmdv3 örneğinde MatchState kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:142
+msgid ""
+"2027 Alpha 8: Track running commands by their original run IDs when awaiting"
+msgstr ""
+"2027 Alpha 8: Await ederken çalışan komutlar orijinal çalıştırma "
+"kimlikleriyle takip ediliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:143
+msgid "2027 Alpha 8: Add special handling for yielding coroutine functions"
+msgstr ""
+"2027 Alpha 8: Yield eden coroutine fonksiyonları için özel işleme eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:146
+msgid "NetworkTables"
+msgstr "NetworkTables"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:148
+msgid "Remove NT3 support"
+msgstr "NT3 desteği kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:149
+msgid "2027 Alpha 2: Check id ranges in control messages"
+msgstr "2027 Alpha 2: Kontrol mesajlarında kimlik aralıkları denetleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:150
+msgid "2027 Alpha 5: Handle interrupted save in NetworkServer"
+msgstr "2027 Alpha 5: NetworkServer'da kesintiye uğrayan kaydetme işleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:151
+msgid "2027 Alpha 5: PubSubOption: Use record approach for Java"
+msgstr "2027 Alpha 5: PubSubOption: Java için record yaklaşımı kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:152
+msgid "2027 Alpha 5: Prefix log levels to avoid macro conflicts"
+msgstr ""
+"2027 Alpha 5: Makro çakışmalarını önlemek için log seviyelerine ön ek "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:153
+msgid "2027 Alpha 7: Add API to get and set user data on NT_Topic"
+msgstr ""
+"2027 Alpha 7: NT_Topic üzerinde kullanıcı verisi almak ve ayarlamak için API"
+" eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:154
+msgid "2027 Alpha 7: Add PubSubOption to disable handle signaling"
+msgstr ""
+"2027 Alpha 7: Tanıtıcı sinyallemesini devre dışı bırakmak için PubSubOption "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:155
+msgid ""
+"2027 Alpha 7: Split SetServerTeam and SetServerFixed, add mDNS resolver"
+msgstr ""
+"2027 Alpha 7: SetServerTeam ve SetServerFixed ayrıldı, mDNS çözümleyici "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:156
+msgid ""
+"2027 Alpha 7: Fix publish-triggered announcements being blocked by "
+"subscription announcements"
+msgstr ""
+"2027 Alpha 7: Yayın kaynaklı duyuruların abonelik duyuruları tarafından "
+"engellenmesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:157
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:174
+msgid "2027 Alpha 7: Multiple bugfixes"
+msgstr "2027 Alpha 7: Birden fazla hata düzeltmesi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:158
+msgid "2027 Alpha 8: Update send mode after subscription changes"
+msgstr ""
+"2027 Alpha 8: Abonelik değişikliklerinden sonra gönderme modu güncelleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:159
+msgid "2027 Alpha 8: NetworkOutgoingQueue: fix bookkeeping"
+msgstr "2027 Alpha 8: NetworkOutgoingQueue: kayıt tutma düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:160
+msgid ""
+"2027 Alpha 8: Update InstanceImpl::Destroy() to wait for listener callback "
+"completion"
+msgstr ""
+"2027 Alpha 8: InstanceImpl::Destroy() dinleyici geri çağırmalarının "
+"tamamlanmasını bekleyecek şekilde güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:161
+msgid ""
+"2027 Alpha 8: Stop NetworkServer's loop before its members are destroyed"
+msgstr ""
+"2027 Alpha 8: NetworkServer'ın döngüsü, üyeleri yok edilmeden önce "
+"durduruluyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:162
+msgid "2027 Alpha 8: Persist property-only updates"
+msgstr ""
+"2027 Alpha 8: Yalnızca özellik içeren güncellemeler kalıcı hâle getiriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:163
+msgid "2027 Alpha 8: Change topic metadata UID fields to int64_t"
+msgstr ""
+"2027 Alpha 8: Topic meta veri UID alanları int64_t olarak değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:164
+msgid "2027 Alpha 8: Fix ntcore shutdown race"
+msgstr "2027 Alpha 8: ntcore kapanma yarış durumu düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:165
+msgid "2027 Alpha 8: Publish the current WPILib version to NT"
+msgstr "2027 Alpha 8: Mevcut WPILib sürümü NT'ye yayınlanıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:168
+msgid "Data Logging"
+msgstr "Veri Kaydı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:170
+msgid "2027 Alpha 5: Use reflection to access non-public superclass fields"
+msgstr ""
+"2027 Alpha 5: Public olmayan üst sınıf alanlarına erişmek için yansıma "
+"(reflection) kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:171
+msgid "2027 Alpha 5: Optimize time and memory usage of epilogue backends"
+msgstr ""
+"2027 Alpha 5: Epilogue arka uçlarının zaman ve bellek kullanımı optimize "
+"edildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:172
+msgid "2027 Alpha 5: Support logging of protobuf-serializable types"
+msgstr ""
+"2027 Alpha 5: Protobuf ile serileştirilebilen türlerin kaydı destekleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:173
+msgid "2027 Alpha 5: Use full class names in static logger fields"
+msgstr "2027 Alpha 5: Statik logger alanlarında tam sınıf adları kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:175
+msgid "2027 Alpha 8: Avoid repeated warnings on overflow"
+msgstr "2027 Alpha 8: Taşmada tekrarlanan uyarılardan kaçınılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:176
+msgid ""
+"2027 Alpha 8: Provide one entrypoint; use service loading to find generated "
+"loggers"
+msgstr ""
+"2027 Alpha 8: Tek bir giriş noktası sağlandı; üretilen logger'ları bulmak "
+"için hizmet yükleme kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:177
+msgid "2027 Alpha 8: Unify dynamic protobuf handling"
+msgstr "2027 Alpha 8: Dinamik protobuf işleme birleştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:178
+msgid "2027 Alpha 8: use alerts for low free space"
+msgstr "2027 Alpha 8: Düşük boş alan için alert'ler kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:179
+msgid "2027 Alpha 8: Don't delete match logs when cleaning up logs"
+msgstr "2027 Alpha 8: Log'lar temizlenirken maç log'ları silinmiyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:180
+msgid "2027 Alpha 8: Periodically check for USB and transfer log file"
+msgstr ""
+"2027 Alpha 8: USB periyodik olarak kontrol ediliyor ve log dosyası "
+"aktarılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:183
+msgid "Hardware interfaces"
+msgstr "Donanım arayüzleri"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:185
+msgid "Add SPARKmini to PWM support"
+msgstr "PWM desteğine SPARKmini eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:186
+msgid "2027 Alpha 2: Fix I2C order on Systemcore"
+msgstr "2027 Alpha 2: Systemcore'da I2C sırası düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:187
+msgid "2027 Alpha 2: Fix analog scaling for updated image"
+msgstr "2027 Alpha 2: Güncellenmiş görüntü için analog ölçekleme düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:188
+msgid ""
+"2027 Alpha 2: Add support for onboard IMU mount orientations with Euler "
+"angles"
+msgstr ""
+"2027 Alpha 2: Euler açılarıyla yerleşik IMU montaj yönelimleri için destek "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:189
+msgid ""
+"2027 Alpha 5: ``AddressableLED``: Restore alternative color order support"
+msgstr ""
+"2027 Alpha 5: ``AddressableLED``: Alternatif renk sırası desteği geri "
+"getirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:190
+msgid "2027 Alpha 5: Integrate support for ExpansionHub over USB"
+msgstr "2027 Alpha 5: USB üzerinden ExpansionHub desteği entegre edildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:191
+msgid ""
+"2027 Alpha 7: Updated hardware support (e.g. brownout, quadrature encoders, "
+"counters)"
+msgstr ""
+"2027 Alpha 7: Donanım desteği güncellendi (ör. brownout, quadrature "
+"enkoderler, sayaçlar)"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:192
+msgid ""
+"2027 Alpha 7: All CAN device classes now take a ``CANPort`` enum instead of "
+"an integer port to disambiguate Systemcore ports from Motioncore ports."
+msgstr ""
+"2027 Alpha 7: Systemcore portlarını Motioncore portlarından ayırt etmek için"
+" tüm CAN cihaz sınıfları artık tamsayı port yerine bir ``CANPort`` enum'u "
+"alıyor."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:193
+msgid ""
+"2027 Alpha 7: Create drivers library. PWM motor controllers were moved to "
+"this library."
+msgstr ""
+"2027 Alpha 7: Sürücüler (drivers) kütüphanesi oluşturuldu. PWM motor "
+"sürücüleri bu kütüphaneye taşındı."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:194
+msgid "2027 Alpha 7: Add Gobilda Pinpoint support"
+msgstr "2027 Alpha 7: Gobilda Pinpoint desteği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:195
+msgid ""
+"2027 Alpha 8: Remove Talon and VictorSP motor controllers as they won't be "
+"`legal for 2027 season <https://community.firstinspires.org/2026-event-"
+"robot-rule-preview-for-2027-season-part-1>`__."
+msgstr ""
+"2027 Alpha 8: Talon ve VictorSP motor sürücüleri `legal for 2027 season "
+"<https://community.firstinspires.org/2026-event-robot-rule-preview-"
+"for-2027-season-part-1>`__ olmayacağı için kaldırıldı."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:196
+msgid "2027 Alpha 8: Fix CAN Streams swapping flags and length"
+msgstr ""
+"2027 Alpha 8: CAN Stream'lerinin bayrakları ve uzunluğu karıştırması "
+"düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:199
+msgid "Math"
+msgstr "Matematik"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:201
+msgid ""
+"Silent Breaking: ``Rotation2d``'s ``getRadians()``, ``getDegrees()``, and "
+"``getRotations()`` methods now return a wrapped angle. See `PR #7490 "
+"<https://github.com/wpilibsuite/allwpilib/pull/7490#issuecomment-2521599046>`__"
+" for the math reasons why. Those who don't want wrapping should use "
+"``double`` or ``Angle`` instead of ``Rotation2d``."
+msgstr ""
+"Sessiz Uyumsuzluk: ``Rotation2d``'nin ``getRadians()``, ``getDegrees()`` ve "
+"``getRotations()`` yöntemleri artık sarmalanmış bir açı döndürüyor. "
+"Matematiksel nedenleri için `PR #7490 "
+"<https://github.com/wpilibsuite/allwpilib/pull/7490#issuecomment-2521599046>`__'ye"
+" bakın. Sarmalama istemeyenler ``Rotation2d`` yerine ``double`` veya "
+"``Angle`` kullanmalıdır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:203
+msgid "Fix ``SimpleFeedforward`` overload set"
+msgstr "``SimpleFeedforward`` aşırı yükleme kümesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:204
+msgid "Fix duplicate ``Rotation2d`` constructor"
+msgstr "Yinelenen ``Rotation2d`` yapıcısı düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:205
+msgid "Remove LUTs from LTV controllers"
+msgstr "LTV kontrolcülerinden LUT'lar kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:206
+msgid "Remove ``RamseteController`` and ``RamseteCommand``"
+msgstr "``RamseteController`` ve ``RamseteCommand`` kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:207
+msgid "Use immutable member functions in ``ChassisSpeeds``"
+msgstr "``ChassisSpeeds``'te değiştirilemez üye fonksiyonlar kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:208
+msgid "Clean up arm and elevator feedforward APIs"
+msgstr "Kol ve asansör feedforward API'leri temizlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:209
+msgid "Remove PathWeaver support"
+msgstr "PathWeaver desteği kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:210
+msgid ""
+"Fix ``SimpleMotorFeedforward`` no-accel overload returning negative voltage "
+"outputs"
+msgstr ""
+"``SimpleMotorFeedforward`` ivmesiz aşırı yüklemesinin negatif gerilim "
+"çıkışları döndürmesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:211
+msgid "2027 Alpha 2: Fix ``TrapezoidProfile`` limiting velocity incorrectly"
+msgstr ""
+"2027 Alpha 2: ``TrapezoidProfile``'ın hızı yanlış sınırlaması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:212
+msgid "2027 Alpha 5: Remove redundant transposes on symmetric matrices"
+msgstr "2027 Alpha 5: Simetrik matrislerde gereksiz transpozlar kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:213
+msgid ""
+"2027 Alpha 5: Add vector product and squared length operations to "
+"``Translation2d``/``3d``"
+msgstr ""
+"2027 Alpha 5: ``Translation2d``/``3d``'ye vektör çarpımı ve uzunluk karesi "
+"işlemleri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:215
+msgid ""
+"2027 Alpha 5: Added structs for ``TrapezoidProfile.State`` and "
+"``ExponentialProfile.State``"
+msgstr ""
+"2027 Alpha 5: ``TrapezoidProfile.State`` ve ``ExponentialProfile.State`` "
+"için struct'lar eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:216
+msgid ""
+"2027 Alpha 5: Replace ``Pose2``/``3d.exp(Twist2/3d)`` with "
+"``Pose2``/``3d.plus(Twist2/3d.exp())`` to match math notation better"
+msgstr ""
+"2027 Alpha 5: Matematik gösterimine daha iyi uyması için "
+"``Pose2``/``3d.exp(Twist2/3d)``, ``Pose2``/``3d.plus(Twist2/3d.exp())`` ile "
+"değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:217
+msgid ""
+"2027 Alpha 5: Rename ``MathUtil.interpolate()`` to ``lerp()`` and "
+"``MathUtil.inverseInterpolate()`` to ``inverseLerp()`` and refactor to "
+"handle extrapolation"
+msgstr ""
+"2027 Alpha 5: ``MathUtil.interpolate()``, ``lerp()`` ve "
+"``MathUtil.inverseInterpolate()``, ``inverseLerp()`` olarak yeniden "
+"adlandırıldı ve dış değerlemeyi ele alacak şekilde yeniden düzenlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:218
+msgid "2027 Alpha 5: Fix units overload resolution"
+msgstr "2027 Alpha 5: Birim aşırı yükleme çözümlemesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:219
+msgid ""
+"2027 Alpha 5: Add 2D variants of ``MathUtil.applyDeadband`` and "
+"``MathUtil.copySignPow`` for circular joystick inputs"
+msgstr ""
+"2027 Alpha 5: Dairesel joystick girişleri için ``MathUtil.applyDeadband`` ve"
+" ``MathUtil.copySignPow``'un 2B varyantları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:220
+msgid ""
+"2027 Alpha 5: Rename 1D ``copySignPow`` to match 2D ``copyDirectionPow``"
+msgstr ""
+"2027 Alpha 5: 1B ``copySignPow``, 2B ``copyDirectionPow`` ile eşleşecek "
+"şekilde yeniden adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:221
+msgid "2027 Alpha 5: Add Kraken X44 and Minion to ``DCMotor``"
+msgstr "2027 Alpha 5: ``DCMotor``'a Kraken X44 ve Minion eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:222
+msgid "2027 Alpha 5: Scale transforms instead of twists in ``PoseEstimator``"
+msgstr ""
+"2027 Alpha 5: ``PoseEstimator``'da twist'ler yerine dönüşümler ölçekleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:223
+msgid "2027 Alpha 5: Fix ``ElevatorSim::GetCurrentDraw()``"
+msgstr "2027 Alpha 5: ``ElevatorSim::GetCurrentDraw()`` düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:224
+msgid ""
+"2027 Alpha 5: Add ``ChassisAccelerations`` and drivetrain accelerations "
+"classes, and add forward and inverse kinematics for accelerations to the "
+"interface"
+msgstr ""
+"2027 Alpha 5: ``ChassisAccelerations`` ve drivetrain ivme sınıfları eklendi,"
+" arayüze ivmeler için ileri ve ters kinematik eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:225
+msgid ""
+"2027 Alpha 5: ``TrapezoidProfile.State`` implement ``StructSerializable``"
+msgstr ""
+"2027 Alpha 5: ``TrapezoidProfile.State``, ``StructSerializable``'ı uyguluyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:226
+msgid ""
+"2027 Alpha 5: Add multi-tap boolean stream filter and multi-tap trigger "
+"modifier (double-tap detector)"
+msgstr ""
+"2027 Alpha 5: Çoklu dokunmalı boolean akış filtresi ve çoklu dokunmalı "
+"tetikleyici değiştiricisi (çift dokunma algılayıcı) eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:227
+msgid "2027 Alpha 5: Speed up pose estimator correction computation"
+msgstr "2027 Alpha 5: Poz tahmincisi düzeltme hesaplaması hızlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:228
+msgid "2027 Alpha 5: Add limit setters to ``SlewRateLimiter``"
+msgstr "2027 Alpha 5: ``SlewRateLimiter``'a sınır ayarlayıcıları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:229
+msgid ""
+"2027 Alpha 5: Implement ``Rotation3d`` interpolation as slerp instead of "
+"lerp"
+msgstr ""
+"2027 Alpha 5: ``Rotation3d`` interpolasyonu lerp yerine slerp olarak "
+"uygulandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:230
+msgid "2027 Alpha 5: Don't clamp ``Rotation2d`` interpolation"
+msgstr "2027 Alpha 5: ``Rotation2d`` interpolasyonu sınırlandırılmıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:231
+msgid ""
+"2027 Alpha 5: Prevent ``CoordinateSystem`` from accepting left-handed "
+"systems"
+msgstr ""
+"2027 Alpha 5: ``CoordinateSystem``'in sol el sistemlerini kabul etmesi "
+"engellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:233
+msgid "2027 Alpha 5: Mark all geometry classes as final"
+msgstr "2027 Alpha 5: Tüm geometri sınıfları final olarak işaretlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:234
+msgid ""
+"2027 Alpha 7: Add PoundSquareInches MOI unit, and improve "
+"KilogramMetersSquaredPerSecond definition"
+msgstr ""
+"2027 Alpha 7: PoundSquareInches eylemsizlik momenti birimi eklendi ve "
+"KilogramMetersSquaredPerSecond tanımı iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:235
+msgid "2027 Alpha 7: Fix C++ Odometry ResetRotation missing a negation"
+msgstr ""
+"2027 Alpha 7: C++ Odometry ResetRotation'daki eksik işaret değişimi "
+"düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:236
+msgid "2027 Alpha 7: Use triangular solves to compute UKF Kalman gain"
+msgstr ""
+"2027 Alpha 7: UKF Kalman kazancını hesaplamak için üçgensel çözümler "
+"kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:237
+msgid "2027 Alpha 7: Add drivetrain anti-tipping utility"
+msgstr "2027 Alpha 7: Drivetrain devrilme önleme aracı eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:238
+msgid ""
+"2027 Alpha 7: Add ``BiquadFilter`` class for Second Order Section filters"
+msgstr ""
+"2027 Alpha 7: İkinci Derece Bölüm filtreleri için ``BiquadFilter`` sınıfı "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:239
+msgid "2027 Alpha 7: Switch std::is_constant_evaluated() to consteval"
+msgstr ""
+"2027 Alpha 7: std::is_constant_evaluated() yerine consteval kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:240
+msgid "2027 Alpha 7: Rewrite Trajectory API"
+msgstr "2027 Alpha 7: Trajectory API'si yeniden yazıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:241
+msgid "2027 Alpha 7: ``Quaternion::Log()``: Avoid potential divide-by-zero"
+msgstr ""
+"2027 Alpha 7: ``Quaternion::Log()``: Olası sıfıra bölmeden kaçınılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:242
+msgid "2027 Alpha 7: Make ``TrajectorySample`` only contain time"
+msgstr ""
+"2027 Alpha 7: ``TrajectorySample`` yalnızca zaman içerecek şekilde yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:243
+msgid ""
+"2027 Alpha 7: Give trajectory generator and parameterizer more specific "
+"names"
+msgstr ""
+"2027 Alpha 7: Yörünge üreteci ve parametrelendiricisine daha belirgin adlar "
+"verildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:244
+msgid "2027 Alpha 7: Fix trapezoid profile"
+msgstr "2027 Alpha 7: Yamuk profil düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:245
+msgid "2027 Alpha 7: Add body rate integration to ``Rotation3d``"
+msgstr "2027 Alpha 7: ``Rotation3d``'ye gövde hızı entegrasyonu eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:246
+msgid "2027 Alpha 7: Document that transforms are intrinsic"
+msgstr "2027 Alpha 7: Dönüşümlerin içsel (intrinsic) olduğu belgelendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:247
+msgid "2027 Alpha 7: Use \"reference\" instead of \"setpoint\" in feedforward docs"
+msgstr ""
+"2027 Alpha 7: Feedforward dokümanlarında \"setpoint\" yerine \"reference\" "
+"kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:248
+msgid "2027 Alpha 7: Note that gain setters are for online tuning"
+msgstr ""
+"2027 Alpha 7: Kazanç ayarlayıcılarının çevrimiçi ayarlama için olduğu not "
+"edildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:249
+msgid "2027 Alpha 7: Fix adaptive RKDP advancing by the next step size"
+msgstr ""
+"2027 Alpha 7: Uyarlamalı RKDP'nin bir sonraki adım boyutu kadar ilerlemesi "
+"düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:250
+msgid "2027 Alpha 7: Remove unused full-pivoting QR"
+msgstr "2027 Alpha 7: Kullanılmayan tam pivotlamalı QR kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:251
+msgid "2027 Alpha 7: Remove epsilon check from RKDP"
+msgstr "2027 Alpha 7: RKDP'den epsilon denetimi kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:252
+msgid "2027 Alpha 7: Move ``Ellipse`` and ``Rectangle`` to shape package"
+msgstr "2027 Alpha 7: ``Ellipse`` ve ``Rectangle`` shape paketine taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:253
+msgid "2027 Alpha 7: Split shape proto from geometry proto"
+msgstr "2027 Alpha 7: Shape proto, geometry proto'dan ayrıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:254
+msgid ""
+"2027 Alpha 7: Move generated Protobuf classes into separate proto packages"
+msgstr ""
+"2027 Alpha 7: Üretilen Protobuf sınıfları ayrı proto paketlerine taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:255
+msgid ""
+"2027 Alpha 7: Make ``SimpleMotorFeedforward`` accept dimensionless units"
+msgstr ""
+"2027 Alpha 7: ``SimpleMotorFeedforward`` boyutsuz birimleri kabul edecek "
+"şekilde yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:256
+msgid "2027 Alpha 7: Add ``atReference()`` to LinearSystemLoop"
+msgstr "2027 Alpha 7: LinearSystemLoop'a ``atReference()`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:257
+msgid "2027 Alpha 7: Clean up DARE solver docs and cache intermediate result"
+msgstr ""
+"2027 Alpha 7: DARE çözücü dokümanları temizlendi ve ara sonuç önbelleğe "
+"alınıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:258
+msgid "2027 Alpha 7: Remove ``Matrix.diag()``"
+msgstr "2027 Alpha 7: ``Matrix.diag()`` kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:259
+msgid "2027 Alpha 7: Make ``Translation2d.getAngle()`` return optional"
+msgstr ""
+"2027 Alpha 7: ``Translation2d.getAngle()`` optional döndürecek şekilde "
+"yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:260
+msgid "2027 Alpha 7: Add Matrix pseudoinverse"
+msgstr "2027 Alpha 7: Matrix sözde tersi (pseudoinverse) eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:261
+msgid ""
+"2027 Alpha 7: Add static methods for creating Rotation3d from Euler angles"
+msgstr ""
+"2027 Alpha 7: Euler açılarından Rotation3d oluşturmak için statik yöntemler "
+"eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:262
+msgid "2027 Alpha 7: Add ``TwoDeadWheelOdometry``"
+msgstr "2027 Alpha 7: ``TwoDeadWheelOdometry`` eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:263
+msgid ""
+"2027 Alpha 8: Update the Kraken X60 DCMotor factories to use values from the"
+" CTRE Motor Testing Lab"
+msgstr ""
+"2027 Alpha 8: Kraken X60 DCMotor fabrikaları CTRE Motor Testing Lab "
+"değerlerini kullanacak şekilde güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:264
+msgid "2027 Alpha 8: Fix incorrect rename of MatrixStruct"
+msgstr ""
+"2027 Alpha 8: MatrixStruct'ın yanlış yeniden adlandırılması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:265
+msgid ""
+"2027 Alpha 8: Remove non-unit-safe Trajectory.SampleAt() overload from C++"
+msgstr ""
+"2027 Alpha 8: Birim güvenli olmayan Trajectory.SampleAt() aşırı yüklemesi "
+"C++'tan kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:266
+msgid "2027 Alpha 8: Fix Celsius and Fahrenheit telemetry logging"
+msgstr "2027 Alpha 8: Celsius ve Fahrenheit telemetri kaydı düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:267
+msgid "2027 Alpha 8: Fix rounding issue in IsStabilizable()"
+msgstr "2027 Alpha 8: IsStabilizable()'daki yuvarlama sorunu düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:268
+msgid "2027 Alpha 8: Implement isStabilizable with EJML"
+msgstr "2027 Alpha 8: isStabilizable EJML ile uygulandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:269
+msgid "2027 Alpha 8: Replace instances of speeds with velocities"
+msgstr "2027 Alpha 8: Speeds örnekleri velocities ile değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:270
+msgid "2027 Alpha 8: Remove Trajectory's dependence on Pose2d"
+msgstr "2027 Alpha 8: Trajectory'nin Pose2d'ye bağımlılığı kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:271
+msgid "2027 Alpha 8: Fix C++ trajectory sample sorting"
+msgstr "2027 Alpha 8: C++ yörünge örneği sıralaması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:272
+msgid "2027 Alpha 8: Breaking: Simplify trajectory classes"
+msgstr "2027 Alpha 8: Uyumsuz değişiklik: Yörünge sınıfları basitleştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:273
+msgid "2027 Alpha 8: Fix HolonomicTrajectory transform"
+msgstr "2027 Alpha 8: HolonomicTrajectory dönüşümü düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:276
+msgid "Telemetry/Tunable"
+msgstr "Telemetry/Tunable"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:277
+msgid "2027 Alpha 7: Add Telemetry and Tunable APIs"
+msgstr "2027 Alpha 7: Telemetry ve Tunable API'leri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:278
+msgid "2027 Alpha 8: Add getTuneRevision to Tunable API"
+msgstr "2027 Alpha 8: Tunable API'sine getTuneRevision eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:279
+msgid ""
+"2027 Alpha 8: Add backwards compatibility shim for Selectable. This will be "
+"removed before the kickoff release."
+msgstr ""
+"2027 Alpha 8: Selectable için geriye dönük uyumluluk katmanı eklendi. Bu, "
+"kickoff sürümünden önce kaldırılacaktır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:282
+msgid "AprilTag/Fields"
+msgstr "AprilTag/Fields"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:283
+msgid ""
+"2027 Alpha 7: [fields] Split images, change to generation, merge AprilTags "
+"content"
+msgstr ""
+"2027 Alpha 7: [fields] Görüntüler ayrıldı, üretime geçildi, AprilTags "
+"içeriği birleştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:284
+msgid "2027 Alpha 7: [apriltag] Convert to vendordep"
+msgstr "2027 Alpha 7: [apriltag] Vendordep'e dönüştürüldü"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:285
+msgid "2027 Alpha 8: Upgrade apriltag to master from 2026-08-07"
+msgstr "2027 Alpha 8: apriltag, 2026-08-07 tarihli master'a yükseltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:288
+msgid "Simulation"
+msgstr "Simülasyon"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:290
+msgid "2027 Alpha 6: Don't wait on init for ``ExpansionHub`` in simulation."
+msgstr ""
+"2027 Alpha 6: Simülasyonda ``ExpansionHub`` için başlatmada beklenmiyor."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:291
+msgid "2027 Alpha 6: Add Onboard IMU Simulation"
+msgstr "2027 Alpha 6: Yerleşik IMU Simülasyonu eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:292
+msgid "2027 Alpha 6: GUI: fix game message string lifetime"
+msgstr "2027 Alpha 6: GUI: oyun mesajı dizesinin ömrü düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:293
+msgid ""
+"2027 Alpha 6: Make HalSim DS extension a no-op, fixing crash when running "
+"with the real DS option. Support for the real DS simulation option will be "
+"added in a future release."
+msgstr ""
+"2027 Alpha 6: HalSim DS uzantısı işlevsiz (no-op) yapıldı; gerçek DS "
+"seçeneğiyle çalıştırılırken oluşan çökme düzeltildi. Gerçek DS simülasyonu "
+"seçeneği desteği gelecekteki bir sürümde eklenecektir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:296
+msgid "Romi/XRP"
+msgstr "Romi/XRP"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:298
+msgid "2027 Alpha 5: Adding XRP Java and C++ examples for Timed Robot"
+msgstr "2027 Alpha 5: Timed Robot için XRP Java ve C++ örnekleri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:299
+msgid "2027 Alpha 6: Show IP and port of XRP/Romi to user on connection"
+msgstr ""
+"2027 Alpha 6: Bağlantıda XRP/Romi'nin IP ve portu kullanıcıya gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:300
+msgid "2027 Alpha 7: Fix motor support"
+msgstr "2027 Alpha 7: Motor desteği düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:301
+msgid "2027 Alpha 8: Implement Romi WS backwards compatibility"
+msgstr "2027 Alpha 8: Romi WS geriye dönük uyumluluğu uygulandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:304
+msgid "Java units"
+msgstr "Java birimleri"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:306
+msgid "2027 Alpha 5: Make measure implementations immutable only"
+msgstr "2027 Alpha 5: Measure uygulamaları yalnızca değiştirilemez yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:307
+msgid "2027 Alpha 5: Rename ``AngularMomentumUnit.mult`` to ``per``"
+msgstr ""
+"2027 Alpha 5: ``AngularMomentumUnit.mult``, ``per`` olarak yeniden "
+"adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:308
+msgid "2027 Alpha 5: Make RPM an alias of RotationsPerMinute"
+msgstr "2027 Alpha 5: RPM, RotationsPerMinute'in bir takma adı yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:309
+msgid ""
+"2027 Alpha 5: Fix incorrect magnitudes in some MutableMeasure mutations"
+msgstr ""
+"2027 Alpha 5: Bazı MutableMeasure değişimlerindeki yanlış büyüklükler "
+"düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:310
+msgid "2027 Alpha 5: Remove deprecated divide and negate functions"
+msgstr ""
+"2027 Alpha 5: Kullanımdan kaldırılmış bölme ve negatif alma fonksiyonları "
+"kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:311
+msgid "2027 Alpha 8: Improve return type of min/max utilities"
+msgstr "2027 Alpha 8: min/max yardımcılarının dönüş türü iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:314
+msgid "CameraServer"
+msgstr "CameraServer"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:316
+msgid "Remove Axis Camera"
+msgstr "Axis Kamera kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:319
+msgid "Util"
+msgstr "Yardımcı Araçlar (Util)"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:321
+msgid ""
+"2027 Alpha 5: Add reverse iterators to ``wpi::circular_buffer`` and "
+"``wpi::static_circular_buffer``, make other iterators bidirectional"
+msgstr ""
+"2027 Alpha 5: ``wpi::circular_buffer`` ve ``wpi::static_circular_buffer``'a "
+"ters yineleyiciler eklendi, diğer yineleyiciler çift yönlü yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:322
+msgid "2027 Alpha 5: Fix windows mDNS announcer long startup times"
+msgstr ""
+"2027 Alpha 5: Windows mDNS duyurucusunun uzun başlangıç süreleri düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:323
+msgid "2027 Alpha 5: Fix ``uv_tcp_keepalive`` time"
+msgstr "2027 Alpha 5: ``uv_tcp_keepalive`` süresi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:324
+msgid "2027 Alpha 5: Remove ``CombinedRuntimeLoader``"
+msgstr "2027 Alpha 5: ``CombinedRuntimeLoader`` kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:325
+msgid "2027 Alpha 5: Fix port having incorrect endian on Windows resolver"
+msgstr ""
+"2027 Alpha 5: Windows çözümleyicisinde portun yanlış bayt sırasına sahip "
+"olması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:326
+msgid "2027 Alpha 5: Rename ``CreateEvent`` and ``CreateSemaphore`` to Make"
+msgstr ""
+"2027 Alpha 5: ``CreateEvent`` ve ``CreateSemaphore``, Make olarak yeniden "
+"adlandırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:327
+msgid "2027 Alpha 5: Change C++ json to jart/json.cpp"
+msgstr "2027 Alpha 5: C++ json, jart/json.cpp olarak değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:328
+msgid "2027 Alpha 5: Change Java JSON to Avaje Jsonb"
+msgstr "2027 Alpha 5: Java JSON, Avaje Jsonb olarak değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:329
+msgid "2027 Alpha 5: Use C++23 stacktrace library on Windows"
+msgstr "2027 Alpha 5: Windows'ta C++23 stacktrace kütüphanesi kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:330
+msgid ""
+"2027 Alpha 7: ``wpi::expected`` and ``fmt::format`` have been replaced with "
+"``std::expected`` and ``std::format``"
+msgstr ""
+"2027 Alpha 7: ``wpi::expected`` ve ``fmt::format``, ``std::expected`` ve "
+"``std::format`` ile değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:331
+msgid "2027 Alpha 7: Move Pair from wpimath to wpiutil"
+msgstr "2027 Alpha 7: Pair, wpimath'ten wpiutil'e taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:332
+msgid "2027 Alpha 7: Add protobuf List pack/unpack for Java"
+msgstr "2027 Alpha 7: Java için protobuf List pack/unpack eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:333
+msgid "2027 Alpha 7: Add ``Struct<char>`` support in C++"
+msgstr "2027 Alpha 7: C++'ta ``Struct<char>`` desteği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:334
+msgid "2027 Alpha 7: Always use steady_clock for timestamp"
+msgstr "2027 Alpha 7: Zaman damgası için her zaman steady_clock kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:335
+msgid "2027 Alpha 7: Accept UTF-8 struct schema identifiers"
+msgstr "2027 Alpha 7: UTF-8 struct şema tanımlayıcıları kabul ediliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:336
+msgid "2027 Alpha 7: Move Alert from HAL/wpilib to wpiutil"
+msgstr "2027 Alpha 7: Alert, HAL/wpilib'den wpiutil'e taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:337
+msgid "2027 Alpha 7: Add usage reporting API"
+msgstr "2027 Alpha 7: Kullanım raporlama API'si eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:338
+msgid ""
+"2027 Alpha 8: Java: Add an ``Option`` type which is similar to Java's "
+"``Optional`` but doesn't allow ``.get()`` which would silently return a "
+"value when none exists."
+msgstr ""
+"2027 Alpha 8: Java: Java'nın ``Optional``'ına benzeyen, ancak hiçbir değer "
+"yokken sessizce bir değer döndürecek ``.get()``'e izin vermeyen bir "
+"``Option`` türü eklendi."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:339
+msgid "2027 Alpha 8: Fix lost wakeups"
+msgstr "2027 Alpha 8: Kaybolan uyandırmalar (wakeup) düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:340
+msgid "2027 Alpha 8: Fix stacktrace formatting in jni_util"
+msgstr "2027 Alpha 8: jni_util'deki stacktrace biçimlendirmesi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:341
+msgid "2027 Alpha 8: uv::Async: Add early nullptr"
+msgstr "2027 Alpha 8: uv::Async: Erken nullptr eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:342
+msgid "2027 Alpha 8: Add Bluetooth LE packet client"
+msgstr "2027 Alpha 8: Bluetooth LE paket istemcisi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:343
+msgid "2027 Alpha 8: Define low priority Alerts as blue instead of green"
+msgstr ""
+"2027 Alpha 8: Düşük öncelikli Alert'ler yeşil yerine mavi olarak tanımlandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:344
+msgid "2027 Alpha 8: Add projected binary search functions"
+msgstr "2027 Alpha 8: Projeksiyonlu ikili arama fonksiyonları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:345
+msgid ""
+"2027 Alpha 8: Build requireNonNullParam's message only when the argument is "
+"null"
+msgstr ""
+"2027 Alpha 8: requireNonNullParam'ın mesajı yalnızca argüman null olduğunda "
+"oluşturuluyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:346
+msgid "2027 Alpha 8: Prevent AsyncFunction send-after-close race"
+msgstr ""
+"2027 Alpha 8: AsyncFunction kapattıktan sonra gönderme yarış durumu "
+"engellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:349
+msgid "Javac Plugin"
+msgstr "Javac Eklentisi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:350
+msgid ""
+"2027 Alpha 7: Add compiler check for integer division in floating-point "
+"contexts"
+msgstr ""
+"2027 Alpha 7: Kayan nokta bağlamlarında tamsayı bölmesi için derleyici "
+"denetimi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:351
+msgid ""
+"2027 Alpha 8: Add annotation processor to validate correct usage of opmode "
+"annotations"
+msgstr ""
+"2027 Alpha 8: Opmode ek açıklamalarının doğru kullanımını doğrulamak için ek"
+" açıklama işlemcisi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:352
+msgid ""
+"2027 Alpha 8: Show provenance and suppression instructions in compile-time "
+"errors"
+msgstr ""
+"2027 Alpha 8: Derleme zamanı hatalarında kaynak ve bastırma talimatları "
+"gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:355
+msgid "Glass / OutlineViewer / Simulation GUI"
+msgstr "Glass / OutlineViewer / Simülasyon Kullanıcı Arayüzü"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:357
+msgid "2027 Alpha 2: Fix NT int64 value display"
+msgstr "2027 Alpha 2: NT int64 değer gösterimi düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:358
+msgid "2027 Alpha 5: NetworkTables: Show struct enum values"
+msgstr "2027 Alpha 5: NetworkTables: Struct enum değerleri gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:359
+msgid "2027 Alpha 5: Fix handling for optionals and empty arrays"
+msgstr "2027 Alpha 5: Optional'lar ve boş diziler için işleme düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:360
+msgid "2027 Alpha 5: Fix color order for sim GUI LEDs"
+msgstr "2027 Alpha 5: Sim GUI LED'leri için renk sırası düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:361
+msgid "2027 Alpha 5: FMS: Fix reading past end of GSM buffer"
+msgstr "2027 Alpha 5: FMS: GSM arabelleğinin sonunu aşan okuma düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:362
+msgid "2027 Alpha 5: Fix NT server mode"
+msgstr "2027 Alpha 5: NT sunucu modu düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:363
+msgid "2027 Alpha 5: Add correct time for rebuilt"
+msgstr "2027 Alpha 5: Rebuilt için doğru süre eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:364
+msgid "2027 Alpha 5: Update to SDL joystick mappings from 1-19-2026"
+msgstr "2027 Alpha 5: 1-19-2026 tarihli SDL joystick eşlemelerine güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:365
+msgid "2027 Alpha 6: Fix memory corruption and incorrect POV count"
+msgstr "2027 Alpha 6: Bellek bozulması ve yanlış POV sayısı düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:366
+msgid ""
+"2027 Alpha 7: The desktop GUI tools and simulation GUI now use SDL rendering"
+" and gamepad access for consistency with the 2027 Driver Station"
+msgstr ""
+"2027 Alpha 7: Masaüstü GUI araçları ve simülasyon GUI'si artık 2027 Driver "
+"Station ile tutarlılık için SDL işleme ve gamepad erişimi kullanıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:367
+msgid "2027 Alpha 7: Sim GUI: Fix buttons starting at 1 instead of 0"
+msgstr "2027 Alpha 7: Sim GUI: Düğmelerin 0 yerine 1'den başlaması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:368
+msgid "2027 Alpha 7: Add sim GUI support for DS display"
+msgstr "2027 Alpha 7: DS ekranı için sim GUI desteği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:369
+msgid "2027 Alpha 7: Change to SDL3"
+msgstr "2027 Alpha 7: SDL3'e geçildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:370
+msgid ""
+"2027 Alpha 7: [glass] Add NT button for System server, add force restart"
+msgstr ""
+"2027 Alpha 7: [glass] System sunucusu için NT düğmesi eklendi, zorla yeniden"
+" başlatma eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:371
+msgid "2027 Alpha 8: Fix bugs in glass UI and tweak styling"
+msgstr "2027 Alpha 8: glass arayüzündeki hatalar düzeltildi ve stil ayarlandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:372
+msgid "2027 Alpha 8: Scale the GUI by content scale, not window pixel density"
+msgstr ""
+"2027 Alpha 8: GUI, pencere piksel yoğunluğuna göre değil içerik ölçeğine "
+"göre ölçekleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:373
+msgid ""
+"2027 Alpha 8: Sim GUI: Display sim devices in GUI as a slash-separated tree"
+msgstr ""
+"2027 Alpha 8: Sim GUI: Sim cihazları GUI'de eğik çizgiyle ayrılmış bir ağaç "
+"olarak gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:374
+msgid "2027 Alpha 8: Add DS alerts to sim GUI"
+msgstr "2027 Alpha 8: Sim GUI'ye DS alert'leri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:375
+msgid "2027 Alpha 8: Add Font Awesome Brands icons"
+msgstr "2027 Alpha 8: Font Awesome Brands simgeleri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:376
+msgid "2027 Alpha 8: Clear stale optional protobuf values"
+msgstr "2027 Alpha 8: Eskimiş optional protobuf değerleri temizleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:377
+msgid "2027 Alpha 8: Use relative paths for Field2d images in saved files"
+msgstr ""
+"2027 Alpha 8: Kaydedilen dosyalarda Field2d görüntüleri için göreli yollar "
+"kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:380
+msgid "GradleRIO"
+msgstr "GradleRIO"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:382
+msgid "2027 Alpha 5: Upgrade to Gradle 9.4.1"
+msgstr "2027 Alpha 5: Gradle 9.4.1'e yükseltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:383
+msgid "2027 Alpha 5: Add ZGC as a GC option and make it the default"
+msgstr ""
+"2027 Alpha 5: Bir GC seçeneği olarak ZGC eklendi ve varsayılan yapıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:384
+msgid "2027 Alpha 5: Force encoding for written files to UTF-8"
+msgstr "2027 Alpha 5: Yazılan dosyalar için kodlama UTF-8'e zorlanıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:385
+msgid "2027 Alpha 5: Add Avaje Jsonb and remove Jackson"
+msgstr "2027 Alpha 5: Avaje Jsonb eklendi ve Jackson kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:386
+msgid "2027 Alpha 7: Update avajeVersion from 3.11 to 3.14"
+msgstr "2027 Alpha 7: avajeVersion 3.11'den 3.14'e güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:387
+msgid "2027 Alpha 7: Only use single USB IP based off of host os"
+msgstr ""
+"2027 Alpha 7: Ana bilgisayar işletim sistemine göre yalnızca tek bir USB IP "
+"kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:388
+msgid "2027 Alpha 7: Use java run task for sim, deploy using classpath"
+msgstr ""
+"2027 Alpha 7: Simülasyon için java run görevi kullanılıyor, classpath "
+"kullanılarak yükleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:389
+msgid "2027 Alpha 7: Correct gdbserver host arg"
+msgstr "2027 Alpha 7: gdbserver host argümanı düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:390
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:450
+msgid "2027 Alpha 7: Fix tool launching on macOS"
+msgstr "2027 Alpha 7: macOS'ta araç başlatma düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:391
+msgid "2027 Alpha 7: Support catch2 for C++ unit tests"
+msgstr "2027 Alpha 7: C++ birim testleri için catch2 destekleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:392
+msgid "2027 Alpha 7: Add drivers, tunables, telemetry, and fields libraries"
+msgstr ""
+"2027 Alpha 7: drivers, tunables, telemetry ve fields kütüphaneleri eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:393
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:421
+msgid ""
+"2027 Alpha 7: Change install directory to XDG_DATA_HOME/wpilib on Linux"
+msgstr ""
+"2027 Alpha 7: Linux'ta kurulum dizini XDG_DATA_HOME/wpilib olarak "
+"değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:394
+msgid "2027 Alpha 8: Add poison pill for simulateJava task"
+msgstr "2027 Alpha 8: simulateJava görevi için poison pill eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:395
+msgid "2027 Alpha 8: Add META-INF resources to eclipse classpath"
+msgstr "2027 Alpha 8: Eclipse classpath'ine META-INF kaynakları eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:396
+msgid "2027 Alpha 8: Remove vision libraries"
+msgstr "2027 Alpha 8: Görüntü işleme kütüphaneleri kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:399
+msgid "WPILib All in One Installer"
+msgstr "WPILib Hepsi Bir Arada Yükleyici"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:401
+msgid "2027 Alpha 2: Use unique icons for tools"
+msgstr "2027 Alpha 2: Araçlar için benzersiz simgeler kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:402
+msgid "2027 Alpha 5: Update to VS Code 1.116.0"
+msgstr "2027 Alpha 5: VS Code 1.116.0'a güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:403
+msgid "2027 Alpha 5: VS Code extension updates: cpptools 1.31.4, javaext 1.54"
+msgstr ""
+"2027 Alpha 5: VS Code uzantı güncellemeleri: cpptools 1.31.4, javaext 1.54"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:404
+msgid "2027 Alpha 5: Show deprecated message on Windows 10"
+msgstr "2027 Alpha 5: Windows 10'da kullanımdan kaldırma mesajı gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:405
+msgid "2027 Alpha 5: Hide recommended vscode extensions to install"
+msgstr "2027 Alpha 5: Kurulması önerilen vscode uzantıları gizlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:406
+msgid "2027 Alpha 5: Hide the chat sidebar by default"
+msgstr "2027 Alpha 5: Sohbet kenar çubuğu varsayılan olarak gizlendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:407
+msgid "2027 Alpha 5: Use unique strings for tool display vs executable names"
+msgstr ""
+"2027 Alpha 5: Araç görünen adları ile yürütülebilir dosya adları için "
+"benzersiz dizeler kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:408
+msgid ""
+"2027 Alpha 5: Change installer to AOT, convert tools updater to AOT app"
+msgstr ""
+"2027 Alpha 5: Yükleyici AOT'ye değiştirildi, araç güncelleyici AOT "
+"uygulamasına dönüştürüldü"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:409
+msgid "2027 Alpha 5: Catch download failures and show URL"
+msgstr "2027 Alpha 5: İndirme hataları yakalanıyor ve URL gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:410
+msgid "2027 Alpha 5: Remove Python VS Code extensions"
+msgstr "2027 Alpha 5: Python VS Code uzantıları kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:411
+msgid "2027 Alpha 5: Improve error handling for 0 length downloads"
+msgstr "2027 Alpha 5: 0 uzunluklu indirmeler için hata işleme iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:412
+msgid ""
+"2027 Alpha 5: Fix Windows CRLF line break in installer when creating Linux "
+"desktop files"
+msgstr ""
+"2027 Alpha 5: Linux masaüstü dosyaları oluşturulurken yükleyicideki Windows "
+"CRLF satır sonu düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:413
+msgid "2027 Alpha 5: Update to Avalonia 12"
+msgstr "2027 Alpha 5: Avalonia 12'ye güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:414
+msgid "2027 Alpha 6: Fix progress bar on Linux"
+msgstr "2027 Alpha 6: Linux'ta ilerleme çubuğu düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:415
+msgid ""
+"2027 Alpha 7: Native Arm64 Installers are included for Windows and Linux."
+msgstr ""
+"2027 Alpha 7: Windows ve Linux için yerel Arm64 Yükleyicileri dahil edildi."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:416
+msgid "2027 Alpha 7: Show VS Code download size"
+msgstr "2027 Alpha 7: VS Code indirme boyutu gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:417
+msgid "2027 Alpha 7: Integrate CLI installer"
+msgstr "2027 Alpha 7: CLI yükleyici entegre edildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:418
+msgid "2027 Alpha 7: Switch UI to fluent theme"
+msgstr "2027 Alpha 7: Arayüz fluent temaya geçirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:419
+msgid "2027 Alpha 7: Make vscode prompt to trust when opening new workspaces"
+msgstr ""
+"2027 Alpha 7: vscode yeni çalışma alanları açılırken güvenme istemi "
+"gösteriyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:420
+msgid "2027 Alpha 7: Add wayland support to installer"
+msgstr "2027 Alpha 7: Yükleyiciye wayland desteği eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:422
+msgid "2027 Alpha 7: wpilibcode: fix bash scripting bugs"
+msgstr "2027 Alpha 7: wpilibcode: bash betik hataları düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:423
+msgid "2027 Alpha 7: Add Linux docs shortcut"
+msgstr "2027 Alpha 7: Linux dokümanlar kısayolu eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:424
+msgid "2027 Alpha 7: Remove VSCode AppArmor profile"
+msgstr "2027 Alpha 7: VSCode AppArmor profili kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:425
+msgid "2027 Alpha 7: Update to VS Code 1.134.0"
+msgstr "2027 Alpha 7: VS Code 1.134.0'a güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:426
+msgid ""
+"2027 Alpha 7: VS Code extension updates: CPP extension 1.31.4 to 1.33.8 Java"
+" extension 1.54.0 to 1.55.0 Java Dependency extension 0.27.2 to 0.27.6"
+msgstr ""
+"2027 Alpha 7: VS Code uzantı güncellemeleri: CPP uzantısı 1.31.4'ten "
+"1.33.8'e, Java uzantısı 1.54.0'dan 1.55.0'a, Java Dependency uzantısı "
+"0.27.2'den 0.27.6'ya"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:427
+msgid "2027 Alpha 8: Update CPP VS Code ext to 1.34.4 to fix intellisense"
+msgstr ""
+"2027 Alpha 8: intellisense'i düzeltmek için CPP VS Code uzantısı 1.34.4'e "
+"güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:428
+msgid "2027 Alpha 8: Fix gzip extraction of macOS tools"
+msgstr "2027 Alpha 8: macOS araçlarının gzip ile açılması düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:429
+msgid "2027 Alpha 8: Added Application Name to MacOS Installer"
+msgstr "2027 Alpha 8: MacOS Yükleyicisine Uygulama Adı eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:430
+msgid ""
+"2027 Alpha 8: Separate the version used for shortcuts vs install folder"
+msgstr ""
+"2027 Alpha 8: Kısayollar ile kurulum klasörü için kullanılan sürüm ayrıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:431
+msgid ""
+"2027 Alpha 8: Give the bundled Linux VS Code its own desktop name so it no "
+"longer collides with other VS Code installs"
+msgstr ""
+"2027 Alpha 8: Paketlenen Linux VS Code'a kendi masaüstü adı verildi; böylece"
+" artık diğer VS Code kurulumlarıyla çakışmıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:434
+msgid "Visual Studio Code Extension"
+msgstr "Visual Studio Kod Uzantısı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:436
+msgid "Remove standalone utility"
+msgstr "Bağımsız yardımcı program kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:437
+msgid "2027 Alpha 5: Improve RIOLog UI"
+msgstr "2027 Alpha 5: RIOLog arayüzü iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:438
+msgid ""
+"2027 Alpha 5: Fix blank window after installing dependency from local copy"
+msgstr ""
+"2027 Alpha 5: Yerel kopyadan bağımlılık kurduktan sonra boş pencere sorunu "
+"düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:439
+msgid "2027 Alpha 5: Remove unnecessary setting change commands"
+msgstr "2027 Alpha 5: Gereksiz ayar değiştirme komutları kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:440
+msgid "2027 Alpha 5: Support Commandsv3 vendordep"
+msgstr "2027 Alpha 5: Commandsv3 vendordep'i destekleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:441
+msgid "2027 Alpha 5: Move source backup in jar to backup directory"
+msgstr "2027 Alpha 5: Jar içindeki kaynak yedeği backup dizinine taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:442
+msgid "2027 Alpha 5: Set java project source/targetCompatibility to 25"
+msgstr ""
+"2027 Alpha 5: Java projesi source/targetCompatibility değeri 25'e ayarlandı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:443
+msgid "2027 Alpha 5: Use shadow plugin to make shaded JARs"
+msgstr ""
+"2027 Alpha 5: Shaded JAR'lar oluşturmak için shadow eklentisi kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:444
+msgid "2027 Alpha 5: Port Java simulation canceling to C++"
+msgstr "2027 Alpha 5: Java simülasyon iptali C++'a taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:445
+msgid "2027 Alpha 5: Move wpilibHome to the top of the plugin repository list"
+msgstr "2027 Alpha 5: wpilibHome eklenti deposu listesinin en üstüne taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:446
+msgid ""
+"2027 Alpha 7: Change the language in project import error to be more "
+"descriptive"
+msgstr ""
+"2027 Alpha 7: Proje içe aktarma hatasındaki ifade daha açıklayıcı olacak "
+"şekilde değiştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:447
+msgid "2027 Alpha 7: locale.ts: Don't print error for missing en locale"
+msgstr "2027 Alpha 7: locale.ts: Eksik en yerel ayarı için hata yazdırılmıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:448
+msgid "2027 Alpha 7: Disable Run/Debug Java CodeLens provider"
+msgstr ""
+"2027 Alpha 7: Run/Debug Java CodeLens sağlayıcısı devre dışı bırakıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:449
+msgid ""
+"2027 Alpha 7: Only warn if C++ extension is missing if project requests C++ "
+"Intellisense"
+msgstr ""
+"2027 Alpha 7: C++ uzantısı eksikse yalnızca proje C++ Intellisense istiyorsa"
+" uyarılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:451
+msgid ""
+"2027 Alpha 7: Remember previous selections for step 2 of project creation"
+msgstr ""
+"2027 Alpha 7: Proje oluşturmanın 2. adımı için önceki seçimler hatırlanıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:452
+msgid "2027 Alpha 7: Update importer for DS MatchState and RobotState split"
+msgstr ""
+"2027 Alpha 7: İçe aktarıcı DS MatchState ve RobotState ayrımı için "
+"güncellendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:453
+msgid ""
+"2027 Alpha 7: Importer: Add replacements for test to utility, drivers, "
+"DCmotor, Color, Alert"
+msgstr ""
+"2027 Alpha 7: İçe aktarıcı: test'ten utility'ye, drivers, DCmotor, Color ve "
+"Alert için değiştirmeler eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:454
+msgid "2027 Alpha 7: Bring back logging to VS Code's Output panel"
+msgstr "2027 Alpha 7: VS Code'un Output paneline kayıt geri getirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:455
+msgid "2027 Alpha 7: Don't require new main class"
+msgstr "2027 Alpha 7: Yeni main sınıfı gerekmiyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:456
+msgid "2027 Alpha 7: Fix RIOLog on Systemcore"
+msgstr "2027 Alpha 7: Systemcore'da RIOLog düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:457
+msgid "2027 Alpha 7: Reload Java project config on build"
+msgstr "2027 Alpha 7: Derlemede Java proje yapılandırması yeniden yükleniyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:458
+msgid "2027 Alpha 7: Pass build.gradle path to project reload command"
+msgstr ""
+"2027 Alpha 7: Proje yeniden yükleme komutuna build.gradle yolu veriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:459
+msgid "2027 Alpha 7: Fix WPILib tool detection on Linux"
+msgstr "2027 Alpha 7: Linux'ta WPILib araç algılama düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:460
+msgid "2027 Alpha 8: Remove unnamespaced wpiutil C++ replacements"
+msgstr "2027 Alpha 8: Ad alanı olmayan wpiutil C++ değiştirmeleri kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:461
+msgid "2027 Alpha 8: Don't check for missing Java class for C++ import"
+msgstr ""
+"2027 Alpha 8: C++ içe aktarma için eksik Java sınıfı kontrol edilmiyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:462
+msgid "2027 Alpha 8: Display installed VS Code extensions in project info"
+msgstr "2027 Alpha 8: Kurulu VS Code uzantıları proje bilgisinde gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:463
+msgid "2027 Alpha 8: Add a list of dependency URLs to project info"
+msgstr "2027 Alpha 8: Proje bilgisine bağımlılık URL'lerinin listesi eklendi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:464
+msgid ""
+"2027 Alpha 8: Optimize JDK version detection and display full JDK version"
+msgstr ""
+"2027 Alpha 8: JDK sürüm algılama optimize edildi ve tam JDK sürümü "
+"gösteriliyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:467
+msgid "SysId"
+msgstr "SysId"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:469
+msgid "2027 Alpha 5: Remove Phoenix5 CANcoder preset"
+msgstr "2027 Alpha 5: Phoenix5 CANcoder ön ayarı kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:470
+msgid "2027 Alpha 5: Fix crash on partially empty raw data"
+msgstr "2027 Alpha 5: Kısmen boş ham verideki çökme düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:473
+msgid "AdvantageScope"
+msgstr "AdvantageScope"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:475
+msgid "2027 Alpha 5: Use AdvantageScope 27.0.0-alpha-4"
+msgstr "2027 Alpha 5: AdvantageScope 27.0.0-alpha-4 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:476
+msgid "2027 Alpha 7: Use AdvantageScope 27.0.0-alpha-6"
+msgstr "2027 Alpha 7: AdvantageScope 27.0.0-alpha-6 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:479
+msgid "Elastic"
+msgstr "Elastic"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:481
+msgid "2027 Alpha 5: Use Elastic 2027.0.0-alpha7"
+msgstr "2027 Alpha 5: Elastic 2027.0.0-alpha7 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:482
+msgid "2027 Alpha 6: Use Elastic 2027.0.0-alpha8"
+msgstr "2027 Alpha 6: Elastic 2027.0.0-alpha8 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:483
+msgid "2027 Alpha 7: Use Elastic 2027.0.0-alpha9"
+msgstr "2027 Alpha 7: Elastic 2027.0.0-alpha9 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:484
+msgid "2027 Alpha 8: Use Elastic 2027.0.0-alpha10"
+msgstr "2027 Alpha 8: Elastic 2027.0.0-alpha10 kullanılıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:487
+msgid "WPIcal"
+msgstr "WPIcal"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:489
+msgid "2027 Alpha 5: Use updated thirdparty-ceres and move resource files"
+msgstr ""
+"2027 Alpha 5: Güncellenmiş thirdparty-ceres kullanılıyor ve kaynak dosyalar "
+"taşındı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:490
+msgid ""
+"2027 Alpha 5: Refactor to use WPILib libraries and modern C++ conventions "
+"and improve UX"
+msgstr ""
+"2027 Alpha 5: WPILib kütüphanelerini ve modern C++ kurallarını kullanacak "
+"şekilde yeniden düzenlendi ve kullanıcı deneyimi iyileştirildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:491
+msgid "2027 Alpha 5: Remove tag ID limit"
+msgstr "2027 Alpha 5: Etiket kimliği sınırı kaldırıldı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:492
+msgid "2027 Alpha 8: Fix potential deadlock"
+msgstr "2027 Alpha 8: Olası kilitlenme (deadlock) düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:495
+msgid "Shuffleboard"
+msgstr "Shuffleboard"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:497
+msgid ""
+"Shuffleboard has been removed for 2027 due to its lack of a maintainer and "
+"resource utilization issues. Users can find :doc:`additional modern "
+"dashboard options here </docs/software/dashboards/dashboard-intro>`"
+msgstr ""
+"Shuffleboard, bakımcısının olmaması ve kaynak kullanımı sorunları nedeniyle "
+"2027 için kaldırıldı. Kullanıcılar :doc:`additional modern dashboard options"
+" here </docs/software/dashboards/dashboard-intro>` bulabilir"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:500
+msgid "SmartDashboard"
+msgstr "SmartDashboard"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:502
+msgid ""
+"SmartDashboard has been removed for 2027 due to its usage of Network Tables "
+"v3. Users can find :doc:`additional modern dashboard options here "
+"</docs/software/dashboards/dashboard-intro>`"
+msgstr ""
+"SmartDashboard, Network Tables v3 kullanması nedeniyle 2027 için kaldırıldı."
+" Kullanıcılar :doc:`additional modern dashboard options here "
+"</docs/software/dashboards/dashboard-intro>` bulabilir"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:505
+msgid "PathWeaver"
+msgstr "PathWeaver"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:507
+msgid ""
+"PathWeaver has been removed for 2027 due to its lack of swerve support and "
+"lack of a maintainer. Users may find :doc:`Choreo "
+"</docs/software/pathplanning/choreo/index>`, `PathPlanner "
+"<https://pathplanner.dev>`__, or `Bline "
+"<https://www.chiefdelphi.com/t/introducing-bline-a-new-rapid-polyline-"
+"autonomous-path-planning-suite/509778>`__ more useful. They have an "
+"intuitive user interface and swerve support."
+msgstr ""
+"PathWeaver, swerve desteği olmaması ve bakımcısının bulunmaması nedeniyle "
+"2027 için kaldırıldı. Kullanıcılar :doc:`Choreo "
+"</docs/software/pathplanning/choreo/index>`, `PathPlanner "
+"<https://pathplanner.dev>`__ veya `Bline "
+"<https://www.chiefdelphi.com/t/introducing-bline-a-new-rapid-polyline-"
+"autonomous-path-planning-suite/509778>`__'ı daha yararlı bulabilir. Bunlar "
+"sezgisel bir kullanıcı arayüzüne ve swerve desteğine sahiptir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:510
+msgid "RobotBuilder"
+msgstr "RobotBuilder"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:512
+msgid ""
+"RobotBuilder has been removed for 2027 due to its declining usage and burden"
+" of updating for the 2027 control system."
+msgstr ""
+"RobotBuilder, azalan kullanımı ve 2027 kontrol sistemi için güncelleme yükü "
+"nedeniyle 2027 için kaldırıldı."

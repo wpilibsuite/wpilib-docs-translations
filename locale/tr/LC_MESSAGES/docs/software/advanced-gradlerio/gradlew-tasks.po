@@ -6,18 +6,164 @@
 # Translators:
 # Elif Akın, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-30 04:07+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:2
+msgid "Gradlew Tasks"
+msgstr "Gradlew Görevleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:4
+msgid ""
+"This article aims to highlight the gradle commands supported by the WPILib "
+"team for user use. These commands can be viewed by typing ``./gradlew "
+"tasks`` at the root of your robot project. Not all commands shown in "
+"``./gradlew tasks`` and unsupported commands will not be documented here."
+msgstr ""
+"Bu makale, WPILib ekibinin kullanıcılar için desteklediği gradle komutlarını"
+" tanıtmayı amaçlar. Bu komutlar, robot projenizin kök dizininde ``./gradlew "
+"tasks`` yazılarak görüntülenebilir. ``./gradlew tasks`` çıktısındaki "
+"komutların hepsi burada belgelenmez; desteklenmeyen komutlar da belgelenmez."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:7
+msgid "Build tasks"
+msgstr "Derleme görevleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:9
+msgid ""
+"``./gradlew build`` - Assembles and tests this project. Useful for "
+"prebuilding your project without deploying to the roboRIO."
+msgstr ""
+"``./gradlew build`` - Bu projeyi derler ve test eder. Projenizi roboRIO'ya "
+"yüklemeden önceden derlemek için kullanışlıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:11
+msgid "``./gradlew clean`` - Deletes the build directory."
+msgstr "``./gradlew clean`` - Derleme klasörünü silmektedir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:14
+msgid "CompileCommands tasks"
+msgstr "CompileCommands görevleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:16
+msgid ""
+"``./gradlew generateCompileCommands`` - Generate compile_commands.json for "
+"C++ programs. This is a configuration file that is used by clangd, which is "
+"supported by many Integrated Development Environments and build tools. This "
+"file will be saved in "
+"``build/TargetedCompileCommands/targetplatformandbuildtype`` but needs to be"
+" moved to the root of your project. Many IDE's will have a way to specify "
+"where this file is found, which you can use instead if you desire. Make sure"
+" you have gitignored this file."
+msgstr ""
+"``./gradlew generateCompileCommands`` - C++ programları için "
+"compile_commands.json dosyası oluşturur. Bu, birçok Tümleşik Geliştirme "
+"Ortamı (IDE) ve derleme aracı tarafından desteklenen clangd'nin kullandığı "
+"bir yapılandırma dosyasıdır. Dosya "
+"``build/TargetedCompileCommands/targetplatformandbuildtype`` konumuna "
+"kaydedilir, ancak projenizin kök dizinine taşınması gerekir. Birçok IDE'de "
+"bu dosyanın yerini belirtmenin bir yolu vardır; isterseniz bunun yerine onu "
+"kullanabilirsiniz. Bu dosyayı gitignore'a eklediğinizden emin olun."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:19
+msgid ""
+"Using compile commands isn't recommended for most users and has a variety of"
+" pitfalls compared to the built-in intellisense."
+msgstr ""
+"Derleme komutlarının (compile commands) kullanılması çoğu kullanıcı için "
+"önerilmez ve dahili IntelliSense'e kıyasla çeşitli sorunlar barındırır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:22
+msgid "DeployUtils tasks"
+msgstr "DeployUtils görevleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:24
+msgid ""
+"``./gradlew deploy`` - Deploy all artifacts on all targets. This will deploy"
+" your robot project to the available targets (IE, roboRIO)."
+msgstr ""
+"``./gradlew deploy`` - Tüm yapıtları tüm hedeflere yükler. Bu, robot "
+"projenizi mevcut hedeflere (ör. roboRIO) yükler."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:26
+msgid ""
+"``./gradlew discoverRoborio`` - Determine the address(es) of target roboRIO."
+" This will print out the IP address of a connected roboRIO."
+msgstr ""
+"``./gradlew discoverRoborio`` - Hedef roboRIO'nun adres(ler)ini belirler. "
+"Bağlı bir roboRIO'nun IP adresini yazdırır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:29
+msgid "GradleRIO tasks"
+msgstr "GradleRIO görevleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:31
+msgid ""
+"``./gradlew :math:`TOOL``` - Runs the tool ``$TOOL:math:``` (Replace "
+"```TOOL$`` with the name of the tool. IE, Glass, OutlineViewer, etc)"
+msgstr ""
+"``./gradlew :math:`TOOL``` - ``$TOOL:math:``` aracını çalıştırır (```TOOL$``"
+" yerine aracın adını yazın. Ör. Glass, OutlineViewer vb.)"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:33
+msgid ""
+"``./gradlew InstallAllTools`` - Installs all available tools. This excludes "
+"the development environment such as Visual Studio Code. It is the user's "
+"responsibility to ensure the required dependencies (Java) are installed. "
+"Only recommended for advanced users!"
+msgstr ""
+"``./gradlew InstallAllTools`` - Mevcut tüm araçları kurar. Bu, Visual Studio"
+" Code gibi geliştirme ortamını hariç tutar. Gerekli bağımlılıkların (Java) "
+"kurulu olduğundan emin olmak kullanıcının sorumluluğundadır. Yalnızca ileri "
+"düzey kullanıcılar için önerilir!"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:35
+msgid ""
+"``./gradlew simulateExternalNativeRelease`` - Simulate External Task for "
+"native executable. Exports a JSON file for use by editors / tools"
+msgstr ""
+"``./gradlew simulateExternalNativeRelease`` - Yerel (native) "
+"çalıştırılabilir dosya için harici simülasyon görevi. Editörler / araçlar "
+"tarafından kullanılmak üzere bir JSON dosyası dışa aktarır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:37
+msgid ""
+"``./gradlew simulateExternalJavaRelease`` - Simulate External Task for "
+"Java/Kotlin/JVM. Exports a JSON file for use by editors / tools"
+msgstr ""
+"``./gradlew simulateExternalJavaRelease`` - Java/Kotlin/JVM için harici "
+"simülasyon görevi. Editörler / araçlar tarafından kullanılmak üzere bir JSON"
+" dosyası dışa aktarır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:39
+msgid "``./gradlew simulateJava`` - Launches simulation for the Java projects"
+msgstr ""
+"``./gradlew simulateJava`` - Java projeleri için simülasyonu başlatır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:41
+msgid "``./gradlew simulateNative`` - Launches simulation for C++ projects"
+msgstr ""
+"``./gradlew simulateNative`` - C++ projeleri için simülasyonu başlatır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:43
+msgid ""
+"``./gradlew vendordep`` - Install vendordep JSON file from URL or local "
+"installation. See :doc:`/docs/software/vscode-overview/3rd-party-libraries`"
+msgstr ""
+"``./gradlew vendordep`` - Vendordep JSON dosyasını bir URL'den veya yerel "
+"kurulumdan yükler. Bkz. :doc:`/docs/software/vscode-overview/3rd-party-"
+"libraries`"

@@ -7,18 +7,18 @@
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Lal Serdaroğlu, 2024
 # Çağan Uslu, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2025
 # ceren oktemer <ceren.oktemer@gmail.com>, 2025
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -30,13 +30,72 @@ msgstr ""
 msgid "3rd Party Libraries"
 msgstr "3. Taraf Kütüphaneleri"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
+msgid ""
+"Teams that are using non-:term:`PWM` motor controllers or advanced sensors "
+"will most likely need to install external vendor dependencies."
+msgstr ""
+":term:`PWM` dışındaki motor sürücüleri veya ileri düzey sensörler kullanan "
+"takımların yüksek ihtimalle harici satıcı destek dosyalarını kurması "
+"gerekecektir. "
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:7
 msgid "What Are Vendor Dependencies?"
 msgstr "Satıcı Destek Dosyaları Nedir?"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
+msgid ""
+"A vendor dependency is a way for vendors to add their :term:`software "
+"library` to robot projects. This library can interface with motor "
+"controllers and other devices. This way, teams can interact with their "
+"devices via CAN and have access to more complex and in-depth features than "
+"traditional PWM control."
+msgstr ""
+"Satıcı destek dosyası, satıcıların tobot projelerine kendi :term:`software "
+"library` - yazılım kütüphanelerini eklemelerinin bir yoludur. Bu kütüphane "
+"motor sürücüleri ve diğer cihazlarla arayüzlenebilmektedir. Bu sayede "
+"takımlar cihazlarıyla CAN üzerinden iletişim kurabilmekte ve geleneksel PWM "
+"kontrolüne kıyasla daha karmaşık ve etraflı özelliklere erişebilmektedir."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:12
 msgid "Managing Vendor Dependencies"
 msgstr "Satıcı Destek Dosyalarının Yönetimi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:14
+msgid ""
+"Vendor dependencies are installed on a per-project basis (so each robot "
+"project can have its own set of vendor dependencies). Vendor dependencies "
+"can be installed \"online\" or \"offline\". The \"online\" functionality is "
+"done by downloading the dependencies over the internet, while offline is "
+"typically provided by a vendor-specific installer."
+msgstr ""
+"Vendor bağımlılıkları proje bazında kurulur (böylece her robot projesinin "
+"kendi vendor bağımlılıkları olabilir). Vendor bağımlılıkları \"çevrimiçi\" "
+"veya \"çevrimdışı\" kurulabilir. \"Çevrimiçi\" kurulum bağımlılıkların "
+"internetten indirilmesiyle yapılır, çevrimdışı kurulum ise genellikle "
+"üreticiye özel bir yükleyiciyle sağlanır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:16
+msgid ""
+"If installing a vendor dependency via the \"online\" mode, make sure to "
+"reconnect the computer to the internet and rebuild about every 30 days "
+"otherwise the cache will clear, completely deleting the downloaded library "
+"install."
+msgstr ""
+"Bir vendor bağımlılığını \"çevrimiçi\" modda kuruyorsanız, yaklaşık her 30 "
+"günde bir bilgisayarı internete yeniden bağlayıp projeyi yeniden "
+"derlediğinizden emin olun; aksi halde önbellek temizlenir ve indirilen "
+"kütüphane kurulumu tamamen silinir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:18
+msgid ""
+"Vendors recommend using their offline installers when available, because the"
+" offline installer is typically bundled with additional programs that are "
+"extremely useful when working with their devices."
+msgstr ""
+"Üreticiler, mümkün olduğunda çevrimdışı yükleyicilerini kullanmayı önerir; "
+"çünkü çevrimdışı yükleyici genellikle cihazlarıyla çalışırken son derece "
+"faydalı olan ek programlarla birlikte gelir."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:21
 msgid "Installing Libraries"
@@ -51,9 +110,86 @@ msgstr "Java/C++"
 msgid "**VS Code**"
 msgstr "**VS Code**"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
+msgid ""
+"The activity bar of VS Code showing the WPILib icon that opens the "
+"Dependency Manager."
+msgstr "VS Code etkinlik çubuğunda Dependency Manager'ı açan WPILib simgesi."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
+msgid ""
+"All vendordep operations can be controlled by the Dependency Manager.  Click"
+" the WPILib logo in the activity bar as shown above to access the interface."
+msgstr ""
+"Tüm vendordep işlemleri Dependency Manager üzerinden yönetilebilir. Arayüze "
+"erişmek için yukarıda gösterildiği gibi etkinlik çubuğundaki WPILib logosuna"
+" tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
+msgid ""
+"The interface of the Dependency Manager with the installed vendordeps at the"
+" top and a list of available vendordeps below it."
+msgstr ""
+"Kurulu vendordep'lerin üstte, kullanılabilir vendordep'lerin altında "
+"listelendiği Dependency Manager arayüzü."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
+msgid ""
+"Select the desired libraries to add to the project by clicking the "
+":guilabel:`Install` button next to each. The JSON file will be copied to the"
+" ``vendordeps`` folder in the project, adding the library as a dependency to"
+" the project."
+msgstr ""
+"Projeye eklemek istediğiniz kütüphaneleri, her birinin yanındaki "
+":guilabel:`Install` düğmesine tıklayarak seçin. JSON dosyası projedeki "
+"``vendordeps`` klasörüne kopyalanır ve kütüphane projeye bağımlılık olarak "
+"eklenir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
+msgid ""
+"When an update is available for an installed vendordep you will see the "
+":guilabel:`To Latest` button become available.  To update you can either "
+"press that or the :guilabel:`Update All` to move all vendordeps to the "
+"latest version."
+msgstr ""
+"Kurulu bir vendordep için güncelleme olduğunda :guilabel:`To Latest` "
+"düğmesinin etkinleştiğini görürsünüz. Güncellemek için bu düğmeye veya tüm "
+"vendordep'leri en son sürüme taşımak için :guilabel:`Update All` düğmesine "
+"basabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
+msgid ""
+"The button with the trash icon will uninstall the vendordep.  The dropdown "
+"shows what version is currently installed but you can change that to a "
+"different version to :guilabel:`update` or :guilabel:`downgrade` to the "
+"specified version."
+msgstr ""
+"Çöp kutusu simgeli düğme vendordep'i kaldırır. Açılır liste şu anda kurulu "
+"olan sürümü gösterir; bunu farklı bir sürüme değiştirerek belirtilen sürüme "
+":guilabel:`update` (yükseltme) veya :guilabel:`downgrade` (düşürme) "
+"yapabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
+msgid ""
+"The Dependency Manager will automatically build your program when it loses "
+"focus.  This allows you to use the changed dependencies."
+msgstr ""
+"Dependency Manager odağı kaybettiğinde programınızı otomatik olarak derler. "
+"Bu, değiştirilen bağımlılıkları kullanabilmenizi sağlar."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Python"
 msgstr "Python"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:49
+msgid ""
+"All RobotPy project dependencies are specified in ``pyproject.toml``. You "
+"can specify optional WPILib components by adding the component name to "
+"``components``."
+msgstr ""
+"Tüm RobotPy proje bağımlılıkları ``pyproject.toml`` içinde belirtilir. "
+"İsteğe bağlı WPILib bileşenlerini bileşen adını ``components``'a ekleyerek "
+"belirtebilirsiniz."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
 msgid ":doc:`/docs/software/python/pyproject_toml`"
@@ -63,6 +199,10 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
 msgid "Optional WPILib components:"
 msgstr "İsteğe bağlı WPILib bileşenleri:"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
+msgid "components"
+msgstr "components"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
@@ -124,6 +264,22 @@ msgstr "xrp"
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "robotpy-xrp"
 msgstr "robotpy-xrp"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:69
+msgid ""
+"To add vendor libraries to your project, you must add the PyPI package name "
+"to ``requires``."
+msgstr ""
+"Projenize tedarikçi kütüphaneleri eklemek için PyPI paket adını "
+"``requires``'a eklemeniz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
+msgid ""
+"Optional vendor-specific components (not all are available at the beginning "
+"of the season):"
+msgstr ""
+"İsteğe bağlı, üreticiye özel bileşenler (hepsi sezon başında mevcut "
+"değildir):"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
 msgid "Origin"
@@ -216,9 +372,64 @@ msgstr "URCL"
 msgid "robotpy-urcl"
 msgstr "robotpy-urcl"
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:95
+msgid ""
+"When using ``requires``, you should specify a version by appending "
+"``==<version>`` to the package name, e.g. ``robotpy-commands-v2==2024.0.0``."
+" If you do not specify a version, the latest version will be installed."
+msgstr ""
+"``requires`` kullanırken paket adına ``==<version>`` ekleyerek bir sürüm "
+"belirtmelisiniz, ör. ``robotpy-commands-v2==2024.0.0``. Sürüm belirtmezseniz"
+" en son sürüm kurulur."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:97
+msgid ""
+"To check what version of packages are currently installed, run the command "
+"``pip list``."
+msgstr ""
+"Paketlerin anlık hangi sürümünün kurulu olduğunu kontrol etmek için ``pip "
+"list`` komutunu çalıştırınız."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:99
+msgid ""
+"Note that pinning versions may cause issues with incompatibilities between "
+"different components. Unpinning all versions, installing, then re-pinning to"
+" the latest set is a good practice when updating."
+msgstr ""
+"Sürümlerin sabitlenmesinin farklı bileşenler arasında uyumsuzluk sorunlarına"
+" yol açabileceğini unutmayın. Güncelleme yaparken tüm sürüm sabitlemelerini "
+"kaldırmak, kurulumu yapmak ve ardından en son sürüm kümesine yeniden "
+"sabitlemek iyi bir uygulamadır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:101
+msgid ""
+"Pinning versions is a good practice to do after most robot code is written "
+"and validated, before and during a competition. However, outside of this "
+"window, remaining on the latest version of the components is recommended, as"
+" it will ensure you have the latest bug fixes and features."
+msgstr ""
+"Yarışma öncesi ve sırasında, robot kodunun çoğu yazıldıktan ve "
+"doğrulandıktan sonra sürümlerin sabitlenmesi doğru bir uygulamadır. Ancak, "
+"bu durumun dışında, en yeni hata düzeltmeleri ve özelliklere sahip olmanızı "
+"sağlayacağı için bileşenleri en yeni sürümlerinde bırakmak tavsiye "
+"edilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:103
+msgid ""
+"See https://pip.pypa.io/en/stable/topics/repeatable-installs/ for more "
+"information on how to specify versions."
+msgstr ""
+"Sürümlerin nasıl belirtileceği hakkında daha fazla bilgi için bkz. "
+"https://pip.pypa.io/en/stable/topics/repeatable-installs/"
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Java/C++ (Legacy)"
 msgstr "Java/C++ (Legacy)"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:110
+msgid ""
+"Using the Manage Vendor Libraries option of the WPILib Command Palette."
+msgstr "WPILib Komut Paletindeki Manage Vendor Libraries seçeneğini kullanma"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
 msgid ""
@@ -228,11 +439,15 @@ msgid ""
 ":guilabel:`Manage Vendor Libraries`, then select it from the menu. Select "
 "the option to :guilabel:`Install new libraries (offline)`."
 msgstr ""
-"Çevrimdışı bir sağlayıcı tarafından kurulan bir satıcı kütüphanesini eklemek"
-" için, şu tuşa basın: kbd:`Ctrl +Shift+P` ve WPILib yazın veya WPILib Komut "
-"Paletini açmak için sağ üstteki WPILib simgesine tıklayın ve yazmaya "
-"başlayın: :guilabel:`Manage Vendor Libraries`, ardından menüden  "
-":guilabel:`Install new libraries (offline)` seçeneğini seçin."
+"Çevrimdışı yükleyiciyle kurulmuş bir üretici kütüphanesini eklemek için "
+":kbd:`Ctrl+Shift+P` tuşlarına basıp WPILib yazın ya da sağ üstteki WPILib "
+"simgesine tıklayarak WPILib Komut Paletini açın ve :guilabel:`Manage Vendor "
+"Libraries` yazmaya başlayıp menüden seçin. Ardından :guilabel:`Install new "
+"libraries (offline)` seçeneğini seçin."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:115
+msgid "Select the libraries to add."
+msgstr "Eklenecek kütüphaneleri seçiniz."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
 msgid ""
@@ -246,9 +461,36 @@ msgstr ""
 "kütüphaneyi projeye bağımlılık olarak ekleyerek projedeki ``vendordeps`` "
 "klasörüne kopyalanacaktır."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:120
+msgid ""
+"In order to install a vendor library in online mode, press "
+":kbd:`Ctrl+Shift+P` and type WPILib or click on the WPILib icon in the top "
+"right to open the WPILib Command Palette and begin typing :guilabel:`Manage "
+"Vendor Libraries` and select it in the menu, and then click on "
+":guilabel:`Install new libraries (online)` instead and copy + paste the "
+"vendor JSON URL."
+msgstr ""
+"Bir vendor kütüphanesini çevrimiçi modda kurmak için :kbd:`Ctrl+Shift+P` "
+"tuşlarına basıp WPILib yazın veya sağ üstteki WPILib simgesine tıklayarak "
+"WPILib Komut Paletini açın; :guilabel:`Manage Vendor Libraries` yazmaya "
+"başlayıp menüden seçin, ardından :guilabel:`Install new libraries (online)` "
+"seçeneğine tıklayıp vendor JSON URL'sini kopyalayıp yapıştırın."
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
 msgid "**Checking for Updates (Offline)**"
 msgstr "**Güncelleme Sorgulamak (Çevrimdışı)**"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:124
+msgid ""
+"Since dependencies are version managed on a per-project basis, even when "
+"installed offline, you will need to :guilabel:`Manage Vendor Libraries` and "
+"select :guilabel:`Check for updates (offline)` for each project you wish to "
+"update."
+msgstr ""
+"Bağımlılıkların sürümleri proje bazında yönetildiğinden, çevrimdışı kurulmuş"
+" olsalar bile güncellemek istediğiniz her proje için :guilabel:`Manage "
+"Vendor Libraries` seçeneğini açıp :guilabel:`Check for updates (offline)` "
+"seçmeniz gerekir."
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
 msgid "**Checking for Updates (Online)**"
@@ -267,6 +509,10 @@ msgstr ""
 "kitaplığın daha yeni bir sürümünün uzak konumdan mevcut olup olmadığını "
 "kontrol eder."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
+msgid "**Removing a Library Dependency**"
+msgstr "**Bir Kütüphane Bağımlılığını Kaldırma**"
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
 msgid ""
 "To remove a library dependency from a project, select :guilabel:`Manage "
@@ -280,6 +526,10 @@ msgstr ""
 ":guilabel:`OK`.  Bu kitaplıklar projeden bağımlılıklar olarak "
 "kaldırılacaktır."
 
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+msgid "Command-Line"
+msgstr "Command-Line"
+
 #: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
 msgid ""
 "Adding a vendor library dependency from the vendor URL can also be done "
@@ -289,9 +539,88 @@ msgid ""
 "dependency JSON file to the ``vendordeps`` folder of the project. Vendor "
 "libraries can be updated the same way."
 msgstr ""
-"Satıcı URL'sinden bir satıcı kitaplığı bağımlılığı eklemek, bir gradle "
-"görevi aracılığıyla komut satırı aracılığıyla da yapılabilir. Proje kökünde "
-"bir komut satırı örneği açın ve ``radlew vendordep --url =``  yazın; burada "
-"`` , satıcının JSON URL'sidir. Bu, satıcı kitaplığı bağımlılığı JSON "
-"dosyasını projenin `` vendordeps``  klasörüne ekleyecektir. Satıcı "
-"kitaplıkları da aynı şekilde güncellenebilir."
+"Üretici URL'sinden üretici kütüphanesi bağımlılığı eklemek, bir gradle "
+"görevi aracılığıyla komut satırından da yapılabilir. Proje kökünde bir komut"
+" satırı açın ve ``gradlew vendordep --url=<url>`` yazın; burada ``<url>`` "
+"üreticinin JSON URL'sidir. Bu, üretici kütüphanesi bağımlılığı JSON "
+"dosyasını projenin ``vendordeps`` klasörüne ekler. Üretici kütüphaneleri de "
+"aynı şekilde güncellenebilir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:138
+msgid ""
+"The ``vendordep`` gradle task can also fetch vendordep JSONs from the user "
+"``wpilib`` folder. To do so, pass ``FIRSTLOCAL/Filename.json`` as the file "
+"URL. For example, ``gradlew vendordep "
+"--url=FIRSTLOCAL/WPILibNewCommands.json`` will fetch the JSON for the "
+"command-based framework."
+msgstr ""
+"``vendordep`` gradle görevi vendordep JSON'larını kullanıcı ``wpilib`` "
+"klasöründen de alabilir. Bunu yapmak için dosya URL'si olarak "
+"``FIRSTLOCAL/Filename.json`` verin. Örneğin ``gradlew vendordep "
+"--url=FIRSTLOCAL/WPILibNewCommands.json`` komut tabanlı çerçevenin JSON'unu "
+"alır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:141
+msgid "How Does It Work?"
+msgstr "Nasıl Çalışır?"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:148
+msgid ""
+"For Java and C++, a :term:`JSON` file describing the vendor library is "
+"installed on your system to the vendordeps folder in WPILib Installation "
+"folder (e.g., ``wpilib/YYYY/vendordeps``) where YYYY is the WPILib version "
+"year. On macOS this is  ``~/wpilib/YYYY``, where ``~`` indicates the user's "
+"home directory. On Linux, this is ``XDG_DATA_HOME/wpilib/YYYY`` (likely "
+"``~/.local/share/wpilib/YYYY``) On Windows, the installation folder is "
+"``C:\\Users\\Public``. This is often done by an offline installer, but may "
+"need to be done manually if a ``.zip`` of the ``.json`` files is provided. "
+"This file is then used from VS Code to add the library to each individual "
+"project. Vendor library information is managed on a per-project basis to "
+"make sure that a project is always pointing to a consistent version of a "
+"given vendor library. The libraries themselves are placed in the Maven cache"
+" at ``wpilib/YYYY/maven``. Vendors can place a local copy here with an "
+"offline installer (recommended) or require users to be connected to the "
+"internet for an initial build to fetch the library from a remote Maven "
+"location."
+msgstr ""
+"Java ve C++ için tedarikçi kütüphanesini tanımlayan bir :term:`JSON` "
+"dosyası, sisteminizde WPILib Kurulum klasöründeki vendordeps klasörüne (ör. "
+"``wpilib/YYYY/vendordeps``, YYYY WPILib sürüm yılıdır) kurulur. macOS'ta bu "
+"``~/wpilib/YYYY``'dir; burada ``~`` kullanıcının ana dizinini gösterir. "
+"Linux'ta bu ``XDG_DATA_HOME/wpilib/YYYY``'dir (muhtemelen "
+"``~/.local/share/wpilib/YYYY``). Windows'ta kurulum klasörü "
+"``C:\\Users\\Public``'tir. Bu genellikle çevrimdışı bir yükleyici tarafından"
+" yapılır, ancak ``.json`` dosyalarının bir ``.zip``'i sağlanmışsa elle "
+"yapılması gerekebilir. Bu dosya daha sonra kütüphaneyi her projeye eklemek "
+"için VS Code'dan kullanılır. Bir projenin her zaman belirli bir tedarikçi "
+"kütüphanesinin tutarlı bir sürümünü göstermesini sağlamak için tedarikçi "
+"kütüphanesi bilgileri proje bazında yönetilir. Kütüphanelerin kendileri "
+"``wpilib/YYYY/maven`` konumundaki Maven önbelleğine yerleştirilir. "
+"Tedarikçiler buraya çevrimdışı bir yükleyiciyle yerel bir kopya koyabilir "
+"(önerilir) veya kütüphaneyi uzak bir Maven konumundan almak için ilk derleme"
+" sırasında kullanıcıların internete bağlı olmasını gerektirebilir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:150
+msgid ""
+"This JSON file allows specification of complex libraries with multiple "
+"components (Java, C++, JNI, etc.) and also helps handle some complexities "
+"related to simulation."
+msgstr ""
+"JSON dosyası birden fazla bileşene (Java, C++, JNI vb.) sahip karmaşık "
+"kütüphanelerin tanımlanmasına olanak tanımakta ve simülasyonla ilişkili bazı"
+" karmaşıklıkların çözülmesine de yardımcı olmaktadır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:155
+msgid ""
+"Third party libraries are packaged into Python wheels and uploaded to PyPI "
+"(if pure python) and/or WPILib's artifactory. Users can enable them as "
+"dependencies by adding an explicit dependency for the PyPI package in "
+"``requires``. The dependencies are downloaded when ``robotpy sync`` is "
+"executed, and installed on the roboRIO when ``robotpy deploy`` is executed."
+msgstr ""
+"Üçüncü taraf kütüphaneler Python wheel'leri olarak paketlenir ve PyPI'ye "
+"(saf python ise) ve/veya WPILib'in artifactory'sine yüklenir. Kullanıcılar "
+"``requires``'a PyPI paketi için açık bir bağımlılık ekleyerek bunları "
+"bağımlılık olarak etkinleştirebilir. Bağımlılıklar ``robotpy sync`` "
+"çalıştırıldığında indirilir ve ``robotpy deploy`` çalıştırıldığında "
+"roboRIO'ya kurulur."

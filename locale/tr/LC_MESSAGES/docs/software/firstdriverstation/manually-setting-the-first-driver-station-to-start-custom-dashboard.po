@@ -3,16 +3,156 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-20 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:2
+msgid "Manually Setting the Driver Station to Start Custom Dashboard"
+msgstr "Driver Station'ı Özel Dashboard'u Başlatacak Şekilde Elle Ayarlama"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:4
+msgid ""
+"If WPILib is not installed to the default location (such as when files are "
+"copied to a PC manually), the dashboard of choice may not launch properly. "
+"To have the DS start a custom dashboard when it starts up, you have to "
+"manually modify the settings for the default dashboard."
+msgstr ""
+"WPILib varsayılan konuma kurulmamışsa (örneğin dosyalar bir bilgisayara elle"
+" kopyalandığında) seçilen dashboard düzgün başlamayabilir. DS'nin açılırken "
+"özel bir dashboard başlatmasını sağlamak için varsayılan dashboard "
+"ayarlarını elle değiştirmeniz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:6
+msgid ""
+"This is not needed for most installations, try using the appropriate "
+":ref:`Dashboard setting <docs/software/firstdriverstation/first-driver-"
+"station-introduction:Settings Tab>` for your language first."
+msgstr ""
+"Çoğu kurulumda buna gerek yoktur; önce kullandığınız dile uygun "
+":ref:`Dashboard ayarını <docs/software/firstdriverstation/first-driver-"
+"station-introduction:Settings Tab>` kullanmayı deneyin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:9
+msgid "Selecting Driver Station Dashboard from Default Options"
+msgstr "Varsayılan Seçeneklerden Driver Station Dashboard'unu Seçme"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:11
+msgid "Click on the Settings tab (gear icon) and then change the \"Dashboard\"."
+msgstr ""
+"Settings sekmesine (dişli simgesi) tıklayın ve ardından \"Dashboard\" "
+"ayarını değiştirin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:14
+msgid ""
+"Open the FIRST Driver Station, click on the Settings tab, and select your "
+"desired available dashboard."
+msgstr ""
+"FIRST Driver Station'ı açın, Settings sekmesine tıklayın ve istediğiniz "
+"mevcut dashboard'u seçin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:17
+msgid "Configuring Custom Dashboards"
+msgstr "Özel Dashboard'ları Yapılandırma"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:19
+msgid ""
+"The FIRST Driver Station allows users to configure custom dashboards or "
+"change the default WPILib year used for dashboard lookups. These changes can"
+" be made in the ``DriverStationDashboardSettings.json``."
+msgstr ""
+"FIRST Driver Station, kullanıcıların özel dashboard'lar yapılandırmasına "
+"veya dashboard aramaları için kullanılan varsayılan WPILib yılını "
+"değiştirmesine olanak tanır. Bu değişiklikler "
+"``DriverStationDashboardSettings.json`` dosyasında yapılabilir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:22
+msgid "File location"
+msgstr "Dosya konumu"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:24
+msgid ""
+"The configuration files are located at ``C:\\Users\\Public\\Public "
+"Documents\\FIRSTDriverStation\\DriverStationDashboardSettings.json`` for "
+"Windows systems, or ``~/.firstds/DriverStationDashboardSettings.json`` for "
+"Unix systems. If this file does not already exist, you can create one "
+"yourself and place it in the correct DS configuration directory as mentioned"
+" previously."
+msgstr ""
+"Yapılandırma dosyaları Windows sistemlerinde ``C:\\Users\\Public\\Public "
+"Documents\\FIRSTDriverStation\\DriverStationDashboardSettings.json``, Unix "
+"sistemlerinde ise ``~/.firstds/DriverStationDashboardSettings.json`` "
+"konumundadır. Bu dosya henüz yoksa kendiniz oluşturup daha önce belirtilen "
+"doğru DS yapılandırma dizinine yerleştirebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:26
+msgid ""
+"While DS is running, you can also access and change this file through the "
+"web server at ``http://localhost:6768/overrides.html```."
+msgstr ""
+"DS çalışırken bu dosyaya ``http://localhost:6768/overrides.html``` "
+"adresindeki web sunucusu üzerinden de erişip değiştirebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:29
+msgid "Configuration"
+msgstr "Yapılandırma"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:31
+msgid ""
+"The configuration file has two top-level optional keys, ``CustomDashboard`` "
+"and ``DashboardYearOverrides``"
+msgstr ""
+"Yapılandırma dosyasında isteğe bağlı iki üst düzey anahtar vardır: "
+"``CustomDashboard`` ve ``DashboardYearOverrides``"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:46
+msgid "CustomDashboards"
+msgstr "CustomDashboards"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:48
+msgid ""
+"The CustomDashboard key is an array of custom dashboards to add to the "
+"dashboard selector in the DS. Each entry has a ``Name`` field with the "
+"display name shown in the DS dashboard selector and an ``Executable`` field "
+"with the full path to the dashboard executable to launch."
+msgstr ""
+"CustomDashboard anahtarı, DS'deki dashboard seçicisine eklenecek özel "
+"dashboard'ların bir dizisidir. Her girdide, DS dashboard seçicisinde "
+"gösterilecek adı içeren bir ``Name`` alanı ve başlatılacak dashboard "
+"yürütülebilir dosyasının tam yolunu içeren bir ``Executable`` alanı bulunur."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:51
+msgid "DashboardYearOverrides"
+msgstr "DashboardYearOverrides"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/manually-setting-the-first-driver-station-to-start-custom-dashboard.rst:53
+msgid ""
+"The DS defaults to looking for dashboard installed in the WPILib folder for "
+"the current year (e.g. ``C:\\Users\\Public\\wpilib\\2027``). "
+"``DashboardYearOverrides`` allows you to change which year's WPILib folder "
+"the DS is looking for dashboards in. Each entry has two fields, "
+"``DashboardYearToOverride`` which is the WPILib year string the DS would "
+"normally use, and ``DashboardOverrideYear`` which is the year string to use "
+"instead of the ``DashboardYearToOverride``."
+msgstr ""
+"DS varsayılan olarak, o yılın WPILib klasörüne kurulmuş dashboard'ları arar "
+"(ör. ``C:\\Users\\Public\\wpilib\\2027``). ``DashboardYearOverrides``, "
+"DS'nin dashboard'ları hangi yılın WPILib klasöründe arayacağını "
+"değiştirmenizi sağlar. Her girdinin iki alanı vardır: DS'nin normalde "
+"kullanacağı WPILib yıl dizesi olan ``DashboardYearToOverride`` ve "
+"``DashboardYearToOverride`` yerine kullanılacak yıl dizesi olan "
+"``DashboardOverrideYear``."

@@ -3,16 +3,210 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-20 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:4
+msgid "Driver Station Log File Viewer"
+msgstr "Driver Station Log File Viewer"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:6
+msgid ""
+"In an effort to provide information to aid in debugging, the FIRST Driver "
+"Station creates log files of important diagnostic data while running. These "
+"logs are saved as files with extension ``.wpilog`` and they can be reviewed "
+"later using AdvantageScope. You can launch AdvantageScope by navigating to "
+"``http://localhost:6768/ascope`` or clicking the :guilabel:`Open Log Viewer`"
+" button in the settings tab (see below)."
+msgstr ""
+"Hata ayıklamaya yardımcı olacak bilgi sağlamak amacıyla FIRST Driver "
+"Station, çalışırken önemli tanılama verilerinin günlük dosyalarını "
+"oluşturur. Bu günlükler ``.wpilog`` uzantılı dosyalar olarak kaydedilir ve "
+"daha sonra AdvantageScope ile incelenebilir. AdvantageScope'u "
+"``http://localhost:6768/ascope`` adresine giderek veya ayarlar sekmesindeki "
+":guilabel:`Open Log Viewer` düğmesine tıklayarak başlatabilirsiniz (aşağıya "
+"bakın)."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:8
+msgid ""
+"Showing how to launch the Log Viewer Webpage using the settings tab and view"
+" the log output from the logging tab on the right hand side."
+msgstr ""
+"Ayarlar sekmesini kullanarak Log Viewer web sayfasının nasıl başlatılacağını"
+" ve sağ taraftaki günlük sekmesinden günlük çıktısının nasıl "
+"görüntüleneceğini gösterir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:12
+msgid "Event Logs"
+msgstr "Olay Kayıtları (Event Logs)"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:14
+msgid ""
+"The  Driver Station logs all messages sent to the Logs tab into a new Log "
+"file. Log files are stored in the ``~/.firstds`` on unix platforms or "
+"``Public Documents/FIRSTDriverStation/Logs`` on Windows. Each log has "
+"FIRST_DS in the file name with extension ``.wpilog``."
+msgstr ""
+"Driver Station, Logs sekmesine gönderilen tüm mesajları yeni bir günlük "
+"dosyasına kaydeder. Günlük dosyaları unix platformlarında ``~/.firstds`` "
+"içinde, Windows'ta ise ``Public Documents/FIRSTDriverStation/Logs`` içinde "
+"saklanır. Her günlüğün dosya adında FIRST_DS bulunur ve uzantısı "
+"``.wpilog``'dur."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:16
+msgid "Overview of FIRST Driver Station web server"
+msgstr "FIRST Driver Station web sunucusuna genel bakış"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:19
+msgid ""
+"There is also a DS web server at ``http://localhost:6768`` that can be used "
+"to access log files. There are a few different helpful links on the home "
+"page:"
+msgstr ""
+"``http://localhost:6768`` adresinde, günlük dosyalarına erişmek için "
+"kullanılabilecek bir DS web sunucusu da vardır. Ana sayfada birkaç yararlı "
+"bağlantı bulunur:"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:21
+msgid "Log Files - allows you to see and download DS log files."
+msgstr "Log Files - DS günlük dosyalarını görmenizi ve indirmenizi sağlar."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:22
+msgid "Log Viewer (AdvantageScope) - launches the AdvantageScope web server."
+msgstr "Log Viewer (AdvantageScope) - AdvantageScope web sunucusunu başlatır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:23
+msgid "Override Files - upload, download, and edit DS override files."
+msgstr ""
+"Override Files - DS geçersiz kılma (override) dosyalarını yükleyin, indirin "
+"ve düzenleyin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:26
+msgid "AdvantageScope UI"
+msgstr "AdvantageScope Arayüzü"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:28
+msgid "Overview of the home AdvantageScope screen."
+msgstr "AdvantageScope ana ekranına genel bakış."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:31
+msgid ""
+"The AdvantageScope contains a number of controls and displays to aid in the "
+"analysis of the Driver Station log files:"
+msgstr ""
+"AdvantageScope, Driver Station günlük dosyalarının incelenmesine yardımcı "
+"olan çeşitli kontroller ve göstergeler içerir:"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:33
+msgid ""
+"Menus Bar - This is where you can learn about the AdvantageScope, upload or "
+"export files, create new tabs, etc."
+msgstr ""
+"Menü Çubuğu - AdvantageScope hakkında bilgi alabileceğiniz, dosya yükleyip "
+"dışa aktarabileceğiniz, yeni sekmeler oluşturabileceğiniz vb. yerdir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:34
+msgid ""
+"Sidebar - The sidebar lists the available tables and fields. You can also "
+"search for a field using the search box."
+msgstr ""
+"Kenar Çubuğu - Kenar çubuğu mevcut tabloları ve alanları listeler. Arama "
+"kutusunu kullanarak bir alanı da arayabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:35
+msgid ""
+"Tab Bar - The tab bar allows you to switch between different views. The "
+"bookmark icon takes you to the documentation."
+msgstr ""
+"Sekme Çubuğu - Sekme çubuğu farklı görünümler arasında geçiş yapmanızı "
+"sağlar. Yer imi simgesi sizi dokümantasyona götürür."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:36
+msgid "Viewer Pane - This is where data is presented for each tab type."
+msgstr ""
+"Görüntüleme Paneli - Her sekme türü için verilerin gösterildiği yerdir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:37
+msgid ""
+"Control Pane - The control pane is where you select fields for "
+"visualization."
+msgstr "Kontrol Paneli - Görselleştirme için alanları seçtiğiniz yerdir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:39
+msgid "Showing how to open a log file."
+msgstr "Bir günlük dosyasının nasıl açılacağını gösterir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:42
+msgid ""
+"As shown above, you can open log files on AdvantageScope by clicking the "
+"file menu tab at the menu bar, and then clicking ``Open Log``. "
+"Alternatively, you can open logs by pressing :kbd:`Ctrl+O`."
+msgstr ""
+"Yukarıda gösterildiği gibi, AdvantageScope'ta günlük dosyalarını menü "
+"çubuğundaki dosya menüsüne ve ardından ``Open Log``'a tıklayarak "
+"açabilirsiniz. Alternatif olarak :kbd:`Ctrl+O` tuşlarına basarak da "
+"günlükleri açabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:44
+msgid ""
+"For more information about AdvantageScope, either navigate to the docs tab "
+"on AdvantageScope, or go to the docs page: :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>`"
+msgstr ""
+"AdvantageScope hakkında daha fazla bilgi için AdvantageScope'taki docs "
+"sekmesine gidin ya da şu dokümantasyon sayfasına bakın: :ref:`AdvantageScope"
+" <docs/software/dashboards/advantagescope:AdvantageScope>`"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:47
+msgid "Console fields"
+msgstr "Konsol alanları"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:49
+msgid "Showing the location of Console info."
+msgstr "Konsol bilgisinin konumunu gösterir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:52
+msgid ""
+"The Console fields offer information about errors, warnings, or robot "
+"program crashes:"
+msgstr ""
+"Konsol alanları hatalar, uyarılar veya robot programı çökmeleri hakkında "
+"bilgi sunar:"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:54
+msgid ""
+"ConsoleLine - robot console output line with timestamp and sequence number."
+msgstr ""
+"ConsoleLine - zaman damgası ve sıra numarasıyla birlikte robot konsolu çıktı"
+" satırı."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:55
+msgid ""
+"ErrorInfo - robot error or warning details with timestamps, sequence number,"
+" occurrence count, location, and call stack."
+msgstr ""
+"ErrorInfo - zaman damgaları, sıra numarası, tekrar sayısı, konum ve çağrı "
+"yığınıyla birlikte robot hata veya uyarı ayrıntıları."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-log-viewer.rst:56
+msgid ""
+"ProgramCrashInfo - robot program crash details, location, call stack, and "
+"timestamp"
+msgstr ""
+"ProgramCrashInfo - robot programı çökme ayrıntıları, konum, çağrı yığını ve "
+"zaman damgası"

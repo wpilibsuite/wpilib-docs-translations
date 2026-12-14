@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:25+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -80,6 +80,10 @@ msgstr ""
 msgid "For reference, this is our binary image we created:"
 msgstr "Referans için, oluşturduğumuz ikili imajımız:"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:22
+msgid "Original binary image."
+msgstr "Orijinal ikili (binary) görüntü."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:26
 msgid "Erosion"
 msgstr "Erozyon"
@@ -94,6 +98,14 @@ msgstr ""
 "nesnelerin sınırlarından uzaklaşır. Bu işlem arka plandaki gürültüyü ortadan"
 " kaldırabilir."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:38
+msgid ""
+"Image after erosion.  Little spots have gone away and large spots reduced in"
+" size."
+msgstr ""
+"Erozyon sonrası görüntü. Küçük lekeler yok olurken büyük lekeler "
+"küçülmektedir."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:41
 msgid ""
 "During erosion, if the superimposed kernel's pixels are not contained "
@@ -107,6 +119,20 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:44
 msgid "Dilation"
 msgstr "Dilation-Genişleme"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:46
+msgid ""
+"Dilation is the opposite of erosion. Instead of taking away from the "
+"borders, it adds to them. This process can remove small holes inside a "
+"larger region."
+msgstr ""
+"Genişletme (dilation) aşındırmanın (erosion) tersidir. Kenarlardan almak "
+"yerine kenarlara ekler. Bu işlem daha büyük bir bölgenin içindeki küçük "
+"delikleri giderebilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:56
+msgid "Image after Dilation.  All of the spots have grown larger."
+msgstr "Genleşme (dilation) sonrası görüntü. Tüm lekeler büyümüştür."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:59
 msgid ""
@@ -128,6 +154,14 @@ msgstr ""
 "Açılma erozyon ve ardından genişlemedir. Bu işlem, daha büyük özelliklerin "
 "şeklini etkilemeden gürültüyü ortadan kaldırır."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:74
+msgid ""
+"Image after Opening.  It has removed most of the small artifacts but still "
+"keeps the large size of the larger elements."
+msgstr ""
+"Açılma sonrası görüntü. Bu işlem küçük yapıların çoğunu ortadan kaldırırken "
+"büyük boyutlu unsurların büyüklüğünü korumaktadır."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:77
 msgid ""
 "In this specific case, it is appropriate to do more iterations of opening in"
@@ -147,3 +181,11 @@ msgid ""
 msgstr ""
 "Kapatma genişlemedir ve ardından erozyon meydana gelir. Bu işlem, daha büyük"
 " unsurların şeklini etkilemeden küçük delikleri veya kırılmaları giderir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/morphological-operations.rst:92
+msgid ""
+"Little holes around the image have been removed but overall size of each "
+"object stayed roughly the same."
+msgstr ""
+"Görüntü etrafındaki küçük boşluklar ortadan kaldırılmış olsa da her bir "
+"nesnenin genel boyutu az çok korunmuştur."

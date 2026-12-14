@@ -3,16 +3,131 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:2
+msgid "Plots"
+msgstr "Plots - Grafikler"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:4
+msgid ""
+"Glass excels at high-performance, comprehensive plotting of data from "
+"NetworkTables. Some features include resizable plots, plots with multiple y "
+"axes and the ability to pause, examine, and resume plots."
+msgstr ""
+"Glass, NetworkTables'dan alınan verilerin yüksek performanslı, kapsamlı bir "
+"şekilde çizilmesi için mükemmeldir. Panelin bazı özellikler arasında yeniden"
+" boyutlandırılabilir grafikler, birden çok y eksenine sahip grafikler ve "
+"grafikleri duraklatma, inceleme ve devam ettirmeye olanak tanıması yer "
+"almaktadır."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:7
+msgid "Creating a Plot"
+msgstr "Grafik Oluşturmak"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:9
+msgid ""
+"A new plot widget can be created by selecting the :guilabel:`Plot` button on"
+" the main menu bar and then clicking on :guilabel:`New Plot Window`. Several"
+" individual plots can be added to each plot window. To add a plot within a "
+"plot window, click the :guilabel:`Add plot` button inside the widget. Then "
+"you can drag various sources from the :guilabel:`NetworkTables` widget into "
+"the plot:"
+msgstr ""
+"Ana menü çubuğundaki :guilabel:`Plot` düğmesi seçilerek ve ardından "
+":guilabel:`New Plot Window` tıklanarak yeni bir çizim aracı "
+"oluşturulabilmektedir. Her çizim penceresine birkaç ayrı grafik "
+"eklenebilmektedir. Bir çizim penceresine çizim eklemek için, aracın içindeki"
+" :guilabel:`Add plot` düğmesine tıklayınız. Ardından "
+":guilabel:`NetworkTables` aracından çeşitli kaynakları grafiğine içerisine "
+"sürükleyebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:14
+msgid "Manipulating Plots"
+msgstr "Grafikleri Düzenlenmesi"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:16
+msgid ""
+"You can click and drag on the plot to move around and scroll on top of the "
+"plot to zoom the y axes in and out. Double clicking on the graph will "
+"autoscale it so that the zoom and axis limits fit all of the data it is "
+"plotting.  Furthermore, right-clicking on the plot will present you with a "
+"plethora of options, including whether you want to display secondary and "
+"tertiary y axes, if you wish to lock certain axes, etc."
+msgstr ""
+"Grafikte gezinmek için tıklayıp sürükleyebilir, y eksenlerini yakınlaştırıp "
+"uzaklaştırmak için grafiğin üzerinde kaydırma yapabilirsiniz. Grafiğe çift "
+"tıklamak, yakınlaştırma ve eksen sınırlarının çizilen tüm verileri kapsaması"
+" için otomatik ölçekleme yapar. Ayrıca grafiğe sağ tıklamak; ikincil ve "
+"üçüncül y eksenlerini göstermek, belirli eksenleri kilitlemek vb. dahil çok "
+"sayıda seçenek sunar."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:20
+msgid ""
+"If you choose to make secondary and tertiary y axes available, you can drag "
+"data sources onto those axes to make their lines correspond with your "
+"desired axis:"
+msgstr ""
+"İkincil ve üçüncül y eksenlerini kullanılabilir hale getirmeyi seçerseniz, "
+"çizgilerinin istediğiniz eksene karşılık gelmesini sağlamak için veri "
+"kaynaklarını bu eksenlere sürükleyebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:24
+msgid ""
+"Then, you can lock certain axes so that their range always remains constant,"
+" regardless of panning. In this example, the secondary axis range (with the "
+"``/SmartDashboard/Kp`` entry) was locked between 9 and 12."
+msgstr ""
+"Ardından, kaydırma fark etmeksizin aralıklarının her zaman sabit kalması "
+"için belirli eksenleri kilitleyebilirsiniz. Bu örnekte, "
+"(``/SmartDashboard/Kp`` girişine sahip) ikincil eksen aralığı 9 ile 12 "
+"arasında kilitlenmiştir."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:29
+msgid "Plotting with AdvantageScope"
+msgstr "AdvantageScope ile Grafik Çizimi"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:31
+msgid ""
+":ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` is an alternative "
+"option for creating plots, including from data recorded to a log file using "
+":ref:`WPILib data logs <docs/software/telemetry/datalog:On-Robot Telemetry "
+"Recording Into Data Logs>`. See the documentation for the `line graph "
+"<https://docs.advantagescope.org/tab-reference/line-graph>`__ tab for more "
+"details."
+msgstr ""
+":ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>`, :ref:`WPILib data"
+" logs <docs/software/telemetry/datalog:On-Robot Telemetry Recording Into "
+"Data Logs>` kullanılarak bir günlük dosyasına kaydedilmiş veriler ile "
+"yapılan çizimler dahil olmak üzere, grafik çizimi için kullanılabilen başka "
+"bir seçenektir. Daha fazla bilgi için bkz. `line graph "
+"<https://docs.advantagescope.org/tab-reference/line-graph>`__ sekmesindeki "
+"dokümantasyon."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:33
+msgid ""
+"Screenshot of an AdvantageScope window displaying a line graph with several "
+"numeric and discrete fields."
+msgstr ""
+"Birçok sayısal ve ayrık (discrete) alana sahip bir çizgi grafiğinin "
+"görüntülendiği AdvantageScope penceresinin ekran görüntüsü."

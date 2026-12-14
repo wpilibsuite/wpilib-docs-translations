@@ -3,16 +3,233 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:2
+msgid "Command Mechanisms"
+msgstr "Komut Mekanizmaları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:4
+msgid ""
+"Mechanisms are the building blocks of a robot program. They represent "
+"physical hardware components, such as a drivetrain, an elevator, or a claw. "
+"A mechanism can also represent non-actuator hardware that still needs "
+"coordinated ownership, such as an LED strip or a vision processor whose "
+"pipeline can be changed by commands."
+msgstr ""
+"Mekanizmalar bir robot programının yapı taşlarıdır. Drivetrain, asansör veya"
+" kıskaç gibi fiziksel donanım bileşenlerini temsil ederler. Bir mekanizma, "
+"eyleyici olmayan ama yine de koordineli sahiplik gerektiren donanımı da (ör."
+" bir LED şerit veya işlem hattı komutlarla değiştirilebilen bir görüntü "
+"işlemci) temsil edebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:6
+msgid "In the commands framework, mechanisms serve two primary purposes:"
+msgstr "Komut çerçevesinde mekanizmaların iki temel amacı vardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:8
+msgid ""
+"**Hardware Abstraction**: They encapsulate the low-level hardware control "
+"(motor controllers, sensors, etc.) and provide a high-level API for commands"
+" to use."
+msgstr ""
+"**Donanım Soyutlaması**: Düşük seviyeli donanım kontrolünü (motor "
+"sürücüleri, sensörler vb.) kapsüller ve komutların kullanması için üst düzey"
+" bir API sunar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:9
+msgid ""
+"**Resource Management**: They act as locks that commands must acquire to "
+"run. Only one command can own a mechanism at a time, which prevents "
+"conflicting hardware requests."
+msgstr ""
+"**Kaynak Yönetimi**: Komutların çalışmak için edinmesi gereken kilitler gibi"
+" davranırlar. Bir mekanizmaya aynı anda yalnızca bir komut sahip olabilir; "
+"bu da çakışan donanım isteklerini önler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:11
+msgid ""
+"The abstraction part and the ownership part are meant to work together. If a"
+" motor controller is public, code elsewhere can still set it directly and "
+"bypass the scheduler. If the motor controller is private and the mechanism "
+"exposes commands instead, the scheduler can see every action that controls "
+"that hardware and apply the normal conflict rules."
+msgstr ""
+"Soyutlama kısmı ile sahiplik kısmı birlikte çalışacak şekilde "
+"tasarlanmıştır. Bir motor sürücüsü public ise, başka yerdeki kod onu "
+"doğrudan ayarlayıp zamanlayıcıyı atlayabilir. Motor sürücüsü private ise ve "
+"mekanizma bunun yerine komutlar sunuyorsa, zamanlayıcı o donanımı kontrol "
+"eden her eylemi görebilir ve olağan çakışma kurallarını uygulayabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:14
+msgid "Defining a Mechanism"
+msgstr "Mekanizma Tanımlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:16
+msgid ""
+"To create a mechanism, write a class that implements the ``Mechanism`` "
+"interface. Hardware fields and low-level actuator helpers should usually be "
+"private. Public methods should either read state or return commands that "
+"perform safe actions."
+msgstr ""
+"Bir mekanizma oluşturmak için ``Mechanism`` arayüzünü uygulayan bir sınıf "
+"yazın. Donanım alanları ve düşük seviyeli eyleyici yardımcıları genellikle "
+"private olmalıdır. Public yöntemler ya durum okumalı ya da güvenli eylemler "
+"gerçekleştiren komutlar döndürmelidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:53
+msgid ""
+"This style gives other code useful tools without giving it raw control. "
+"Other classes can bind to ``hasGamePiece`` or schedule ``intake()``, but "
+"they cannot accidentally leave the motor running outside the requirement "
+"system."
+msgstr ""
+"Bu stil, diğer kodlara ham kontrol vermeden yararlı araçlar sunar. Diğer "
+"sınıflar ``hasGamePiece``'e bağlanabilir veya ``intake()``'i zamanlayabilir,"
+" ancak motoru yanlışlıkla gereksinim sisteminin dışında çalışır hâlde "
+"bırakamazlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:56
+msgid "Mechanism Commands"
+msgstr "Mekanizma Komutları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:58
+msgid ""
+"Mechanisms provide several factory methods to create commands that use them."
+" Using these methods automatically adds the mechanism to the command's "
+"requirements."
+msgstr ""
+"Mekanizmalar, kendilerini kullanan komutlar oluşturmak için birkaç fabrika "
+"yöntemi sunar. Bu yöntemleri kullanmak mekanizmayı otomatik olarak komutun "
+"gereksinimlerine ekler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:60
+msgid ""
+"``run(Consumer<Coroutine> body)``: Creates a command that executes the given"
+" body."
+msgstr ""
+"``run(Consumer<Coroutine> body)``: Verilen gövdeyi yürüten bir komut "
+"oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:61
+msgid ""
+"``runRepeatedly(Runnable body)``: Creates a command that executes the given "
+"body in an infinite loop, automatically yielding each cycle."
+msgstr ""
+"``runRepeatedly(Runnable body)``: Verilen gövdeyi sonsuz bir döngüde yürüten"
+" ve her çevrimde otomatik olarak yield eden bir komut oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:62
+msgid ""
+"``idle()``: Creates a command that owns the mechanism, does nothing, and has"
+" the lowest priority."
+msgstr ""
+"``idle()``: Mekanizmaya sahip olan, hiçbir şey yapmayan ve en düşük önceliğe"
+" sahip bir komut oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:64
+msgid ""
+"``run`` is the general-purpose builder. It is best for commands with staged "
+"logic, such as \"start moving, wait until the top limit is reached, then "
+"stop\". ``runRepeatedly`` is for commands that should execute the same short"
+" action every scheduler cycle, such as applying arcade drive output or "
+"continuously holding zero voltage. ``idle`` is useful when you intentionally"
+" want a mechanism to be owned but uncommanded until another command "
+"interrupts it."
+msgstr ""
+"``run`` genel amaçlı oluşturucudur. \"Hareket etmeye başla, üst sınıra "
+"ulaşılana kadar bekle, sonra dur\" gibi aşamalı mantığa sahip komutlar için "
+"en iyisidir. ``runRepeatedly``, arcade sürüş çıkışı uygulamak veya sürekli "
+"sıfır voltaj tutmak gibi her zamanlayıcı çevriminde aynı kısa eylemi "
+"yürütmesi gereken komutlar içindir. ``idle``, bir mekanizmanın başka bir "
+"komut onu kesintiye uğratana kadar sahiplenilmiş ama komut verilmemiş "
+"durumda olmasını bilerek istediğinizde yararlıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:66
+msgid ""
+"Commands created from these methods still need a name before they become "
+"``Command`` objects. This is deliberate: command names appear in scheduler "
+"events, telemetry, and debugging output, so every command should have a "
+"meaningful one."
+msgstr ""
+"Bu yöntemlerden oluşturulan komutların ``Command`` nesnesi hâline gelmeden "
+"önce yine bir ada ihtiyacı vardır. Bu kasıtlıdır: komut adları zamanlayıcı "
+"olaylarında, telemetride ve hata ayıklama çıktısında görünür; bu yüzden her "
+"komutun anlamlı bir adı olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:69
+msgid "Default Commands"
+msgstr "Varsayılan Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:71
+msgid ""
+"Every mechanism can have a **default command**. This is the command that the"
+" scheduler will run whenever no other command is requiring the mechanism. "
+"Default commands are useful for ensuring that hardware is always in a safe "
+"or predictable state (e.g., stopping a motor or holding a position)."
+msgstr ""
+"Her mekanizmanın bir **varsayılan komutu** olabilir. Bu, başka hiçbir komut "
+"mekanizmayı gerektirmediğinde zamanlayıcının çalıştıracağı komuttur. "
+"Varsayılan komutlar donanımın her zaman güvenli veya öngörülebilir bir "
+"durumda olmasını sağlamak için yararlıdır (ör. bir motoru durdurmak veya bir"
+" konumu korumak)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:73
+msgid ""
+"The default command is initially an ``idle()`` command. That means a "
+"mechanism with no configured default command is owned by a lowest-priority "
+"command that does nothing. For many mechanisms, especially mechanisms "
+"affected by gravity or motors that should be explicitly stopped, a real "
+"default command is safer than leaving the mechanism uncommanded."
+msgstr ""
+"Varsayılan komut başlangıçta bir ``idle()`` komutudur. Bu, varsayılan komutu"
+" yapılandırılmamış bir mekanizmanın hiçbir şey yapmayan, en düşük öncelikli "
+"bir komutun sahipliğinde olduğu anlamına gelir. Birçok mekanizma için, "
+"özellikle yerçekiminden etkilenen mekanizmalar veya açıkça durdurulması "
+"gereken motorlar için, gerçek bir varsayılan komut mekanizmayı komutsuz "
+"bırakmaktan daha güvenlidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:75
+msgid ""
+"Default commands also have priorities. A default command effectively sets "
+"the minimum priority needed to take over the mechanism, so defaults should "
+"usually have lower priority than ordinary user commands. A high-priority "
+"default command can accidentally prevent other low-priority behavior from "
+"ever starting."
+msgstr ""
+"Varsayılan komutların da öncelikleri vardır. Bir varsayılan komut, "
+"mekanizmayı devralmak için gereken en düşük önceliği fiilen belirler; bu "
+"yüzden varsayılanlar genellikle olağan kullanıcı komutlarından daha düşük "
+"önceliğe sahip olmalıdır. Yüksek öncelikli bir varsayılan komut, diğer düşük"
+" öncelikli davranışların hiç başlamamasına yanlışlıkla yol açabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/mechanisms.rst:92
+msgid ""
+"Setting a default command does not immediately run it. The scheduler starts "
+"the default command during its normal scheduling phase when the mechanism is"
+" otherwise idle. If a command temporarily changes a default command from "
+"inside its own logic, the previous default command is restored when that "
+"command's scope exits."
+msgstr ""
+"Varsayılan komut ayarlamak onu hemen çalıştırmaz. Zamanlayıcı varsayılan "
+"komutu, mekanizma başka şekilde boştayken olağan zamanlama aşamasında "
+"başlatır. Bir komut kendi mantığı içinden varsayılan komutu geçici olarak "
+"değiştirirse, o komutun kapsamı sona erdiğinde önceki varsayılan komut geri "
+"yüklenir."

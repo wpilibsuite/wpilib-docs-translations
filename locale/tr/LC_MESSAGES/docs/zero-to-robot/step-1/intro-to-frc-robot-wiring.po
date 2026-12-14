@@ -4,25 +4,1264 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2023
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2023
 # Deniz Ornek <ornekdenizz@gmail.com>, 2023
 # Arda Sak, 2023
 # Doruk Akdoğan, 2025
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
-# Deniz Şentürk, 2026
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2023-04-28 04:06+0000\n"
-"Last-Translator: Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:4
+msgid "Introduction to FRC Robot Wiring"
+msgstr "FRC Robot Kablolamasına Giriş"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:8
+msgid ""
+"This document details the wiring of a basic electronics board for the Kitbot"
+" using components provided in recent Kit of Parts. For a more general "
+"reference to wiring which includes other components, see :ref:`docs/zero-to-"
+"robot/step-1/basic-robot-wiring:Introduction to FRC Robot Wiring`"
+msgstr ""
+"Bu belge, son yıllardaki Kit of Parts (parça kiti) ile verilen bileşenleri "
+"kullanarak Kitbot için temel bir elektronik panelinin kablolamasını "
+"ayrıntılı olarak anlatır. Diğer bileşenleri de içeren daha genel bir "
+"kablolama başvurusu için bkz. :ref:`docs/zero-to-robot/step-1/basic-robot-"
+"wiring:Introduction to FRC Robot Wiring`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:11
+msgid "Overview"
+msgstr "Genel Bakış"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:13
+msgid "Detailed diagram of all of the components and how they are connected."
+msgstr "Tüm bileşenlerin ve nasıl bağlandıklarının ayrıntılı diyagramı."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:17
+msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
+msgstr ""
+"Şema, FRC\\ |reg| Takım 3161 ve Stefen Acepcion'un izniyle kullanılmıştır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:20
+msgid "Gather Materials"
+msgstr "Malzemeleri Toplayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:22
+msgid "Locate the following control system components and tools"
+msgstr "Aşağıdaki kontrol sistemi bileşenlerini ve aletleri bulun"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:24
+msgid "Kit Materials:"
+msgstr "Kit Malzemeleri:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:26
+msgid "Power Distribution Hub (:term:`PDH`)"
+msgstr "Power Distribution Hub (:term:`PDH`)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:27
+msgid "roboRIO"
+msgstr "roboRIO"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:28
+msgid "Vivid Hosting VH-109 radio (may be already installed on Kitbot)"
+msgstr "Vivid Hosting VH-109 telsizi (Kitbot'a önceden takılmış olabilir)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:29
+msgid "Robot Signal Light (:term:`RSL`) (may be already installed on Kitbot)"
+msgstr "Robot Sinyal Işığı (:term:`RSL`) (Kitbot'a önceden takılmış olabilir)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:30
+msgid "5x SPARK MAX"
+msgstr "5x SPARK MAX"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:31
+msgid "120A Circuit breaker"
+msgstr "120A Devre Kesici (Circuit breaker)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:32
+msgid "4x 40A Circuit breaker"
+msgstr "4 adet 40A Devre Kesici (Circuit breaker)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:33
+msgid "1x 30A Circuit breaker"
+msgstr "1x 30A devre kesici"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:34
+msgid "6 AWG (16 :math:`mm^2`) Red wire"
+msgstr "6 AWG (16 :math:`mm^2`) Kırmızı kablo"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:35
+msgid "18 AWG (1 :math:`mm^2`) Red/Black wire"
+msgstr "18 AWG (1 :math:`mm^2`) Kırmızı / Siyah kablo"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:36
+msgid "(Optional) REV PoE Injector cable or similar"
+msgstr "(İsteğe bağlı) REV PoE Enjektör kablosu veya benzeri"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:37
+msgid "12 Wago 221 inline splicing connector with lever"
+msgstr "12 adet kollu Wago 221 ara ekleme konnektörü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:38
+msgid "2x Anderson SB50 battery connectors"
+msgstr "2x Anderson SB50 akü konektörleri"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:39
+msgid "6 AWG (16 :math:`mm^2`) Terminal lugs"
+msgstr "6 AWG (16 :math:`mm^2`) Terminal pabuçları"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:40
+msgid "12V Battery"
+msgstr "12V Akü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:41
+msgid "Red/Black Electrical tape"
+msgstr "Kırmızı/Siyah Elektrik Bandı"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:42
+msgid "Dual Lock material or fasteners"
+msgstr "Dual Lock malzemesi veya bağlantı elemanları"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:43
+msgid "Zip ties"
+msgstr "Kablo bağları (zip tie)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:44
+msgid "1/2\" or 3/4\" (12-19 mm) plywood"
+msgstr "1/2\" veya 3/4\" (12-19 mm) kontrplak"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:46
+msgid "Tools Required:"
+msgstr "Gerekli Aletler:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:48
+msgid "Very small flat head screwdriver (eyeglass repair size)"
+msgstr "Çok küçük düz başlı tornavida (gözlük tamiri boyutunda)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:49
+msgid ""
+"Wire cutters, wire stripper (6, 10, 18, 22 AWGs), and terminal crimper (6AWG"
+" terminal) or vise"
+msgstr ""
+"Kablo kesici, kablo soyucu (6, 10, 18, 22 AWG) ve kablo pabucu sıkma pensesi"
+" (6 AWG pabuç) veya mengene"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:50
+msgid ""
+"7/16\" (11 mm may work if imperial is unavailable) box end wrench or nut "
+"driver"
+msgstr ""
+"7/16\" (inç ölçülü yoksa 11 mm de işe yarayabilir) yıldız anahtar veya lokma"
+" tornavida"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:51
+msgid "Additional 7/16\" wrench/nut driver or Phillips head screwdriver"
+msgstr ""
+"İlave bir 7/16\" anahtar/lokma tornavida veya yıldız (Phillips) uçlu "
+"tornavida"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:52
+msgid "Scissors"
+msgstr "Makas"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:53
+msgid "Drill with 1/4\" (6mm) bit"
+msgstr "1/4\" (6 mm) uçlu matkap"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:56
+msgid "Create the Base for the Control System"
+msgstr "Kontrol Sistemini Monte Edecek Bir Yüzey Oluşturun"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:58
+msgid ""
+"The instructions below heavily rely on the wiring pre-attached to "
+"components. The layout provided is designed around using a pair of matching "
+"19.75 in x 6.5 in. (500mm x 165mm) boards which mount to the top of the "
+"inner rails of the AM14U chassis. Teams are welcome to modify this design "
+"and layout but note that additional connectors and wire may be required."
+msgstr ""
+"Aşağıdaki talimatlar büyük ölçüde bileşenlere önceden takılmış kablolara "
+"dayanmaktadır. Verilen yerleşim, AM14U şasisinin iç raylarının üstüne monte "
+"edilen 19,75 inç x 6,5 inç (500 mm x 165 mm) boyutlarında iki eş panelin "
+"kullanımına göre tasarlanmıştır. Takımlar bu tasarımı ve yerleşimi "
+"değiştirebilir, ancak ek konnektör ve kablo gerekebileceğini unutmayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:61
+msgid "Lay out the Core Control System Components"
+msgstr "Temel Kontrol Sistemi Bileşenlerini Yerleştirin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:63
+msgid "A basic wiring layout of the components on the Kitbot boards"
+msgstr "Kitbot panelleri üzerindeki bileşenlerin temel kablolama yerleşimi"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:67
+msgid ""
+"Lay out the components on the board. An example layout is shown in the image"
+" above. If you are wiring the boards before installing on the Kitbot, note "
+"that the boards should be spaced approximately 4 in. apart (~100mm). The "
+"radio and RSL will be mounted directly to the Kitbot superstructure. The "
+"instructions below recommend wiring the SPARK MAX controllers before "
+"securing components to the board. This will ensure that the pre-attached "
+"wiring reaches each component as needed, but will make securing the "
+"components a little trickier."
+msgstr ""
+"Bileşenleri panelin üzerine yerleştirin. Örnek bir yerleşim yukarıdaki "
+"görselde gösterilmiştir. Panelleri Kitbot'a takmadan önce kabloluyorsanız, "
+"panellerin yaklaşık 4 inç (~100 mm) arayla yerleştirilmesi gerektiğini "
+"unutmayın. Telsiz ve RSL doğrudan Kitbot üst yapısına monte edilecektir. "
+"Aşağıdaki talimatlar, bileşenleri panele sabitlemeden önce SPARK MAX "
+"sürücülerinin kablolanmasını önerir. Bu, önceden takılmış kabloların her "
+"bileşene gerektiği gibi ulaşmasını sağlar, ancak bileşenleri sabitlemeyi "
+"biraz zorlaştırır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:69
+msgid ""
+"The layout and subsequent images show 6 Spark MAX controllers. The Kitbot "
+"design only utilizes 5 controllers, you can wire the extra controller to "
+"facilitate future additions or omit it."
+msgstr ""
+"Yerleşim ve sonraki görseller 6 adet Spark MAX sürücüsü göstermektedir. "
+"Kitbot tasarımı yalnızca 5 sürücü kullanır; fazladan sürücüyü ileride "
+"eklemeler için kablolayabilir veya hiç kullanmayabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:72
+msgid "Motor Controller Power"
+msgstr "Motor Sürücüye Güç Vermek"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:74
+msgid "Wiring power from the PDH to motor controllers."
+msgstr "PDH'den motor sürücülerine güç kablolaması."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:77
+msgid "Requires: Wire Stripper"
+msgstr "Gerekenler: Kablo soyucu"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:79
+msgid ""
+"Connect each motor controller's input power (red/black side with no white) "
+"to the PDH's high current output channels."
+msgstr ""
+"Her motor sürücüsünün güç girişini (beyaz içermeyen kırmızı/siyah taraf) "
+"PDH'nin yüksek akım çıkış kanallarına bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:83
+msgid ""
+"Strip approximately 1/2 in. (~12mm) of insulation off the red and black "
+"power input wires for one SPARK MAX. While the SPARK MAX wire is 12 AWG, "
+"because it is high strand count, the 10 AWG size on your wire strippers may "
+"work better."
+msgstr ""
+"Bir SPARK MAX'in kırmızı ve siyah güç giriş kablolarının yaklaşık 1/2 inç "
+"(~12 mm) yalıtımını soyun. SPARK MAX kablosu 12 AWG olsa da çok telli "
+"olduğundan kablo soyucunuzdaki 10 AWG ölçüsü daha iyi sonuç verebilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:84
+msgid ""
+"Lift both levers on the PDH for one high current channel until they latch "
+"open (the red and black terminals for one channel are indicated by the white"
+" label across them below and behind the terminals)."
+msgstr ""
+"PDH üzerinde bir yüksek akım kanalına ait her iki kolu da açık konumda "
+"kilitlenene kadar kaldırın (bir kanala ait kırmızı ve siyah terminaller, "
+"terminallerin altında ve arkasında, üzerlerinden geçen beyaz etiketle "
+"gösterilmiştir)."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:85
+msgid ""
+"Carefully insert the stripped wire all the way into the terminals and press "
+"the latches back down to secure the wires."
+msgstr ""
+"Soyulmuş kabloyu dikkatlice terminallerin sonuna kadar sokun ve kabloları "
+"sabitlemek için kilitleri geri bastırın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:86
+msgid ""
+"Repeat for each controller. You likely want to skip some channels to account"
+" for the width of the controllers."
+msgstr ""
+"Her sürücü için tekrarlayın. Sürücülerin genişliğini hesaba katmak için bazı"
+" kanalları atlamak isteyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:88
+msgid ""
+"If the wire end has become a bit messy and is hard to insert cleanly, a "
+"small twist (~ 1/2 a turn) may help. Do not heavily twist the wire, this "
+"prevents the terminal inside the PDH from making solid contact with the "
+"wire."
+msgstr ""
+"Kablo ucu biraz dağıldıysa ve temiz şekilde sokmak zorsa, hafifçe bükmek (~ "
+"yarım tur) yardımcı olabilir. Kabloyu fazla bükmeyin; bu, PDH içindeki "
+"terminalin kabloyla sağlam temas kurmasını engeller."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:92
+msgid "Fasten Components"
+msgstr "Bileşenleri Sabitleyin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:94
+msgid "Using zipties to secure components down."
+msgstr "Bileşenleri sabitlemek için kablo bağlarının (zip tie) kullanılması."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:97
+msgid "Requires: Recloseable fastener, scissors, drill with bit"
+msgstr ""
+"Gerekenler: Yeniden kapanabilir bağlantı bandı (cırt bant), makas, uçlu "
+"matkap"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:99
+msgid ""
+"Cable ties plus reclosable fastener make a great pair for securing robot "
+"electronics. The cable ties help hold the components down while the "
+"recloseable fastener helps hold them in place. The instructions below "
+"describe securing your electronics with this method, though you may choose "
+"to use hardware (nuts and bolts) to secure components instead."
+msgstr ""
+"Kablo bağları ile yeniden kapanabilir bağlantı bandı, robot elektroniğini "
+"sabitlemek için harika bir ikilidir. Kablo bağları bileşenleri aşağıda "
+"tutmaya, bağlantı bandı ise yerinde tutmaya yardımcı olur. Aşağıdaki "
+"talimatlar elektroniğinizi bu yöntemle sabitlemeyi anlatır; ancak "
+"bileşenleri sabitlemek için bunun yerine bağlantı elemanları (somun ve "
+"cıvata) kullanmayı da seçebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:103
+msgid ""
+"Secure each item down with recloseable fastener. One easy way to do this is "
+"to secure the two sides of the fastener together, peel one backing, secure "
+"the fastener(s) to the component, then peel the other backing and carefully "
+"press the component into place on the board. To ensure you have enough "
+"fastener for both electronics and the protective panels, some recommended "
+"lengths are provided below:"
+msgstr ""
+"Her parçayı yeniden kapanabilir bağlantı bandıyla sabitleyin. Bunu yapmanın "
+"kolay bir yolu, bandın iki tarafını birbirine yapıştırmak, bir koruyucuyu "
+"soymak, bantları bileşene yapıştırmak, ardından diğer koruyucuyu soyup "
+"bileşeni panel üzerinde yerine dikkatlice bastırmaktır. Hem elektronik hem "
+"de koruyucu paneller için yeterli bantınız olduğundan emin olmak için "
+"aşağıda bazı önerilen uzunluklar verilmiştir:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:105
+msgid "SPARK MAX: 2x 1 in. pieces each"
+msgstr "SPARK MAX: her biri için 2 adet 1 inçlik parça"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:106
+msgid "roboRIO: 4x 1 in. pieces"
+msgstr "roboRIO: 4 adet 1 inçlik parça"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:107
+msgid "PDH: 3x 2 in. pieces (or 4x 1 in.)"
+msgstr "PDH: 3 adet 2 inçlik parça (veya 4 adet 1 inçlik)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:108
+msgid "120A Breaker: 2x 2 in. pieces"
+msgstr "120A Kesici: 2 adet 2 inçlik parça"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:110
+msgid "Mark hole locations for drilling ziptie holes"
+msgstr "Kablo bağı delikleri için delik yerlerini işaretleyin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:112
+msgid ""
+"SPARK MAX: 2x holes centered between each SPARK MAX (1 aligned with each "
+"ziptie notch) plus 2x just outside each outer controller. 2 cable ties will "
+"pass through each hole."
+msgstr ""
+"SPARK MAX: Her SPARK MAX arasında ortalanmış 2 delik (her kablo bağı "
+"çentiğiyle hizalı 1 adet) ve en dıştaki her sürücünün hemen dışında 2 delik."
+" Her delikten 2 kablo bağı geçecektir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:113
+msgid ""
+"PDH: 1 hole directly underneath each device mounting hole (4x total), 1 hole"
+" just outside the device footprint near each mounting hole (4x total)"
+msgstr ""
+"PDH: Her cihaz montaj deliğinin hemen altında 1 delik (toplam 4), her montaj"
+" deliğinin yakınında cihazın kapladığı alanın hemen dışında 1 delik (toplam "
+"4)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:114
+msgid ""
+"roboRIO: 1 hole directly underneath each ziptie notch (4x total), 1 hole "
+"just outside the device footprint near each mounting hole (4x total)"
+msgstr ""
+"roboRIO: Her kablo bağı çentiğinin hemen altında 1 delik (toplam 4), her "
+"montaj deliğinin yakınında cihazın kapladığı alanın hemen dışında 1 delik "
+"(toplam 4)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:115
+msgid ""
+"120A breaker: 1 hole directly underneath each device mounting hole (2x "
+"total), 1 hole just outside the device footprint near each mounting hole (2x"
+" total)"
+msgstr ""
+"120A kesici: Her cihaz montaj deliğinin hemen altında 1 delik (toplam 2), "
+"her montaj deliğinin yakınında cihazın kapladığı alanın hemen dışında 1 "
+"delik (toplam 2)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:117
+msgid ""
+"Remove components and drill holes. Using a \"rocking\" or \"peeling\" motion"
+" can often help remove components from recloseable fastener without removing"
+" the fastener adhesive."
+msgstr ""
+"Bileşenleri kaldırın ve delikleri delin. \"Sallama\" veya \"soyma\" hareketi"
+" kullanmak, bileşenleri bandın yapışkanını sökmeden çıkarmaya çoğu zaman "
+"yardımcı olur."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:118
+msgid ""
+"Place the components back down on the boards. You may wish to wait to "
+"actually secure components with cable ties until wiring is complete. Some "
+"cable ties may be able to double as wire management."
+msgstr ""
+"Bileşenleri panellerin üzerine geri yerleştirin. Bileşenleri kablo "
+"bağlarıyla gerçekten sabitlemek için kablolama bitene kadar beklemek "
+"isteyebilirsiniz. Bazı kablo bağları aynı zamanda kablo düzenlemesi için de "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:121
+msgid "CAN Bus connections - SPARK MAXes"
+msgstr "CAN Bus bağlantıları - SPARK MAX'ler"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:123
+msgid ""
+"A pair of images, one showing a single CAN bus connection between SPARK MAX "
+"controllers and one showing a full robot control system with annotations for"
+" the CAN chain order."
+msgstr ""
+"İki görsel: biri SPARK MAX sürücüleri arasındaki tek bir CAN bus "
+"bağlantısını, diğeri CAN zinciri sırası notlarıyla eksiksiz bir robot "
+"kontrol sistemini gösteriyor."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:126
+msgid ""
+"Requires: SPARK MAX CAN Cables and Cable retention clips (found in SPARK MAX"
+" boxes)"
+msgstr ""
+"Gerekenler: SPARK MAX CAN Kabloları ve kablo sabitleme klipsleri (SPARK MAX "
+"kutularında bulunur)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:128
+msgid ""
+"The SPARK MAX controllers and PDH will communicate with the roboRIO over "
+"CAN. Connect the SPARK MAX CAN cables in a chain, skipping the 2nd "
+"controller and coming back to it, as shown by the red arrows."
+msgstr ""
+"SPARK MAX sürücüleri ve PDH, roboRIO ile CAN üzerinden haberleşecektir. "
+"Kırmızı oklarla gösterildiği gibi, SPARK MAX CAN kablolarını 2. sürücüyü "
+"atlayıp sonra ona geri dönerek bir zincir hâlinde bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:132
+msgid ""
+"Starting with the roboRIO, insert a SPARK MAX CAN Cable into the first and "
+"**third** SPARK MAX. In order for the included wires to reach, we'll skip "
+"the second SPARK MAX for now."
+msgstr ""
+"roboRIO'dan başlayarak birinci ve **üçüncü** SPARK MAX'e birer SPARK MAX CAN"
+" kablosu takın. Kabloların yetişmesi için şimdilik ikinci SPARK MAX'i "
+"atlayacağız."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:133
+msgid ""
+"Take either end of the cable from the 1st SPARK MAX and connect to the "
+"matching cable from the 3rd SPARK MAX."
+msgstr ""
+"1. SPARK MAX'teki kablonun uçlarından birini alın ve 3. SPARK MAX'teki "
+"eşleşen kabloya bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:134
+msgid ""
+"Secure the connection by placing a Cable retention clip over the joined "
+"connectors."
+msgstr ""
+"Birleştirilen konnektörlerin üzerine bir kablo sabitleme klipsi takarak "
+"bağlantıyı sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:135
+msgid ""
+"Insert a CAN Cable into the 4th SPARK MAX. Using the remaining end from the "
+"3rd SPARK MAX, connect to the 4th SPARK MAX and secure with a retention "
+"clip."
+msgstr ""
+"4. SPARK MAX'e bir CAN kablosu takın. 3. SPARK MAX'teki kalan ucu kullanarak"
+" 4. SPARK MAX'e bağlayın ve bir sabitleme klipsiyle sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:136
+msgid ""
+"Continue down the line until the 5th (6th if wiring the extra controller) "
+"SPARK MAX is connected to the chain."
+msgstr ""
+"5. (fazladan sürücüyü de kabloluyorsanız 6.) SPARK MAX zincire bağlanana "
+"kadar sırayla devam edin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:137
+msgid ""
+"Insert a CAN Cable into the 2nd SPARK MAX. Connect the last SPARK MAX in the"
+" chain to the 2nd SPARK MAX and secure with a clip."
+msgstr ""
+"2. SPARK MAX'e bir CAN kablosu takın. Zincirdeki son SPARK MAX'i 2. SPARK "
+"MAX'e bağlayın ve bir klipsle sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:138
+msgid ""
+"You should now have a chain that connects all the SPARK MAX controllers "
+"together with a free end connected to each of the 2 SPARK MAXes closest to "
+"the roboRIO."
+msgstr ""
+"Artık tüm SPARK MAX sürücülerini birbirine bağlayan ve roboRIO'ya en yakın 2"
+" SPARK MAX'in her birine bağlı birer boş ucu olan bir zinciriniz olmalıdır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:139
+msgid ""
+"You may want to use cable ties to organize the extra CAN wire before moving "
+"on."
+msgstr ""
+"Devam etmeden önce fazla CAN kablosunu düzenlemek için kablo bağları "
+"kullanmak isteyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:142
+msgid "CAN Bus connections - PDH and roboRIO"
+msgstr "CAN Bus bağlantıları - PDH ve roboRIO"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:144
+msgid ""
+"A pair of images. One showing a CAN bus connection to a roboRIO and one "
+"showing a connection to a PDH."
+msgstr ""
+"İki görsel: biri roboRIO'ya bir CAN bus bağlantısını, diğeri PDH'ye bir "
+"bağlantıyı gösteriyor."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:147
+msgid "Requires: Wire cutters, wire stripper (22 AWG)"
+msgstr "Gerekenler: Kablo kesici, kablo soyucu (22 AWG)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:149
+msgid ""
+"Connect one free end of the CAN bus chain to the PDH and the other to the "
+"roboRIO."
+msgstr ""
+"CAN bus zincirinin boş uçlarından birini PDH'ye, diğerini roboRIO'ya "
+"bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:153
+msgid ""
+"Locate the free end of the CAN cable connected to the SPARK MAX closest to "
+"the roboRIO. Cut off the connector and strip 5/16 in. (~8 mm) of both the "
+"yellow and green wire."
+msgstr ""
+"roboRIO'ya en yakın SPARK MAX'e bağlı CAN kablosunun boş ucunu bulun. "
+"Konnektörü kesin ve hem sarı hem de yeşil kablonun 5/16 inç (~8 mm) "
+"yalıtımını soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:154
+msgid ""
+"Insert each wire into the corresponding terminal on the roboRIO by holding "
+"down the white button with a fingernail or screw driver while inserting the "
+"wire. Give the wire a sharp tug to ensure it has been inserted properly."
+msgstr ""
+"Her kabloyu, bir tırnak veya tornavida ile beyaz düğmeyi basılı tutarken "
+"roboRIO üzerindeki ilgili terminale sokun. Düzgün takıldığından emin olmak "
+"için kabloyu sertçe çekin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:155
+msgid ""
+"Locate the remaining free end of the CAN chain (attached to the 2nd SPARK "
+"MAX from the roboRIO). Cut off the connector and strip 3/8 in. (~9 mm) of "
+"both the yellow and green wire."
+msgstr ""
+"CAN zincirinin kalan boş ucunu bulun (roboRIO'dan itibaren 2. SPARK MAX'e "
+"bağlı olan). Konnektörü kesin ve hem sarı hem de yeşil kablonun 3/8 inç (~9 "
+"mm) yalıtımını soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:156
+msgid ""
+"Insert each wire into either matching colored terminal of the PDH by either "
+"depressing the button or opening the latch (depending on PDH version)."
+msgstr ""
+"Her kabloyu, düğmeye basarak veya kilidi açarak (PDH sürümüne bağlı olarak) "
+"PDH'nin aynı renkteki terminallerinden birine sokun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:157
+msgid ""
+"Ensure the PDH CAN termination switch (labeled \"TERM\" and located next to "
+"the CAN terminals) is set to ON. If not, adjust with a small screw driver."
+msgstr ""
+"PDH CAN sonlandırma anahtarının (\"TERM\" etiketli ve CAN terminallerinin "
+"yanında bulunur) ON konumunda olduğundan emin olun. Değilse küçük bir "
+"tornavidayla ayarlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:160
+msgid "Attach Robot Side Battery Connector"
+msgstr "Robot Tarafı Akü Konektörünü Takın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:162
+msgid ""
+"Highlights the location of the terminal lugs on the PDH and circuit breaker."
+msgstr ""
+"PDH ve devre kesici üzerindeki terminal pabuçlarının konumunu vurgular."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:165
+msgid ""
+"Requires: Battery Connector, 1x 6 AWG (16 :math:`mm^2`) terminal lugs, "
+"7/16\" (11 mm) Box end"
+msgstr ""
+"Gerekenler: Akü konnektörü, 1 adet 6 AWG (16 :math:`mm^2`) kablo pabucu, "
+"7/16\" (11 mm) yıldız anahtar"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:167
+msgid ""
+"Attach the red wire from the battery connector to the main breaker using a "
+"terminal lug and attach the black side to the power input of the PDH."
+msgstr ""
+"Akü konnektöründen gelen kırmızı kabloyu bir kablo pabucuyla ana kesiciye, "
+"siyah tarafı ise PDH'nin güç girişine bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:171
+msgid ""
+"Attach terminal lug to positive (red) wire of battery connector. Strip .75\""
+" off the black wire."
+msgstr ""
+"Terminal pabucunu akü konektörünün pozitif (kırmızı) kablosuna takın. Siyah "
+"kablonun ucundan .75\" soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:172
+msgid ""
+"Lift the lever above the black main power input terminal on the PDH until it"
+" clicks into place. Insert the wire. Pull the lever down to secure the wire."
+msgstr ""
+"PDH üzerindeki siyah ana güç giriş terminalinin üstündeki kolu, yerine "
+"oturup tık sesi çıkarana kadar kaldırın. Kabloyu takın. Kabloyu sabitlemek "
+"için kolu aşağı indirin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:173
+msgid ""
+"Using a 7/16\" (11 mm) box end wrench, remove the nut on the \"Batt\" side "
+"of the main breaker and secure the positive terminal of the battery "
+"connector"
+msgstr ""
+"7/16\" (11 mm) yıldız anahtar kullanarak ana devre kesicinin \"Batt\" "
+"tarafındaki somunu çıkarın ve akü konektörünün pozitif terminalini "
+"sabitleyin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:177
+msgid "Wire Breaker to Power Distribution"
+msgstr "Devre Kesiciyi Güç Dağıtımına Bağlayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:179
+msgid "Show the circuit breaker wired to the PDH."
+msgstr "PDH'ye bağlanmış devre kesiciyi gösterir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:183
+msgid ""
+"Requires: 6 AWG (16 :math:`mm^2`) red wire, 1x 6 AWG (16 :math:`mm^2`) "
+"terminal lugs, 7/16\" (11 mm) wrench"
+msgstr ""
+"Gerekenler: 6 AWG (16 :math:`mm^2`) kırmızı kablo, 1x 6 AWG (16 "
+":math:`mm^2`) terminal pabucu, 7/16\" (11 mm) anahtar"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:185
+msgid ""
+"Connect 6AWG wire between the second terminal of the 120A circuit breaker "
+"and the red power input of the PDH"
+msgstr ""
+"120A devre kesicinin ikinci terminali ile PDH'nin kırmızı güç girişi arasına"
+" 6 AWG kablo bağlayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:189
+msgid ""
+"Secure one terminal lug to the end of the 6 AWG (16 :math:`mm^2`) red wire."
+msgstr ""
+"6 AWG (16 :math:`mm^2`) kırmızı kablonun ucuna bir kablo pabucu sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:190
+msgid ""
+"Using the 7/16\" (11 mm) wrench, remove the nut from the \"AUX\" side of the"
+" 120A main breaker and place the terminal over the stud."
+msgstr ""
+"7/16\" (11 mm) anahtarı kullanarak 120A ana kesicinin \"AUX\" tarafındaki "
+"somunu çıkarın ve pabucu saplamanın üzerine yerleştirin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:191
+msgid ""
+"Loosely secure the nut (you may wish to remove it shortly to cut and strip "
+"the other end of the wire). Measure out the length of wire required to reach"
+" the positive terminal of the PDH."
+msgstr ""
+"Somunu gevşek şekilde takın (kablonun diğer ucunu kesip soymak için kısa "
+"süre sonra çıkarmak isteyebilirsiniz). PDH'nin pozitif terminaline ulaşmak "
+"için gereken kablo uzunluğunu ölçün."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:192
+msgid "Cut and strip the other end of the red wire."
+msgstr "Kırmızı kablonun diğer ucunu kesin ve soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:193
+msgid ""
+"Using the 7/16\" (11 mm) wrench, secure the wire to the \"AUX\" side of the "
+"120A main breaker."
+msgstr ""
+"7/16\" (11 mm) anahtarı kullanarak kabloyu 120A ana devre kesicinin \"AUX\" "
+"tarafına sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:194
+msgid ""
+"Lift the lever on the positive (red) input terminal of the PDH, insert the "
+"wire, then close the terminal."
+msgstr ""
+"PDH'nin pozitif (kırmızı) giriş terminalindeki kolu kaldırın, kabloyu takın "
+"ve ardından terminali kapatın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:198
+msgid "Insulate power connections"
+msgstr "Güç bağlantılarını yalıtın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:200
+msgid "Putting tape around the connectors to insulate them."
+msgstr "Konektörleri yalıtmak için etraflarına bant sarılması."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:203
+msgid "Requires: Electrical tape"
+msgstr "Gerekenler: Elektrik bandı"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:205
+msgid ""
+"Using electrical tape, insulate the two connections to the 120A breaker."
+msgstr ""
+"Elektrik bandı kullanarak 120A devre kesiciye yapılan iki bağlantıyı "
+"yalıtın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:209
+msgid "roboRIO Power"
+msgstr "roboRIO Gücü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:211
+msgid "Power coming from the PDH to the roboRIO."
+msgstr "PDH'den roboRIO'ya gelen güç."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:214
+msgid "Power going into the roboRIO."
+msgstr "roboRIO'ya giren güç."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:217
+msgid ""
+"Requires: 10A mini fuse, Wire stripper, very small flat screwdriver, 18 AWG "
+"(1 :math:`mm^2`) Red and Black"
+msgstr ""
+"Gerekenler: 10A mini sigorta, kablo soyucu, çok küçük düz uçlu tornavida, 18"
+" AWG (1 :math:`mm^2`) kırmızı ve siyah kablo"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:219
+msgid ""
+"Using 18AWG wire, connect a non-switchable fused channel of the PDH (20-22) "
+"with a 10A fuse to the power connector of the roboRIO"
+msgstr ""
+"18 AWG kablo kullanarak PDH'nin anahtarlanamayan sigortalı kanallarından "
+"birini (20-22) 10A sigortayla roboRIO'nun güç konnektörüne bağlayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:223
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:254
+msgid ""
+"Insert the 10A fuse into the PDH in one of the non-switchable fused channels"
+" (20-22)."
+msgstr ""
+"10A sigortayı PDH'de anahtarlanamayan sigortalı kanallardan birine (20-22) "
+"takın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:224
+msgid ""
+"Strip ~5/16\" (~8 mm) on both the red and black 18 AWG (1 :math:`mm^2`) wire"
+" and connect to the corresponding terminals on the PDH channel where the "
+"fuse was installed"
+msgstr ""
+"18 AWG (1 :math:`mm^2`) kırmızı ve siyah kabloların ikisini de ~5/16\" (~8 "
+"mm) soyun ve sigortanın takıldığı PDH kanalındaki ilgili terminallere "
+"bağlayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:225
+msgid ""
+"Measure the required length to reach the power input on the roboRIO. Take "
+"care to leave enough length to route the wires around any other components "
+"such as the battery and to allow for any strain relief or cable management."
+msgstr ""
+"roboRIO'daki güç girişine ulaşmak için gerekli uzunluğu ölçün. Kabloları akü"
+" gibi diğer bileşenlerin etrafından dolaştırmak ve herhangi bir gerilim "
+"azaltma veya kablo yönetimine izin vermek için yeterli uzunluk bırakmaya "
+"özen gösterin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:226
+msgid "Cut and strip the wire."
+msgstr "Kabloyu kesin ve soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:227
+msgid ""
+"Using a very small flat screwdriver connect the wires to the power input "
+"connector of the roboRIO (red to V, black to C). Also make sure that the "
+"power connector is screwed down securely to the roboRIO."
+msgstr ""
+"Çok küçük bir düz tornavida kullanarak kabloları roboRIO'nun güç girişi "
+"konektörüne bağlayın (kırmızı V'ye, siyah C'ye). Ayrıca güç konektörünün "
+"roboRIO'ya güvenli bir şekilde vidalandığından emin olun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:231
+msgid "Pause"
+msgstr "Ara"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:233
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:332
+msgid "Giant red stop sign."
+msgstr "Dev kırmızı dur işareti."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:236
+msgid ""
+"If you are preparing the wiring outside the robot, pause at this point. The "
+"remaining wiring must be completed after the boards are installed on the "
+"robot."
+msgstr ""
+"Kablolamayı robotun dışında hazırlıyorsanız bu noktada ara verin. Kalan "
+"kablolama, paneller robota takıldıktan sonra tamamlanmalıdır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:240
+msgid "Radio Power"
+msgstr "Radyo Gücü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:242
+msgid "Power going from the PDH to the radio."
+msgstr "PDH'den telsize giden güç."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:245
+msgid "Power going into the radio."
+msgstr "Telsize giren güç."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:248
+msgid ""
+"Requires: Wire stripper, small flat screwdriver (optional), 18 AWG (1 "
+":math:`mm^2`) red and black wire:"
+msgstr ""
+"Gerekenler: Kablo soyucu, küçük düz tornavida (isteğe bağlı), 18 AWG (1 "
+":math:`mm^2`) kırmızı ve siyah kablo:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:250
+msgid ""
+"Using 18AWG wire, connect a non-switchable fused channel (20-22) with a 10A "
+"fuse to the power input of the VH-109 radio."
+msgstr ""
+"18 AWG kablo kullanarak anahtarlanamayan sigortalı kanallardan birini "
+"(20-22) 10A sigortayla VH-109 telsizinin güç girişine bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:255
+msgid ""
+"Strip ~5/16\" (~8 mm) on the end of the red and black 18 AWG (1 "
+":math:`mm^2`) wire and connect the wire to the corresponding terminals on "
+"the PDH."
+msgstr ""
+"18 AWG (1 :math:`mm^2`) kırmızı ve siyah kablonun ucunu ~5/16\" (~8 mm) "
+"soyun ve kabloyu PDH üzerindeki ilgili terminallere bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:256
+msgid ""
+"Measure the length required to reach the power input terminals on the VH-109"
+" radio. Take care to leave enough length to route the wires along the robot "
+"(not just dangling in the air) and to allow for any strain relief or cable "
+"management."
+msgstr ""
+"VH-109 telsizinin güç giriş terminallerine ulaşmak için gereken uzunluğu "
+"ölçün. Kabloları robot boyunca yönlendirebilmek (havada sarkmaması için) ve "
+"gerilim azaltma ya da kablo düzenlemesine yer bırakmak için yeterli uzunluk "
+"bırakmaya dikkat edin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:257
+msgid "Cut and strip ~5/16\" (~8 mm) from the end of the wire."
+msgstr "Kablonun ucundan ~5/16\" (~8 mm) kesin ve soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:258
+msgid ""
+"Use a finger or small screw driver to hold down the button on each VH-109 "
+"power input terminal while inserting the corresponding wire."
+msgstr ""
+"İlgili kabloyu takarken her VH-109 güç giriş terminalindeki düğmeyi bir "
+"parmakla veya küçük bir tornavidayla basılı tutun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:262
+msgid "Ethernet Cables"
+msgstr "Ethernet Kabloları"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:264
+msgid "Picture of the KitBot showing radio ethernet cable with PoE injector."
+msgstr ""
+"Telsiz Ethernet kablosunu PoE enjektörüyle birlikte gösteren KitBot "
+"fotoğrafı."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:267
+msgid "Requires: 1x Ethernet cable, (Optional) 1x REV PoE injector or similar"
+msgstr ""
+"Gerekenler: 1 adet Ethernet kablosu, (İsteğe bağlı) 1 adet REV PoE enjektörü"
+" veya benzeri"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:269
+msgid ""
+"Connect an Ethernet cable from the RJ45 (Ethernet) socket of the roboRIO to "
+"the socket of the REV PoE injector. Either remove or individually insulate "
+"the red and black power wires of the injector (the injector is not long "
+"enough to reach the PDH with the KitBot wiring layout). Connect the plug end"
+" of the REV PoE injector into the port on the VH-109 labeled RIO."
+msgstr ""
+"roboRIO'nun RJ45 (Ethernet) soketinden REV PoE enjektörünün soketine bir "
+"Ethernet kablosu bağlayın. Enjektörün kırmızı ve siyah güç kablolarını ya "
+"çıkarın ya da tek tek yalıtın (KitBot kablolama yerleşiminde enjektör PDH'ye"
+" yetişecek kadar uzun değildir). REV PoE enjektörünün fiş ucunu VH-109 "
+"üzerindeki RIO etiketli porta takın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:273
+msgid ""
+"Picture of the KitBot showing radio ethernet cable plugged into VH-109 AUX "
+"port."
+msgstr ""
+"Telsiz Ethernet kablosunun VH-109 AUX portuna takılı olduğunu gösteren "
+"KitBot fotoğrafı."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:276
+msgid ""
+"Connect an Ethernet cable from the RJ45 (Ethernet) socket of the roboRIO to "
+"the port on the VH-109 radio labeled AUX2. The corresponding DIP switch on "
+"the radio must be in the off (default) position."
+msgstr ""
+"roboRIO'nun RJ45 (Ethernet) soketinden VH-109 telsizinin AUX2 etiketli "
+"portuna bir Ethernet kablosu bağlayın. Telsizdeki ilgili DIP anahtarı kapalı"
+" (varsayılan) konumda olmalıdır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:280
+msgid "Robot Signal Light"
+msgstr "Robot Sinyal Işığı"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:282
+msgid "Robot Signal Light (rsl) wiring from roboRIO to RSL"
+msgstr "roboRIO'dan RSL'ye Robot Sinyal Işığı (RSL) kablolaması"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:285
+msgid ""
+"Requires: Wire stripper, 2 pin cable with Molex jacket from Molex box, Robot"
+" Signal Light, 18 AWG (1 :math:`mm^2`) red wire, very small flat screwdriver"
+msgstr ""
+"Gerekenler: Kablo soyucu, Molex kutusundan Molex kılıflı 2 pinli kablo, "
+"Robot Sinyal Işığı, 18 AWG (1 :math:`mm^2`) kırmızı kablo, çok küçük düz "
+"tornavida"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:287
+msgid ""
+"Using the 2 Pin Molex cable, connect the roboRIO RSL port to 2 terminals of "
+"the RSL (black wire in the middle) and using 18AWG red wire, jumper the "
+"outside two ports together."
+msgstr ""
+"2 pinli Molex kablosunu kullanarak roboRIO RSL portunu RSL'nin 2 terminaline"
+" bağlayın (siyah kablo ortada) ve 18 AWG kırmızı kabloyla dıştaki iki portu "
+"birbirine köprüleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:291
+msgid ""
+"Using a small flat screwdriver, ensure the terminals of the RSL wiring "
+"connector are open."
+msgstr ""
+"Küçük bir düz tornavidayla RSL kablo konnektörünün terminallerinin açık "
+"olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:292
+msgid ""
+"Take the loose end of the 2 pin cable (or cut off one connector if both ends"
+" have connectors) and insert the black wire into the center, \"N\" terminal "
+"and tighten the terminal."
+msgstr ""
+"2 pinli kablonun boş ucunu alın (her iki ucunda da konnektör varsa birini "
+"kesin), siyah kabloyu ortadaki \"N\" terminaline sokun ve terminali sıkın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:293
+msgid ""
+"Strip the 18 AWG (1 :math:`mm^2`) red wire and insert into the \"La\" "
+"terminal and tighten the terminal."
+msgstr ""
+"18 AWG (1 :math:`mm^2`) kırmızı kabloyu soyun ve \"La\" terminaline "
+"yerleştirin ve terminali sıkın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:294
+msgid ""
+"Cut and strip the other end of the 18 AWG (1 :math:`mm^2`) wire to insert "
+"into the \"Lb\" terminal"
+msgstr ""
+"\"Lb\" terminaline eklemek için 18 AWG (1 :math:`mm^2`)kablosunun diğer "
+"ucunu kesin ve sıyırın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:295
+msgid ""
+"Insert the red wire from the two pin cable into the \"Lb\" terminal with the"
+" 18 AWG (1 :math:`mm^2`) red wire and tighten the terminal."
+msgstr ""
+"İki pinli kablodaki kırmızı teli, 18 AWG (1 :math:`mm^2`) kırmızı kabloyla "
+"birlikte \"Lb\" terminaline yerleştirin ve terminali sıkın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:296
+msgid ""
+"Connect the two-pin connector to the RSL port on the roboRIO. The black wire"
+" should be closest to the outside of the roboRIO."
+msgstr ""
+"İki pimli konektörü roboRIO üzerindeki RSL bağlantı noktasına bağlayın. "
+"Siyah kablo, roboRIO'nun dışına en yakın olmalıdır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:300
+msgid "Circuit Breakers"
+msgstr "Devre Kesiciler"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:302
+msgid "Installing 40A breakers in the PDP."
+msgstr "PDP'ye 40A devre kesicilerin takılması."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:305
+msgid "Requires: 6x 40A circuit breakers"
+msgstr "Gerekenler: 6 adet 40A devre kesici"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:307
+msgid ""
+"Insert 40-amp Circuit Breakers into the positions on the PDH corresponding "
+"with the Wago connectors the motor controllers are connected to. Note that "
+"the white graphic indicates which breakers are associated with which "
+"terminal pairs."
+msgstr ""
+"40 amperlik devre kesicileri, PDH üzerinde motor sürücülerinin bağlı olduğu "
+"Wago konektörlerine karşılık gelen konumlara takın. Hangi devre kesicinin "
+"hangi terminal çiftiyle ilişkili olduğunu beyaz grafiğin gösterdiğine dikkat"
+" edin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:311
+msgid "Motor Power"
+msgstr "Motor Gücü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:313
+msgid "Connecting power from the motor to the motor controller."
+msgstr "Motordan gelen gücü motor sürücüsüne bağlama."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:316
+msgid "Requires: Wire stripper, 12x Wago 221 terminals, 12AWG wire"
+msgstr "Gerekenler: Kablo soyucu, 12 adet Wago 221 terminali, 12 AWG kablo"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:318
+msgid ""
+"For each motor, use the Wago 221 terminals to connect the output of the "
+"motor controller to the motor. Note that for the roller motor, an additional"
+" intermediate connection is recommended in order to have the necessary "
+"length to route the wire safely along robot elements."
+msgstr ""
+"Her motor için, motor sürücüsünün çıkışını motora bağlamak üzere Wago 221 "
+"terminallerini kullanın. Silindir (roller) motoru için, kabloyu robot "
+"elemanları boyunca güvenle yönlendirmeye yetecek uzunluğu sağlamak amacıyla "
+"ek bir ara bağlantı yapılması önerilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:322
+msgid ""
+"Using the print on the side of the 221 connector (upper left image) as a "
+"guide, strip 11mm from the end of one wire."
+msgstr ""
+"221 konnektörünün yanındaki baskıyı (sol üst görsel) kılavuz olarak "
+"kullanarak bir kablonun ucundan 11 mm soyun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:323
+msgid ""
+"Lift the orange lever of the 221 connector until it latches up, then insert "
+"the wire fully into the terminal. Flip the lever back down."
+msgstr ""
+"221 konnektörünün turuncu kolunu yukarıda kilitlenene kadar kaldırın, "
+"ardından kabloyu terminale sonuna kadar sokun. Kolu geri indirin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:324
+msgid ""
+"Using the inspection window on the bottom of the connector, check that the "
+"wire is fully inserted by verifying the wire is visible beyond the metal "
+"funnel of the terminal."
+msgstr ""
+"Konnektörün altındaki inceleme penceresini kullanarak, kablonun terminalin "
+"metal hunisinin ötesinde göründüğünü doğrulayıp kablonun tamamen takıldığını"
+" kontrol edin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:325
+msgid ""
+"Repeat this process to connect each drivetrain CIM motor to a motor "
+"controller output, red-to-red, black-to-black."
+msgstr ""
+"Her drivetrain CIM motorunu bir motor sürücüsü çıkışına kırmızı-kırmızıya, "
+"siyah-siyaha bağlamak için bu işlemi tekrarlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:326
+msgid ""
+"For the roller motor, it is recommended to use 12AWG wire as an extension. "
+"Attach 12AWG wire to the motor wires, then run the wire along robot "
+"components until you reach the motor controller. Cut and strip the 12AWG "
+"extension wire and secure to the motor controller output."
+msgstr ""
+"Silindir (roller) motoru için uzatma olarak 12 AWG kablo kullanılması "
+"önerilir. 12 AWG kabloyu motor kablolarına bağlayın, ardından kabloyu motor "
+"sürücüsüne ulaşana kadar robot bileşenleri boyunca yönlendirin. 12 AWG "
+"uzatma kablosunu kesip soyun ve motor sürücüsü çıkışına sabitleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:330
+msgid "STOP"
+msgstr "DUR"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:335
+msgid ""
+"Before plugging in the battery, make sure all connections have been made "
+"with the proper polarity. Ideally have someone that did not wire the robot "
+"check to make sure all connections are correct."
+msgstr ""
+"Aküyü takmadan önce tüm bağlantıların doğru kutuplarla (polarite) "
+"yapıldığından emin olun. İdeal olarak, robotun kablolamasını yapmamış "
+"birinin tüm bağlantıların doğru olduğunu kontrol etmesini sağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:337
+msgid ""
+"Start with the battery and verify that the red wire is connected to the "
+"positive terminal"
+msgstr ""
+"Akü ile başlayın ve kırmızı kablonun pozitif terminale bağlı olduğunu "
+"doğrulayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:338
+msgid ""
+"Check that the red wire passes through the main breaker and to the + "
+"terminal of the PDH and that the black wire travels directly to the - "
+"terminal."
+msgstr ""
+"Kırmızı kablonun ana kesiciden geçerek PDH'nin + terminaline gittiğini, "
+"siyah kablonun ise doğrudan - terminaline gittiğini kontrol edin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:339
+msgid ""
+"For each motor controller, verify that the red wire goes from the red PDH "
+"terminal to the V+ terminal on the motor controller (not M+!!!!)"
+msgstr ""
+"Her motor sürücüsü için kırmızı kablonun kırmızı PDH terminalinden motor "
+"sürücüsünün V+ terminaline gittiğini doğrulayın (M+'ya değil!!!!)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:340
+msgid ""
+"For each non-motor controller device, verify that the red wire runs from a "
+"red terminal on the PD and connects to a red terminal or terminal labeled + "
+"or V on the component."
+msgstr ""
+"Motor sürücüsü olmayan her cihaz için kırmızı kablonun PD üzerindeki kırmızı"
+" bir terminalden çıkıp bileşendeki kırmızı ya da + veya V etiketli bir "
+"terminale bağlandığını doğrulayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:342
+msgid ""
+"It is also recommended to put the robot on blocks so the wheels are off the "
+"ground before proceeding. This will prevent any unexpected movement from "
+"becoming dangerous."
+msgstr ""
+"Devam etmeden önce tekerleklerin yerden kalkması için robotu blokların "
+"üzerine koymanız da önerilir. Bu, herhangi bir beklenmedik hareketin "
+"tehlikeli hale gelmesini önleyecektir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:345
+msgid "Manage Wires"
+msgstr "Kabloları Yönetin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:349
+msgid "Requires: Zip ties"
+msgstr "Gerekenler: Kablo bağları (zip tie)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:351
+msgid ""
+"Now may be a good time to add a few zip ties to manage some of the wires "
+"before proceeding. This will help keep the robot wiring neat and protected. "
+"Secure wires to robot components to make them less likely to be caught and "
+"pulled by other robots, or when performing robot maintenance. Make sure "
+"wires are not pulled too tight (don't put any strain on connection points) "
+"and that they do not have enough slack to reach moving components (such as "
+"drivetrain belts) while the robot is operating."
+msgstr ""
+"Devam etmeden önce bazı kabloları düzenlemek için birkaç kablo bağı "
+"eklemenin tam zamanı olabilir. Bu, robot kablolamasını düzenli ve korunaklı "
+"tutmaya yardımcı olur. Kabloları, diğer robotlar tarafından veya robot "
+"bakımı sırasında takılıp çekilme olasılığını azaltmak için robot "
+"bileşenlerine sabitleyin. Kabloların çok gergin olmadığından (bağlantı "
+"noktalarına yük bindirmeyin) ve robot çalışırken hareketli bileşenlere (ör. "
+"drivetrain kayışları) ulaşacak kadar gevşek olmadığından emin olun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:354
+msgid "Connect Battery"
+msgstr "Aküyü Bağlayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:356
+msgid ""
+"Connect the battery to the robot side of the Anderson connector. Power on "
+"the robot by moving the lever on the top of the 120A main breaker into the "
+"ridge on the top of the housing."
+msgstr ""
+"Aküyü Anderson konektörünün robot tarafına bağlayın. 120A ana devre "
+"kesicinin üstündeki kolu muhafazanın üst kısmındaki çıkıntıya doğru hareket "
+"ettirerek robotu çalıştırın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:358
+msgid ""
+"If stuff blinks, you probably did it right. If you hear any clicking, or see"
+" any smoke, power the system off immediately, clicking is likely the sound "
+"of circuit breakers tripping."
+msgstr ""
+"Bir şeyler yanıp sönüyorsa büyük olasılıkla doğru yapmışsınızdır. Herhangi "
+"bir tıklama sesi duyarsanız veya duman görürseniz sistemin gücünü derhal "
+"kesin; tıklama sesi büyük olasılıkla devre kesicilerin atmasının sesidir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:360
+msgid ""
+"Before moving on, if using SPARK MAX controllers, there is one more "
+"configuration step to complete. The SPARK MAX motor controllers are "
+"configured to control a brushless motor by default. You can verify this by "
+"checking that the light on the controller is blinking either cyan or magenta"
+" (indicating brushless brake or brushless coast respectively). To change to "
+"brushed mode, press and hold the mode button for 3-4 seconds until the "
+"status LED changes color. The LED should change to either blue or yellow, "
+"indicating that the controller is in brushed mode (brake or coast "
+"respectively). To change the brake or coast mode, which controls how quickly"
+" the motor slows down when a neutral signal is applied, press the mode "
+"button briefly."
+msgstr ""
+"Devam etmeden önce, SPARK MAX sürücüleri kullanıyorsanız tamamlanması "
+"gereken bir yapılandırma adımı daha vardır. SPARK MAX motor sürücüleri "
+"varsayılan olarak fırçasız motoru kontrol edecek şekilde yapılandırılmıştır."
+" Bunu, sürücü üzerindeki ışığın camgöbeği veya eflatun renkte yanıp "
+"söndüğünü kontrol ederek doğrulayabilirsiniz (sırasıyla fırçasız fren veya "
+"fırçasız serbest dönüş modunu gösterir). Fırçalı moda geçmek için durum "
+"LED'inin rengi değişene kadar mod düğmesini 3-4 saniye basılı tutun. LED "
+"mavi veya sarıya dönmelidir; bu, sürücünün fırçalı modda (sırasıyla fren "
+"veya serbest dönüş) olduğunu gösterir. Nötr sinyal uygulandığında motorun ne"
+" kadar hızlı yavaşlayacağını belirleyen fren veya serbest dönüş modunu "
+"değiştirmek için mod düğmesine kısaca basın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:362
+msgid ""
+"For more information on the SPARK MAX motor controllers, including how to "
+"test your motors/controllers without writing any code by using the REV "
+"Hardware Client, see the `SPARK MAX Quickstart guide "
+"<https://docs.revrobotics.com/brushless/spark-max/gs>`__."
+msgstr ""
+"REV Hardware Client kullanarak hiç kod yazmadan motorlarınızı/sürücülerinizi"
+" nasıl test edeceğiniz dahil, SPARK MAX motor sürücüleri hakkında daha fazla"
+" bilgi için `SPARK MAX Hızlı Başlangıç kılavuzuna "
+"<https://docs.revrobotics.com/brushless/spark-max/gs>`__ bakın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:364
+msgid ""
+"From here, you should continue on to install software and configure your "
+"radio and roboRIO, then load up the provided KitBot code."
+msgstr ""
+"Buradan sonra yazılımı kurmaya, telsizinizi ve roboRIO'nuzu yapılandırmaya, "
+"ardından verilen KitBot kodunu yüklemeye devam etmelisiniz."

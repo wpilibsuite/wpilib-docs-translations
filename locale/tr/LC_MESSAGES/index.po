@@ -3,16 +3,317 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
+# Duru Ünlü <aodunlu@gmail.com>, 2020
+# ceren oktemer <ceren.oktemer@gmail.com>, 2020
+# Ece Yiğit, 2022
+# Lal Serdaroğlu, 2023
+# Eylul Bakkal, 2024
+# Baran Mutaf, 2024
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 01:59+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/index.rst:330
+msgid "Zero to Robot"
+msgstr "Sıfırdan Robota"
+
+#: ../../wpilib-docs/source/index.rst:342
+msgid "Control System Overviews"
+msgstr "Kontrol Sistemine Genel Bakış"
+
+#: ../../wpilib-docs/source/index.rst:350
+msgid "Programming Basics"
+msgstr "Programlama Temelleri"
+
+#: ../../wpilib-docs/source/index.rst:367
+msgid "WPILib Java API Docs"
+msgstr "WPILib Java API Dokümanları"
+
+#: ../../wpilib-docs/source/index.rst:367
+msgid "WPILib C++ API Docs"
+msgstr "WPILib C++ API Dokümanları"
+
+#: ../../wpilib-docs/source/index.rst:367
+msgid "WPILib Python API Docs"
+msgstr "WPILib Python API Dokümanları"
+
+#: ../../wpilib-docs/source/index.rst:367
+msgid "API Docs"
+msgstr "API Dokümanları"
+
+#: ../../wpilib-docs/source/index.rst:376
+msgid "Software Tools"
+msgstr "Yazılım araçları"
+
+#: ../../wpilib-docs/source/index.rst:386
+msgid "Advanced Programming"
+msgstr "Gelişmiş Programlama"
+
+#: ../../wpilib-docs/source/index.rst:401
+msgid "Examples and Tutorials"
+msgstr "Örnekler ve Eğitimler"
+
+#: ../../wpilib-docs/source/index.rst:409
+msgid "Hardware"
+msgstr "Donanım"
+
+#: ../../wpilib-docs/source/index.rst:418
+msgid "Romi and XRP Support"
+msgstr "Romi ve XRP Desteği"
+
+#: ../../wpilib-docs/source/index.rst:426
+msgid "Robot Networking"
+msgstr "Robot Ağ Bağlantıları"
+
+#: ../../wpilib-docs/source/index.rst:434
+msgid "Contributing"
+msgstr "Katkıda Bulunma"
+
+#: ../../wpilib-docs/source/index.rst:442
+msgid "Legal"
+msgstr "Yasal"
+
+#: ../../wpilib-docs/source/index.rst:449
+msgid "Report a Documentation Issue"
+msgstr "Dokümantasyon Sorunu Bildir"
+
+#: ../../wpilib-docs/source/index.rst:449
+msgid "Issues"
+msgstr "Sorunlar"
+
+#: ../../wpilib-docs/source/index.rst-1
+msgid "POR_nG8b56eXGxmUIutST7jcA_Vl58ypSdJTzJ1g0zg"
+msgstr "POR_nG8b56eXGxmUIutST7jcA_Vl58ypSdJTzJ1g0zg"
+
+#: ../../wpilib-docs/source/index.rst:12
+msgid "FIRST Control System"
+msgstr "FIRST Kontrol Sistemi"
+
+#: ../../wpilib-docs/source/index.rst:14
+msgid ""
+"Welcome to the *FIRST*\\ |reg| Control System Documentation! This site "
+"contains everything you need to know for programming a competition robot "
+"using WPILib!"
+msgstr ""
+"*FIRST*\\ |reg| Kontrol Sistemi Dokümantasyonuna hoş geldiniz! Bu site, "
+"WPILib kullanarak bir yarışma robotunu programlamak için bilmeniz gereken "
+"her şeyi içerir!"
+
+#: ../../wpilib-docs/source/index.rst:16
+msgid ""
+"Community translations can be found in a variety of languages in the menu "
+"towards the bottom-right of the screen."
+msgstr ""
+"Topluluk çevirilerine, ekranın sağ alt köşesine yakın menüden çeşitli "
+"dillerde ulaşabilirsiniz."
+
+#: ../../wpilib-docs/source/index.rst:24
+msgid "**Returning Teams**"
+msgstr "**Geri Dönen Takımlar**"
+
+#: ../../wpilib-docs/source/index.rst:28
+msgid ""
+"If you are a returning team, please check out the overview of changes for "
+"2027, known issues, and quick start guide for updating."
+msgstr ""
+"Daha önce yarışmaya katılmış bir takımsanız lütfen 2027 değişikliklerine "
+"genel bakışa, bilinen sorunlara ve güncelleme için hızlı başlangıç "
+"kılavuzuna göz atın."
+
+#: ../../wpilib-docs/source/index.rst:32
+msgid "Changelog"
+msgstr ":any:`Değişiklik Günlüğü </docs/yearly-overview/yearly-changelog>`"
+
+#: ../../wpilib-docs/source/index.rst:42
+msgid "Known Issues"
+msgstr ":any:`Bilinen Sorunlar </docs/yearly-overview/known-issues>`"
+
+#: ../../wpilib-docs/source/index.rst:51
+msgid "Quick Start"
+msgstr ":any:`Hızlı Başlangıç </docs/yearly-overview/returning-quickstart>`"
+
+#: ../../wpilib-docs/source/index.rst:63
+msgid "**New Teams**"
+msgstr "**Yeni Takımlar**"
+
+#: ../../wpilib-docs/source/index.rst:67
+msgid ""
+"The Zero-to-Robot tutorial will guide you through preparation, wiring, and "
+"programming a basic robot!"
+msgstr ""
+"Sıfırdan Robota (Zero-to-Robot) eğitimi; hazırlık, kablolama ve temel bir "
+"robotun programlanması konularında size adım adım rehberlik edecek!"
+
+#: ../../wpilib-docs/source/index.rst:71
+msgid "Go to Zero-to-Robot"
+msgstr ":any:`Zero-to-Robot'a Git </docs/zero-to-robot/introduction>`"
+
+#: ../../wpilib-docs/source/index.rst:86
+msgid "**Hardware Overview**"
+msgstr "**Donanım Genel Bakışı**"
+
+#: ../../wpilib-docs/source/index.rst:90
+msgid "An overview of the hardware components available to teams."
+msgstr "Takımların kullanabileceği donanım bileşenlerine genel bakış."
+
+#: ../../wpilib-docs/source/index.rst:94
+msgid "Go to Hardware Overview"
+msgstr ""
+":any:`Donanım Genel Bakışına Git </docs/controls-overviews/control-system-"
+"hardware>`"
+
+#: ../../wpilib-docs/source/index.rst:105
+msgid "**Software Overview**"
+msgstr "**Yazılıma Genel Bakış**"
+
+#: ../../wpilib-docs/source/index.rst:109
+msgid "An overview of the software components and tools available to teams."
+msgstr ""
+"Takımların kullanabileceği yazılım bileşenlerine ve araçlarına genel bakış."
+
+#: ../../wpilib-docs/source/index.rst:113
+msgid "Go to Software Overview"
+msgstr ""
+":any:`Yazılım Genel Bakışına Git </docs/controls-overviews/control-system-"
+"software>`"
+
+#: ../../wpilib-docs/source/index.rst:128
+msgid "**Programming Basics**"
+msgstr "**Programlama Temelleri**"
+
+#: ../../wpilib-docs/source/index.rst:132
+msgid "Documentation that is useful throughout a team's programming process."
+msgstr "Takıma programlama süreci boyunca faydalı olacak dokümanlar."
+
+#: ../../wpilib-docs/source/index.rst:136
+#: ../../wpilib-docs/source/index.rst:156
+#: ../../wpilib-docs/source/index.rst:176
+#: ../../wpilib-docs/source/index.rst:261
+#: ../../wpilib-docs/source/index.rst:281
+msgid "View articles"
+msgstr "View articles"
+
+#: ../../wpilib-docs/source/index.rst:148
+msgid "**Advanced Programming**"
+msgstr "**Gelişmiş Programlama**"
+
+#: ../../wpilib-docs/source/index.rst:152
+msgid ""
+"Documentation that is suited toward veteran teams. This includes content "
+"such as Path Planning and Kinematics."
+msgstr ""
+"Veteran takımlara hitabeden dokümantasyon. Bu dokümantasyonda Yol Planlama "
+"ve Kinematik gibi içerikler bulunuyor."
+
+#: ../../wpilib-docs/source/index.rst:168
+msgid "**Hardware**"
+msgstr "**Donanım**"
+
+#: ../../wpilib-docs/source/index.rst:172
+msgid "Hardware tutorials and content available for teams."
+msgstr "Takımlar için donanım eğitimleri ve içerik mevcuttur."
+
+#: ../../wpilib-docs/source/index.rst:188
+msgid "**Romi and XRP Robots**"
+msgstr "**Romi ve XRP Robotları**"
+
+#: ../../wpilib-docs/source/index.rst:192
+msgid ""
+"The Romi and XRP robots are low-cost platforms for practicing WPILib "
+"programming."
+msgstr ""
+"Romi ve XRP robotları, WPILib programlamasını denemek için düşük maliyetli "
+"platformlardır."
+
+#: ../../wpilib-docs/source/index.rst:196
+msgid "View Romi articles"
+msgstr ":any:`Romi Makalelerini Görüntüle <docs/romi-robot/index>`"
+
+#: ../../wpilib-docs/source/index.rst:205
+msgid "View XRP articles"
+msgstr ":any:`XRP Makalelerini Görüntüle <docs/xrp-robot/index>`"
+
+#: ../../wpilib-docs/source/index.rst:217
+msgid "**API Documentation**"
+msgstr "**API Dokümantasyonu**"
+
+#: ../../wpilib-docs/source/index.rst:221
+msgid "Java, C++, and Python class documentation."
+msgstr "Java, C++, ve Python class dokümantasyonu."
+
+#: ../../wpilib-docs/source/index.rst:223
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/index.rst:232
+msgid "C++"
+msgstr "C ++"
+
+#: ../../wpilib-docs/source/index.rst:241
+msgid "Python"
+msgstr "Python"
+
+#: ../../wpilib-docs/source/index.rst:253
+msgid "**Software Tools**"
+msgstr "**Yazılım Araçları**"
+
+#: ../../wpilib-docs/source/index.rst:257
+msgid ""
+"Essential tooling such as FIRST Driver Station, Dashboards, roboRIO Imaging "
+"Tool, and more."
+msgstr ""
+"FIRST Driver Station, Dashboard'lar, roboRIO Imaging Tool ve daha fazlası "
+"gibi temel araçlar."
+
+#: ../../wpilib-docs/source/index.rst:273
+msgid "**Example Projects**"
+msgstr "**Örnek Projeler**"
+
+#: ../../wpilib-docs/source/index.rst:277
+msgid ""
+"This section showcases the available example projects that teams can "
+"reference in VS Code."
+msgstr ""
+"Bu kısım, takımların VS kodunu referans alarak mevcut projelere örnek "
+"gösterir."
+
+#: ../../wpilib-docs/source/index.rst:293
+msgid "**Status Light Quick Reference**"
+msgstr "**Durum Işığı için Hızlı Referans**"
+
+#: ../../wpilib-docs/source/index.rst:297
+msgid ""
+"Quick reference guide for the status lights on a variety of FRC hardware."
+msgstr ""
+"Çeşitli FRC donanımlarındaki durum ışıkları için hızlı başvuru kılavuzu."
+
+#: ../../wpilib-docs/source/index.rst:301
+#: ../../wpilib-docs/source/index.rst:321
+msgid "View article"
+msgstr "View article"
+
+#: ../../wpilib-docs/source/index.rst:313
+msgid "**3rd Party libraries**"
+msgstr "**3. Parti kütüphaneler**"
+
+#: ../../wpilib-docs/source/index.rst:317
+msgid ""
+"Tutorial on adding 3rd party libraries such as CTRE and REV to your robot "
+"project."
+msgstr ""
+"Robot projenize CTRE ve REV gibi 3. taraf kitaplıkları ekleme eğitimi."

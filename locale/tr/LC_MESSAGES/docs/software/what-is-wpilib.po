@@ -7,16 +7,15 @@
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
 # Deniz Şentürk, 2025
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:12+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,13 +27,96 @@ msgstr ""
 msgid "What is WPILib?"
 msgstr "WPILib Nedir?"
 
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:6
+msgid "The logo for the WPI Robotics Library."
+msgstr "WPI Robotik Kütüphanesi logosu."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:11
+msgid ""
+"The WPI Robotics Library (`WPILib <https://wpilib.org>`__) is the standard "
+":term:`software library` provided for teams to write code for their FRC\\ "
+"|reg| or FTC\\ |reg| robots. WPILib contains a set of useful classes and "
+"subroutines for interfacing with various parts of the FIRST\\ |reg| control "
+"system (such as sensors, motor controllers, and the driver station), as well"
+" as an assortment of other utility functions."
+msgstr ""
+"WPI Robotics Library (`WPILib <https://wpilib.org>`__), takımların FRC\\ "
+"|reg| veya FTC\\ |reg| robotları için kod yazmaları amacıyla sağlanan "
+"standart :term:`software library`'dir. WPILib, FIRST\\ |reg| kontrol "
+"sisteminin çeşitli parçalarıyla (sensörler, motor sürücüleri ve sürücü "
+"istasyonu gibi) arayüz oluşturmak için bir dizi yararlı sınıf ve alt "
+"programın yanı sıra çeşitli başka yardımcı fonksiyonlar içerir."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:13
+msgid "The Worcester Polytechnic Institute (WPI) logo."
+msgstr "Worcester Politeknik Enstitüsü (WPI) logosu."
+
 #: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:19
 msgid "Supported languages"
 msgstr "Desteklenen Diller"
 
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:21
+msgid ""
+"There are three officially-supported text-based languages for WPILib: Java, "
+"C++, and Python. A considerable effort is made to maintain feature-parity "
+"between these languages, but WPILib may make features available to specific "
+"languages in cases where the feature represents a significant benefit to "
+"teams but cannot be implemented across all languages. When possible, class "
+"and method names are kept identical or highly-similar. Java, C++, and Python"
+" were chosen for the officially-supported languages due to their appropriate"
+" level-of-abstraction and broad use in both industry and education."
+msgstr ""
+"WPILib için resmi olarak desteklenen üç metin tabanlı dil vardır: Java, C++ "
+"ve Python. Bu diller arasında özellik eşitliğini korumak için önemli çaba "
+"harcanır, ancak bir özelliğin takımlar için önemli bir fayda sağladığı ama "
+"tüm dillerde uygulanamadığı durumlarda WPILib özellikleri belirli dillerde "
+"kullanıma sunabilir. Mümkün olduğunda sınıf ve yöntem adları aynı veya çok "
+"benzer tutulur. Java, C++ ve Python, uygun soyutlama düzeyleri ve hem "
+"endüstride hem de eğitimde yaygın kullanımları nedeniyle resmi olarak "
+"desteklenen diller olarak seçilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:23
+msgid ""
+"In general, C++ offers better high-end performance, at the cost of increased"
+" user effort (memory must be handled manually, and the C++ compiler does not"
+" do much to ensure user code will not crash at runtime). Java and Python "
+"offer lesser performance, but much greater convenience. Python users should "
+"take care to test their program to ensure that typos and other issues don't "
+"cause robot crashes, as Python is interpreted. New/inexperienced users are "
+"encouraged to use Java or Python."
+msgstr ""
+"Genel olarak C++, artan kullanıcı çabası pahasına (bellek elle "
+"yönetilmelidir ve C++ derleyicisi kullanıcı kodunun çalışma zamanında "
+"çökmemesini sağlamak için pek bir şey yapmaz) daha iyi üst düzey performans "
+"sunar. Java ve Python daha düşük performans, ancak çok daha fazla kolaylık "
+"sunar. Python yorumlanan bir dil olduğundan, Python kullanıcıları yazım "
+"hatalarının ve diğer sorunların robot çökmelerine yol açmadığından emin "
+"olmak için programlarını test etmeye dikkat etmelidir. Yeni/deneyimsiz "
+"kullanıcıların Java veya Python kullanmaları teşvik edilir."
+
 #: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:26
 msgid "Source code and documentation"
 msgstr "Kaynak kodu ve belgeleme"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:28
+msgid ""
+"Detailed API documentation can be found on the official documentation pages "
+"for each language:"
+msgstr ""
+"Ayrıntılı API dokümantasyonu her dil için resmi dokümantasyon sayfalarında "
+"bulunabilir:"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:30
+msgid ""
+"`Java documentation <https://github.wpilib.org/allwpilib/docs/beta/java/>`__"
+msgstr ""
+"`Java documentation <https://github.wpilib.org/allwpilib/docs/beta/java/>`__"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:32
+msgid ""
+"`C++ documentation <https://github.wpilib.org/allwpilib/docs/beta/cpp/>`__"
+msgstr ""
+"`C++ documentation <https://github.wpilib.org/allwpilib/docs/beta/cpp/>`__"
 
 #: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:34
 msgid ""
@@ -43,3 +125,242 @@ msgid ""
 msgstr ""
 "`Python belgelemesi "
 "<https://robotpy.readthedocs.io/projects/robotpy/en/stable/>`__"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:36
+msgid ""
+"WPILib is an open-source library - the majority of the library source code "
+"is in the `allwpilib <https://github.com/wpilibsuite/allwpilib>`__ mono-"
+"repo. Python source code is in the `mostrobotpy "
+"<https://github.com/robotpy/mostrobotpy>`__ mono-repo. Various other tooling"
+" and infrastructure code is in other repositories under the `wpilibsuite "
+"<https://github.com/wpilibsuite>`__ organization on GitHub."
+msgstr ""
+"WPILib açık kaynaklı bir kütüphanedir - kütüphane kaynak kodunun çoğu "
+"`allwpilib <https://github.com/wpilibsuite/allwpilib>`__ mono-deposundadır. "
+"Python kaynak kodu `mostrobotpy <https://github.com/robotpy/mostrobotpy>`__ "
+"mono-deposundadır. Diğer çeşitli araç ve altyapı kodları GitHub'daki "
+"`wpilibsuite <https://github.com/wpilibsuite>`__ organizasyonu altındaki "
+"diğer depolarda bulunur."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:39
+msgid "Development Timeline"
+msgstr "Geliştirme Zaman Çizelgesi"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:41
+msgid ""
+"WPILib development happens on branches for individual years, as opposed to "
+"one main branch. Development and support for both FRC and FTC happen during "
+"different periods to support both FRC and FTC needs. These periods overlap "
+"with each other between years, so the following timeline visualizes these "
+"overlapping periods to make it easy to understand."
+msgstr ""
+"WPILib geliştirmesi tek bir ana dal yerine her yıl için ayrı dallarda "
+"yapılır. Hem FRC hem de FTC ihtiyaçlarını desteklemek için FRC ve FTC'nin "
+"geliştirme ve desteği farklı dönemlerde gerçekleşir. Bu dönemler yıllar "
+"arasında birbiriyle örtüşür; bu yüzden aşağıdaki zaman çizelgesi, "
+"anlaşılmalarını kolaylaştırmak için bu örtüşen dönemleri görselleştirir."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:43
+msgid ""
+"A timeline showing the different periods of WPILib's development for the "
+"next 4 years and how the different periods overlap between different, "
+"starting with development from FRC Kickoff to September, FRC beta from "
+"September to the next FRC Kickoff, FRC Support from FRC Kickoff to Champs, "
+"Updates/FTC Beta from Champs to FTC Kickoff, and FTC Support from FTC "
+"Kickoff to the next Champs."
+msgstr ""
+"WPILib'in önümüzdeki 4 yıllık geliştirme dönemlerini ve bu dönemlerin "
+"birbirleriyle nasıl örtüştüğünü gösteren bir zaman çizelgesi: FRC "
+"Kickoff'tan Eylül'e geliştirme, Eylül'den bir sonraki FRC Kickoff'a FRC "
+"betası, FRC Kickoff'tan Champs'e FRC Desteği, Champs'ten FTC Kickoff'a "
+"Güncellemeler/FTC Betası ve FTC Kickoff'tan bir sonraki Champs'e FTC "
+"Desteği."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:46
+msgid ""
+"For year N, WPILib will create a branch during year N - 1, and actively do "
+"development on it until around October of year N - 1, when it enters the "
+"beta testing period for FRC, which continues until FRC Kickoff for year N, "
+"which is when the first stable release is published. FRC will receive active"
+" support until the FIRST Championship ends, which then begins the FTC beta "
+"testing period, which lasts until FTC Kickoff in September of year N. FTC "
+"will then receive active support until the FIRST Championship of year N + 1 "
+"ends, and then the branch will no longer be supported."
+msgstr ""
+"N yılı için WPILib, N - 1 yılında bir dal oluşturur ve N - 1 yılının "
+"yaklaşık Ekim ayına kadar bu dalda aktif olarak geliştirme yapar; bu tarihte"
+" dal, N yılının FRC Kickoff'una kadar süren FRC beta test dönemine girer ve "
+"ilk kararlı sürüm o zaman yayınlanır. FRC, FIRST Championship sona erene "
+"kadar aktif destek alır; ardından N yılının Eylül ayındaki FTC Kickoff'a "
+"kadar süren FTC beta test dönemi başlar. FTC daha sonra N + 1 yılının FIRST "
+"Championship'i sona erene kadar aktif destek alır ve ardından dal artık "
+"desteklenmez."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:49
+msgid "Platform Support"
+msgstr "Platform Desteği"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:51
+msgid ""
+"As a broad rule, WPILib only supports OSes that the OS developer still "
+"supports. In general, OS requirements are driven by OS developer support and"
+" C++ compiler feature support. Per `the WPILib roadmap "
+"<https://static1.squarespace.com/static/5d4b06a67cd3580001ded283/t/6631527dd3db35012eebacb3/1714508413721/WPILib+2024+Long+Term+Roadmap.pdf>`__,"
+" we want to closely track future evolution of the supported languages, which"
+" often means new C++ features are adopted as soon as all supported platforms"
+" have compilers that support it. WPILib *may* continue to build for "
+"unsupported platforms, but no official support will be guaranteed, and if "
+"newer C++ features are only available in newer OSes, we can choose to adopt "
+"them and older OSes with compilers that lack support will no longer be able "
+"to build WPILib."
+msgstr ""
+"Genel bir kural olarak WPILib yalnızca işletim sistemi geliştiricisinin hâlâ"
+" desteklediği işletim sistemlerini destekler. Genel olarak işletim sistemi "
+"gereksinimleri, işletim sistemi geliştiricisinin desteği ve C++ "
+"derleyicisinin özellik desteği tarafından belirlenir. `the WPILib roadmap "
+"<https://static1.squarespace.com/static/5d4b06a67cd3580001ded283/t/6631527dd3db35012eebacb3/1714508413721/WPILib+2024+Long+Term+Roadmap.pdf>`__"
+" uyarınca desteklenen dillerin gelecekteki evrimini yakından takip etmek "
+"istiyoruz; bu da çoğu zaman desteklenen tüm platformlarda yeni C++ "
+"özelliklerini destekleyen derleyiciler olur olmaz bu özelliklerin "
+"benimsenmesi anlamına gelir. WPILib desteklenmeyen platformlar için "
+"derlemeye devam *edebilir*, ancak resmi destek garanti edilmez; daha yeni "
+"C++ özellikleri yalnızca daha yeni işletim sistemlerinde mevcutsa bunları "
+"benimsemeyi seçebiliriz ve desteği olmayan derleyicilere sahip eski işletim "
+"sistemleri artık WPILib'i derleyemez."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:54
+msgid "Windows Support"
+msgstr "Windows Desteği"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:56
+msgid ""
+"Only 64-bit Windows 11 versions still in support by Microsoft will be "
+"supported."
+msgstr ""
+"Yalnızca Microsoft tarafından hâlâ desteklenen 64 bit Windows 11 sürümleri "
+"desteklenecektir."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:59
+msgid "macOS Support"
+msgstr "macOS Desteği"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:61
+msgid ""
+"Apple generally keeps the last three macOS versions in support, and releases"
+" a new version annually, so WPILib also only supports the last three macOS "
+"versions."
+msgstr ""
+"Apple genellikle son üç macOS sürümünü destekler ve her yıl yeni bir sürüm "
+"yayınlar; bu yüzden WPILib de yalnızca son üç macOS sürümünü destekler."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:64
+msgid "Linux Support"
+msgstr "Linux Desteği"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:66
+msgid ""
+"For Linux, we follow the `Debian release cycle "
+"<https://wiki.debian.org/DebianReleases#Release_statistics>`__. Debian "
+"releases a new version every two years. The version released two summers "
+"before a year's release will become the minimum required OS for that year. "
+"This also aligns with Ubuntu LTS releases, so only the last Ubuntu LTS will "
+"be supported at a given time."
+msgstr ""
+"Linux için `Debian release cycle "
+"<https://wiki.debian.org/DebianReleases#Release_statistics>`__'nü izliyoruz."
+" Debian her iki yılda bir yeni sürüm yayınlar. Bir yılın sürümünden iki yaz "
+"önce yayınlanan sürüm, o yıl için gereken minimum işletim sistemi olur. Bu "
+"aynı zamanda Ubuntu LTS sürümleriyle de uyumludur; bu yüzden belirli bir "
+"zamanda yalnızca son Ubuntu LTS desteklenir."
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:69
+msgid "Minimum required OS versions"
+msgstr "Gereken minimum işletim sistemi sürümleri"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "OS"
+msgstr "İşletim Sistemi"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "2027"
+msgstr "2027"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "2028"
+msgstr "2028"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "2029"
+msgstr "2029"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "2030"
+msgstr "2030"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+msgid "2031"
+msgstr "2031"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:74
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:74
+msgid "11"
+msgstr "11"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+msgid "Debian"
+msgstr "Debian"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+msgid "Trixie"
+msgstr "Trixie"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+msgid "Forky"
+msgstr "Forky"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+msgid "Duke"
+msgstr "Duke"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+msgid "Ubuntu"
+msgstr "Ubuntu"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+msgid "26.04"
+msgstr "26.04"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+msgid "28.04"
+msgstr "28.04"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+msgid "30.04"
+msgstr "30.04"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "15"
+msgstr "15"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "26 (Last Intel release)"
+msgstr "26 (Son Intel sürümü)"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "27"
+msgstr "27"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "28"
+msgstr "28"
+
+#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+msgid "29"
+msgstr "29"

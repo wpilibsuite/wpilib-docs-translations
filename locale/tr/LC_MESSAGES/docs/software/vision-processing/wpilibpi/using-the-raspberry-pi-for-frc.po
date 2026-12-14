@@ -5,16 +5,16 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:25+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -52,6 +52,28 @@ msgstr ""
 "Çok iyi performans - mevcut Raspberry Pi 3b + aşağıdaki özelliklere "
 "sahiptir:"
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:8
+msgid ""
+"Technical Specifications: -   Broadcom BCM2837BO 64 bit ARMv8 QUAD Core A53 "
+"64bit Processor powered Single Board Computer running at 1.4GHz -   1GB RAM "
+"- BCM43143 WiFi on board -   Bluetooth Low Energy (BLE) on board -   40 pin "
+"extended GPIO - 4 x USB2 ports -   4 pole Stereo output and Composite video "
+"port -   Full size HDMI -   CSI camera port for connecting the Raspberry -"
+"   Pi camera - DSI display port for connecting the Raspberry -   Pi touch "
+"screen display - MicroSD port for loading your operating system and storing "
+"data -   Upgraded switched Micro USB power source (now supports up to 2.5 "
+"Amps)."
+msgstr ""
+"Technical Specifications: -   Broadcom BCM2837BO 64 bit ARMv8 QUAD Core A53 "
+"64bit Processor powered Single Board Computer running at 1.4GHz -   1GB RAM "
+"- BCM43143 WiFi on board -   Bluetooth Low Energy (BLE) on board -   40 pin "
+"extended GPIO - 4 x USB2 ports -   4 pole Stereo output and Composite video "
+"port -   Full size HDMI -   CSI camera port for connecting the Raspberry -"
+"   Pi camera - DSI display port for connecting the Raspberry -   Pi touch "
+"screen display - MicroSD port for loading your operating system and storing "
+"data -   Upgraded switched Micro USB power source (now supports up to 2.5 "
+"Amps)."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:23
 msgid "Pre-built Raspberry Pi image"
 msgstr "Önceden oluşturulmuş Raspberry Pi görüntüsü"
@@ -69,6 +91,32 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:27
 msgid "A web interface for configuring it for the most common functions"
 msgstr " Bir web arayüzü en yaygın işlevleri yapılandırmak için "
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:28
+msgid ""
+"Supports an arbitrary number of camera streams (defaults to one) that are "
+"published on the network interface"
+msgstr ""
+"Ağ arayüzünde yayınlanan rastgele sayıda kamera akışını destekler "
+"(varsayılan bir)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:29
+msgid ""
+"OpenCV, :term:`NetworkTables`, Camera Server, and language libraries for "
+"C++, Java, and Python custom programs"
+msgstr ""
+"OpenCV, :term:`NetworkTables`, Kamera Sunucusu ve C++, Java ile Python özel "
+"programları için dil kütüphaneleri"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:31
+msgid ""
+"If the only requirement is to stream one or more cameras to the network (and"
+" dashboard) then no programming is required, and it can be completely set up"
+" through the web interface."
+msgstr ""
+"Tek gereksinim bir veya daha fazla kamerayı ağa (ve dashboard'a) "
+"yayınlamaksa programlama gerekmez ve tamamen web arayüzü üzerinden "
+"kurulabilir."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-for-frc.rst:34
 msgid ""

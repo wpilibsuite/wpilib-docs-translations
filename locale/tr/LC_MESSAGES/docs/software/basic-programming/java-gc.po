@@ -3,16 +3,270 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-12-01 04:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:2
+msgid "Java Garbage Collection"
+msgstr "Java Çöp Toplama (Garbage Collection)"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:3
+msgid ""
+"Java garbage collection is the process of automatically managing memory for "
+"Java objects. The Java Virtual Machine (JVM) is responsible for creating and"
+" destroying objects, and the garbage collector is responsible for "
+"identifying and reclaiming unused objects."
+msgstr ""
+"Java çöp toplama (garbage collection), Java nesneleri için belleği otomatik "
+"olarak yönetme sürecidir. Java Sanal Makinesi (JVM) nesneleri oluşturmaktan "
+"ve yok etmekten, çöp toplayıcı ise kullanılmayan nesneleri tespit edip geri "
+"kazanmaktan sorumludur."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:5
+msgid ""
+"Java garbage collection is an automatic process, which means that the "
+"programmer does not need to explicitly deallocate memory. The garbage "
+"collector keeps track of which objects are in use and which are not, and it "
+"periodically reclaims unused objects."
+msgstr ""
+"Java çöp toplama otomatik bir süreçtir; bu, programcının belleği açıkça "
+"serbest bırakması gerekmediği anlamına gelir. Çöp toplayıcı hangi nesnelerin"
+" kullanımda olduğunu ve hangilerinin olmadığını takip eder ve kullanılmayan "
+"nesneleri periyodik olarak geri kazanır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:8
+msgid "Object Creation"
+msgstr "Nesne Oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:10
+msgid ""
+"Creating a large number of objects in Java can lead to memory and "
+"performance issues. While the Java Garbage Collector (GC) is designed to "
+"handle memory management efficiently, creating too many objects can "
+"overwhelm the GC and cause performance degradation."
+msgstr ""
+"Java'da çok sayıda nesne oluşturmak bellek ve performans sorunlarına yol "
+"açabilir. Java Çöp Toplayıcısı (GC) bellek yönetimini verimli şekilde ele "
+"almak üzere tasarlanmış olsa da, çok fazla nesne oluşturmak GC'yi "
+"bunaltabilir ve performans düşüşüne neden olabilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:13
+msgid "Memory Concerns"
+msgstr "Bellek Kaygıları"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:15
+msgid ""
+"When a large number of objects are created, it increases the overall memory "
+"footprint of the application. While the overhead for a single object may be "
+"insignificant, it can become substantial when multiplied by a large number "
+"of objects."
+msgstr ""
+"Çok sayıda nesne oluşturulduğunda uygulamanın toplam bellek kullanımı artar."
+" Tek bir nesnenin ek yükü önemsiz olsa da çok sayıda nesneyle çarpıldığında "
+"önemli hâle gelebilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:17
+msgid ""
+":doc:`VisualVM </docs/software/advanced-gradlerio/profiling-with-visualvm>` "
+"can be used to see where memory is allocated."
+msgstr ""
+"Belleğin nerede ayrıldığını görmek için :doc:`VisualVM "
+"</docs/software/advanced-gradlerio/profiling-with-visualvm>` kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:20
+msgid "Performance Concerns"
+msgstr "Performans Kaygıları"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:22
+msgid ""
+"The GC's job is to periodically identify and reclaim unused objects in "
+"memory. While garbage collection is running on a robot coded in Java, "
+"execution of the robot program is paused. When the GC has to collect a large"
+" number of objects, it has to pause the application to run more frequently "
+"or for longer periods of time. This is because the GC has to perform more "
+"work to collect and process each object."
+msgstr ""
+"GC'nin görevi bellekteki kullanılmayan nesneleri periyodik olarak tespit "
+"edip geri kazanmaktır. Java ile kodlanmış bir robotta çöp toplama çalışırken"
+" robot programının yürütülmesi duraklatılır. GC çok sayıda nesne toplamak "
+"zorunda kaldığında, çalışmak için uygulamayı daha sık veya daha uzun süre "
+"duraklatması gerekir. Bunun nedeni GC'nin her nesneyi toplamak ve işlemek "
+"için daha fazla iş yapması gerekmesidir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:24
+msgid ""
+"GC-related performance degradation in robot programs can manifest as "
+"occasional pauses, freezes, or loop overruns as the GC works to reclaim "
+"memory."
+msgstr ""
+"Robot programlarında GC ile ilgili performans düşüşü, GC belleği geri "
+"kazanmaya çalışırken ara sıra duraklamalar, donmalar veya döngü aşımları "
+"şeklinde kendini gösterebilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:27
+msgid "Design Considerations"
+msgstr "Tasarım Hususları"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:29
+msgid ""
+"If you anticipate your application creating a large number of short-lived "
+"objects, it is important to consider design strategies to mitigate the "
+"potential memory and performance issues. Here are some strategies to "
+"consider:"
+msgstr ""
+"Uygulamanızın çok sayıda kısa ömürlü nesne oluşturmasını bekliyorsanız, "
+"olası bellek ve performans sorunlarını hafifletmek için tasarım "
+"stratejilerini değerlendirmeniz önemlidir. Göz önünde bulundurulabilecek "
+"bazı stratejiler:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:31
+msgid ""
+"Minimize object creation: Carefully evaluate the need for each object "
+"creation. If possible, reuse existing objects or use alternative data "
+"structures, such as arrays or primitives, to avoid creating new objects."
+msgstr ""
+"Nesne oluşturmayı en aza indirin: Her nesne oluşturma ihtiyacını dikkatle "
+"değerlendirin. Mümkünse yeni nesneler oluşturmaktan kaçınmak için mevcut "
+"nesneleri yeniden kullanın veya diziler ya da ilkel türler gibi alternatif "
+"veri yapıları kullanın."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:33
+msgid ""
+"Efficient data structures: Use data structures that are well-suited for the "
+"type of data you are working with. For example, if you are dealing with a "
+"large number of primitive values, consider using arrays or collections "
+"specifically designed for primitives."
+msgstr ""
+"Verimli veri yapıları: Çalıştığınız veri türüne uygun veri yapıları "
+"kullanın. Örneğin çok sayıda ilkel değerle uğraşıyorsanız, diziler veya "
+"özellikle ilkel türler için tasarlanmış koleksiyonlar kullanmayı düşünün."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:36
+msgid "Diagnosing Out of Memory Errors with Heap Dumps"
+msgstr ""
+"Heap Dump ile Bellek Yetersizliği (Out of Memory) Hatalarını Teşhis Etme"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:38
+msgid ""
+"All objects in Java are retained in a section of memory called the *heap*. "
+"As objects typically consume the greatest amount of memory in a Java "
+"program, it is often useful to take a snapshot of the state of the heap---a "
+"heap dump---to analyze memory issues. Heap dumps only capture the state of a"
+" program's heap at a single point in time, so they are unlikely to be useful"
+" if not captured exactly at the time the program is experiencing memory "
+"issues."
+msgstr ""
+"Java'daki tüm nesneler *heap* (yığın) adı verilen bir bellek bölümünde "
+"tutulur. Nesneler genellikle bir Java programında en fazla belleği "
+"tükettiğinden, bellek sorunlarını analiz etmek için heap'in durumunun bir "
+"anlık görüntüsünü---heap dökümü---almak çoğu zaman yararlıdır. Heap "
+"dökümleri bir programın heap'inin yalnızca tek bir andaki durumunu yakalar; "
+"bu yüzden program bellek sorunları yaşarken tam o anda alınmazlarsa yararlı "
+"olmaları pek olası değildir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:40
+msgid ""
+"Since ``OutOfMemoryError``\\ s both crash the program and are a common "
+"reason to want a heap dump, the JVM can be configured to automatically take "
+"a heap dump the moment an ``OutOfMemoryError`` is caught by the JVM. To "
+"configure these options, locate the ``wpilibJava`` code block in your "
+"project's ``build.gradle``:"
+msgstr ""
+"``OutOfMemoryError`` hataları hem programı çökerttiği hem de heap dökümü "
+"istemek için yaygın bir neden olduğu için, JVM bir ``OutOfMemoryError`` "
+"yakaladığı anda otomatik olarak heap dökümü alacak şekilde "
+"yapılandırılabilir. Bu seçenekleri yapılandırmak için projenizin "
+"``build.gradle`` dosyasında ``wpilibJava`` kod bloğunu bulun:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:48
+msgid ""
+"Add to the code block so that it contains two ``jvmArgs`` commands, as shown"
+" below:"
+msgstr ""
+"Kod bloğuna, aşağıda gösterildiği gibi iki ``jvmArgs`` komutu içerecek "
+"şekilde ekleme yapın:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:62
+msgid ""
+"This will cause the JVM to write heap dumps to a file named ``wpilib-"
+"usercode.hprof`` at the root of a USB flash drive attached to the Systemcore"
+" when the code runs out of memory. It is recommended to save these heap "
+"dumps to a USB flash drive because heap dumps intrinsically consume the same"
+" amount of space on disk as the program heap did in memory when the program "
+"crashed, and are likely to be larger than the Systemcore's internal storage "
+"has capacity for. Once you have reproduced the ``OutOfMemoryError``, "
+"redeploy your code without these options enabled, and use the USB flash "
+"drive to transfer the heap dump to a computer for analysis in a memory "
+"profiler such as :ref:`VisualVM <docs/software/advanced-gradlerio/profiling-"
+"with-visualvm:Analyzing a Heap Dump>`."
+msgstr ""
+"Bu, kodun belleği tükendiğinde JVM'in heap dökümlerini Systemcore'a takılı "
+"bir USB flash belleğin kök dizinindeki ``wpilib-usercode.hprof`` adlı bir "
+"dosyaya yazmasını sağlar. Heap dökümleri doğası gereği, program çöktüğünde "
+"heap'in bellekte kapladığı kadar diskte yer kapladığından ve Systemcore'un "
+"dahili depolama kapasitesinden büyük olma olasılığı yüksek olduğundan bu "
+"dökümlerin bir USB flash belleğe kaydedilmesi önerilir. "
+"``OutOfMemoryError``'ı yeniden ürettikten sonra kodunuzu bu seçenekler etkin"
+" olmadan yeniden yükleyin ve heap dökümünü :ref:`VisualVM "
+"<docs/software/advanced-gradlerio/profiling-with-visualvm:Analyzing a Heap "
+"Dump>` gibi bir bellek profilleyicide analiz etmek üzere bir bilgisayara "
+"aktarmak için USB flash belleği kullanın."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:64
+msgid ""
+"Configuring the JVM this way requires that the flash drive remain connected "
+"to the Systemcore while your code is running."
+msgstr ""
+"JVM'i bu şekilde yapılandırmak, kodunuz çalışırken flash belleğin "
+"Systemcore'a bağlı kalmasını gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:66
+msgid ""
+"Note that the JVM will **not** overwrite heap dumps with the exact path and "
+"filename specified by ``-XX:HeapDumpPath`` if they already exist, nor will "
+"it dump the process heap to a file with a different name. If a path to a "
+"directory is supplied instead of a path to a file, the JVM will instead "
+"write out heap dumps with unique filenames within the specified directory, "
+"with the name ``java_pidNNNN.hprof``, where ``NNNN`` is the process ID of "
+"the JVM that ran out of memory. Note that this can cause large files to "
+"build up on disk if they are not cleaned out, so if you configure the JVM "
+"this way, be sure to frequently copy heap dumps to a computer and delete "
+"them from the flash drive/SD card afterward."
+msgstr ""
+"JVM'in, ``-XX:HeapDumpPath`` ile belirtilen tam yol ve dosya adına sahip "
+"heap dökümleri zaten varsa bunların üzerine **yazmayacağını** ve süreç "
+"heap'ini farklı adlı bir dosyaya da dökmeyeceğini unutmayın. Dosya yolu "
+"yerine bir dizin yolu verilirse JVM bunun yerine heap dökümlerini belirtilen"
+" dizinde ``java_pidNNNN.hprof`` adıyla benzersiz dosya adlarıyla yazar; "
+"burada ``NNNN`` belleği tükenen JVM'in süreç kimliğidir. Temizlenmezlerse "
+"bunun diskte büyük dosyaların birikmesine neden olabileceğini unutmayın; bu "
+"yüzden JVM'i bu şekilde yapılandırırsanız heap dökümlerini sık sık bir "
+"bilgisayara kopyalayıp ardından flash bellekten/SD karttan sildiğinizden "
+"emin olun."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:68
+msgid ""
+"Always be vigilant about the amount of available space on the underlying "
+"storage medium while you use this feature."
+msgstr ""
+"Bu özelliği kullanırken alttaki depolama ortamındaki kullanılabilir alan "
+"miktarına her zaman dikkat edin."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/java-gc.rst:70
+msgid "Use of this feature is not recommended during competitive play."
+msgstr "Bu özelliğin müsabaka sırasında kullanılması önerilmez."

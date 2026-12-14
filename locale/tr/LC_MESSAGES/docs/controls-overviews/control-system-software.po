@@ -4,21 +4,19 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Tuna Özer, 2022
-# Doruk Akdoğan, 2022
-# Mayra Şengel, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -30,9 +28,43 @@ msgstr ""
 msgid "Software Component Overview"
 msgstr "Yazılım Bileşenine Genel Bakış"
 
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:6
+msgid ""
+"The FRC\\ |reg| & FTC\\ |reg| software consists of a wide variety of "
+"mandatory and optional components. These elements are designed to assist you"
+" in the design, development, and debugging of your robot code as well as "
+"assist with controlling robot operation and to provide feedback when "
+"troubleshooting. For each software component this document will provide a "
+"brief overview of its purpose, a link to the package download, if "
+"appropriate, and a link to further documentation where available."
+msgstr ""
+"FRC\\ |reg| & FTC\\ |reg| yazılımı çok çeşitli zorunlu ve isteğe bağlı "
+"bileşenlerden oluşur. Bu öğeler, robot kodunuzun tasarımına, "
+"geliştirilmesine ve hata ayıklamasına yardımcı olmanın yanı sıra robot "
+"çalışmasını kontrol etmeye yardımcı olmak ve sorun giderirken geri bildirim "
+"sağlamak için tasarlanmıştır. Bu belge her yazılım bileşeni için amacına "
+"dair kısa bir genel bakış, uygunsa paket indirme bağlantısı ve mevcutsa ek "
+"dokümantasyon bağlantısı sağlar."
+
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:9
 msgid "Operating System Compatibility"
 msgstr "İşletim Sistemi Uyumluluğu"
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:11
+msgid ""
+"The WPILib tools for C++/Java/Python programming are also supported and "
+"tested on Windows, and Linux x64, and macOS x64 and Arm64. Many tools "
+"additionally have windows and / or Linux ARM64 builds available. For more "
+"details on the supported operating systems and versions, see the "
+":ref:`Supported Operating Systems section <docs/software/what-is-"
+"wpilib:platform support>`."
+msgstr ""
+"C++/Java/Python programlamaya yönelik WPILib araçları Windows, Linux x64 ve "
+"macOS x64 ile Arm64'te de desteklenir ve test edilir. Birçok aracın ayrıca "
+"windows ve/veya Linux ARM64 derlemeleri mevcuttur. Desteklenen işletim "
+"sistemleri ve sürümleri hakkında daha fazla ayrıntı için :ref:`Supported "
+"Operating Systems section <docs/software/what-is-wpilib:platform "
+"support>`'ne bakın."
 
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:14
 msgid "Visual Studio Code"
@@ -42,6 +74,46 @@ msgstr "Visual Studio Kodu"
 msgid "Welcome screen of Visual Studio Code."
 msgstr "Visual Studio Code Başlangıç Ekranı"
 
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:19
+msgid ""
+"Visual Studio Code is the supported development environment for C++, Java.  "
+"A guide to getting started with WPILib programming for Java and C++, "
+"including the installation and configuration of Visual Studio Code can be "
+"found :ref:`here <docs/zero-to-robot/step-2/wpilib-setup:WPILib Installation"
+" Guide>`."
+msgstr ""
+"Visual Studio Code, C++ ve Java için desteklenen geliştirme ortamıdır. "
+"Visual Studio Code'un kurulumu ve yapılandırması dahil Java ve C++ için "
+"WPILib programlamaya başlama rehberi :ref:`here <docs/zero-to-"
+"robot/step-2/wpilib-setup:WPILib Installation Guide>` bulunabilir."
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:22
+msgid "FIRST Driver Station"
+msgstr "FIRST Driver Station"
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:24
+msgid ""
+"Driver Station on the first tab with the robot disabled and disconnected."
+msgstr ""
+"İlk sekmesi açık, robot devre dışı ve bağlantısı kesik durumdaki Driver "
+"Station."
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:27
+msgid ""
+"This is the only software allowed to be used for the purpose of controlling "
+"the state of the robot during competition. This software sends data to your "
+"robot from a variety of input devices. It also contains a number of tools "
+"used to help troubleshoot robot issues.  More information about the FIRST "
+"Driver Station can be found :doc:`here "
+"</docs/software/firstdriverstation/first-driver-station-introduction>`."
+msgstr ""
+"Bu, yarışma sırasında robotun durumunu kontrol etmek amacıyla kullanılmasına"
+" izin verilen tek yazılımdır. Bu yazılım çeşitli giriş cihazlarından "
+"robotunuza veri gönderir. Ayrıca robot sorunlarının giderilmesine yardımcı "
+"olmak için kullanılan çeşitli araçlar içerir. FIRST Driver Station hakkında "
+"daha fazla bilgi :doc:`here </docs/software/firstdriverstation/first-driver-"
+"station-introduction>` bulunabilir."
+
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:30
 msgid "Dashboard Options"
 msgstr "Gösterge Tablosu Seçenekleri"
@@ -50,6 +122,14 @@ msgstr "Gösterge Tablosu Seçenekleri"
 msgid "Glass"
 msgstr "Glass"
 
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:35
+msgid ""
+"Glass connected and showing NetworkTables, a Field2D window, and a plot of a"
+" couple of signals."
+msgstr ""
+"Bağlı ve NetworkTables'ı, bir Field2D penceresini ve birkaç sinyalin "
+"grafiğini gösteren Glass."
+
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:38
 msgid ""
 ":ref:`Glass <docs/software/dashboards/glass/index:Glass>` is a Dashboard "
@@ -57,9 +137,9 @@ msgid ""
 "are the field view, pose visualization, and advanced signal plotting tools."
 msgstr ""
 ":ref:`Glass <docs/software/dashboards/glass/index:Glass>` debugging - hata "
-"ayıklama için bir programlama aracı olma odağına sahip bir Dashboard - "
-"Gösterge Panelidir. Glass'ın başlıca avantajı alan görünümü, poz "
-"görselleştirmesi ve gelişmiş sinyal çizim araçlarıdır"
+"ayıklama için bir programlama aracı olma odağına sahip bir Dashboard'dur. "
+"Glass'ın başlıca avantajı alan görünümü, poz görselleştirmesi ve gelişmiş "
+"sinyal çizim araçlarıdır"
 
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:41
 msgid "AdvantageScope"
@@ -72,6 +152,27 @@ msgid ""
 msgstr ""
 "Bir çizgi grafiği, bir alanlar listesi ve bir dizi çeşitli sekmeleri "
 "gösteren AdvantageScope penceresinin ekran görüntüsü."
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:46
+msgid ""
+"AdvantageScope is a data visualization tool for :doc:`NetworkTables "
+"</docs/software/networktables/networktables-intro>`, :doc:`WPILib data logs "
+"</docs/software/telemetry/datalog>`, and :doc:`Driver Station logs "
+"</docs/software/firstdriverstation/first-driver-station-log-viewer>`. It is "
+"a programmer's tool (rather than a competition dashboard) and can be used to"
+" debug real or simulated robot code from a log file or live over the "
+"network. For more information see the :doc:`AdvantageScope section "
+"</docs/software/dashboards/advantagescope>`."
+msgstr ""
+"AdvantageScope; :doc:`NetworkTables "
+"</docs/software/networktables/networktables-intro>`, :doc:`WPILib data logs "
+"</docs/software/telemetry/datalog>` ve :doc:`Driver Station logs "
+"</docs/software/firstdriverstation/first-driver-station-log-viewer>` için "
+"bir veri görselleştirme aracıdır. Bir programcı aracıdır (yarışma "
+"dashboard'u değil) ve gerçek veya simüle edilmiş robot kodunda bir log "
+"dosyasından ya da ağ üzerinden canlı olarak hata ayıklamak için "
+"kullanılabilir. Daha fazla bilgi için :doc:`AdvantageScope section "
+"</docs/software/dashboards/advantagescope>`'ne bakın."
 
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:49
 msgid "Elastic"
@@ -94,13 +195,12 @@ msgid ""
 "more information see the :doc:`Elastic section "
 "</docs/software/dashboards/elastic>`."
 msgstr ""
-"Elastic, Takım 353 tarafından geliştirilmiş basit ve modern bir gösterge "
-"panelidir. Müsabakalarda kullanılan bir gösterge paneli olarak kullanılması "
-"amaçlanmış olsa da test yapmak için de kullanılabilmektedir. Basit bir "
-"kuruluma sahip ve zorlayıcı müsabaka ortamları için tasarlanmış bir "
-"kullanıcı arayüzüyle taşı ve bırak tarzı bir gösterge paneli olması "
-"amaçlanmıştır. Daha fazla bilgi için bkz. :doc:`Elastic section "
-"</docs/software/dashboards/elastic>`."
+"Elastic, Takım 353 tarafından geliştirilmiş basit ve modern bir "
+"dashboard'dur. Müsabakalarda dashboard olarak kullanılmak üzere tasarlanmış "
+"olsa da test için de kullanılabilir. Kolay kurulumlu, yüksek baskı altındaki"
+" müsabaka ortamı için tasarlanmış şık bir arayüze sahip, sürükle-bırak bir "
+"dashboard olması hedeflenmiştir. Daha fazla bilgi için :doc:`Elastic "
+"bölümüne </docs/software/dashboards/elastic>` bakın."
 
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:57
 msgid "Robot Simulation"
@@ -158,6 +258,22 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:73
 msgid "OutlineViewer"
 msgstr "OutlineViewer"
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:75
+msgid "OutlineViewer with the preferences dialog box."
+msgstr "Tercihler iletişim kutusu açık OutlineViewer."
+
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:78
+msgid ""
+"OutlineViewer is a utility used to view, modify, and add to all of the "
+"contents of the NetworkTables for debugging purposes.  For more information "
+"see the :ref:`Outline Viewer section <docs/software/wpilib-"
+"tools/outlineviewer/index:OutlineViewer>`."
+msgstr ""
+"OutlineViewer, hata ayıklama amacıyla NetworkTables'ın tüm içeriğini "
+"görüntülemek, değiştirmek ve ona ekleme yapmak için kullanılan bir yardımcı "
+"araçtır. Daha fazla bilgi için :ref:`Outline Viewer section "
+"<docs/software/wpilib-tools/outlineviewer/index:OutlineViewer>`'ne bakın."
 
 #: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:81
 msgid "WPIcal"

@@ -3,16 +3,678 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2022
+# Ela Derin Sakiz, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2022-08-20 04:15+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:2
+msgid "Tuning a Flywheel Velocity Controller"
+msgstr "Volan Hız Kontrolcüsünü Ayarlama"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:4
+msgid ""
+"In this section, we will tune a simple velocity controller for a flywheel.  "
+"The tuning principles explained here will also work for almost any velocity "
+"control scenario."
+msgstr ""
+"Bu bölümde bir volan için basit bir hız kontrolcüsü ayarlayacağız. Burada "
+"açıklanan ayar ilkeleri hemen hemen her hız kontrolü senaryosunda da işe "
+"yarar."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:7
+msgid "Flywheel Model Description"
+msgstr "Volan Modelinin Tanımı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:9
+msgid "Our \"Flywheel\" consists of:"
+msgstr "\"Volanımız\" şunlardan oluşur:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:11
+msgid "A rotating inertial mass which launches the game piece (the flywheel)"
+msgstr "Oyun parçasını fırlatan dönen bir eylemsizlik kütlesi (volan)"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:12
+msgid "A motor (and possibly a gearbox) driving the mass."
+msgstr "Kütleyi süren bir motor (ve muhtemelen bir dişli kutusu)."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:14
+msgid ""
+"For the purposes of this tutorial, this plant is modeled with the same "
+"equation used by WPILib's :ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward`, with additional "
+"adjustment for sensor delay and gearbox inefficiency. The simulation assumes"
+" the plant is controlled by feedforward and feedback controllers, composed "
+"in this fashion:"
+msgstr ""
+"Bu eğitimde plant, WPILib'in :ref:`docs/software/advanced-"
+"controls/controllers/feedforward:SimpleMotorFeedforward` sınıfının "
+"kullandığı denklemle, sensör gecikmesi ve dişli kutusu verimsizliği için ek "
+"düzeltmelerle modellenmiştir. Simülasyon, plant'ın aşağıdaki şekilde "
+"birleştirilmiş feedforward ve geri besleme kontrolcüleri tarafından kontrol "
+"edildiğini varsayar:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:16
+msgid ""
+"Tuning Exercise Block Diagrams showing feedforward and feedback blocks, "
+"controlling a plant."
+msgstr ""
+"Bir plant'ı kontrol eden feedforward ve geri besleme bloklarını gösteren "
+"Ayarlama Alıştırması Blok Diyagramları."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:19
+msgid "Where:"
+msgstr "Burada:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:21
+msgid ""
+"The plant's :term:`output` :math:`y(t)` is the flywheel rotational velocity"
+msgstr "Plant'ın :term:`çıkışı <output>` :math:`y(t)`, volanın dönüş hızıdır"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:22
+msgid ""
+"The controller's :term:`setpoint` :math:`r(t)` is the desired velocity of "
+"the flywheel"
+msgstr ""
+"Kontrolcünün :term:`ayar noktası <setpoint>` :math:`r(t)`, volanın istenen "
+"hızıdır"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:23
+msgid ""
+"The controller's :term:`control effort`, :math:`u(t)` is the voltage applied"
+" to the motor driving the flywheel's motion"
+msgstr ""
+"Kontrolcünün :term:`kontrol çabası <control effort>` :math:`u(t)`, volanın "
+"hareketini sağlayan motora uygulanan voltajdır"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:25
+msgid ""
+"A more detailed description of the mathematics of the system :ref:`can be "
+"found here<docs/software/advanced-controls/state-space/state-space-flywheel-"
+"walkthrough:Modeling Our Flywheel>`."
+msgstr ""
+"Sistemin matematiğinin daha ayrıntılı bir açıklaması :ref:`burada "
+"bulunabilir <docs/software/advanced-controls/state-space/state-space-"
+"flywheel-walkthrough:Modeling Our Flywheel>`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:28
+msgid "Picking the Control Strategy for a Flywheel Velocity Controller"
+msgstr "Volan Hız Kontrolcüsü için Kontrol Stratejisini Seçme"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:30
+msgid ""
+"In general: the more voltage that is applied to the motor, the faster the "
+"flywheel will spin. Once voltage is removed, friction and :term:`back-EMF` "
+"oppose the motion and bring the flywheel to a stop."
+msgstr ""
+"Genel olarak: motora ne kadar fazla voltaj uygulanırsa volan o kadar hızlı "
+"döner. Voltaj kaldırıldığında, sürtünme ve :term:`back-EMF` harekete karşı "
+"çıkar ve volanı durdurur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:32
+msgid ""
+"Flywheels are commonly used to propel game pieces through the air, toward a "
+"target. In this simulation, a gamepiece is injected into the flywheel about "
+"halfway through the simulation. [1]_"
+msgstr ""
+"Volanlar genellikle oyun parçalarını havada bir hedefe doğru fırlatmak için "
+"kullanılır. Bu simülasyonda, simülasyonun yaklaşık yarısında volana bir oyun"
+" parçası beslenir. [1]_"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:34
+msgid ""
+"To consistently launch a gamepiece, a good first step is to make sure it is "
+"spinning at a particular speed before putting a gamepiece into it.  Thus, we"
+" want to accurately control the velocity of our flywheel."
+msgstr ""
+"Bir oyun parçasını tutarlı bir şekilde fırlatmak için iyi bir ilk adım, oyun"
+" parçasını içine koymadan önce volanın belirli bir hızda döndüğünden emin "
+"olmaktır. Bu nedenle volanımızın hızını hassas bir şekilde kontrol etmek "
+"istiyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:36
+msgid ""
+"This is fundamentally different from the :ref:`vertical arm "
+"<docs/software/advanced-controls/introduction/tuning-vertical-arm:Tuning a "
+"Vertical Arm Position Controller>` and :ref:`turret <docs/software/advanced-"
+"controls/introduction/tuning-turret:Tuning a Turret Position Controller>` "
+"controllers, which both control *position*."
+msgstr ""
+"Bu, her ikisi de *konumu* kontrol eden :ref:`vertical arm "
+"<docs/software/advanced-controls/introduction/tuning-vertical-arm:Tuning a "
+"Vertical Arm Position Controller>` ve :ref:`turret <docs/software/advanced-"
+"controls/introduction/tuning-turret:Tuning a Turret Position Controller>` "
+"kontrolcülerinden temelde farklıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:38
+msgid ""
+"The tutorials below will demonstrate the behavior of the system under bang-"
+"bang, pure feedforward, pure feedback (PID), and combined feedforward-"
+"feedback control strategies.  Follow the instructions to learn how to "
+"manually tune these controllers, and expand the \"tuning solution\" to view "
+"an optimal model-based set of tuning parameters."
+msgstr ""
+"Aşağıdaki eğitimler sistemin bang-bang, saf feedforward, saf geri besleme "
+"(PID) ve birleşik feedforward-geri besleme kontrol stratejileri altındaki "
+"davranışını gösterecektir. Bu kontrolcüleri elle nasıl ayarlayacağınızı "
+"öğrenmek için talimatları izleyin ve en uygun model tabanlı ayar "
+"parametreleri kümesini görmek için \"ayarlama çözümü\"nü genişletin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:41
+msgid "Bang-Bang Control"
+msgstr "Bang-Bang Kontrol"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:43
+msgid ""
+"Interact with the simulation below to see how the flywheel system responds "
+"when controlled by a bang-bang controller."
+msgstr ""
+"Volan sisteminin bir bang-bang kontrolcüsüyle kontrol edildiğinde nasıl "
+"yanıt verdiğini görmek için aşağıdaki simülasyonla etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:63
+msgid ""
+"The \"Bang-Bang\" controller is a simple controller which applies a binary "
+"(present/not-present) force to a mechanism to try to get it closer to a "
+"setpoint.  A more detailed description (and documentation for the "
+"corresponding WPILib implementation) can be found :ref:`here. "
+"<docs/software/advanced-controls/controllers/bang-bang:Bang-Bang Control "
+"with BangBangController>`"
+msgstr ""
+"\"Bang-Bang\" kontrolcüsü, bir mekanizmayı ayar noktasına yaklaştırmaya "
+"çalışmak için ona ikili (var/yok) bir kuvvet uygulayan basit bir "
+"kontrolcüdür. Daha ayrıntılı bir açıklama (ve ilgili WPILib uygulamasının "
+"dokümantasyonu) :ref:`here. <docs/software/advanced-"
+"controls/controllers/bang-bang:Bang-Bang Control with BangBangController>` "
+"bulunabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:65
+msgid ""
+"There are no tuneable controller parameters for a bang-bang controller - you"
+" can only adjust the setpoint. This simplicity is a strength, and also a "
+"weakness."
+msgstr ""
+"Bir bang-bang kontrolcüsünün ayarlanabilir parametresi yoktur - yalnızca "
+"ayar noktasını değiştirebilirsiniz. Bu basitlik hem bir güç hem de bir "
+"zayıflıktır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:67
+msgid ""
+"Try adjusting the setpoint up and down. You should see that for almost all "
+"values, the output converges to be somewhat near the setpoint."
+msgstr ""
+"Ayar noktasını yukarı ve aşağı ayarlamayı deneyin. Neredeyse tüm değerler "
+"için çıkışın ayar noktasının biraz yakınına yakınsadığını görmelisiniz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:70
+msgid "Common Issues with Bang-Bang Controllers"
+msgstr "Bang-Bang Kontrolcülerinin Yaygın Sorunları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:72
+msgid ""
+"Note that the system behavior is not perfect, because of delays in the "
+"control loop.  These can result from the nature of the sensors, measurement "
+"filters, loop iteration timers, or even delays in the control hardware "
+"itself.  Collectively, these cause a cycle of \"overshoot\" and "
+"\"undershoot\", as the output repeatedly goes above and below the setpoint."
+"  This oscillation is unavoidable with a bang-bang controller."
+msgstr ""
+"Kontrol döngüsündeki gecikmeler nedeniyle sistem davranışının mükemmel "
+"olmadığına dikkat edin. Bunlar sensörlerin doğasından, ölçüm filtrelerinden,"
+" döngü yineleme zamanlayıcılarından ve hatta kontrol donanımının "
+"kendisindeki gecikmelerden kaynaklanabilir. Bunlar topluca, çıkış ayar "
+"noktasının sürekli üstüne ve altına çıktıkça bir \"aşma\" ve \"geride "
+"kalma\" döngüsüne neden olur. Bu salınım bir bang-bang kontrolcüsünde "
+"kaçınılmazdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:74
+msgid ""
+"Typically, the steady-state oscillation of a bang-bang controller is small "
+"enough that it performs quite well in practice. However, rapid on/off "
+"cycling of the control effort can cause mechanical issues - the cycles of "
+"rapidly applying and removing forces can loosen bolts and joints, and put a "
+"lot of stress on gearboxes."
+msgstr ""
+"Genellikle bir bang-bang kontrolcüsünün kalıcı durum salınımı, uygulamada "
+"oldukça iyi performans gösterecek kadar küçüktür. Ancak kontrol çabasının "
+"hızla açılıp kapanması mekanik sorunlara yol açabilir - kuvvetlerin hızla "
+"uygulanıp kaldırılması döngüleri cıvataları ve bağlantıları gevşetebilir ve "
+"dişli kutularına çok fazla yük bindirebilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:76
+msgid ""
+"The abrupt changes in control effort can cause abrupt changes in current "
+"draw if the system's inductance is too low. This may stress motor control "
+"hardware, and cause eventual damage or failure."
+msgstr ""
+"Sistemin endüktansı çok düşükse, kontrol çabasındaki ani değişiklikler "
+"çekilen akımda ani değişikliklere neden olabilir. Bu, motor kontrol "
+"donanımını zorlayabilir ve zamanla hasara veya arızaya yol açabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:78
+msgid ""
+"Finally, this technique only works for mechanisms that accelerate relatively"
+" slowly. A more in-depth discussion of the details :ref:`can be found here "
+"<docs/software/advanced-controls/controllers/bang-bang:Bang-Bang Control "
+"with BangBangController>`."
+msgstr ""
+"Son olarak bu teknik yalnızca görece yavaş ivmelenen mekanizmalar için "
+"çalışır. Ayrıntıların daha derinlemesine bir tartışması :ref:`can be found "
+"here <docs/software/advanced-controls/controllers/bang-bang:Bang-Bang "
+"Control with BangBangController>`."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:80
+msgid ""
+"Bang-bang control sacrifices a lot for simplicity and high performance (in "
+"the sense of fast convergence to the setpoint).  To achieve \"smoother\" "
+"control, we need to consider a different control strategy."
+msgstr ""
+"Bang-bang kontrol, basitlik ve yüksek performans (ayar noktasına hızlı "
+"yakınsama anlamında) için çok şeyden ödün verir. Daha \"yumuşak\" bir "
+"kontrol elde etmek için farklı bir kontrol stratejisi düşünmemiz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:83
+msgid "Pure Feedforward Control"
+msgstr "Yalnızca Feedforward Kontrol"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:85
+msgid ""
+"Interact with the simulation below to see how the flywheel system responds "
+"when controlled only by a feedforward controller."
+msgstr ""
+"Volan sisteminin yalnızca bir feedforward kontrolcüsüyle kontrol edildiğinde"
+" nasıl yanıt verdiğini görmek için aşağıdaki simülasyonla etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:105
+msgid ""
+"To tune the feedforward controller, increase the velocity feedforward gain "
+":math:`K_v` until the flywheel approaches the correct setpoint over time.  "
+"If the flywheel overshoots, reduce :math:`K_v`."
+msgstr ""
+"Feedforward kontrolcüsünü ayarlamak için volan zamanla doğru ayar noktasına "
+"yaklaşana kadar hız feedforward kazancı :math:`K_v`'yi artırın. Volan aşarsa"
+" :math:`K_v`'yi azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:109
+msgid "The exact gain used by the simulation is :math:`K_v = 0.0075`."
+msgstr "Simülasyonun kullandığı kesin kazanç :math:`K_v = 0.0075`'dir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:111
+msgid ""
+"We can see that a pure feedforward control strategy works reasonably well "
+"for flywheel velocity control.  As we mentioned earlier, this is why it's "
+"possible to control most motors \"directly\" with joysticks, without any "
+"explicit \"control loop\" at all.  However, we can still do better - the "
+"pure feedforward strategy cannot reject disturbances, and so takes a while "
+"to recover after the ball is introduced.  Additionally, the motor may not "
+"perfectly obey the feedforward equation (even after accounting for "
+"vibration/noise).  To account for these, we need a feedback controller."
+msgstr ""
+"Saf feedforward kontrol stratejisinin volan hız kontrolü için oldukça iyi "
+"çalıştığını görebiliriz. Daha önce belirttiğimiz gibi, çoğu motoru hiçbir "
+"açık \"kontrol döngüsü\" olmadan joystick'lerle \"doğrudan\" kontrol etmenin"
+" mümkün olmasının nedeni budur. Ancak yine de daha iyisini yapabiliriz - saf"
+" feedforward stratejisi bozucu etkileri bastıramaz, bu yüzden top girdikten "
+"sonra toparlanması biraz zaman alır. Ayrıca motor feedforward denklemine "
+"(titreşim/gürültü hesaba katıldıktan sonra bile) tam olarak uymayabilir. "
+"Bunları hesaba katmak için bir geri besleme kontrolcüsüne ihtiyacımız "
+"vardır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:114
+msgid "Pure Feedback Control"
+msgstr "Yalnızca Geri Besleme Kontrolü"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:116
+msgid ""
+"Interact with the simulation below to see how the flywheel system responds "
+"when controlled by only a feedback (PID) controller."
+msgstr ""
+"Volan sisteminin yalnızca bir geri besleme (PID) kontrolcüsüyle kontrol "
+"edildiğinde nasıl yanıt verdiğini görmek için aşağıdaki simülasyonla "
+"etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:136
+msgid "Perform the following:"
+msgstr "Şunları yapın:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:138
+msgid "Set :math:`K_p`, :math:`K_i`, :math:`K_d`, and :math:`K_v` to zero."
+msgstr ""
+":math:`K_p`, :math:`K_i`, :math:`K_d` ve :math:`K_v`'yi sıfıra ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:139
+msgid ""
+"Increase :math:`K_p` until the :term:`output` starts to oscillate around the"
+" :term:`setpoint`, then decrease it until the oscillations stop."
+msgstr ""
+":term:`çıkış <output>` :term:`ayar noktası <setpoint>` etrafında salınmaya "
+"başlayana kadar :math:`K_p`'yi artırın, ardından salınımlar durana kadar "
+"azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:140
+msgid ""
+"*In some cases*, increase :math:`K_i` if :term:`output` gets \"stuck\" "
+"before converging to the :term:`setpoint`."
+msgstr ""
+"*Bazı durumlarda*, :term:`çıkış <output>` :term:`ayar noktasına <setpoint>` "
+"yakınsamadan önce \"takılıp kalırsa\" :math:`K_i`'yi artırın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:142
+msgid ""
+"PID-only control is not a very good control scheme for flywheel velocity!  "
+"Do not be surprised if/when the simulation below does not behave well, even "
+"when the \"optimal\" constants are used."
+msgstr ""
+"Yalnızca PID kontrolü volan hızı için pek iyi bir kontrol şeması değildir! "
+"\"En uygun\" sabitler kullanıldığında bile aşağıdaki simülasyon iyi "
+"davranmazsa şaşırmayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:146
+msgid ""
+"In this particular example, for a setpoint of 300, values of :math:`K_p = "
+"0.1`, :math:`K_i = 0.0`, and :math:`K_d = 0.0` will produce somewhat "
+"reasonable results.  Since this control strategy is not very good, it will "
+"not work well for all setpoints.  You can attempt to improve this behavior "
+"by incorporating some :math:`K_i`, but it is very difficult to achieve good "
+"behavior across a wide range of setpoints."
+msgstr ""
+"Bu özel örnekte, 300'lük bir ayar noktası için :math:`K_p = 0.1`, :math:`K_i"
+" = 0.0` ve :math:`K_d = 0.0` değerleri oldukça makul sonuçlar verir. Bu "
+"kontrol stratejisi pek iyi olmadığından tüm ayar noktaları için iyi "
+"çalışmaz. Bir miktar :math:`K_i` ekleyerek bu davranışı iyileştirmeyi "
+"deneyebilirsiniz, ancak geniş bir ayar noktası aralığında iyi davranış elde "
+"etmek çok zordur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:149
+msgid "Issues with Feedback Control Alone"
+msgstr "Yalnızca Geri Besleme Kontrolünün Sorunları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:151
+msgid ""
+"Because a non-zero amount of :term:`control effort` is required to keep the "
+"flywheel spinning, even when the :term:`output` and :term:`setpoint` are "
+"equal, this feedback-only strategy is flawed.  In order to optimally control"
+" a flywheel, a combined feedforward-feedback strategy is needed."
+msgstr ""
+":term:`çıkış <output>` ve :term:`ayar noktası <setpoint>` eşit olsa bile "
+"volanın dönmeye devam etmesi için sıfır olmayan bir :term:`kontrol çabası "
+"<control effort>` gerektiğinden, bu yalnızca geri beslemeye dayalı strateji "
+"kusurludur. Bir volanı en iyi şekilde kontrol etmek için birleşik bir "
+"feedforward-geri besleme stratejisi gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:154
+msgid "Combined Feedforward and Feedback Control"
+msgstr "Feedforward ve Geri Besleme Kontrolünün Birlikte Kullanımı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:156
+msgid ""
+"Interact with the simulation below to see how the flywheel system responds "
+"under simultaneous feedforward and feedback (PID) control."
+msgstr ""
+"Volan sisteminin eş zamanlı feedforward ve geri besleme (PID) kontrolü "
+"altında nasıl yanıt verdiğini görmek için aşağıdaki simülasyonla etkileşime "
+"geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:176
+msgid ""
+"Tuning the combined flywheel controller is simple - we first tune the "
+"feedforward controller following the same procedure as in the feedforward-"
+"only section, and then we tune the PID controller following the same "
+"procedure as in the feedback-only section.  Notice that the PID portion of "
+"the controller is *much* easier to tune \"on top of\" an accurate "
+"feedforward."
+msgstr ""
+"Birleşik volan kontrolcüsünü ayarlamak basittir - önce feedforward "
+"kontrolcüsünü yalnızca feedforward bölümündekiyle aynı prosedürü izleyerek, "
+"ardından PID kontrolcüsünü yalnızca geri besleme bölümündekiyle aynı "
+"prosedürü izleyerek ayarlarız. Kontrolcünün PID kısmının doğru bir "
+"feedforward'un \"üzerine\" ayarlanmasının *çok* daha kolay olduğuna dikkat "
+"edin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:180
+msgid ""
+"In this particular example, for a setpoint of 300, values of :math:`K_v = "
+"0.0075` and :math:`K_p = 0.1`  will produce very good results across all "
+"setpoints.  Small changes to  :math:`K_p` will change the controller "
+"behavior to be more or less aggressive - the optimal choice depends on your "
+"problem constraints."
+msgstr ""
+"Bu özel örnekte, 300'lük bir ayar noktası için :math:`K_v = 0.0075` ve "
+":math:`K_p = 0.1` değerleri tüm ayar noktalarında çok iyi sonuçlar verir. "
+":math:`K_p`'deki küçük değişiklikler kontrolcü davranışını daha az veya daha"
+" çok agresif hâle getirir - en uygun seçim probleminizin kısıtlarına "
+"bağlıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:182
+msgid ""
+"Note that the combined feedforward-feedback controller works well across all"
+" setpoints, and recovers very quickly after the external disturbance of the "
+"ball contacting the flywheel."
+msgstr ""
+"Birleşik feedforward-geri besleme kontrolcüsünün tüm ayar noktalarında iyi "
+"çalıştığına ve topun volana temas etmesiyle oluşan dış bozucu etkiden sonra "
+"çok hızlı toparlandığına dikkat edin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:185
+msgid "Tuning Conclusions"
+msgstr "Ayarlama Sonuçları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:188
+msgid "Applicability of Velocity Control"
+msgstr "Hız Kontrolünün Uygulanabilirliği"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:190
+msgid ""
+"A gamepiece-launching flywheel is one of the most visible applications of "
+"velocity control. It is also applicable to drivetrain control - following a "
+"pre-defined path in autonomous involves controlling the velocity of the "
+"wheels with precision, under a variety of different loads."
+msgstr ""
+"Oyun parçası fırlatan bir volan, hız kontrolünün en görünür uygulamalarından"
+" biridir. Drivetrain kontrolü için de geçerlidir - otonomda önceden "
+"tanımlanmış bir yolu izlemek, çeşitli farklı yükler altında tekerleklerin "
+"hızını hassas bir şekilde kontrol etmeyi gerektirir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:193
+msgid "Choice of Control Strategies"
+msgstr "Kontrol Stratejilerinin Seçimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:195
+msgid ""
+"Because we are controlling velocity, we can achieve fairly good performance "
+"with a :ref:`pure feedforward controller <docs/software/advanced-"
+"controls/introduction/tuning-flywheel:Pure Feedforward Control>`.  This is "
+"because a permanent-magnet DC motor's steady-state velocity is roughly "
+"proportional to the voltage applied, and is the reason that you can drive "
+"your robot around with joysticks without appearing to use any control loop "
+"at all - in that case, you are implicitly using a proportional feedforward "
+"model."
+msgstr ""
+"Hızı kontrol ettiğimiz için :ref:`pure feedforward controller "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Pure "
+"Feedforward Control>` ile oldukça iyi performans elde edebiliriz. Bunun "
+"nedeni, kalıcı mıknatıslı bir DC motorun kalıcı durum hızının uygulanan "
+"gerilimle kabaca orantılı olmasıdır; robotunuzu hiçbir kontrol döngüsü "
+"kullanmıyormuş gibi görünerek joystick'lerle sürebilmenizin nedeni de budur "
+"- bu durumda örtük olarak orantısal bir feedforward modeli "
+"kullanıyorsunuzdur."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:197
+msgid ""
+"Because we must apply a constant control voltage to the motor to maintain a "
+"velocity at the setpoint, we cannot successfully use a :ref:`pure feedback "
+"(PID) controller <docs/software/advanced-controls/introduction/tuning-"
+"flywheel:Pure Feedback Control>` (whose output typically disappears when you"
+" reach the setpoint) - in order to effectively control velocity, a feedback "
+"controller must be :ref:`combined with a feedforward controller "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Combined "
+"Feedforward and Feedback Control>`."
+msgstr ""
+"Ayar noktasında bir hızı korumak için motora sabit bir kontrol gerilimi "
+"uygulamamız gerektiğinden, :ref:`pure feedback (PID) controller "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Pure Feedback "
+"Control>`'ü (çıkışı genellikle ayar noktasına ulaştığınızda ortadan kalkar) "
+"başarıyla kullanamayız - hızı etkili bir şekilde kontrol etmek için bir geri"
+" besleme kontrolcüsü :ref:`combined with a feedforward controller "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Combined "
+"Feedforward and Feedback Control>` gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:199
+msgid ""
+"Bang-bang control can be combined with feedforward control much in the way "
+"PID control can - for the sake of brevity we do not include a combined "
+"feedforward-bang-bang simulation."
+msgstr ""
+"Bang-bang kontrolü, PID kontrolünün birleştirildiği şekilde feedforward "
+"kontrolüyle birleştirilebilir - kısalık adına birleşik bir feedforward-bang-"
+"bang simülasyonu eklemiyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:201
+msgid ""
+"Tuning with only feedback can produce reasonable results in cases where no "
+":term:`control effort` is required to keep the :term:`output` at the "
+":term:`setpoint`. This may work for mechanisms like turrets, or swerve drive"
+" steering. However, as seen above, it does not work well for a flywheel, "
+"where the back-EMF and friction both act to slow the motor even when it is "
+"sustaining motion at the setpoint. To control this system, we need to "
+"combine the PID controller with a feedforward controller."
+msgstr ""
+"Yalnızca geri beslemeyle ayarlama, :term:`çıkışı <output>` :term:`ayar "
+"noktasında <setpoint>` tutmak için hiçbir :term:`kontrol çabası <control "
+"effort>` gerekmeyen durumlarda makul sonuçlar verebilir. Bu, taretler veya "
+"swerve sürüş yönlendirmesi gibi mekanizmalar için işe yarayabilir. Ancak "
+"yukarıda görüldüğü gibi, motor ayar noktasında hareketi sürdürürken bile "
+"karşı EMK ve sürtünmenin her ikisinin de motoru yavaşlatmak için etki ettiği"
+" bir volan için iyi çalışmaz. Bu sistemi kontrol etmek için PID "
+"kontrolcüsünü bir feedforward kontrolcüsüyle birleştirmemiz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:203
+msgid ""
+":math:`K_d` is not useful for velocity control with a constant setpoint - it"
+" is only necessary when the setpoint is changing."
+msgstr ""
+":math:`K_d`, sabit bir ayar noktasıyla hız kontrolü için yararlı değildir - "
+"yalnızca ayar noktası değişirken gereklidir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:205
+msgid ""
+"Adding an integral gain to the :term:`controller` is often a sub-optimal way"
+" to eliminate :term:`steady-state error` - you can see how sloppy and "
+"\"laggy\" it is in the simulation above! As we will see soon, a better "
+"approach is to combine the PID controller with a feedforward controller."
+msgstr ""
+":term:`kontrolcüye <controller>` integral kazancı eklemek, :term:`kalıcı "
+"durum hatasını <steady-state error>` gidermenin çoğu zaman pek uygun olmayan"
+" bir yoludur - yukarıdaki simülasyonda ne kadar özensiz ve \"gecikmeli\" "
+"olduğunu görebilirsiniz! Yakında göreceğimiz gibi daha iyi bir yaklaşım, PID"
+" kontrolcüsünü bir feedforward kontrolcüsüyle birleştirmektir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:208
+msgid "Velocity and Position Control"
+msgstr "Hız ve Konum Kontrolü"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:210
+msgid ""
+"Velocity control also differs from position control in the effect of inertia"
+" - in a position controller, inertia tends to cause the mechanism to swing "
+"past the setpoint even if the control voltage drops to zero near the "
+"setpoint.  This makes aggressive control strategies infeasible, as they end "
+"up wasting lots of energy fighting self-induced oscillations.  In a velocity"
+" controller, however, the effect is different - the rotor shaft stops "
+"accelerating as soon as you stop applying a control voltage (in fact, it "
+"will slow down due to friction and back-EMF), so such overshoots are rare "
+"(in fact, overshoot typically occurs in velocity controllers only as a "
+"result of loop delay).  This enables the use of an extremely simple, "
+"extremely aggressive control strategy called :ref:`bang-bang control "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Bang-Bang "
+"Control>`."
+msgstr ""
+"Hız kontrolü, eylemsizliğin etkisi açısından da konum kontrolünden farklıdır"
+" - bir konum kontrolcüsünde eylemsizlik, kontrol gerilimi ayar noktası "
+"yakınında sıfıra düşse bile mekanizmanın ayar noktasını geçip savrulmasına "
+"neden olma eğilimindedir. Bu, agresif kontrol stratejilerini uygulanamaz "
+"kılar, çünkü bunlar kendi neden oldukları salınımlarla mücadele ederek çok "
+"fazla enerji harcar. Ancak bir hız kontrolcüsünde etki farklıdır - kontrol "
+"gerilimi uygulamayı bıraktığınız anda rotor mili ivmelenmeyi bırakır (hatta "
+"sürtünme ve karşı EMK nedeniyle yavaşlar), bu yüzden bu tür aşmalar nadirdir"
+" (aslında hız kontrolcülerinde aşma genellikle yalnızca döngü gecikmesinin "
+"bir sonucu olarak oluşur). Bu, :ref:`bang-bang control "
+"<docs/software/advanced-controls/introduction/tuning-flywheel:Bang-Bang "
+"Control>` adı verilen son derece basit, son derece agresif bir kontrol "
+"stratejisinin kullanılmasını mümkün kılar."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:213
+msgid "Feedforward Simplifications"
+msgstr "Feedforward Basitleştirmeleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:215
+msgid ""
+"For the sake of simplicity, the simulations above omit the :math:`K_s` term "
+"from the WPILib SimpleMotorFeedforward equation.  On actual mechanisms, "
+"however, this can be important - especially if there's a lot of friction in "
+"the mechanism gearing.  A flywheel with a lot of static friction will not "
+"have a linear control voltage-velocity relationship unless the feedforward "
+"controller includes a :math:`K_s` term to cancel it out."
+msgstr ""
+"Basitlik adına yukarıdaki simülasyonlar WPILib SimpleMotorFeedforward "
+"denklemindeki :math:`K_s` terimini atlar. Ancak gerçek mekanizmalarda bu "
+"önemli olabilir - özellikle mekanizma dişlilerinde çok fazla sürtünme varsa."
+" Çok fazla statik sürtünmesi olan bir volan, feedforward kontrolcüsü bunu "
+"sıfırlayan bir :math:`K_s` terimi içermedikçe doğrusal bir kontrol gerilimi-"
+"hız ilişkisine sahip olmaz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:217
+msgid ""
+"To measure :math:`K_s` manually, slowly increase the voltage to the "
+"mechanism until it starts to move.  The value of :math:`K_s` is the largest "
+"voltage applied before the mechanism begins to move."
+msgstr ""
+":math:`K_s`'yi elle ölçmek için mekanizmaya uygulanan gerilimi, mekanizma "
+"hareket etmeye başlayana kadar yavaşça artırın. :math:`K_s` değeri, "
+"mekanizma hareket etmeye başlamadan önce uygulanan en büyük gerilimdir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:219
+msgid ""
+"Additionally, there is no need for a :math:`K_a` term in the feedforward for"
+" velocity control unless the setpoint is changing - for a flywheel, this is "
+"not a concern, and so the gain is omitted here."
+msgstr ""
+"Ayrıca ayar noktası değişmedikçe hız kontrolü için feedforward'da bir "
+":math:`K_a` terimine gerek yoktur - bir volan için bu bir sorun değildir, bu"
+" yüzden kazanç burada atlanmıştır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:223
+msgid "Footnotes"
+msgstr "Dipnotlar"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-flywheel.rst:225
+msgid ""
+"For this simulation, we model a ball being injected to the flywheel as a "
+"velocity-dependent (frictional) torque fighting the spinning of the wheel "
+"for one quarter of a wheel rotation, right around the 5 second mark. This is"
+" a very simplistic way to model the ball, but is sufficient to illustrate "
+"the controller's behavior under a sudden load. It would not be sufficient to"
+" predict the ball's trajectory, or the actual \"pulldown\" in :term:`output`"
+" for the system."
+msgstr ""
+"Bu simülasyonda, volana bir topun girmesini, yaklaşık 5. saniyede tekerleğin"
+" dörtte bir dönüşü boyunca tekerleğin dönüşüne karşı koyan hıza bağlı "
+"(sürtünmeli) bir tork olarak modelliyoruz. Bu, topu modellemenin çok basit "
+"bir yoludur, ancak kontrolcünün ani bir yük altındaki davranışını göstermek "
+"için yeterlidir. Topun yörüngesini veya sistemin :term:`çıkışındaki "
+"<output>` gerçek \"düşüşü\" tahmin etmek için yeterli olmaz."

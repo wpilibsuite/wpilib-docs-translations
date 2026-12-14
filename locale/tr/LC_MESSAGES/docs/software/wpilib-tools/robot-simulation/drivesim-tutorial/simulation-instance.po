@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:50+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -35,14 +36,14 @@ msgid ""
 "simulation/device-sim:Device Simulation>` for more info about these "
 "simulation hardware classes and simulation of vendor devices."
 msgstr ""
-"WPILib simülasyon çerçevesi, ``XXX``'in kodlayıcılar veya jiroskoplar gibi "
+"WPILib simülasyon çerçevesi, ``XXX``'in enkoderler veya jiroskoplar gibi "
 "fiziksel donanımları temsil ettiği, birçok ``XXXSim`` sınıfı içermektedir. "
-"Bu simülasyon sınıfları, aktarma sisteminizin bir model üzerinden "
-"konumların, (kodlayıcılar için) hızların ve (jiroskoplar için) açıların "
-"belirlenmesi için kullanılabilmektedir. Bu simülasyon donanım sınıfları ve "
-"simülasyon satıcı sınıflarına dair daha fazla bilgi için bkz. :ref:`Cihaz "
-"Simülasyonu yazısı<docs/software/wpilib-tools/robot-simulation/device-"
-"sim:Device Simulation>`."
+"Bu simülasyon sınıfları, drivetrain'inizin bir model üzerinden konumların, "
+"(enkoderler için) hızların ve (jiroskoplar için) açıların belirlenmesi için "
+"kullanılabilmektedir. Bu simülasyon donanım sınıfları ve simülasyon satıcı "
+"sınıflarına dair daha fazla bilgi için bkz. :ref:`Cihaz Simülasyonu "
+"yazısı<docs/software/wpilib-tools/robot-simulation/device-sim:Device "
+"Simulation>`."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:5
 msgid ""
@@ -64,7 +65,7 @@ msgstr ""
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
 msgid "Simulating Encoders"
-msgstr "Kodlayıcıların Simüle Edilmesi"
+msgstr "Enkoderlerin Simüle Edilmesi"
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
 msgid ""
@@ -77,13 +78,13 @@ msgid ""
 "your drivetrain."
 msgstr ""
 "``EncoderSim`` sınıfı, kullanıcıların belirli bir ``Encoder`` nesnesinde "
-"kodlayıcı konumlarını ve hızlarını ayarlamasına olanak tanımaktadır. Gerçek "
+"enkoder konumlarını ve hızlarını ayarlamasına olanak tanımaktadır. Gerçek "
 "bir donanım üzerinde çalışırken, ``Encoder`` sınıfı, devirleri saymak için "
 "gerçek sensörlerle etkileşime girmekte (ve bunu yapacak şekilde "
 "yapılandırılmışsa bunları otomatik olarak mesafe birimlerine dönüştürmekte),"
 " ancak simülasyonda yapılacak böyle bir ölçüm bulunmamaktadır. "
-"``EncoderSim`` sınıfı, aktarma sisteminizin bir modelinden simüle edilmiş bu"
-" okumaları kabul edebilmektedir."
+"``EncoderSim`` sınıfı, drivetrain'inizin bir modelinden simüle edilmiş bu "
+"okumaları kabul edebilmektedir."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
 msgid ""
@@ -91,6 +92,36 @@ msgid ""
 "motor controllers using WPILib classes. For more information about your "
 "specific motor controller, please read your vendor's documentation."
 msgstr ""
-"WPILib sınıflarını kullanarak doğrudan CAN motor kontrolörlerine bağlı "
-"kodlayıcıların simüle edilmesi mümkün değildir. Özel motor kontrolörleri "
-"hakkında daha fazla bilgi için lütfen satıcı belgelerine başvurunuz."
+"WPILib sınıflarını kullanarak doğrudan CAN motor sürücülerine bağlı "
+"enkoderlerin simüle edilmesi mümkün değildir. Özel motor sürücüleri hakkında"
+" daha fazla bilgi için lütfen satıcı dokümantasyonuna başvurunuz."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:44
+msgid "Simulating OnboardIMU"
+msgstr "OnboardIMU Simülasyonu"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:46
+msgid ""
+"``OnboardIMU`` is the Systemcore's onboard :term:`IMU` — a real hardware "
+"class, used the same way on a real robot. In simulation, the values that an "
+"``OnboardIMU`` reports (angles, rates, and accelerations) can be set with "
+"``OnboardIMUSim``. Unlike ``EncoderSim``, the sim class is not created from "
+"the hardware object: values are set through static methods (Java) or on a "
+"standalone instance (C++)."
+msgstr ""
+"``OnboardIMU``, Systemcore'un yerleşik :term:`IMU`'sudur — gerçek bir "
+"robotta da aynı şekilde kullanılan gerçek bir donanım sınıfıdır. "
+"Simülasyonda bir ``OnboardIMU``'nun bildirdiği değerler (açılar, hızlar ve "
+"ivmeler) ``OnboardIMUSim`` ile ayarlanabilir. ``EncoderSim``'den farklı "
+"olarak simülasyon sınıfı donanım nesnesinden oluşturulmaz: değerler statik "
+"yöntemlerle (Java) veya bağımsız bir örnek üzerinde (C++) ayarlanır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:48
+msgid ""
+"It is not possible to simulate certain vendor :term:`IMU` (i.e. Pigeon and "
+"NavX) using WPILib classes. Please read the respective vendors' "
+"documentation for information on their simulation support."
+msgstr ""
+"Bazı üreticilerin :term:`IMU`'larını (ör. Pigeon ve NavX) WPILib "
+"sınıflarıyla simüle etmek mümkün değildir. Simülasyon destekleri hakkında "
+"bilgi için lütfen ilgili üreticilerin dokümantasyonunu okuyun."

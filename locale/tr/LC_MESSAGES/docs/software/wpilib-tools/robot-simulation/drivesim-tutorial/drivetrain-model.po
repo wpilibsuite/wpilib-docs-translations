@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -24,7 +24,7 @@ msgstr ""
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:2
 msgid "Step 2: Creating a Drivetrain Model"
-msgstr "2. Adım: Aktarma Sistemi Modeli Oluşturmak"
+msgstr "2. Adım: Drivetrain Modeli Oluşturmak"
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:4
 msgid ""
@@ -34,11 +34,11 @@ msgid ""
 "parameters of your real robot. In WPILib, this drivetrain simulation model "
 "is represented by the ``DifferentialDrivetrainSim`` class."
 msgstr ""
-"Fiziksel aktarma sisteminizin belirli motor voltaj girdilerine nasıl tepki "
-"vereceğini doğru bir şekilde belirlemek için aktarma sisteminizin doğru bir "
+"Fiziksel drivetrain'inizin belirli motor voltaj girdilerine nasıl tepki "
+"vereceğini doğru bir şekilde belirlemek için drivetrain'inizin doğru bir "
 "modeli oluşturulmalıdır. Bu model genellikle gerçek robotunuzun çeşitli "
-"fiziksel parametreleri ölçülerek oluşturulmaktadır. WPILib'de, bu aktarma "
-"sistemi simülasyon modeli ``DifferentialDrivetrainSim`` sınıfı ile temsil "
+"fiziksel parametreleri ölçülerek oluşturulmaktadır. WPILib'de, bu drivetrain"
+" simülasyon modeli ``DifferentialDrivetrainSim`` sınıfı ile temsil "
 "edilmektedir."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:7
@@ -46,11 +46,25 @@ msgid "Creating a ``DifferentialDrivetrainSim`` from Physical Measurements"
 msgstr ""
 "Fiziksel Ölçümler Üzerinden ``DifferentialDrivetrainSim`` Oluşturulması"
 
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:9
+msgid ""
+"One way to create a ``DifferentialDrivetrainSim`` instance is by using "
+"physical measurements of the drivetrain and robot -- either obtained through"
+" :term:`CAD` software or real-world measurements (the latter will usually "
+"yield better results as it will more closely match reality). This "
+"constructor takes the following parameters:"
+msgstr ""
+"Bir ``DifferentialDrivetrainSim`` örneği oluşturmanın bir yolu, "
+"drivetrain'in ve robotun fiziksel ölçümlerini kullanmaktır -- bunlar "
+":term:`CAD` yazılımıyla ya da gerçek dünya ölçümleriyle elde edilir "
+"(ikincisi gerçeğe daha yakın olacağından genellikle daha iyi sonuç verir). "
+"Bu yapıcı aşağıdaki parametreleri alır:"
+
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:11
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:75
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:151
 msgid "The type and number of motors on one side of the drivetrain."
-msgstr "Aktarma sisteminin bir tarafındaki motorların türü ve sayısı."
+msgstr "Drivetrain'in bir tarafındaki motorların türü ve sayısı."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:12
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:76
@@ -60,8 +74,8 @@ msgid ""
 "drivetrains)."
 msgstr ""
 "Çıktı :term:`torque`'u bölü girdi :term:`torque`'u olarak motor ve "
-"tekerlekler arasındaki dişli oranı (aktarma sistemleri için bu sayı "
-"genellikle 1'den büyüktür)."
+"tekerlekler arasındaki dişli oranı (drivetrain'ler için bu sayı genellikle "
+"1'den büyüktür)."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:13
 msgid ""
@@ -69,9 +83,9 @@ msgid ""
 ":term:`CAD` model of your drivetrain. Usually, this is between 3 and 8 "
 ":math:`kg m^2`)."
 msgstr ""
-"Aktarma sisteminin eylemsizlik momenti (bu değer aktarma sisteminizin "
-":term:`CAD` modeli üzerinden elde edilebilmektedir. Genellikle değer 3 ila 8"
-" :math:`kg m^2`'dir)."
+"Drivetrain'in eylemsizlik momenti (bu değer drivetrain'inizin :term:`CAD` "
+"modeli üzerinden elde edilebilmektedir. Genellikle değer 3 ila 8 :math:`kg "
+"m^2`'dir)."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:14
 msgid ""
@@ -79,7 +93,7 @@ msgid ""
 "robot itself, as it will more accurately model the acceleration "
 "characteristics of your robot for trajectory tracking)."
 msgstr ""
-"Aktarma sisteminin kütlesi (yörünge izleme için robotunuzun hızlanma "
+"Drivetrain'in kütlesi (yörünge izleme için robotunuzun hızlanma "
 "özelliklerini daha doğru bir şekilde modelleyeceği için tüm robotun "
 "kütlesinin kullanılması tavsiye edilmektedir)."
 
@@ -126,11 +140,11 @@ msgid ""
 msgstr ""
 "Ölçmeye çalıştığınız durumun birden fazla veri noktasını ele alıp Python "
 "gibi bir araç ile standart sapmayı hesaplayarak sensörünüzün ölçüm "
-"gürültüsünü hesaplayabilirsiniz. Örneğin, kodlayıcılarınızın hız "
-"tahminindeki standart sapmayı hesaplamak için, robotunuzu sabit bir hızda "
-"hareket ettirip, birden fazla ölçüm alıp bilinen aritmetik ortalamasından "
-"yola çıkarak tahminin standart sapmasını hesaplayabilirsiniz. Bu işlem çok "
-"zahmetliyse, aşağıdaki örnekte kullanılan değerler kodlayıcılardan gelen "
+"gürültüsünü hesaplayabilirsiniz. Örneğin, enkoderlerinizin hız tahminindeki "
+"standart sapmayı hesaplamak için, robotunuzu sabit bir hızda hareket "
+"ettirip, birden fazla ölçüm alıp bilinen aritmetik ortalamasından yola "
+"çıkarak tahminin standart sapmasını hesaplayabilirsiniz. Bu işlem çok "
+"zahmetliyse, aşağıdaki örnekte kullanılan değerler enkoderlerden gelen "
 "ortalama gürültünün iyi bir temsili olacaktır."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:21
@@ -163,6 +177,26 @@ msgid "Creating a ``DifferentialDrivetrainSim`` from SysId Gains"
 msgstr ""
 "SysId Kazançları Üzerinden ``DifferentialDrivetrainSim`` Oluşturulması"
 
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:67
+msgid ""
+"You can also use the gains produced by :ref:`System Identification "
+"<docs/software/advanced-controls/system-"
+"identification/introduction:Introduction to System Identification>`."
+msgstr ""
+":ref:`System Identification <docs/software/advanced-controls/system-"
+"identification/introduction:Introduction to System Identification>` "
+"tarafından üretilen kazançları da kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:69
+msgid ""
+"You need two sets of ``Kv`` and ``Ka`` gains from the identification tool --"
+" one from straight-line motion and the other from rotating in place. We will"
+" refer to these two sets of gains as linear and angular gains respectively."
+msgstr ""
+"Tanılama aracından iki ``Kv`` ve ``Ka`` kazanç kümesine ihtiyacınız vardır "
+"-- biri düz çizgi hareketinden, diğeri yerinde dönmeden. Bu iki kazanç "
+"kümesine sırasıyla doğrusal ve açısal kazançlar diyeceğiz."
+
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:71
 msgid "This constructor takes the following parameters:"
 msgstr "Bu constructor aşağıdaki parametreleri kabul etmektedir:"
@@ -172,8 +206,8 @@ msgid ""
 "A linear system representing the drivetrain -- this can be created using the"
 " identification gains."
 msgstr ""
-"Aktarma sistemini temsil eden doğrusal bir sistem. Bu sistem tespit "
-"kazançları kullanılarak oluşturulabilmektedir. "
+"Drivetrain'i temsil eden doğrusal bir sistem. Bu sistem tespit kazançları "
+"kullanılarak oluşturulabilmektedir. "
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:74
 msgid "The track width (distance between the left and right wheels)."
@@ -204,12 +238,12 @@ msgid ""
 "drivetrains)."
 msgstr ""
 "Çıktı :term:`torque`'u bölü girdi :term:`torque`'u olarak motor ve "
-"tekerlekler arasındaki dişli oranı (aktarma sistemleri için bu sayı "
-"genellikle 1'den büyüktür)."
+"tekerlekler arasındaki dişli oranı (drivetrain'ler için bu sayı genellikle "
+"1'den büyüktür)."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:153
 msgid "The diameter of the wheels installed on the drivetrain."
-msgstr "Aktarma sistemlerine takılı tekerleklerin çapı."
+msgstr "Drivetrain'lere takılı tekerleklerin çapı."
 
 #: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/drivetrain-model.rst:154
 msgid "The moment of inertia of the drive base (optional)."

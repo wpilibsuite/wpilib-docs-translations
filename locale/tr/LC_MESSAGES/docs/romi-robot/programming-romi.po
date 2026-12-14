@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-01-02 04:30+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,9 +27,30 @@ msgstr ""
 msgid "Programming the Romi"
 msgstr "Romi'yi Programlamak"
 
+#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:6
+msgid ""
+"Writing a program for the Romi is very similar to writing a program for a "
+"regular FRC\\ |reg| or FTC\\ |reg| robot. In fact, all the same tools "
+"(Visual Studio Code, Driver Station, SmartDashboard, etc) can be used with "
+"the Romi."
+msgstr ""
+"Romi için program yazmak, normal bir FRC\\ |reg| veya FTC\\ |reg| robotu "
+"için program yazmaya çok benzer. Aslında tüm aynı araçlar (Visual Studio "
+"Code, Driver Station, SmartDashboard vb.) Romi ile kullanılabilir."
+
 #: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:9
 msgid "Creating a Romi Program"
 msgstr "Romi Programının Oluşturulması"
+
+#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:11
+msgid ""
+"Creating a new program for a Romi is like creating a normal WPILib program, "
+"similar to the :doc:`Zero To Robot </docs/zero-to-robot/step-4/index>` "
+"programming steps."
+msgstr ""
+"Bir Romi için yeni program oluşturmak, :doc:`Zero To Robot </docs/zero-to-"
+"robot/step-4/index>` programlama adımlarına benzer şekilde normal bir WPILib"
+" programı oluşturmak gibidir."
 
 #: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:13
 msgid ""
@@ -52,7 +73,7 @@ msgid ""
 "<cpp_sim_additional_dependency>`."
 msgstr ""
 "C++ kullanarak Romi'yi programlama için, C++ ile uyumlu bir masaüstü "
-"derleyicinin yüklenmiş olması gerekmektedir. Bkz. ref:`Robot Simülasyonu - "
+"derleyicinin yüklenmiş olması gerekmektedir. Bkz. :ref:`Robot Simülasyonu - "
 "Ek C++ Destek Dosyaları <cpp_sim_additional_dependency>`."
 
 #: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:18
@@ -68,6 +89,15 @@ msgstr ""
 "Visual Studio Code komut paletini şu şekilde getirip :kbd:`Ctrl+Shift+P` "
 "komut istemine \" New project-Yeni proje\" yazınız. \"Create a new project-"
 "Yeni proje oluştur\" komutunu seçiniz:"
+
+#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:24
+msgid ""
+"This will bring up the \"New Project Creator Window\". From here, click on "
+"\"Select a project type (Example or Template)\", and pick \"Example\" from "
+"the prompt that appears:"
+msgstr ""
+"Bu, \"New Project Creator Window\"u açar. Buradan \"Select a project type "
+"(Example or Template)\"a tıklayın ve görünen istemden \"Example\"ı seçin:"
 
 #: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:28
 msgid "Select the programming language you want to use:"
@@ -104,6 +134,18 @@ msgstr ""
 "olacaktır. Proje önceden oluşturulmuş bir ``Drivetrain`` sınıfına ve bir "
 "oyun kolu kullanarak Romi'yi sürmenize olanak tanıyan ilişkili bir "
 "varsayılan komuta sahiptir."
+
+#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:43
+msgid ""
+"One aspect where a Romi project differs from a regular FRC or FTC robot "
+"project is that the code is not deployed directly to the Romi. Instead, a "
+"Romi project runs on your development computer and leverages the WPILib "
+"simulation framework to communicate with the Romi robot."
+msgstr ""
+"Bir Romi projesinin normal bir FRC veya FTC robot projesinden farklı olduğu "
+"bir nokta, kodun doğrudan Romi'ye yüklenmemesidir. Bunun yerine bir Romi "
+"projesi geliştirme bilgisayarınızda çalışır ve Romi robotuyla iletişim "
+"kurmak için WPILib simülasyon çerçevesinden yararlanır."
 
 #: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:45
 msgid ""

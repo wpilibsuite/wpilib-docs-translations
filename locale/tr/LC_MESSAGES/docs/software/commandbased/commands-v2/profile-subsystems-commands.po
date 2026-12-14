@@ -3,16 +3,138 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:2
+msgid "Motion Profiling in Command-based"
+msgstr "Komut Tabanlı Yapıda Hareket Profili"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:4
+msgid ""
+"For a description of the WPILib motion profiling features used by these "
+"command-based wrappers, see :ref:`docs/software/advanced-"
+"controls/controllers/trapezoidal-profiles:Trapezoidal Motion Profiles in "
+"WPILib`."
+msgstr ""
+"Bu komut tabanlı sarmalayıcıların kullandığı WPILib hareket profili "
+"özelliklerinin açıklaması için :ref:`docs/software/advanced-"
+"controls/controllers/trapezoidal-profiles:Trapezoidal Motion Profiles in "
+"WPILib` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:6
+msgid ""
+"The ``TrapezoidProfile`` class, used on its own, is most useful when "
+"composed with external controllers, such as a \"smart\" motor controller "
+"with a built-in PID functionality.  For combining trapezoidal motion "
+"profiling with WPILib's ``PIDController``, see :doc:`profilepid-subsystems-"
+"commands`."
+msgstr ""
+"``TrapezoidProfile`` sınıfı tek başına kullanıldığında en çok, yerleşik PID "
+"işlevine sahip \"akıllı\" bir motor sürücüsü gibi harici denetleyicilerle "
+"birleştirildiğinde yararlıdır. Trapez hareket profilini WPILib'in "
+"``PIDController``'ı ile birleştirmek için bkz. :doc:`profilepid-subsystems-"
+"commands`."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:8
+msgid ""
+"When controlling a mechanism, it is often desirable to move it smoothly "
+"between two positions, rather than to abruptly change its setpoint.  This is"
+" called \"motion-profiling,\" and is supported in WPILib through the "
+"``TrapezoidProfile`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile.html>`__)."
+msgstr ""
+"Bir mekanizmayı kontrol ederken, ayar noktasını aniden değiştirmek yerine "
+"onu iki konum arasında yumuşakça hareket ettirmek çoğu zaman istenir. Buna "
+"\"hareket profili\" (motion profiling) denir ve WPILib'de "
+"``TrapezoidProfile`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile.html>`__)"
+" ile desteklenir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:10
+msgid ""
+"In C++, the ``TrapezoidProfile`` class is templated on the unit type used "
+"for distance measurements, which may be angular or linear.  The passed-in "
+"values *must* have units consistent with the distance units, or a compile-"
+"time error will be thrown.  For more information on C++ units, see "
+":ref:`docs/software/basic-programming/cpp-units:The C++ Units Library`."
+msgstr ""
+"C++'ta ``TrapezoidProfile`` sınıfı, açısal veya doğrusal olabilen mesafe "
+"ölçümleri için kullanılan birim türüne göre şablonlanmıştır. Aktarılan "
+"değerlerin birimleri mesafe birimleriyle *tutarlı olmalıdır*, aksi halde "
+"derleme zamanında hata verilir. C++ birimleri hakkında daha fazla bilgi için"
+" bkz. :ref:`docs/software/basic-programming/cpp-units:The C++ Units "
+"Library`."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:12
+msgid ""
+"The following examples are taken from the DriveDistanceOffboard example "
+"project (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/drivedistanceoffboard>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/DriveDistanceOffboard>`__):"
+msgstr ""
+"Aşağıdaki örnekler DriveDistanceOffboard örnek projesinden (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/drivedistanceoffboard>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/DriveDistanceOffboard>`__)"
+" alınmıştır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:0
+msgid "C++ (Header)"
+msgstr "C++ (Header)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:0
+msgid "C++ (Source)"
+msgstr "C++ (Kaynak)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:40
+msgid ""
+"There are two commands in this example. They function very similarly, with "
+"the main difference being that one resets encoders, and the other doesn't, "
+"which allows encoder data to be preserved."
+msgstr ""
+"Bu örnekte iki komut vardır. Çok benzer çalışırlar; temel fark birinin "
+"enkoderleri sıfırlaması, diğerinin ise sıfırlamamasıdır; bu da enkoder "
+"verilerinin korunmasını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/profile-subsystems-commands.rst:42
+msgid ""
+"The subsystem contains a ``TrapezoidProfile`` with a ``Timer``.  The timer "
+"is used along with a ``kDt`` constant of 0.02 seconds to calculate the "
+"current and next states from the ``TrapezoidProfile``.  The current state is"
+" fed to the \"smart\" motor controller for PID control, while the current "
+"and next state are used to calculate feedforward outputs.  Both commands end"
+" when ``isFinished(0)`` returns true, which means that the profile has "
+"reached the goal state."
+msgstr ""
+"Alt sistem, bir ``Timer`` ile birlikte bir ``TrapezoidProfile`` içerir. "
+"Zamanlayıcı, ``TrapezoidProfile``'dan mevcut ve sonraki durumları hesaplamak"
+" için 0,02 saniyelik bir ``kDt`` sabitiyle birlikte kullanılır. Mevcut durum"
+" PID kontrolü için \"akıllı\" motor sürücüsüne verilirken, mevcut ve sonraki"
+" durum ileri besleme çıkışlarını hesaplamak için kullanılır. Her iki komut "
+"da ``isFinished(0)`` true döndürdüğünde, yani profil hedef duruma "
+"ulaştığında biter."

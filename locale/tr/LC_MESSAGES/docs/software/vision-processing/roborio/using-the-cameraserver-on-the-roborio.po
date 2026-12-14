@@ -3,16 +3,225 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-06-12 20:56+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:2
+msgid "Using the CameraServer on the roboRIO"
+msgstr "RoboRIO'da CameraServer'ı kullanma"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:5
+msgid "Simple CameraServer Program"
+msgstr "Basit CameraServer Programı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:7
+msgid ""
+"The following program starts automatic capture of a USB camera like the "
+"Microsoft LifeCam that is connected to the roboRIO. In this mode, the camera"
+" will capture frames and send them to the dashboard. To view the images, "
+"create a CameraServer Stream Viewer widget using the \"View\", then \"Add\" "
+"menu in the dashboard. The images are unprocessed and just forwarded from "
+"the camera to the dashboard."
+msgstr ""
+"Aşağıdaki program, roboRIO'ya bağlı Microsoft LifeCam gibi bir USB kameranın"
+" otomatik çekimini başlatır. Bu modda kamera, kareleri çekecek ve bunları "
+"dashboard'a gönderecektir. Görüntüleri görüntülemek için, dashboard'daki "
+"\"View-Görünüm\" ve ardından \"Add-Ekle\" menüsünü kullanarak bir "
+"CameraServer Stream Viewer widget'ı oluşturun. Görüntüler işlenmemiştir ve "
+"sadece kameradan dashboard'a iletilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:9
+msgid ""
+"By going to View then \"Add...\" then \"CameraServer Stream Viewer\" "
+"SmartDashboard adds a stream viewer widget."
+msgstr ""
+"View, ardından \"Add...\", ardından \"CameraServer Stream Viewer\"a giderek "
+"SmartDashboard bir akış görüntüleyici widget'ı ekler."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:30
+msgid "Advanced Camera Server Program"
+msgstr "Gelişmiş Camera Server Programı"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:32
+msgid ""
+"In the following example a thread created in ``Robot`` constructor gets the "
+"Camera Server instance. Each frame of the video is individually processed, "
+"in this case drawing a rectangle on the image using the OpenCV "
+"``rectangle()`` method. The resultant images are then passed to the output "
+"stream and sent to the dashboard. You can replace the ``rectangle`` "
+"operation with any image processing code that is necessary for your "
+"application. You can even annotate the image using OpenCV methods to write "
+"targeting information onto the image being sent to the dashboard."
+msgstr ""
+"Aşağıdaki örnekte ``Robot`` yapıcısında oluşturulan bir iş parçacığı Camera "
+"Server örneğini alır. Videonun her karesi ayrı ayrı işlenir; bu durumda "
+"OpenCV ``rectangle()`` yöntemi kullanılarak görüntüye bir dikdörtgen "
+"çizilir. Ortaya çıkan görüntüler daha sonra çıkış akışına aktarılır ve "
+"dashboard'a gönderilir. ``rectangle`` işlemini uygulamanız için gereken "
+"herhangi bir görüntü işleme koduyla değiştirebilirsiniz. Hatta dashboard'a "
+"gönderilen görüntüye hedefleme bilgisi yazmak için OpenCV yöntemlerini "
+"kullanarak görüntüye açıklama da ekleyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:0
+msgid "c++"
+msgstr "c++"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:0
+msgid "PYTHON"
+msgstr "PYTHON"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:54
+msgid ""
+"Image processing on the roboRIO when using Python is slightly different from"
+" C++/Java. Instead of using a separate thread, we need to launch the image "
+"processing code in a completely separate process."
+msgstr ""
+"Python kullanırken roboRIO'da görüntü işleme C++/Java'dan biraz farklıdır. "
+"Ayrı bir iş parçacığı kullanmak yerine görüntü işleme kodunu tamamen ayrı "
+"bir süreçte başlatmamız gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:56
+msgid ""
+"Image processing is a CPU intensive task, and because of the Python Global "
+"Interpreter Lock (GIL) **we do NOT recommend using cscore directly in your "
+"robot process**. Don't do it. Really."
+msgstr ""
+"Görüntü işleme CPU yoğun bir görevdir ve Python Global Interpreter Lock "
+"(GIL) nedeniyle **cscore'u doğrudan robot sürecinizde kullanmanızı "
+"ÖNERMİYORUZ**. Yapmayın. Gerçekten."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:58
+msgid ""
+"For more information on the GIL and its effects, you may wish to read the "
+"following resources:"
+msgstr ""
+"GIL ve etkileri hakkında daha fazla bilgi için aşağıdaki kaynakları okumak "
+"isteyebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:60
+msgid ""
+"`Python Wiki: Global Interpreter Lock "
+"<https://wiki.python.org/moin/GlobalInterpreterLock>`__"
+msgstr ""
+"`Python Wiki: Global Interpreter Lock "
+"<https://wiki.python.org/moin/GlobalInterpreterLock>`__"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:61
+msgid ""
+"`Efficiently Exploiting Multiple Cores with Python <http://python-"
+"notes.curiousefficiency.org/en/latest/python3/multicore_python.html>`__"
+msgstr ""
+"`Efficiently Exploiting Multiple Cores with Python <http://python-"
+"notes.curiousefficiency.org/en/latest/python3/multicore_python.html>`__"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:63
+msgid ""
+"This introduces a number of rules that your image processing code must "
+"follow to efficiently and safely run on the RoboRIO:"
+msgstr ""
+"Bu, görüntü işleme kodunuzun RoboRIO'da verimli ve güvenli bir şekilde "
+"çalışması için uyması gereken bir dizi kural getirir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:65
+msgid ""
+"Your image processing code must be in its own file. It's easiest to just "
+"place it next to your ``robot.py``"
+msgstr ""
+"Görüntü işleme kodunuz kendi dosyasında olmalıdır. En kolayı onu "
+"``robot.py`` dosyanızın yanına koymaktır"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:66
+msgid ""
+"Never import the ``cscore`` package from your robot code, it will just waste"
+" memory"
+msgstr ""
+"``cscore`` paketini asla robot kodunuzdan içe aktarmayın, yalnızca bellek "
+"israf eder"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:67
+msgid ""
+"Never import the ``wpilib`` or ``hal`` packages from your image processing "
+"file"
+msgstr ""
+"``wpilib`` veya ``hal`` paketlerini asla görüntü işleme dosyanızdan içe "
+"aktarmayın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:68
+msgid ""
+"The camera code will be killed when the ``robot.py`` program exits. If you "
+"wish to perform cleanup, you should register an atexit handler."
+msgstr ""
+"``robot.py`` programı çıktığında kamera kodu sonlandırılır. Temizlik yapmak "
+"istiyorsanız bir atexit işleyicisi kaydetmelisiniz."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:69
+msgid ""
+"``robotpy-cscore`` is not installed on the roboRIO by default, you need to "
+"update your ``pyproject.toml`` file to install it"
+msgstr ""
+"``robotpy-cscore`` varsayılan olarak roboRIO'ya kurulu değildir; kurmak için"
+" ``pyproject.toml`` dosyanızı güncellemeniz gerekir"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:71
+msgid ""
+"``wpilib`` may not be imported from two programs on the RoboRIO. If this "
+"happens, the second program will attempt to kill the first program."
+msgstr ""
+"``wpilib`` RoboRIO'da iki programdan içe aktarılamaz. Bu olursa ikinci "
+"program ilk programı sonlandırmaya çalışır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:73
+msgid ""
+"Here's what your ``robot.py`` needs to contain to launch the image "
+"processing process:"
+msgstr ""
+"Görüntü işleme sürecini başlatmak için ``robot.py`` dosyanızın içermesi "
+"gerekenler şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:80
+msgid ""
+"The ``launch(\"vision.py\")`` function says to launch ``vision.py`` and call"
+" the ``run`` function in that file. Here's what is in ``vision.py``:"
+msgstr ""
+"``launch(\"vision.py\")`` fonksiyonu ``vision.py``'ı başlatıp o dosyadaki "
+"``run`` fonksiyonunu çağırmayı söyler. ``vision.py``'ın içeriği şöyledir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:87
+msgid ""
+"You need to update ``pyproject.toml`` contents to include cscore in the "
+"components list (this only shows the portions you need to update):"
+msgstr ""
+"cscore'u components listesine eklemek için ``pyproject.toml`` içeriğini "
+"güncellemeniz gerekir (bu yalnızca güncellemeniz gereken kısımları "
+"gösterir):"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.rst:97
+msgid ""
+"Notice that in these examples, the ``PutVideo()`` method writes the video to"
+" a named stream. To view that stream on Elastic, select that named stream. "
+"In this case that is \"Rectangle\"."
+msgstr ""
+"Bu örneklerde ``PutVideo()`` yönteminin videoyu adlandırılmış bir akışa "
+"yazdığına dikkat edin. Bu akışı Elastic'te görüntülemek için o adlandırılmış"
+" akışı seçin. Bu durumda bu \"Rectangle\"dır."

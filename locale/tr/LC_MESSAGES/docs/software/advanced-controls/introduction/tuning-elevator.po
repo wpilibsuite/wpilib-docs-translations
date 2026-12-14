@@ -3,16 +3,452 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2025-01-06 04:06+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:2
+msgid "Tuning a Vertical Elevator with Motion Profiling"
+msgstr "Hareket Profiliyle Dikey Asansör Ayarlama"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:4
+msgid ""
+"In this section, we will tune a simple position controller for a vertical "
+"elevator.  In addition, we will discuss the advantages of using motion "
+"profiling for this situation."
+msgstr ""
+"Bu bölümde dikey bir asansör için basit bir konum kontrolcüsü ayarlayacağız."
+" Ayrıca bu durumda hareket profili kullanmanın avantajlarını tartışacağız."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:7
+msgid "About the Profiler"
+msgstr "Profil Oluşturucu Hakkında"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:9
+msgid ""
+"A *Motion Profiler* is the software logic which, given a goal, commands a "
+"changing position, velocity, acceleration which are physically realistic for"
+" how a mechanism can move. These position/velocity/acceleration commands can"
+" be passed to feedforward and feedback controllers to cause the mechanism to"
+" actually achieve the commands."
+msgstr ""
+"*Hareket Profili Oluşturucu*, bir hedef verildiğinde, bir mekanizmanın nasıl"
+" hareket edebileceğine göre fiziksel olarak gerçekçi olan değişen bir konum,"
+" hız ve ivme komut eden yazılım mantığıdır. Bu konum/hız/ivme komutları, "
+"mekanizmanın komutlara gerçekten ulaşmasını sağlamak için feedforward ve "
+"geri besleme kontrolcülerine aktarılabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:11
+msgid ""
+"In this specific example: We assume there are one or more *fixed positions* "
+"that our elevator needs to move to. The operator commands which position is "
+"desired."
+msgstr ""
+"Bu özel örnekte: Asansörümüzün gitmesi gereken bir veya daha fazla *sabit "
+"konum* olduğunu varsayıyoruz. Operatör hangi konumun istendiğini komut eder."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:13
+msgid ""
+"In one periodic loop, the operator's commanded position might instantly snap"
+" from one value to a different one. Naturally, we don't expect the elevator "
+"to physically move that fast."
+msgstr ""
+"Tek bir periyodik döngüde, operatörün komut ettiği konum bir değerden başka "
+"bir değere anında sıçrayabilir. Doğal olarak asansörün fiziksel olarak bu "
+"kadar hızlı hareket etmesini beklemeyiz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:15
+msgid ""
+"Since it is not physically plausible for the elevator to move in that "
+"manner, using a motion profiler is useful."
+msgstr ""
+"Asansörün bu şekilde hareket etmesi fiziksel olarak mümkün olmadığından bir "
+"hareket profili oluşturucu kullanmak yararlıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:17
+msgid ""
+"Constraining to realistic motion is a generally good principle for robust "
+"controls: don't ask the physical system to do something it physically can't."
+" Having desired velocity and acceleration signals are also useful for "
+"supporting a more complex feedforward model."
+msgstr ""
+"Gerçekçi harekete kısıtlamak, sağlam kontrol için genel olarak iyi bir "
+"ilkedir: fiziksel sistemden fiziksel olarak yapamayacağı bir şeyi istemeyin."
+" İstenen hız ve ivme sinyallerine sahip olmak, daha karmaşık bir feedforward"
+" modelini desteklemek için de yararlıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:19
+msgid ""
+"The result is now two :term:`setpoint` concepts: An \"unprofiled\" input "
+"setpoint which is allowed to change freely, and a \"profiled\" intermediate "
+"setpoint which is constrained to move in a more physically realistic manner."
+msgstr ""
+"Sonuç olarak artık iki :term:`ayar noktası <setpoint>` kavramı vardır: "
+"serbestçe değişmesine izin verilen \"profilsiz\" bir giriş ayar noktası ve "
+"fiziksel olarak daha gerçekçi bir şekilde hareket etmesi kısıtlanan "
+"\"profilli\" bir ara ayar noktası."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:22
+msgid "Elevator Model Description"
+msgstr "Asansör Modeli Tanımı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:24
+msgid ""
+"Vertical elevators are commonly used to lift gamepieces from the ground up "
+"to a scoring position. Other similar examples include shooter hoods and "
+"vertical arms."
+msgstr ""
+"Dikey asansörler, oyun parçalarını yerden puanlama konumuna kaldırmak için "
+"yaygın olarak kullanılır. Diğer benzer örnekler arasında atıcı başlıkları "
+"(hood) ve dikey kollar sayılabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:26
+msgid "Our \"vertical elevator\" consists of:"
+msgstr "\"Dikey asansörümüz\" şunlardan oluşur:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:28
+msgid ""
+"A mass on a carriage, under the force of gravity, traveling up and down in a"
+" constrained vertical path"
+msgstr ""
+"Yerçekimi kuvveti altında, kısıtlı dikey bir yolda yukarı aşağı hareket eden"
+" bir taşıyıcı üzerindeki bir kütle"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:29
+msgid ""
+"A motor and gearbox driving a linear chain, to which the mass-on-a-carriage "
+"is attached"
+msgstr ""
+"Taşıyıcı üzerindeki kütlenin bağlı olduğu doğrusal bir zinciri süren bir "
+"motor ve dişli kutusu"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:31
+msgid ""
+"The simulation assumes the plant (the elevator itself) is controlled by "
+"motion profiling, feedforward and feedback controllers, composed in this "
+"fashion:"
+msgstr ""
+"Simülasyon, plant'ın (asansörün kendisinin) şu şekilde birleştirilmiş "
+"hareket profili, feedforward ve geri besleme kontrolcüleriyle kontrol "
+"edildiğini varsayar:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:33
+msgid ""
+"Tuning Exercise Block Diagrams showing feedforward and feedback block, a "
+"profiler, controlling a plant."
+msgstr ""
+"Bir plant'ı kontrol eden feedforward ve geri besleme blokları ile bir profil"
+" oluşturucuyu gösteren Ayarlama Alıştırması Blok Diyagramları."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:36
+msgid "Where:"
+msgstr "Burada:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:38
+msgid "The plant's :term:`output` :math:`y(t)` is the elevator's height"
+msgstr "Plant'ın :term:`çıkış <output>` :math:`y(t)` asansörün yüksekliğidir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:39
+msgid ""
+"The controller's :term:`setpoint` :math:`r_f(t)` is the unprofiled, "
+"**final** desired height of the elevator"
+msgstr ""
+"Kontrolcünün :term:`ayar noktası <setpoint>` :math:`r_f(t)` asansörün "
+"profilsiz, **nihai** istenen yüksekliğidir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:40
+msgid ""
+"The Motion Profiler's position :term:`setpoint` :math:`r(t)` is where the "
+"elevator should currently be positioned"
+msgstr ""
+"Hareket Profili Oluşturucunun konum :term:`ayar noktası <setpoint>` "
+":math:`r(t)` asansörün şu anda bulunması gereken yerdir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:41
+msgid ""
+"The Motion Profiler's velocity :term:`setpoint` :math:`r'(t)` is how fast "
+"the elevator should currently be moving"
+msgstr ""
+"Hareket Profili Oluşturucunun hız :term:`ayar noktası <setpoint>` "
+":math:`r'(t)` asansörün şu anda ne kadar hızlı hareket etmesi gerektiğidir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:42
+msgid ""
+"The Motion Profiler's acceleration :term:`setpoint` :math:`r''(t)` is how "
+"fast the elevator should currently be accelerating"
+msgstr ""
+"Hareket Profili Oluşturucunun ivme :term:`ayar noktası <setpoint>` "
+":math:`r''(t)` asansörün şu anda ne kadar hızlı ivmelenmesi gerektiğidir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:43
+msgid ""
+"The controller's :term:`control effort`, :math:`u(t)` is the voltage applied"
+" to the motor driving the elevator"
+msgstr ""
+"Kontrolcünün :term:`kontrol çabası <control effort>`, :math:`u(t)` asansörü "
+"süren motora uygulanan gerilimdir"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:47
+msgid "Picking the Control Strategy for a Vertical Elevator"
+msgstr "Dikey Bir Asansör için Kontrol Stratejisi Seçimi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:49
+msgid ""
+"Applying voltage to the motor causes a force on the mechanism that drives "
+"the elevator up or down. If there is no voltage, gravity still acts on the "
+"elevator to pull it downward.  Generally, it is desirable to fight this "
+"effect, and keep the elevator at a specific height."
+msgstr ""
+"Motora gerilim uygulamak, mekanizmada asansörü yukarı veya aşağı süren bir "
+"kuvvet oluşturur. Gerilim yoksa yerçekimi asansörü aşağı çekmek için yine de"
+" etki eder. Genellikle bu etkiyle mücadele edip asansörü belirli bir "
+"yükseklikte tutmak istenir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:51
+msgid ""
+"The tutorials below will demonstrate the behavior of the system under just "
+"feedback (PID), and then combined feedforward-feedback with motion profiling"
+" control strategies.  Follow the instructions to learn how to manually tune "
+"these controllers, and expand the \"tuning solution\" to view an optimal "
+"model-based set of tuning parameters.  Even though WPILib tooling can "
+"provide you with optimal gains, it is worth going through the manual tuning "
+"process to see how the different control strategies interact with the "
+"mechanism."
+msgstr ""
+"Aşağıdaki eğitimler, sistemin önce yalnızca geri besleme (PID), ardından "
+"hareket profiliyle birleştirilmiş feedforward-geri besleme kontrol "
+"stratejileri altındaki davranışını gösterecektir. Bu kontrolcüleri elle "
+"nasıl ayarlayacağınızı öğrenmek için talimatları izleyin ve en uygun model "
+"tabanlı ayar parametreleri kümesini görmek için \"ayarlama çözümü\"nü "
+"genişletin. WPILib araçları size en uygun kazançları sağlayabilse de, farklı"
+" kontrol stratejilerinin mekanizmayla nasıl etkileştiğini görmek için elle "
+"ayarlama sürecinden geçmeye değer."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:54
+msgid "Feedback Only Control"
+msgstr "Yalnızca Geri Besleme Kontrol"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:56
+msgid ""
+"Interact with the simulation below to examine how the vertical elevator "
+"system responds when controlled only by a feedback (PID) controller."
+msgstr ""
+"Dikey asansör sisteminin yalnızca bir geri besleme (PID) kontrolcüsüyle "
+"kontrol edildiğinde nasıl yanıt verdiğini incelemek için aşağıdaki "
+"simülasyonla etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:58
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:95
+msgid ""
+"To change the elevator setpoint, click on the desired height along the "
+"vertical support."
+msgstr ""
+"Asansörün ayar noktasını değiştirmek için dikey destek boyunca istenen "
+"yüksekliğe tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:76
+msgid "Perform the following:"
+msgstr "Şunları yapın:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:78
+msgid "Set :math:`K_p`, :math:`K_i`, and :math:`K_d` to zero."
+msgstr ":math:`K_p`, :math:`K_i` ve :math:`K_d` değerlerini sıfıra ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:79
+msgid ""
+"Increase :math:`K_p` until the mechanism responds to a sudden change in "
+"setpoint by moving sharply to the new position.  If the controller "
+"oscillates too much around the setpoint, reduce :math:`K_p` until it stops."
+msgstr ""
+"Mekanizma ayar noktasındaki ani bir değişikliğe yeni konuma keskin bir "
+"şekilde hareket ederek yanıt verene kadar :math:`K_p`'yi artırın. Kontrolcü "
+"ayar noktası etrafında çok fazla salınıyorsa, salınım durana kadar "
+":math:`K_p`'yi azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:80
+msgid ""
+"Increase :math:`K_i` when the :term:`output` gets \"stuck\" before "
+"converging to the :term:`setpoint`."
+msgstr ""
+":term:`çıkış <output>` :term:`ayar noktasına <setpoint>` yakınsamadan önce "
+"\"takılıp kalırsa\" :math:`K_i`'yi artırın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:81
+msgid ""
+"Increase :math:`K_d` to help the system track smoothly-moving setpoints and "
+"further reduce oscillation."
+msgstr ""
+"Sistemin düzgün hareket eden ayar noktalarını yumuşakça izlemesine ve "
+"salınımı daha da azaltmaya yardımcı olmak için :math:`K_d`'yi artırın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:83
+msgid ""
+"Feedback-only control is not a good control scheme for vertical elevators!  "
+"Do not be surprised if/when the simulation below does not behave "
+"consistently, even when the \"correct\" constants are used."
+msgstr ""
+"Yalnızca geri besleme kontrolü dikey asansörler için iyi bir kontrol şeması "
+"değildir! \"Doğru\" sabitler kullanıldığında bile aşağıdaki simülasyon "
+"tutarlı davranmazsa şaşırmayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:87
+msgid ""
+"There is no perfect tuning solution for this control strategy.  Values of "
+":math:`K_p = 10.0`,  :math:`K_i = 2.5` and :math:`K_d = 0.0` yield a "
+"possible solution, but with overshoot and large settling times. "
+"Additionally, it will act very differently depending on the setpoint - "
+"aggressively overshooting at the top and undershooting at the bottom."
+msgstr ""
+"Bu kontrol stratejisi için mükemmel bir ayarlama çözümü yoktur. :math:`K_p ="
+" 10.0`, :math:`K_i = 2.5` ve :math:`K_d = 0.0` değerleri olası bir çözüm "
+"verir, ancak aşma ve uzun oturma süreleriyle. Ayrıca ayar noktasına bağlı "
+"olarak çok farklı davranır - üstte agresif şekilde aşar, altta ise hedefin "
+"gerisinde kalır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:91
+msgid "Motion Profiled, Feedforward, and Feedback Control"
+msgstr "Hareket Profilli, Feedforward ve Geri Besleme Kontrol"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:93
+msgid ""
+"Interact with the simulation below to initially examine how the elevator "
+"system responds when controlled only by a feedforward controller and then "
+"transition to using a little bit of feedback to correct any leftover error."
+msgstr ""
+"Asansör sisteminin önce yalnızca bir feedforward kontrolcüsüyle kontrol "
+"edildiğinde nasıl yanıt verdiğini incelemek ve ardından kalan hatayı "
+"düzeltmek için biraz geri besleme kullanmaya geçmek üzere aşağıdaki "
+"simülasyonla etkileşime geçin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:114
+msgid "To tune the feedforward controller, perform the following:"
+msgstr "Feedforward kontrolcüsünü ayarlamak için şunları yapın:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:116
+msgid ""
+"Start with fairly slow maximum velocity and maximum acceleration. 0.3 for "
+"both is a good guess."
+msgstr ""
+"Oldukça düşük maksimum hız ve maksimum ivmeyle başlayın. Her ikisi için 0,3 "
+"iyi bir tahmindir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:117
+msgid ""
+"Set :math:`K_g`, :math:`K_v`, :math:`K_a`, :math:`K_p`, :math:`K_i`, and "
+":math:`K_d` to zero."
+msgstr ""
+":math:`K_g`, :math:`K_v`, :math:`K_a`, :math:`K_p`, :math:`K_i` ve "
+":math:`K_d`'yi sıfıra ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:118
+msgid ""
+"Increase :math:`K_g` as much as you can without the elevator moving upward. "
+"You will have to zero in on :math:`K_g` fairly precisely (at least two "
+"decimal places)."
+msgstr ""
+":math:`K_g`'yi asansör yukarı hareket etmeden olabildiğince artırın. "
+":math:`K_g`'yi oldukça hassas bir şekilde (en az iki ondalık basamak) "
+"bulmanız gerekecek."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:119
+msgid ""
+"Increase the velocity feedforward gain :math:`K_v` until the straight "
+"segments of the elevator actual motion have the same *slope* as the desired "
+"motion."
+msgstr ""
+"Hız feedforward kazancı :math:`K_v`'yi, asansörün gerçek hareketinin düz "
+"bölümleri istenen hareketle aynı *eğime* sahip olana kadar artırın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:120
+msgid ""
+"Increase the acceleration feedforward gain :math:`K_a` until the curved "
+"segments of the elevator actual motion have the same *curvature* as the "
+"desired motion."
+msgstr ""
+"İvme feedforward kazancı :math:`K_a`'yı, asansörün gerçek hareketinin eğri "
+"bölümleri istenen hareketle aynı *eğriliğe* sahip olana kadar artırın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:122
+msgid ""
+"At this point, note how with *no sensors involved*, the elevator motion is "
+"fairly consistent. With the exception of a small amount of error, we are "
+"almost controlling the mechanism without issue."
+msgstr ""
+"Bu noktada, *hiçbir sensör kullanılmadan* asansör hareketinin ne kadar "
+"tutarlı olduğuna dikkat edin. Küçük bir hata dışında mekanizmayı neredeyse "
+"sorunsuz kontrol ediyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:124
+msgid "Only as a last step, add in a bit of feedback gain."
+msgstr "Yalnızca son adım olarak biraz geri besleme kazancı ekleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:126
+msgid ""
+"Increase :math:`K_p` until the actual position starts to overshoot the "
+"target, then back it off by 20%."
+msgstr ""
+"Gerçek konum hedefi aşmaya başlayana kadar :math:`K_p`'yi artırın, ardından "
+"%20 geri çekin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:128
+msgid ""
+"Finally, start to increase the maximum velocity and acceleration. Tweak your"
+" feedforward gains if needed."
+msgstr ""
+"Son olarak maksimum hızı ve ivmeyi artırmaya başlayın. Gerekirse feedforward"
+" kazançlarınızda ince ayar yapın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:132
+msgid ""
+":math:`K_g = 2.28`, :math:`K_v = 3.07`, :math:`K_a = 0.41`,  :math:`K_p = "
+"2.0` will behave quite well for a range of acceleration, velocities, and "
+"setpoints, even in the presence of system noise."
+msgstr ""
+":math:`K_g = 2.28`, :math:`K_v = 3.07`, :math:`K_a = 0.41`, :math:`K_p = "
+"2.0` değerleri, sistem gürültüsü olsa bile bir dizi ivme, hız ve ayar "
+"noktası için oldukça iyi davranır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:136
+msgid "A Note on Feedforward and Static Friction"
+msgstr "Feedforward ve Statik Sürtünme Üzerine Bir Not"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:138
+msgid ""
+"For the sake of simplicity, the simulations above omit the :math:`K_s` term "
+"from the WPILib SimpleMotorFeedforward equation.  On actual mechanisms, "
+"however, this can be important - especially if there's a lot of friction in "
+"the mechanism gearing."
+msgstr ""
+"Basitlik adına yukarıdaki simülasyonlar WPILib SimpleMotorFeedforward "
+"denklemindeki :math:`K_s` terimini atlar. Ancak gerçek mekanizmalarda bu "
+"önemli olabilir - özellikle mekanizma dişlilerinde çok fazla sürtünme varsa."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/tuning-elevator.rst:140
+msgid ""
+"In the case of a vertical arm or elevator, :math:`K_s` can be somewhat "
+"tedious to estimate separately from :math:`K_g`.  If your arm or elevator "
+"has enough friction for :math:`K_s` to be important, it is recommended that "
+"you use the :doc:`WPILib system identification tool "
+"</docs/software/advanced-controls/system-identification/introduction>` to "
+"determine your system gains."
+msgstr ""
+"Dikey bir kol veya asansör durumunda :math:`K_s`'yi :math:`K_g`'den ayrı "
+"olarak tahmin etmek biraz zahmetli olabilir. Kolunuzda veya asansörünüzde "
+":math:`K_s`'nin önemli olacağı kadar sürtünme varsa, sistem kazançlarınızı "
+"belirlemek için :doc:`WPILib system identification tool "
+"</docs/software/advanced-controls/system-identification/introduction>` "
+"kullanmanız önerilir."

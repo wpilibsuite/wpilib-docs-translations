@@ -5,26 +5,25 @@
 # 
 # Translators:
 # Alisa Kurun, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2022
 # Ela Zeynep Baysal, 2022
 # Melis Uysal, 2022
 # Uluc Ali Gazioglu, 2022
 # Mehmet Rauf Cinar, 2022
 # Arda Aksoy, 2022
+# Çağan Büyüker, 2022
 # Lal Serdaroğlu, 2022
 # Zeynep Karagöz, 2022
-# Arda Sak, 2023
-# Çağan Büyüker, 2024
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 04:05+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -52,6 +51,18 @@ msgstr ""
 "yerelleştirme sağlamak üzere Michigan Üniversitesindeki araştırmacılar "
 "tarafından geliştirilmiş bir görsel etiket sistemidir."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:11
+msgid ""
+"Additional information about the tag system and its creators `can be found "
+"on their website <https://april.eecs.umich.edu/software/apriltag>`__. This "
+"document attempts to summarize the content for FIRST robotics related "
+"purposes."
+msgstr ""
+"Etiket sistemi ve onu geliştirenler hakkında ek bilgileri `web sitelerinde "
+"bulabilirsiniz <https://april.eecs.umich.edu/software/apriltag>`__. Bu "
+"belge, içeriği FIRST robotik amaçları doğrultusunda özetlemeye "
+"çalışmaktadır."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:14
 msgid "Application to FRC"
 msgstr "FRC uygulaması"
@@ -72,6 +83,44 @@ msgid ""
 msgstr ""
 "AprilTag'ler 2011'den beri geliştirilmektedir ve saptama sağlamlığını ve "
 "hızını artırmak için yıllar içinde geliştirilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:20
+msgid ""
+"Starting in 2023, FIRST is providing a number of tags, scattered throughout "
+"the field, each at a known :term:`pose`."
+msgstr ""
+"2023'ten itibaren FIRST, sahanın çeşitli yerlerine dağıtılmış, her biri "
+"bilinen bir :term:`pose`'da bulunan bir dizi etiket sağlamaktadır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:24
+msgid ""
+"The AprilTag library implementation defines standards on how sets of tags "
+"should be designed. Some of the possible tag families `are described here "
+"<https://www.ssontech.com/docs/SynthEyesUM_files/Choosing_an_AprilTag.html>`__."
+msgstr ""
+"AprilTag kütüphanesi, etiket kümelerinin nasıl tasarlanması gerektiğine dair"
+" standartlar tanımlar. Olası etiket ailelerinden bazıları `burada "
+"açıklanmaktadır "
+"<https://www.ssontech.com/docs/SynthEyesUM_files/Choosing_an_AprilTag.html>`__."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:26
+msgid ""
+"Starting from 2024, FIRST has chosen the 36h11 family. This family of tags "
+"is made of a 6x6 grid of pixels, each representing one bit of information. "
+"An additional black and white border must be present around the outside of "
+"the bits."
+msgstr ""
+"2024'ten itibaren FIRST 36h11 ailesini seçmiştir. Bu etiket ailesi, her biri"
+" bir bitlik bilgiyi temsil eden 6x6'lık bir piksel ızgarasından oluşur. "
+"Bitlerin dışında ek bir siyah ve beyaz kenarlık bulunmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:28
+msgid ""
+"While a 6x6 grid has :math:`2^{36} = 68,719,476,736` possible bit patterns, "
+"only 587 are used as tags. These are chosen to:"
+msgstr ""
+"6x6'lık bir ızgarada :math:`2^{36} = 68,719,476,736` olası bit deseni olsa "
+"da yalnızca 587'si etiket olarak kullanılır. Bunlar şu amaçlarla seçilir:"
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:30
 msgid ""
@@ -97,6 +146,14 @@ msgstr ""
 "Geometrik desenin, hangi yolun yukarı olduğunu her zaman anlayabilmeniz için"
 " yeterince asimetrik olduğundan emin olun."
 
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:35
+msgid ""
+"All tags will be printed such that the tag's main \"body\" is 6.5 inches in "
+"length."
+msgstr ""
+"Tüm etiketler, etiketin ana \"gövdesi\" 6.5 inç uzunluğunda olacak şekilde "
+"basılacaktır."
+
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:37
 msgid "Diagram showing the dimensions of an FRC AprilTag fiducial target."
 msgstr "Bir FRC AprilTag referans hedefinin boyutlarını gösteren diyagram."
@@ -115,6 +172,15 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:44
 msgid "Software Support"
 msgstr "Yazılım Desteği"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:46
+msgid ""
+"The main repository for the source code that detects and decodes AprilTags "
+"`is located here <https://github.com/wpilibsuite/apriltag/tree/main>`__."
+msgstr ""
+"AprilTag'leri algılayan ve etiketlerin kodunu çözen kaynak kodun veri "
+"havuzuna `buradan <https://github.com/wpilibsuite/apriltag/tree/main>`__ "
+"ulaşabilirsiniz."
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:48
 msgid ""
@@ -144,6 +210,11 @@ msgid "Gradle & Maven publishing support"
 msgstr "Gradle & Maven yayınlama desteği"
 
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:54
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:169
+msgid "Todo"
+msgstr "Todo"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:54
 msgid ""
 "Work in this library is still ongoing, this list may change in the future."
 msgstr ""
@@ -167,3 +238,543 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Original Image"
 msgstr "Gerçek görüntü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:65
+msgid "Original, unprocessed image"
+msgstr "Orijinal, işlenmemiş fotoğraf"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:68
+msgid ""
+"An image from a camera is simply an array of values, corresponding to the "
+"color and brightness of each pixel."
+msgstr ""
+"Bir kameradan gelen bir görüntü, her pikselin rengine ve parlaklığına "
+"karşılık gelen bir değerler dizisidir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Remove Colors"
+msgstr "Renkleri Kaldır"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:72
+msgid "Image converted to be grey-scale"
+msgstr "Gri tonlamaya dönüştürülmüş görüntü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:75
+msgid ""
+"The first step is to convert the image to a grey-scale (brightness-only) "
+"image. Color information is not needed to detect the black-and-white tags."
+msgstr ""
+"İlk adım, görüntüyü gri ölçekli (yalnızca parlaklık) bir görüntüye "
+"dönüştürmektir. Siyah beyaz etiketleri algılamak için renk bilgilerine gerek"
+" yoktur."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Decimate"
+msgstr "Seyreltme (Decimate)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:79
+msgid "Image converted to a lower resolution"
+msgstr "Görüntü daha düşük bir çözünürlüğe dönüştürüldü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:82
+msgid ""
+"The next step is to convert the image to a lower resolution. Working with "
+"fewer pixels helps the algorithm work faster. The full-resolution image will"
+" be used later to refine early estimates."
+msgstr ""
+"Bir sonraki adım, görüntüyü daha düşük bir çözünürlüğe dönüştürmektir. Daha "
+"az pikselle çalışmak, algoritmanın daha hızlı çalışmasına yardımcı olur. Tam"
+" çözünürlüklü görüntü, erken tahminleri düzeltmek için daha sonra "
+"kullanılacaktır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Adaptive Threshold"
+msgstr "Uyarlanabilir Eşik"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:86
+msgid "Image with adaptive threshold algorithm applied"
+msgstr "Uyarlanabilir eşik algoritması uygulanmış görüntü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:90
+msgid ""
+"An adaptive threshold algorithm is run to classify each pixel as "
+"\"definitely light\", \"definitely dark\", or \"not sure\"."
+msgstr ""
+"Her pikseli \"kesinlikle açık\", \"kesinlikle koyu\" veya \"emin değilim\" "
+"olarak sınıflandırmak için uyarlanabilir bir eşik algoritması çalıştırılır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:92
+msgid ""
+"The threshold is calculated by looking at the pixel's brightness, compared "
+"to a small neighborhood of pixels around it."
+msgstr ""
+"Eşik, pikselin parlaklığı etrafındaki küçük bir piksel komşuluğuyla "
+"karşılaştırılarak hesaplanır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Segmentation"
+msgstr "Bölütleme (Segmentation)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:96
+msgid ""
+"Adaptive thresholded image, but with clusters of similar pixels grouped "
+"together"
+msgstr ""
+"Uyarlanabilir eşik uygulanmış, benzer piksel kümelerinin gruplandığı görüntü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:99
+msgid ""
+"Next, the known pixels are clumped together. Any clumps which are too small "
+"to reasonably be a meaningful part of a tag are discarded."
+msgstr ""
+"Ardından, bilinen pikseller bir araya toplanır. Makul bir şekilde bir "
+"etiketin anlamlı bir parçası olamayacak kadar küçük olan kümeler atılır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Quad Detection"
+msgstr "Dörtgen (Quad) Algılama"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:103
+msgid "Image with quadrilateral areas identified and marked"
+msgstr "Dörtgen alanların tanımlandığı ve işaretlendiği görüntü"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:106
+msgid "An algorithm for fitting a quadrilateral to each clump is now run:"
+msgstr "Şimdi her kümeye bir dörtgen oturtan bir algoritma çalıştırılır:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:108
+msgid ""
+"Identify likely \"corner\" candidates by pixels which are outliers in both "
+"dimensions."
+msgstr ""
+"Her iki boyutta da uç değerde olan piksellerden olası \"köşe\" adaylarını "
+"belirleyin."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:109
+msgid ""
+"Iterate through all possible combinations of corners, evaluating the fit "
+"each time"
+msgstr ""
+"Olası tüm köşe kombinasyonlarını tek tek deneyin ve her seferinde uyumu "
+"değerlendirin"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:110
+msgid "Pick the best-fit quadrilateral"
+msgstr "En iyi uyan dörtgeni seçin."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:112
+msgid ""
+"Given the set of all quadrilaterals, identify a subset of quadrilaterals "
+"which is likely a tag."
+msgstr ""
+"Tüm dörtgenler kümesi verildiğinde, büyük olasılıkla bir etiket olan "
+"dörtgenlerin bir alt kümesini belirlemek."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:114
+msgid ""
+"A single large exterior quadrilateral with many interior quadrilaterals is "
+"likely a good candidate."
+msgstr ""
+"Çok sayıda iç dörtgene sahip tek bir büyük dış dörtgen büyük olasılıkla iyi "
+"bir adaydır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:116
+msgid ""
+"If all has gone well so far, we are left with a four-sided region of pixels "
+"that is likely a valid tag."
+msgstr ""
+"Şimdiye kadar her şey yolunda gittiyse, muhtemelen geçerli bir etiket olan "
+"dört kenarlı bir piksel bölgesi kalır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Decode ID"
+msgstr "ID'yi Çözme (Decode)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:120
+msgid "Image with AprilTag data decoded into a target identification number."
+msgstr "AprilTag verisinin bir hedef kimlik numarasına çözüldüğü görüntü."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:124
+msgid ""
+"Now that we have one or more regions of pixels which we believe to be a "
+"valid AprilTag, we need to identify which tag we are looking at. This is "
+"done by \"decoding\" the pattern of light and dark squares on the inside."
+msgstr ""
+"Geçerli bir AprilTag olduğuna inandığımız bir veya daha fazla piksel "
+"bölgemiz olduğuna göre, hangi etikete baktığımızı belirlememiz gerekiyor. "
+"Bu, iç kısımdaki açık ve koyu karelerin desenini \"çözerek\" yapılır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:126
+msgid ""
+"Calculate the expected interior pixel coordinates where the center of each "
+"bit should be"
+msgstr ""
+"Her bitin merkezinin olması gereken yerde beklenen iç piksel koordinatlarını"
+" hesaplayın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:127
+msgid ""
+"Mark each location as \"1\" or \"0\" by comparing the pixel intensity to a "
+"threshold"
+msgstr ""
+"Piksel yoğunluğunu bir eşikle karşılaştırarak her konumu \"1\" veya \"0\" "
+"olarak işaretleyin"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:128
+msgid ""
+"Find the tag ID which most closely matches what was seen in the image, "
+"allowing for one or two bit errors."
+msgstr ""
+"Bir veya iki bitlik hatalara izin vererek, resimde görülenle en yakından "
+"eşleşen etiket kimliğini bulun."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:130
+msgid ""
+"It is possible there is no valid tag ID which matches the suspect tag. In "
+"this case, the decoding process stops."
+msgstr ""
+"Şüpheli etiketle eşleşen geçerli bir etiket kimliği olmaması mümkündür. Bu "
+"durumda, kod çözme işlemi durur."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+msgid "Fit External Quad"
+msgstr "Dış Dörtgeni Oturtma"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:134
+msgid "External quadrilateral fitting process applied to each target"
+msgstr "Her hedefe uygulanan dış dörtgen oturtma işlemi"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:137
+msgid ""
+"Now that we have a tag ID for the region of pixels, we need to do something "
+"useful with it."
+msgstr ""
+"Artık piksel bölgesi için bir etiket kimliğimiz olduğuna göre, onunla "
+"yararlı bir şeyler yapmamız gerekiyor."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:139
+msgid ""
+"For most FRC applications, we care about knowing the precise location of the"
+" corners of the tag, or its center. In both cases, we expect the resolution-"
+"lowering operation we did at the beginning to have distorted the image, and "
+"we want to undo those effects."
+msgstr ""
+"Çoğu FRC uygulaması için, etiketin köşelerinin veya merkezinin kesin "
+"konumunu bilmeye önem veriyoruz. Her iki durumda da başta yaptığımız "
+"çözünürlük düşürme işleminin görüntüyü bozmuş olmasını bekliyoruz ve bu "
+"etkileri geri almak istiyoruz."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:141
+msgid "The algorithm to do this is:"
+msgstr "Bunu yapan algoritma şöyledir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:143
+msgid ""
+"Use the detected tag location to define a region of interest in the "
+"original-resolution image"
+msgstr ""
+"Orijinal çözünürlüklü görüntüde ilgilenilen bir bölgeyi tanımlamak için "
+"algılanan etiket konumunu kullanın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:144
+msgid ""
+"Calculate the :term:`gradient` at pre-defined points in the region of "
+"interest to detect where the image most sharply transitions between black to"
+" white"
+msgstr ""
+"Görüntünün siyahtan beyaza en keskin şekilde geçiş yaptığı yeri tespit etmek"
+" için ilgili bölgedeki önceden tanımlanmış noktalarda :term:`gradient` "
+"değerini hesaplayın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:145
+msgid ""
+"Use these gradient measurements to rapidly re-fit an exterior quadrilateral "
+"at full resolution"
+msgstr ""
+"Bir dış dörtgeni tam çözünürlükte hızla yeniden oturtmak için bu gradyan "
+"ölçümlerini kullanın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:146
+msgid "Use geometry to calculate the exact center of the re-fit quadrilateral"
+msgstr ""
+"Yeniden oturtulan dörtgenin tam merkezini hesaplamak için geometriyi "
+"kullanın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:148
+msgid ""
+"Note that this step is optional, and can be skipped for faster image "
+"processing. However, skipping it can induce significant errors into your "
+"robot's behavior, depending on how you are using the tag outputs."
+msgstr ""
+"Bu adımın isteğe bağlı olduğunu ve daha hızlı görüntü işleme için "
+"atlanabileceğini unutmayın. Ancak, onu atlamak, etiket çıktılarını nasıl "
+"kullandığınıza bağlı olarak, robotunuzun davranışında önemli hatalara neden "
+"olabilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:152
+msgid "Usage"
+msgstr "Kullanım"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:155
+msgid "2D Alignment"
+msgstr "2D Hizalama"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:157
+msgid ""
+"A simple strategy for using targets is to move the robot until the target is"
+" centered in the image. Assuming the field and robot are constructed such "
+"that the gamepiece, scoring location, vision target, and camera are all "
+"aligned, this method should provide a straightforward method to "
+"automatically align the robot to the scoring position."
+msgstr ""
+"Hedefleri kullanmanın basit bir stratejisi, hedef görüntüde ortalanana kadar"
+" robotu hareket ettirmektir. Saha ve robotun oyun parçası, puanlama konumu, "
+"görüntü işleme hedefi ve kamera hizalı olacak şekilde inşa edildiği "
+"varsayılırsa, bu yöntem robotu puanlama konumuna otomatik olarak hizalamak "
+"için basit bir yöntem sağlamalıdır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:159
+msgid ""
+"Using a camera, identify the *centroid* of the AprilTags in view. If the "
+"tag's ID is correct, apply drivetrain commands to rotate the robot left or "
+"right until the tag is centered in the camera image."
+msgstr ""
+"Bir kamera kullanarak görüntüdeki AprilTag'lerin *centroid*'ini belirleyin. "
+"Etiketin kimliği doğruysa, etiket kamera görüntüsünde ortalanana kadar "
+"robotu sola veya sağa döndürmek için drivetrain komutlarını uygulayın."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:161
+msgid ""
+"This method does not require calibrating the camera or performing the "
+"homography step."
+msgstr ""
+"Bu metod kameranın kalibre edilmesini veya homografi adımının "
+"gerçekleştirilmesini gerektirmez."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:165
+msgid "3D Alignment"
+msgstr "3D Hizalama"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:169
+msgid "Code examples coming soon!"
+msgstr "Kod örnekleri çok yakında!"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:171
+msgid ""
+"A more advanced usage of AprilTags is to use their corner locations to help "
+"perform :term:`pose estimation`."
+msgstr ""
+"AprilTag'lerin daha gelişmiş bir kullanımı, köşe konumlarını :term:`pose "
+"estimation` işlemine yardımcı olmak için kullanmaktır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:173
+msgid ""
+"Each image is searched for AprilTags using the algorithm described on this "
+"page. Using assumptions about how the camera's lens distorts the 3d world "
+"onto the 2d array of pixels in the camera, an estimate of the camera's "
+"position relative to the tag is calculated. A good camera calibration is "
+"required for the assumptions about its lens behavior to be accurate."
+msgstr ""
+"Her görüntüde bu sayfada açıklanan algoritma kullanılarak AprilTag aranır. "
+"Kameranın merceğinin 3B dünyayı kameradaki 2B piksel dizisine nasıl "
+"bozduğuna dair varsayımlar kullanılarak kameranın etikete göre konumunun bir"
+" tahmini hesaplanır. Mercek davranışıyla ilgili varsayımların doğru olması "
+"için iyi bir kamera kalibrasyonu gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:175
+msgid ""
+"The tag's ID is also decoded from the image. Given each tag's ID, the "
+"position of the tag on the field can be looked up."
+msgstr ""
+"Etiketin kimliği de görüntüden çözülür. Her etiketin kimliği verildiğinde "
+"etiketin sahadaki konumu bulunabilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:177
+msgid ""
+"Knowing the position of the tag on the field, and the position of the camera"
+" relative to the tag, the 3D geometry classes can be used to estimate the "
+"position of the camera on the field."
+msgstr ""
+"Etiketin sahadaki konumu ile kameranın etikete göreli konumunun bilinmesiyle"
+" birlikte, 3 boyutlu geometrik sınıflar kameranın sahadaki konumunu tahmin "
+"etmek için kullanılabilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:179
+msgid ""
+"If the camera's position on the robot is known, the robot's position on the "
+"field can also be estimated."
+msgstr ""
+"Eğer robotun üstündeki kameranın konumu biliniyorsa, robotun sahadaki konumu"
+" da tahmin edilebilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:181
+msgid ""
+"These estimates can be incorporated into the WPILib pose estimation classes."
+msgstr "Bu tahminler WPILib pose tahmin sınıflarına dahil edilebilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:184
+msgid "2D to 3D Ambiguity"
+msgstr "2D'den 3D'ye Belirsizlik"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:186
+msgid ""
+"The process of translating the four known corners of the target in the image"
+" (two-dimensional) into a real-world position relative to the camera (three-"
+"dimensional) is inherently ambiguous. That is to say, there are multiple "
+"real-world positions that result in the target corners ending up in the same"
+" spot in the camera image."
+msgstr ""
+"Hedefin (iki boyutlu) görüntüdeki dört bilinen köşesinin gerçek dünyada "
+"kameraya göreli (üç boyutlu) bir konuma dönüştürülme süreci, doğası gereği, "
+"belirsizdir. Diğer bir deyişle, hedef köşelerin kamera görüntüsünde "
+"gösterilenle aynı yerde bulunmasıyla sonuçlanan birden fazla gerçek dünya "
+"konumu mevcuttur."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:188
+msgid ""
+"Humans can often use lighting or background clues to understand how objects "
+"are oriented in space. However, computers do not have this benefit. They can"
+" be tricked by similar-looking targets:"
+msgstr ""
+"İnsanlar genellikle ışıklandırma veya arkaplan ipuçlarını kullanarak "
+"cisimlerin uzayda nasıl hizalandıklarını çözebilmektedir. Ancak, "
+"bilgisayarlar bu ayrıcalığa sahip değildir. Benzer görünüme sahip hedefler "
+"onları yanıltabilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:190
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:194
+msgid "First optical illusion example of planar ambiguity"
+msgstr "Düzlemsel belirsizliğin ilk optik illüzyon örneği"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:198
+msgid "Second optical illusion example of planar ambiguity"
+msgstr "Düzlemsel belirsizliğin ikinci optik illüzyon örneği"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:202
+msgid "Third optical illusion example of planar ambiguity"
+msgstr "Düzlemsel belirsizliğin üçüncü optik illüzyon örneği"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:206
+msgid ""
+"Resolving which position is \"correct\" can be done in a few different ways:"
+msgstr ""
+"Hangi konumun \"doğru\" olduğuna karar vermek birkaç farklı yolla "
+"yapılabilir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:208
+msgid ""
+"Use your :term:`odometry` history from all sensors to pick the pose closest "
+"to where you expect the robot to be."
+msgstr ""
+"Robotun olmasını beklediğiniz yere en yakın pose'u seçmek için tüm "
+"sensörlerden gelen :term:`odometry` geçmişinizi kullanın."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:209
+msgid ""
+"Reject poses which are very unlikely (ex: outside the field perimeter, or up"
+" in the air)"
+msgstr ""
+"Olası olmayan pose'ları reddedin (ör. saha sınırının dışında veya havada)"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:210
+msgid ""
+"Ignore pose estimates which are very close together (and hard to "
+"differentiate)"
+msgstr ""
+"Birbirine çok yakın olan (ve ayırt edilmesi zor) pose tahminlerini göz ardı "
+"edin"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:211
+msgid ""
+"Use multiple cameras to look at the same target, such that at least one "
+"camera can generate a good pose estimate"
+msgstr ""
+"En az bir kameranın iyi bir pose tahmini üretebilmesi için aynı hedefe "
+"birden fazla kamerayla bakın"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:212
+msgid ""
+"Look at many targets at once, using each to generate multiple pose "
+"estimates. Discard the outlying estimates, use the ones which are tightly "
+"clustered together."
+msgstr ""
+"Aynı anda birçok hedefe bakın ve her birini kullanarak birden fazla pose "
+"tahmini üretin. Aykırı tahminleri atın, birbirine sıkıca kümelenmiş olanları"
+" kullanın."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:215
+msgid "Adjustable Parameters"
+msgstr "Ayarlanabilir Parametreler"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:217
+msgid ""
+"``Decimation factor`` impacts how much the image is down-sampled before "
+"processing. Increasing it will increase detection speed, at the cost of not "
+"being able to see tags which are far away."
+msgstr ""
+"``Decimation factor``, görüntünün işlenmeden önce ne kadar alt "
+"örnekleneceğini (çözünürlüğünün ne kadar düşürüleceğini) belirler. "
+"Artırılması, uzaktaki etiketleri görememe pahasına algılama hızını artırır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:219
+msgid ""
+"``Blur`` applies smoothing to the input image to decrease noise, which "
+"increases speed when fitting quads to pixels, at the cost of precision. For "
+"most good cameras, this may be left at zero."
+msgstr ""
+"``Blur``, gürültüyü azaltmak için giriş görüntüsüne yumuşatma uygular; bu, "
+"hassasiyet pahasına dörtgenlerin piksellere oturtulmasını hızlandırır. Çoğu "
+"iyi kamerada bu değer sıfır bırakılabilir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:221
+msgid ""
+"``Threads`` changes the number of parallel threads which the algorithm uses "
+"to process the image. Certain steps may be sped up by allowing "
+"multithreading. In general, you want this to be approximately equal to the "
+"number of physical cores in your CPU, minus the number of cores which will "
+"be used for other processing tasks."
+msgstr ""
+"``Threads``, algoritmanın görüntüyü işlemek için kullandığı paralel iş "
+"parçacığı (thread) sayısını değiştirir. Çoklu iş parçacığına izin vererek "
+"bazı adımlar hızlandırılabilir. Genel olarak bu değerin, CPU'nuzdaki "
+"fiziksel çekirdek sayısından başka işlem görevleri için kullanılacak "
+"çekirdek sayısı çıkarılmış haline yaklaşık olarak eşit olması istenir."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:223
+msgid ""
+"Detailed information about the tunable parameters `can be found here "
+"<https://github.com/AprilRobotics/apriltag/wiki/AprilTag-User-Guide#tuning-"
+"the-detector-parameters>`__."
+msgstr ""
+"Ayarlanabilir parametreler hakkında ayrıntılı bilgi `burada bulunabilir "
+"<https://github.com/AprilRobotics/apriltag/wiki/AprilTag-User-Guide#tuning-"
+"the-detector-parameters>`__."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:226
+msgid "Further Learning"
+msgstr "Daha Fazla Bilgi"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:228
+msgid ""
+"The three major versions of AprilTags are described in three academic "
+"papers. It's recommended to read them in order, as each builds upon the "
+"previous:"
+msgstr ""
+"AprilTag'lerin üç ana sürümü, üç akademik makalede açıklanmıştır. Her biri "
+"bir öncekinin üzerine inşa edildiğinden, sırayla okumanız önerilir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:230
+msgid ":download:`AprilTags v1 <files/olson2011tags.pdf>`"
+msgstr ":download:`AprilTags v1 <files/olson2011tags.pdf>`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:231
+msgid ":download:`AprilTags v2 <files/wang2016iros.pdf>`"
+msgstr ":download:`AprilTags v2 <files/wang2016iros.pdf>`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:232
+msgid ":download:`AprilTags v3 <files/krogius2019iros.pdf>`"
+msgstr ":download:`AprilTags v3 <files/krogius2019iros.pdf>`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:233
+msgid ":download:`Pose Ambiguity <files/mmsp2014_spe.pdf>`"
+msgstr ":download:`Pose Ambiguity <files/mmsp2014_spe.pdf>`"

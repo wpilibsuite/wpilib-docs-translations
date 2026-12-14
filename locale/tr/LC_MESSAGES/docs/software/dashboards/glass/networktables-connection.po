@@ -3,16 +3,94 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:2
+msgid "Establishing NetworkTables Connections"
+msgstr "NetworkTables Bağlantılarını Kurma"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:4
+msgid ""
+"Glass uses the :ref:`NetworkTables "
+"<docs/software/networktables/networktables-intro:What is NetworkTables>` "
+"protocol to establish a connection with your robot program. It is also used "
+"to transmit and receive data to and from the robot."
+msgstr ""
+"Glass, robot programınızla bağlantı kurmak için :ref:`NetworkTables "
+"<docs/software/networktables/networktables-intro:What is NetworkTables>` "
+"protokolünü kullanır. Ayrıca robota veri göndermek ve almak için de "
+"kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:7
+msgid "Connecting to a Robot"
+msgstr "Robota Bağlanma"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:9
+msgid ""
+"When Glass is first launched, you will see two widgets -- "
+":guilabel:`NetworkTables Settings` and :guilabel:`NetworkTables`. To connect"
+" to a robot, select :guilabel:`Client` under :guilabel:`Mode` in the "
+":guilabel:`NetworkTables Settings` widget, enter your team number and click "
+"on :guilabel:`Apply`."
+msgstr ""
+"Glass ilk kez başlatıldığında, iki widget göreceksiniz - "
+":guilabel:`NetworkTables Settings` ve :guilabel:`NetworkTables`. Bir robota "
+"bağlanmak için :guilabel:`NetworkTables Settings` widget'ında "
+":guilabel:`Mode` altında :guilabel:`Client` seçin, takım numaranızı girin ve"
+" :guilabel:`Apply` seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:13
+msgid ""
+"You can also connect to a robot that is running in simulation on your "
+"computer (including Romi robots) by typing in ``localhost`` into the "
+":guilabel:`Team/IP` box."
+msgstr ""
+"Ayrıca :guilabel:`Team/IP` kutusuna ``localhost`` yazarak bilgisayarınızda "
+"simülasyonda çalışan bir robota (Romi robotları dahil) bağlanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:17
+msgid ""
+"The NetworkTables connection status is always visible on the title bar of "
+"the Glass application."
+msgstr ""
+"NetworkTables bağlantı durumu her zaman Glass uygulamasının başlık çubuğunda"
+" görünür."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:20
+msgid "Viewing NetworkTables Entries"
+msgstr "NetworkTables Entry'lerini Görüntüleme"
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:22
+msgid ""
+"The :guilabel:`NetworkTables` widget can be used to view all entries that "
+"are being sent over NetworkTables. These entries are hierarchically arranged"
+" by main table, sub-table, and so on."
+msgstr ""
+":guilabel:`NetworkTables` widget'ı, NetworkTables üzerinden gönderilen tüm "
+"entry'leri görüntülemek için kullanılabilir. Bu entry'ler ana tablo, alt "
+"tablo vb. şeklinde hiyerarşik olarak düzenlenir."
+
+#: ../../wpilib-docs/source/docs/software/dashboards/glass/networktables-connection.rst:26
+msgid ""
+"Furthermore, you can view all connected NetworkTables clients under the "
+":guilabel:`Connections` pane of the widget."
+msgstr ""
+"Ayrıca, tüm bağlı NetworkTables istemcilerini widget'ın "
+":guilabel:`Connections` bölmesi altında görüntüleyebilirsiniz."

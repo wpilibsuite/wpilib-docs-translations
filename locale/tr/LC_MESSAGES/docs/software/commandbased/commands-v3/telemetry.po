@@ -3,16 +3,328 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:2
+msgid "Telemetry with Commands"
+msgstr "Komutlarla Telemetri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:4
+msgid ""
+"The commands library provides built-in support for telemetry and logging. "
+"This allows you to monitor the state of your commands and mechanisms in real"
+" time, which is invaluable for debugging unexpected cancellations, priority "
+"conflicts, stuck commands, and mode-transition cleanup."
+msgstr ""
+"Komut kütüphanesi telemetri ve kayıt (logging) için yerleşik destek sunar. "
+"Bu, komutlarınızın ve mekanizmalarınızın durumunu gerçek zamanlı izlemenizi "
+"sağlar; beklenmedik iptallerin, öncelik çakışmalarının, takılı kalan "
+"komutların ve mod geçişi temizliğinin hatalarını ayıklamada son derece "
+"değerlidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:7
+msgid "Protobuf Serialization"
+msgstr "Protobuf Serileştirme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:9
+msgid ""
+"The ``Scheduler`` and its running commands can be serialized using Google "
+"Protocol Buffers (Protobuf). This is the primary way that command state is "
+"sent to external tools like AdvantageScope or the WPILib Dashboards."
+msgstr ""
+"``Scheduler`` ve çalışan komutları Google Protocol Buffers (Protobuf) "
+"kullanılarak serileştirilebilir. Bu, komut durumunun AdvantageScope veya "
+"WPILib Dashboard'ları gibi harici araçlara gönderilmesinin birincil yoludur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:11
+msgid ""
+"The ``Scheduler`` implements the ``ProtobufSerializable`` interface, which "
+"means it can be sent over NetworkTables and logged using the "
+"``ProtobufLogEntry`` API or :doc:`Epilogue <../../telemetry/robot-telemetry-"
+"with-annotations>` if assigned to a field in a logged class."
+msgstr ""
+"``Scheduler``, ``ProtobufSerializable`` arayüzünü uygular; bu, NetworkTables"
+" üzerinden gönderilebileceği ve ``ProtobufLogEntry`` API'siyle veya kaydı "
+"tutulan bir sınıftaki bir alana atanmışsa :doc:`Epilogue "
+"<../../telemetry/robot-telemetry-with-annotations>` ile kaydedilebileceği "
+"anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:13
+msgid ""
+"Scheduler state is a snapshot. It answers questions like \"which commands "
+"are running right now?\" and \"which mechanisms do they require?\" Scheduler"
+" events are a timeline. They answer questions like \"why did this command "
+"stop?\" and \"what interrupted it?\" In practice, teams often want both."
+msgstr ""
+"Zamanlayıcı durumu bir anlık görüntüdür. \"Şu anda hangi komutlar "
+"çalışıyor?\" ve \"Hangi mekanizmaları gerektiriyorlar?\" gibi soruları "
+"yanıtlar. Zamanlayıcı olayları ise bir zaman çizelgesidir. \"Bu komut neden "
+"durdu?\" ve \"Onu ne kesintiye uğrattı?\" gibi soruları yanıtlar. Uygulamada"
+" takımlar genellikle ikisini de ister."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:16
+msgid "Scheduler Events"
+msgstr "Zamanlayıcı Olayları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:18
+msgid ""
+"The ``Scheduler`` emits events whenever something significant happens, such "
+"as a command being scheduled, mounted, yielding, completing, or being "
+"canceled. You can register an event listener to respond to these events via "
+"``Scheduler.getDefault().addEventListener(Consumer<SchedulerEvent>)``."
+msgstr ""
+"``Scheduler``, bir komutun zamanlanması, bağlanması (mount), yield etmesi, "
+"tamamlanması veya iptal edilmesi gibi önemli bir şey olduğunda olaylar "
+"yayınlar. "
+"``Scheduler.getDefault().addEventListener(Consumer<SchedulerEvent>)`` "
+"aracılığıyla bu olaylara yanıt verecek bir olay dinleyicisi "
+"kaydedebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:20
+msgid ""
+"Event listeners run as part of scheduler processing, so they should be short"
+" and nonblocking. Logging a small message is fine. Doing expensive "
+"formatting, file loading, network calls, or long calculations in an event "
+"listener can delay the scheduler just like expensive command code can."
+msgstr ""
+"Olay dinleyicileri zamanlayıcı işlemesinin bir parçası olarak çalışır; bu "
+"yüzden kısa ve engellemesiz olmalıdır. Küçük bir mesajı kaydetmek sorun "
+"değildir. Bir olay dinleyicisinde maliyetli biçimlendirme, dosya yükleme, ağ"
+" çağrıları veya uzun hesaplamalar yapmak, maliyetli komut kodu gibi "
+"zamanlayıcıyı geciktirebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:23
+msgid "Event Types"
+msgstr "Olay Türleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:25
+msgid ""
+"All events implement the ``SchedulerEvent`` interface and include a "
+"``timestampMicros()`` (measured in microseconds since robot start)."
+msgstr ""
+"Tüm olaylar ``SchedulerEvent`` arayüzünü uygular ve bir "
+"``timestampMicros()`` (robot başlangıcından bu yana mikrosaniye cinsinden) "
+"içerir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:27
+msgid ""
+"**Scheduled**: A command was added to the scheduler's \"pending\" set. This "
+"happens when a trigger is activated, a default command is queued, or "
+"``Scheduler.schedule()`` is called manually."
+msgstr ""
+"**Scheduled**: Bir komut zamanlayıcının \"bekleyen\" kümesine eklendi. Bu, "
+"bir tetikleyici etkinleştiğinde, bir varsayılan komut kuyruğa alındığında "
+"veya ``Scheduler.schedule()`` elle çağrıldığında olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:28
+msgid ""
+"**Mounted**: A running command's coroutine has been mounted and is about to "
+"execute until it yields or completes. This occurs every scheduler cycle for "
+"each running command."
+msgstr ""
+"**Mounted**: Çalışan bir komutun coroutine'i bağlandı ve yield edene veya "
+"tamamlanana kadar yürütülmek üzere. Bu, çalışan her komut için her "
+"zamanlayıcı çevriminde gerçekleşir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:29
+msgid ""
+"**Yielded**: A running command called ``coroutine.yield()`` (or another "
+"yielding method like ``wait()``). It will remain in the running set and "
+"resume in the next cycle."
+msgstr ""
+"**Yielded**: Çalışan bir komut ``coroutine.yield()``'i (veya ``wait()`` gibi"
+" başka bir yield eden yöntemi) çağırdı. Çalışan kümede kalır ve sonraki "
+"çevrimde devam eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:30
+msgid ""
+"**Completed**: A command finished its execution naturally (the ``run()`` "
+"method returned)."
+msgstr ""
+"**Completed**: Bir komut yürütmesini doğal olarak bitirdi (``run()`` yöntemi"
+" döndü)."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:31
+msgid ""
+"**CompletedWithError**: A command encountered an unhandled exception. The "
+"event includes the ``Throwable`` error that caused the failure. An event "
+"listener can log this event, but the error will still be thrown and cause "
+"the program to crash."
+msgstr ""
+"**CompletedWithError**: Bir komut ele alınmamış bir istisnayla karşılaştı. "
+"Olay, hataya neden olan ``Throwable`` hatasını içerir. Bir olay dinleyicisi "
+"bu olayı kaydedebilir, ancak hata yine de fırlatılır ve programın çökmesine "
+"neden olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:32
+msgid ""
+"**Interrupted**: A command was interrupted by another command. This event "
+"includes the ``interrupter`` command that caused the interruption."
+msgstr ""
+"**Interrupted**: Bir komut başka bir komut tarafından kesintiye uğratıldı. "
+"Bu olay, kesintiye neden olan ``interrupter`` komutunu içerir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:33
+msgid ""
+"**Canceled**: A command was removed from the scheduler without finishing "
+"naturally. This happens due to an interruption, a manual "
+"``Scheduler.cancel()`` call, or because its enclosing scope exited."
+msgstr ""
+"**Canceled**: Bir komut doğal olarak bitmeden zamanlayıcıdan kaldırıldı. Bu,"
+" bir kesinti, elle yapılan bir ``Scheduler.cancel()`` çağrısı veya onu "
+"kapsayan kapsamın sona ermesi nedeniyle olur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:36
+msgid "Event Ordering and Co-occurrence"
+msgstr "Olay Sıralaması ve Birlikte Oluşma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:38
+msgid ""
+"Events often occur in specific sequences or together within the same "
+"scheduler cycle:"
+msgstr ""
+"Olaylar çoğu zaman belirli sıralarla veya aynı zamanlayıcı çevriminde "
+"birlikte oluşur:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:40
+msgid ""
+"**Interruption and Cancellation**: When a command is interrupted, an "
+"``Interrupted`` event is emitted immediately before the ``Canceled`` event."
+msgstr ""
+"**Kesinti ve İptal**: Bir komut kesintiye uğratıldığında, ``Canceled`` "
+"olayından hemen önce bir ``Interrupted`` olayı yayınlanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:41
+msgid ""
+"**Initial Run**: When a command starts for the first time, you will see a "
+"``Scheduled`` event, followed by a ``Mounted`` event when the command first "
+"gets CPU time."
+msgstr ""
+"**İlk Çalışma**: Bir komut ilk kez başladığında bir ``Scheduled`` olayı, "
+"ardından komut ilk kez CPU zamanı aldığında bir ``Mounted`` olayı "
+"görürsünüz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:42
+msgid ""
+"**Natural Completion**: A command that finishes naturally will emit a "
+"``Completed`` event. It does **not** emit a ``Canceled`` event."
+msgstr ""
+"**Doğal Tamamlanma**: Doğal olarak biten bir komut bir ``Completed`` olayı "
+"yayınlar. ``Canceled`` olayı yayınla**maz**."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:43
+msgid ""
+"**Errors**: If a command throws an exception, it emits a "
+"``CompletedWithError`` event and is removed from the scheduler. It does "
+"**not** emit a ``Canceled`` event."
+msgstr ""
+"**Hatalar**: Bir komut istisna fırlatırsa bir ``CompletedWithError`` olayı "
+"yayınlar ve zamanlayıcıdan kaldırılır. ``Canceled`` olayı yayınla**maz**."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:45
+msgid ""
+"Do not treat every ``Canceled`` event as a bug. Commands are canceled when "
+"they are interrupted by newer or higher-priority commands, when their "
+"enclosing scope exits, when a ``whileTrue`` binding goes false, or when user"
+" code cancels them manually. The surrounding events and the command "
+"requirements usually tell you which case happened."
+msgstr ""
+"Her ``Canceled`` olayını bir hata olarak görmeyin. Komutlar daha yeni veya "
+"daha yüksek öncelikli komutlar tarafından kesintiye uğratıldıklarında, "
+"kapsayan kapsamları sona erdiğinde, bir ``whileTrue`` bağlaması false "
+"olduğunda veya kullanıcı kodu onları elle iptal ettiğinde iptal edilir. "
+"Çevredeki olaylar ve komut gereksinimleri genellikle hangi durumun "
+"yaşandığını söyler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:72
+msgid "Data Logging"
+msgstr "Veri Kaydı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:74
+msgid ""
+"While printing to the console is useful for quick debugging, it is not "
+"recommended for persistent storage or deep analysis. For these cases, you "
+"should use the standard WPILib data logging APIs to save telemetry to a "
+"``.wpilog`` file on the robot."
+msgstr ""
+"Konsola yazdırmak hızlı hata ayıklama için yararlı olsa da kalıcı depolama "
+"veya derinlemesine analiz için önerilmez. Bu durumlarda telemetriyi "
+"robottaki bir ``.wpilog`` dosyasına kaydetmek için standart WPILib veri "
+"kaydı API'lerini kullanmalısınız."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:77
+msgid "Logging Scheduler Events"
+msgstr "Zamanlayıcı Olaylarını Kaydetme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:79
+msgid ""
+"You can log individual scheduler events to a data log using a "
+"``StringLogEntry``. This is particularly useful for tracking the exact "
+"sequence of command lifecycle events during a match. The event stream is "
+"often the fastest way to explain a command that \"randomly stopped\": look "
+"for an ``Interrupted`` event, then inspect the interrupter command and the "
+"mechanisms both commands required."
+msgstr ""
+"Bir ``StringLogEntry`` kullanarak tek tek zamanlayıcı olaylarını bir veri "
+"kaydına yazabilirsiniz. Bu, özellikle bir maç sırasında komut yaşam döngüsü "
+"olaylarının tam sırasını takip etmek için yararlıdır. Olay akışı, \"rastgele"
+" duran\" bir komutu açıklamanın çoğu zaman en hızlı yoludur: bir "
+"``Interrupted`` olayı arayın, ardından kesintiye uğratan komutu ve her iki "
+"komutun gerektirdiği mekanizmaları inceleyin."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:0
+msgid "Manual Data Logging"
+msgstr "Elle Veri Kaydı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:104
+msgid "Logging Scheduler State"
+msgstr "Zamanlayıcı Durumunu Kaydetme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:106
+msgid ""
+"Because the ``Scheduler`` class implements ``ProtobufSerializable``, you can"
+" log the entire state of the scheduler, including running commands and their"
+" mechanisms, using a ``ProtobufLogEntry``. This allows tools like "
+"AdvantageScope to visualize the state of the command scheduler over time. "
+"Epilogue supports logging protobuf-serializable objects, so storing the "
+"scheduler object in a field in the ``Robot`` class is an easy way to get "
+"automatic logging."
+msgstr ""
+"``Scheduler`` sınıfı ``ProtobufSerializable``'ı uyguladığından, çalışan "
+"komutlar ve mekanizmaları dahil zamanlayıcının tüm durumunu bir "
+"``ProtobufLogEntry`` kullanarak kaydedebilirsiniz. Bu, AdvantageScope gibi "
+"araçların komut zamanlayıcısının durumunu zaman içinde görselleştirmesini "
+"sağlar. Epilogue, protobuf ile serileştirilebilen nesnelerin kaydını "
+"desteklediğinden, zamanlayıcı nesnesini ``Robot`` sınıfındaki bir alanda "
+"saklamak otomatik kayıt elde etmenin kolay bir yoludur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:108
+msgid ""
+"Because the scheduler state changes every loop cycle, you should append the "
+"current state to the log or call ``Epilogue.update`` in  ``robotPeriodic`` "
+"to ensure telemetry is always updated."
+msgstr ""
+"Zamanlayıcı durumu her döngü çevriminde değiştiğinden, telemetrinin her "
+"zaman güncel olmasını sağlamak için mevcut durumu kayda eklemeli veya "
+"``robotPeriodic`` içinde ``Epilogue.update``'i çağırmalısınız."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:0
+msgid "Epilogue"
+msgstr "Epilogue"

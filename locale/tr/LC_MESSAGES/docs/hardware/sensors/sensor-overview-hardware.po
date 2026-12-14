@@ -3,16 +3,180 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:00+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:4
+msgid "Sensor Overview - Hardware"
+msgstr "Sensöre Genel Bakış - Donanım"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:6
+msgid ""
+"This section covers sensor hardware, not the use of sensors in code. For a "
+"software sensor guide, see :ref:`docs/software/hardware-apis/sensors/sensor-"
+"overview-software:Sensor Overview - Software`."
+msgstr ""
+"Bu bölüm sensör donanımını kapsar, sensörlerin kodda kullanımını kapsamaz. "
+"Yazılım tarafındaki sensör kılavuzu için bkz. :ref:`docs/software/hardware-"
+"apis/sensors/sensor-overview-software:Sensor Overview - Software`."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:8
+msgid ""
+"In order to be effective, it is often vital for robots to be able to gather "
+"information about their surroundings.  Devices that provide feedback to the "
+"robot on the state of its environment are called \"sensors.\"  There are a "
+"large variety of sensors available, for measuring everything from on-field "
+"positioning to robot orientation to motor/mechanism positioning.  Making use"
+" of sensors is an absolutely crucial skill for on-field success; while most "
+"games do have tasks that can be accomplished by a \"blind\" robot, the best "
+"robots rely heavily on sensors to accomplish game tasks as quickly and "
+"reliably as possible."
+msgstr ""
+"Etkili olabilmek için robotların çevreleri hakkında bilgi toplayabilmeleri "
+"çoğu zaman hayati önem taşır. Robota ortamının durumu hakkında geri bildirim"
+" sağlayan cihazlara \"sensör\" denir. Sahadaki konumdan robot yönelimine, "
+"motor/mekanizma konumuna kadar her şeyi ölçmek için çok çeşitli sensörler "
+"mevcuttur. Sensörlerden yararlanmak sahada başarı için kesinlikle kritik bir"
+" beceridir; çoğu oyunda \"kör\" bir robotun başarabileceği görevler olsa da "
+"en iyi robotlar oyun görevlerini olabildiğince hızlı ve güvenilir şekilde "
+"gerçekleştirmek için büyük ölçüde sensörlere güvenir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:10
+msgid ""
+"Additionally, sensors can be extremely important for robot safety - many "
+"robot mechanisms are capable of breaking themselves if used incorrectly.  "
+"Sensors provide a safeguard against this, allowing robots to, for example, "
+"disable a motor if a mechanism is against a hard-stop."
+msgstr ""
+"Ek olarak, sensörler robot güvenliği için son derece önemli olabilir - "
+"birçok robot mekanizması, yanlış kullanıldığında kendilerini kırabilir. "
+"Sensörler buna karşı bir koruma sağlar ve robotların, örneğin bir mekanizma "
+"bir ani duruşla karşılaşırsa bir motoru devre dışı bırakmasına izin verir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:13
+msgid "Types of Sensors"
+msgstr "Sensör Türleri"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:15
+msgid ""
+"Sensors can be generally categorized in two different ways: by function, and"
+" by communication protocol.  The former categorization is relevant for robot"
+" design; the latter for wiring and programming."
+msgstr ""
+"Sensörler genel olarak iki farklı şekilde kategorize edilebilir: işleve göre"
+" ve iletişim protokolüne göre. İlk kategorizasyon robot tasarımı için, "
+"ikincisi ise kablolama ve programlama için önemlidir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:18
+msgid "Sensors by Function"
+msgstr "İşlevlerine Göre Sensörler"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:20
+msgid ""
+"Sensors can provide feedback on a variety of different aspects of the "
+"robot's state:"
+msgstr ""
+"Sensörler robotun durumunun çeşitli farklı yönleri hakkında geri bildirim "
+"sağlayabilir:"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:22
+msgid ":doc:`Proximity switches <proximity-switches>`"
+msgstr ":doc:`Yakınlık Anahtarları<proximity-switches>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:23
+msgid "Mechanical proximity switches (\"limit switches\")"
+msgstr "Mekanik yakınlık anahtarları (\"sınır anahtarları\")"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:24
+msgid "Magnetic proximity switches"
+msgstr "Manyetik yakınlık anahtarları"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:25
+msgid "Inductive proximity switches"
+msgstr "Endüktif yaklaşım anahtarları"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:26
+msgid "Photoelectric proximity switches"
+msgstr "Fotoelektrik yakınlık anahtarları"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:28
+msgid "Distance sensors"
+msgstr "Mesafe sensörleri"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:30
+msgid ":doc:`Triangulating rangefinders <triangulating-rangefinders>`"
+msgstr ":doc:`Triangulating mesafe ölçerler<triangulating-rangefinders>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:31
+msgid ":doc:`LIDAR <lidar>`"
+msgstr ":doc:`LIDAR <lidar>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:33
+msgid "Shaft rotation sensors"
+msgstr "Mil dönüş sensörleri"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:34
+msgid ":doc:`Encoders <encoders-hardware>`"
+msgstr ":doc:`Enkoderler <encoders-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:35
+msgid ":doc:`Potentiometers <analog-potentiometers-hardware>`"
+msgstr ":doc:`Potansiyometreler<analog-potentiometers-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:37
+msgid ":doc:`Accelerometers <accelerometers-hardware>`"
+msgstr ":doc:`Accelerometers-İvme ölçerler <accelerometers-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:39
+msgid ":doc:`Gyroscopes <gyros-hardware>`"
+msgstr ":doc:`Jiroskoplar <gyros-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:42
+msgid "Sensors by Communication Protocol"
+msgstr "İletişim Protokolüne Göre Sensörler"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:44
+msgid ""
+"In order for a sensor to be useful, it must be able to \"talk\" to the "
+"roboRIO.  There are several main methods by which sensors can communicate "
+"their readings to the roboRIO:"
+msgstr ""
+"Bir sensörün yararlı olabilmesi için roboRIO ile \"konuşabilmesi\" gerekir. "
+"Sensörlerin okumalarını roboRIO'ya iletebileceği birkaç ana yöntem vardır:"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:46
+msgid ":doc:`Analog input <analog-inputs-hardware>`"
+msgstr ":doc:`Analog giriş<analog-inputs-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:47
+msgid ":doc:`Digital input <digital-inputs-hardware>`"
+msgstr ":doc:`Digital giriş<digital-inputs-hardware>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:48
+msgid ":doc:`Serial bus <serial-buses>`"
+msgstr ":doc:`Seri veri yolu<serial-buses>`"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:50
+msgid ""
+"In general, support for sensors that communicate via analog and digital "
+"inputs is straightforward, while communication over serial bus can be more "
+"complicated."
+msgstr ""
+"Genel olarak, analog ve dijital girişlerle iletişim kuran sensörlerin "
+"desteği basittir, seri veri yolu üzerinden iletişim ise daha karmaşık "
+"olabilir."

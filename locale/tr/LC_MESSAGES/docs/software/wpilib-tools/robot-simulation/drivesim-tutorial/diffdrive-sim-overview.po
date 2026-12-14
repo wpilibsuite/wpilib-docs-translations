@@ -3,16 +3,105 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:10+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:2
+msgid "Drivetrain Simulation Overview"
+msgstr "Drivetrain Simülasyonuna Genel Bakış"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:4
+msgid ""
+"The code in this tutorial does not use any specific framework (i.e. command-"
+"based vs. simple data flow); however, guidance will be provided in certain "
+"areas for how to best implement certain pieces of code in specific framework"
+" types."
+msgstr ""
+"Bu eğitimdeki kod belirli bir çatı kullanmaz (yani komut tabanlı veya basit "
+"veri akışı); ancak bazı kod parçalarının belirli çatı türlerinde en iyi "
+"nasıl uygulanacağına dair yer yer rehberlik sağlanacaktır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:6
+msgid ""
+"The goal of this tutorial is to provide guidance on implementing simulation "
+"capabilities for a differential-drivetrain robot. By the end of this "
+"tutorial, you should be able to:"
+msgstr ""
+"Bu eğitimin amacı, bir diferansiyel drivetrain robotu için simülasyon "
+"yeteneklerini uygulama konusunda rehberlik sağlamaktır. Bu eğitimin sonunda "
+"şunları yapabilmelisiniz:"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:8
+msgid ""
+"Understand the basic underlying concepts behind the WPILib simulation "
+"framework."
+msgstr ""
+"WPILib simülasyon çerçevesinin altında yatan temel kavramları anlayın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:9
+msgid ""
+"Create a drivetrain simulation model using your robot's physical parameters."
+msgstr ""
+"Robotunuzun fiziksel parametrelerini kullanarak bir drivetrain simülasyon "
+"modeli oluşturun."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:10
+msgid ""
+"Use the simulation model to predict how your real robot will move given "
+"specific voltage inputs."
+msgstr ""
+"Belirli voltaj girdileri verildiğinde gerçek robotunuzun nasıl hareket "
+"edeceğini tahmin etmek için simülasyon modelini kullanın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:11
+msgid ""
+"Tune feedback constants and squash common bugs (e.g. motor inversion) before"
+" having access to physical hardware."
+msgstr ""
+"Fiziksel donanıma erişmeden önce geri besleme sabitlerini ayarlayın ve "
+"yaygın hataları (ör. motor yönünün ters olması) giderin."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:12
+msgid "Use the Simulation GUI to visualize robot movement on a virtual field."
+msgstr ""
+"Robot hareketini sanal bir sahada görselleştirmek için Simülasyon GUI'sini "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:17
+msgid "Why Simulate a Drivetrain?"
+msgstr "Drivetrain'i Neden Simüle Etmelisiniz?"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/diffdrive-sim-overview.rst:18
+msgid ""
+"The drivetrain of a robot is one of the most important mechanisms on the "
+"robot -- therefore, it is important to ensure that the software powering "
+"your drivetrain is as robust as possible. By being able to simulate how a "
+"physical drivetrain responds, you can get a head start on writing quality "
+"software before you have access to the physical hardware. With the "
+"simulation framework, you can verify not only basic functionality, like "
+"making sure that the inversions on motors and encoders are correct, but also"
+" advanced capabilities such as verifying accuracy of path following."
+msgstr ""
+"Bir robotun drivetrain, robot üzerindeki en önemli mekanizmalardan biridir -"
+" bu nedenle, drivetrain'inize güç veren yazılımın mümkün olduğunca sağlam "
+"olmasını sağlamak önemlidir. Fiziksel bir drivetrain'in nasıl tepki "
+"verdiğini simüle ederek, fiziksel donanıma erişmeden önce kaliteli yazılım "
+"yazmaya bir adım önde başlayabilirsiniz. Simülasyon çerçevesiyle, motorlar "
+"ve enkoderler üzerindeki ters çevirmelerin doğru olduğundan emin olmak gibi "
+"yalnızca temel işlevleri değil, aynı zamanda yol izlemenin doğruluğunu "
+"doğrulama gibi gelişmiş yetenekleri de doğrulayabilirsiniz."

@@ -9,17 +9,17 @@
 # Çağan Uslu, 2022
 # Deniz Kortan, 2022
 # Melis Uysal, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2024
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -45,9 +45,21 @@ msgstr ""
 "göstergelerin anlamını açıklar. Fotoğraf ve bilgiler Innovation FIRST ve "
 "Cross the Road Electronics'ten alınmıştır."
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:8
+msgid ""
+"A compact and printable `Status Light Quick Reference "
+"<https://wpilib.org/s/Status-Light-Reference.pdf>`_ is available."
+msgstr ""
+"Kompakt ve yazdırılabilir bir `Durum Işığı Hızlı Başvuru Kılavuzu "
+"<https://wpilib.org/s/Status-Light-Reference.pdf>`_ mevcuttur."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:11
 msgid "Robot Signal Light (RSL)"
 msgstr "Robot Sinyal Işığı - Robot Signal Light (RSL)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:13
+msgid "Robot Signal Light with wiring."
+msgstr "Kablo bağlantılarıyla Robot Sinyal Işığı."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
 msgid "Solid ON"
@@ -93,6 +105,10 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:26
 msgid "roboRIO"
 msgstr "roboRIO"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:28
+msgid "roboRIO status lights highlighted."
+msgstr "roboRIO durum ışıkları vurgulanmış."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
 msgid "**Power**"
@@ -262,6 +278,22 @@ msgstr "**RSL**"
 msgid "`See above <#robot-signal-light-rsl>`_"
 msgstr "`Yukarıya bakın <#robot-signal-light-rsl>`_"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:71
+msgid "Vivid-Hosting VH-109 Radio"
+msgstr "Vivid-Hosting VH-109 Radyosu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:73
+msgid "The 5 lights positioned on the top side of the radio."
+msgstr "Radyonun üst tarafında bulunan 5 ışık."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:77
+msgid ""
+"`VH-109 Status Lights <https://frc-radio.vivid-hosting.net/overview/led-"
+"status-indications>`__"
+msgstr ""
+"`VH-109 Durum Işıkları <https://frc-radio.vivid-hosting.net/overview/led-"
+"status-indications>`__"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
 msgid "Power"
 msgstr "Güç"
@@ -270,15 +302,90 @@ msgstr "Güç"
 msgid "On or Powering up"
 msgstr "On - Açık veya Açılıyor"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:82
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:378
+msgid "No Power"
+msgstr "Güç Yok"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
+msgid "System Status"
+msgstr "Sistem Durumu"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
 msgid "Solid Green"
 msgstr "Sabit yeşil"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
+msgid "Able to ping the field"
+msgstr "Sahaya ping atabiliyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:86
+msgid "Blinking (1Hz)"
+msgstr "Yanıp sönüyor (1Hz)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:86
+msgid "Unable to ping the field"
+msgstr "Sahaya ping atamıyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:88
+msgid "Blinking (20Hz)"
+msgstr "Yanıp sönüyor (20Hz)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:88
+msgid "Firmware being flashed"
+msgstr "Donanım yazılımı (firmware) yükleniyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:90
+msgid "Blinking (50Hz)"
+msgstr "Yanıp sönüyor (50Hz)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:90
+msgid "Performing \"first boot\""
+msgstr "\"İlk açılış\" gerçekleştiriliyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:92
+msgid "Booting Up"
+msgstr "Açılıyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+msgid "2.4 GHz"
+msgstr "2.4 GHz"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+msgid "Wifi available"
+msgstr "Wi-Fi kullanılabilir"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:101
+msgid "Blinking (20Hz) Sys Blinking"
+msgstr "Yanıp sönüyor (20Hz), Sys yanıp sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:101
+msgid "Battery detected, Wireless is disabled"
+msgstr "Akü algılandı, kablosuz devre dışı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:99
+msgid "6 GHz"
+msgstr "6 GHz"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:99
+msgid "Solid Blue"
+msgstr "Sabit Mavi"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:99
+msgid "6 GHz connection made"
+msgstr "6 GHz bağlantısı kuruldu"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:106
 msgid "Power Distribution Panel"
 msgstr "Power Distribution Panel"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:108
+msgid "The location of the \"STAT\" and \"COMM\" lights on the PDP."
+msgstr "PDP'de \"STAT\" ve \"COMM\" ışıklarının konumu."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
 msgid "PDP Status/Comm LEDs"
@@ -336,6 +443,14 @@ msgstr ""
 "tablosuna bakın. PDP hatalarının çözümü hakkında daha fazla bilgi için PDP "
 "Kullanıcı Kılavuzuna bakın."
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:127
+msgid ""
+"Note that the No :term:`CAN` Comm fault will occur if the PDP cannot "
+"communicate with the roboRIO via CAN Bus."
+msgstr ""
+"PDP, CAN bus üzerinden roboRIO ile iletişim kuramazsa No :term:`CAN` Comm "
+"hatasının ortaya çıkacağını unutmayın."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:130
 msgid "PDP Special States"
 msgstr "PDP Özel Durumları"
@@ -381,6 +496,36 @@ msgstr "LED yok"
 msgid "No Power/ Incorrect Polarity"
 msgstr "Güç Yok/Yanlış Kutup bağlantısı"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:143
+msgid "Power Distribution Hub"
+msgstr "Güç Dağıtım Merkezi"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:145
+msgid ""
+"REV Power Distribution Hub with Status LED, and Channel LEDs Highlighted"
+msgstr "Durum LED'li REV Güç Dağıtım Merkezi ve Vurgulanan Kanal LED'leri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:149
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:254
+msgid "These led patterns only apply to firmware version 21.1.7 and later"
+msgstr ""
+"Bu LED desenleri yalnızca 21.1.7 ve sonraki cihaz yazılımı sürümleri için "
+"geçerlidir"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:152
+msgid "PDH Status LED"
+msgstr "PDH Durum LED'i"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:285
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:296
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:522
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
+msgid "LED Color"
+msgstr "LED Rengi"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
@@ -391,9 +536,122 @@ msgstr "Güç Yok/Yanlış Kutup bağlantısı"
 msgid "Status"
 msgstr "Status - durum"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+msgid "Blue Solid"
+msgstr "Sabit Mavi"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
+msgid "Device on but no communication established"
+msgstr "Cihaz açık ancak iletişim kurulamadı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:159
+msgid "Main Communication with roboRIO established"
+msgstr "roboRIO ile ana iletişim kuruldu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:524
+msgid "Magenta Blinking"
+msgstr "Eflatun yanıp sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
+msgid "Keep Alive Timeout"
+msgstr "Keep Alive zaman aşımı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:163
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:268
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:529
+msgid "Solid Cyan"
+msgstr "Sabit Turkuaz"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:163
+msgid "Secondary Heartbeat (Connected to REV Hardware Client)"
+msgstr "İkincil Heartbeat (REV Hardware Client'a bağlı)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
+msgid "Orange/Blue Blinking"
+msgstr "Turuncu/Mavi Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
+msgid "Low Battery"
+msgstr "Düşük Akü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:535
+msgid "Orange/Yellow Blinking"
+msgstr "Turuncu/Sarı Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
+msgid "CAN Fault"
+msgstr "CAN Hatası"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
+msgid "Orange/Cyan Blinking"
+msgstr "Turuncu/Turkuaz Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
+msgid "Hardware Fault"
+msgstr "Donanım Hatası"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
+msgid "Orange/Red Blinking"
+msgstr "Turuncu/Kırmızı Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
+msgid "Fail Safe"
+msgstr "Fail Safe (arıza güvenli mod)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
+msgid "Orange/Magenta Blinking"
+msgstr "Turuncu/Eflatun Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+msgid "Device Over Current"
+msgstr "Cihazda Aşırı Akım"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:177
+msgid "Channel LEDs"
+msgstr "Kanal LED'leri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:182
+msgid "Channel has voltage and is operating as expected"
+msgstr "Kanalda voltaj var ve beklendiği gibi çalışıyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:184
+msgid ""
+"Channel has NO voltage and there is an active fault. Check for tripped or "
+"missing circuit breaker / fuse"
+msgstr ""
+"Kanalda gerilim yok ve aktif bir hata var. Atmış veya eksik devre kesici / "
+"sigorta olup olmadığını kontrol edin"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:186
+msgid "Sticky fault on the channel. Check for tripped circuit breaker / fuse."
+msgstr ""
+"Kanalda kalıcı (sticky) hata var. Devre kesici / sigorta atmış mı kontrol "
+"edin."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:190
 msgid "Voltage Regulator Module"
 msgstr "Voltage Regulator Module - Voltaj Regülatör Modülü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:192
+msgid "Highlights the position of the 12V and 5V status lights."
+msgstr "12V ve 5V durum ışıklarının konumunu vurgular."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
 msgid ""
@@ -409,6 +667,14 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:199
 msgid "Pneumatics Control Module (PCM)"
 msgstr "Pneumatics Control Module (PCM)  - Pnömatik Kontrol Modülü "
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:201
+msgid ""
+"Highlights both the \"Status\" and \"Comp\" lights in the middle and the "
+"individual channel lights on the sides."
+msgstr ""
+"Ortadaki \"Status\" ve \"Comp\" ışıklarını ve yanlardaki ayrı kanal "
+"ışıklarını vurgular."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:206
 msgid "PCM Status LED"
@@ -440,6 +706,16 @@ msgstr ""
 "Bir PCM LED'i birden fazla renk gösteriyorsa, aşağıdaki PCM LED özel durum "
 "tablosuna bakın. PCM hatalarının çözümü hakkında daha fazla bilgi için PCM "
 "Kullanıcı Kılavuzuna bakın."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
+msgid ""
+"Note that the No CAN Comm fault will occur if the device cannot communicate "
+"with any other device, if the PCM and PDP can communicate with each other, "
+"but not the roboRIO."
+msgstr ""
+"Cihaz başka hiçbir cihazla iletişim kuramıyorsa, örneğin PCM ve PDP "
+"birbiriyle iletişim kurabiliyor ancak roboRIO ile kuramıyorsa, No CAN Comm "
+"hatasının oluşacağını unutmayın."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
 msgid "PCM LED Special States Table"
@@ -478,6 +754,89 @@ msgstr ""
 "Solenoid kanalı etkinse bu LED'ler kırmızı yanar ve devre dışı bırakılırsa "
 "yanmaz."
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:248
+msgid "Pneumatic Hub"
+msgstr "Pneumatic Hub"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:250
+msgid ""
+"REV Pneumatic Hub with Status LED, Compressor LED, and Solenoid LEDs "
+"highlighted"
+msgstr ""
+"Durum LED'i, Kompresör LED'i ve Solenoid LED'leri vurgulanmış REV Pneumatic "
+"Hub"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:257
+msgid "Pneumatic Hub Status LED"
+msgstr "Pneumatic Hub Durum LED'i"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:264
+msgid "Main Communication established"
+msgstr "Ana iletişim kuruldu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:268
+msgid "Secondary Heartbeat (connected to REV HW Client)"
+msgstr "İkincil Heartbeat (REV HW Client'a bağlı)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:278
+msgid "Orange/Green Blinking"
+msgstr "Turuncu/Yeşil Yanıp Sönüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:278
+msgid "Compressor Over Current"
+msgstr "Kompresör Aşırı Akım"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:282
+msgid "Compressor LED"
+msgstr "Kompresör LED'i"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:287
+msgid "Compressor On"
+msgstr "Kompresör Açık"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:289
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
+msgid "Black Solid"
+msgstr "Sabit Siyah"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:289
+msgid "Compressor Off"
+msgstr "Kompresör Kapalı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:293
+msgid "Solenoid LEDs"
+msgstr "Solenoid LED’leri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:298
+msgid "Solenoid On"
+msgstr "Solenoid Açık"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
+msgid "Solenoid Off"
+msgstr "Solenoid Kapalı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:304
+msgid "Talon SRX & Victor SPX Motor Controllers"
+msgstr "Talon SRX ve Victor SPX Motor Sürücüleri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:306
+msgid "Status LEDs on either side of the center of the Talon SRX."
+msgstr "Talon SRX'in ortasının her iki yanındaki durum LED'leri."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:310
+msgid ""
+"These motor controllers use Phoenix 5. For the most up-to-date information, "
+"see the `CTRE Phoenix 5 Documentation <https://v5.docs.ctr-"
+"electronics.com/en/stable/ch13_MC.html>`__."
+msgstr ""
+"Bu motor sürücüleri Phoenix 5 kullanır. En güncel bilgiler için `CTRE "
+"Phoenix 5 Dokümantasyonu <https://v5.docs.ctr-"
+"electronics.com/en/stable/ch13_MC.html>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:314
+msgid "Talon SRX/Victor SPX Status LEDs During Normal Operation"
+msgstr "Normal Çalışma Sırasında Talon SRX/Victor SPX Durum LED'leri"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "LEDs"
 msgstr "LED'ler"
@@ -485,6 +844,13 @@ msgstr "LED'ler"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "Colors"
 msgstr "Renkler"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:346
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:359
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:408
+msgid "Device State"
+msgstr "Cihaz Durumu"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
@@ -516,6 +882,10 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:325
 msgid "None"
 msgstr "Yok"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:325
+msgid "No power is being applied"
+msgstr "Güç uygulanmıyor"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
@@ -577,6 +947,10 @@ msgstr "Yalnızca LED1 (M+/V+'ya en yakın)"
 msgid "In Boot-loader"
 msgstr "Önyükleyicide"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:343
+msgid "Talon SRX/Victor SPX Status LEDs During Calibration"
+msgstr "Kalibrasyon Sırasında Talon SRX/Victor SPX Durum LED'leri"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:346
 msgid "Status LEDs Blink Code"
 msgstr "Durum LED'leri Yanıp Sönme Kodu"
@@ -596,6 +970,10 @@ msgstr "Başarılı Kalibrasyon"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:352
 msgid "Failed Calibration"
 msgstr "Başarısız Kalibrasyon"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:356
+msgid "Talon SRX/Victor SPX B/C CAL Blink Codes"
+msgstr "Talon SRX/Victor SPX B/C CAL Yanıp Sönme Kodları"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:359
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:408
@@ -618,21 +996,148 @@ msgstr "Fren Modu"
 msgid "Coast Mode"
 msgstr "Boşta Modu"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:367
+msgid "Talon FX Motor Controller"
+msgstr "Talon FX Motor Sürücüsü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:369
+msgid ""
+"The Talon FX uses Phoenix 6. For the most up-to-date information, see the "
+"`CTRE Phoenix 6 Documentation <https://v6.docs.ctr-"
+"electronics.com/en/stable/docs/hardware-reference/talonfx/index.html#status-"
+"light-reference>`__."
+msgstr ""
+"Talon FX, Phoenix 6 kullanır. En güncel bilgiler için `CTRE Phoenix 6 "
+"Dokümantasyonu <https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-"
+"reference/talonfx/index.html#status-light-reference>`__ sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:373
+msgid "Talon FX Status LEDs"
+msgstr "Talon FX Durum LED'leri"
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
 msgid "LED State"
 msgstr "LED Durumu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
+msgid "Meaning"
+msgstr "Anlamı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:378
+msgid "LEDs Off"
+msgstr "LED'ler Kapalı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:380
+msgid "Blinking Alternating Red"
+msgstr "Dönüşümlü Yanıp Sönen Kırmızı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:380
+msgid "No valid CAN/PWM signal"
+msgstr "Geçerli CAN/PWM sinyali yok"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:382
+msgid "Blinking Alternating Orange"
+msgstr "Dönüşümlü Yanıp Sönen Turuncu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:382
+msgid "CAN detected but no Phoenix running"
+msgstr "CAN algılandı ancak Phoenix çalışmıyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:384
+msgid "Blinking Simultaneous Orange"
+msgstr "Eşzamanlı Yanıp Sönen Turuncu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:384
+msgid "Valid CAN signal, device disabled"
+msgstr "Geçerli CAN sinyali, cihaz devre dışı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:386
+msgid "Both Solid Orange"
+msgstr "İkisi de Sabit Turuncu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:386
+msgid "Enabled with neutral output"
+msgstr "Nötr çıkışla etkin"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:388
+msgid "Blinking Simultaneous Red"
+msgstr "Eşzamanlı Yanıp Sönen Kırmızı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:388
+msgid "Driving in reverse"
+msgstr "Geri yönde sürüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
+msgid "Blinking Simultaneous Green"
+msgstr "Eşzamanlı Yanıp Sönen Yeşil"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
+msgid "Driving forward"
+msgstr "İleri yönde sürüyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:392
+msgid "Offset Alternating Red/Off"
+msgstr "Kaydırmalı Dönüşümlü Kırmızı/Kapalı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:392
+msgid "Device limit reached"
+msgstr "Cihaz limitine ulaşıldı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:394
+msgid "Offset Orange/Off"
+msgstr "Kaydırmalı Turuncu/Kapalı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:394
+msgid "Thermal cutoff"
+msgstr "Termal kesme"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:396
+msgid "Alternate Red/Green"
+msgstr "Dönüşümlü Kırmızı/Yeşil"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:396
+msgid "Pro-only command while unlicensed"
+msgstr "Lisans yokken yalnızca Pro'ya özel komut"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:398
+msgid "Alternate Red/Orange"
+msgstr "Dönüşümlü Kırmızı/Turuncu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:400
+msgid "Single LED alternates Green/Orange"
+msgstr "Tek LED Yeşil/Turuncu arasında değişiyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:400
+msgid "Device in bootloader"
+msgstr "Cihaz bootloader modunda"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:405
+msgid "Talon FX B/C CAL Blink Codes"
+msgstr "Talon FX B/C CAL Yanıp Sönme Kodları"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:416
 msgid "SPARK-MAX Motor Controller"
 msgstr "SPARK-MAX Motor Sürücüsü"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:418
+msgid "Table listing the SPARKMAX blink codes."
+msgstr "SPARKMAX yanıp sönme kodlarını listeleyen tablo."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
 msgid "REV Robotics SPARK"
 msgstr "REV Robotics SPARK"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:424
+msgid "Table of the SPARK blink codes."
+msgstr "SPARK yanıp sönme kodlarının tablosu."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
 msgid "Victor-SP Motor Controller"
 msgstr "Victor-SP Motor Sürücüsü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:430
+msgid "Status LEDs on either side of the center of the Victor-SP."
+msgstr "Victor-SP'nin ortasının her iki yanındaki durum LED'leri."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:434
 msgid ""
@@ -697,6 +1202,12 @@ msgstr ""
 msgid "Talon Motor Controller"
 msgstr "Talon Motor Sürücüsü"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:458
+msgid ""
+"Talon motor controller with a single multicolor LED in the bottom right "
+"corner."
+msgstr "Sağ alt köşede tek bir çok renkli LED'li Talon motor sürücüsü."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "No CAN devices are connected"
 msgstr "CAN cihazı bağlı değil"
@@ -721,13 +1232,33 @@ msgstr "Yanıp sönüyor"
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Sürücüsü"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:484
+msgid "The LED blink codes for the Venom."
+msgstr "Venom'un LED yanıp sönme kodları."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
 msgid "REV Robotics Servo Power Module"
 msgstr "REV Robotics Servo Güç Modülü"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:490
+msgid "One power LED and a status LED for each channel all down the center."
+msgstr ""
+"Ortadan aşağıya doğru dizilmiş bir güç LED'i ve her kanal için bir durum "
+"LED'i."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:495
 msgid "Status LEDs"
 msgstr "Durum LED'leri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:497
+msgid ""
+"Each channel has a corresponding status LED that will indicate the sensed "
+"state of the connected :term:`PWM` signal. The table below describes each "
+"state's corresponding LED pattern."
+msgstr ""
+"Her kanalın, bağlı :term:`PWM` sinyalinin algılanan durumunu gösteren bir "
+"durum LED'i vardır. Aşağıdaki tablo, her durumun karşılık gelen LED desenini"
+" açıklar."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
 msgid "State"
@@ -760,3 +1291,156 @@ msgstr "Sabit Koyu Sarı"
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
 msgid "Right/Forward Signal"
 msgstr "Sağ/İleri Sinyal"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:511
+msgid ""
+"6V Power LED off, dim, or flickering with power applied = Over-current "
+"shutdown"
+msgstr ""
+"Güç uygulanmışken 6V Güç LED'i kapalı, sönük veya titriyor = Aşırı akım "
+"nedeniyle kapanma"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:514
+msgid "REV Robotics Servo Hub"
+msgstr "REV Robotics Servo Hub"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:516
+msgid ""
+"`REV Servo Hub Status LED Patterns <https://docs.revrobotics.com/rev-"
+"crossover-products/servo/servo-hub/servo-hub-status-led-patterns>`__"
+msgstr ""
+"`REV Servo Hub Durum LED Desenleri <https://docs.revrobotics.com/rev-"
+"crossover-products/servo/servo-hub/servo-hub-status-led-patterns>`__"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:519
+msgid "General Status LED"
+msgstr "Genel Durum LED'i"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:524
+msgid ""
+"Powered on but not connected to a controller or the REV Hardware Client"
+msgstr "Açık ancak bir kontrolcüye veya REV Hardware Client'a bağlı değil"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+msgid "Connected to REV Hardware Client"
+msgstr "REV Hardware Client'a bağlı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:529
+msgid "Connected to a roboRIO or CAN controller"
+msgstr "Bir roboRIO'ya veya CAN kontrolcüsüne bağlı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
+msgid "Connected to a Control Hub or RS-485 controller"
+msgstr "Bir Control Hub'a veya RS-485 kontrolcüsüne bağlı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
+msgid "Battery voltage is lower than 5.5V"
+msgstr "Akü gerilimi 5.5V'un altında"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:535
+msgid "CAN fault detected"
+msgstr "CAN hatası algılandı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
+msgid "Overcurrent fault"
+msgstr "Aşırı akım hatası"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:541
+msgid "CANCoder Encoder"
+msgstr "CANCoder Enkoderi"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:543
+msgid "LED at the top of the encoder."
+msgstr "Enkoderin üst kısmındaki LED."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
+msgid "LED Brightness"
+msgstr "LED Parlaklığı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
+msgid "CAN Bus detection"
+msgstr "CAN Bus algılama"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
+msgid "Magnet Field Strength"
+msgstr "Mıknatıs Alan Şiddeti"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
+msgid "Description"
+msgstr "Açıklama"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
+msgid "CANCoder is not powered"
+msgstr "CANCoder'a güç verilmiyor"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
+msgid "Yellow/Green"
+msgstr "Sarı/Yeşil"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:562
+msgid "Bright"
+msgstr "Parlak"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
+msgid "Device is in boot-loader. See user manual for more information."
+msgstr "Cihaz önyükleyicide. Daha fazla bilgi için kullanım kılavuzuna bakın."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
+msgid "Slow Red Blink"
+msgstr "Yavaş Kırmızı Yanıp Sönme"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
+msgid "CAN bus has been lost"
+msgstr "CAN bus bağlantısı kayboldu"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:562
+msgid "Rapid Red Blink"
+msgstr "Hızlı Kırmızı Yanıp Sönme"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
+msgid "Dim"
+msgstr "Dim"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
+msgid "CAN bus never detected since boot"
+msgstr "Açılıştan beri CAN bus hiç algılanmadı"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:562
+msgid "Magnet is out of range (<25mT or >135mT)"
+msgstr "Mıknatıs aralık dışında (<25mT veya >135mT)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:564
+msgid "Rapid Yellow Blink"
+msgstr "Hızlı Sarı Yanıp Sönme"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:564
+msgid "Magnet in range with slightly reduced accuracy (25-45mT or 75-135mT)"
+msgstr "Mıknatıs aralıkta, doğruluk biraz düşük (25-45mT veya 75-135mT)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:560
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:566
+msgid "Rapid Green Blink"
+msgstr "Hızlı Yeşil Yanıp Sönme"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:560
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:566
+msgid "Magnet in range (between 45mT - 75mT)"
+msgstr "Mıknatıs aralıkta (45mT - 75mT arası)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:562
+msgid "CAN bus present"
+msgstr "CAN bus mevcut"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:570
+msgid "CANivore"
+msgstr "CANivore"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:572
+msgid "Table showing canivore status lights"
+msgstr "CANivore durum ışıklarını gösteren tablo"

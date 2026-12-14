@@ -3,16 +3,187 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-08-20 04:15+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:4
+msgid "Visual Studio Code Basics and the WPILib Extension"
+msgstr "Visual Studio Code Temelleri ve WPILib Uzantısı"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:6
+msgid ""
+"Microsoft's Visual Studio Code is the supported IDE for C++ and Java "
+"development using WPILib. This article introduces some of the basics of "
+"using Visual Studio Code and the WPILib extension."
+msgstr ""
+"Microsoft'un Visual Studio Code'u, WPILib kullanarak C++ ve Java geliştirme "
+"için desteklenen IDE'dir. Bu makale Visual Studio Code ve WPILib uzantısını "
+"kullanmanın bazı temellerini tanıtır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:9
+msgid "Welcome Page"
+msgstr "Hoşgeldiniz Sayfası"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:11
+msgid "|Welcome Screen|"
+msgstr "|Hoşgeldiniz EkranI|"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:48
+msgid "Welcome Screen"
+msgstr "Hoş Geldiniz Ekranı"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:13
+msgid ""
+"When Visual Studio Code first opens, you are presented with a Welcome page. "
+"On this page you will find some quick links that allow you to customize "
+"Visual Studio Code as well as a number of links to help documents and videos"
+" that may help you learn about the basics of the IDE as well as some tips "
+"and tricks."
+msgstr ""
+"Visual Studio Code ilk açıldığında, Hoşgeldiniz sayfası sunulur. Bu sayfada,"
+" Visual Studio Code'u özelleştirmenize olanak tanıyan bazı hızlı "
+"bağlantıların yanı sıra, IDE'nin temellerini, bazı ipuçlarını ve püf "
+"noktalarını öğrenmenize yardımcı olabilecek belgelere ve videolara giden bir"
+" dizi bağlantı bulacaksınız."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:15
+msgid ""
+"You may also notice a small WPILib logo way up in the top right corner. This"
+" is one way to access the features provided by the WPILib extension "
+"(discussed further below)."
+msgstr ""
+"Sağ üst köşede küçük bir WPILib logosu da görebilirsiniz. Bu, WPILib "
+"uzantısı tarafından sağlanan özelliklere erişmenin bir yoludur (aşağıda daha"
+" ayrıntılı olarak ele alınmıştır)."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:18
+msgid "User Interface"
+msgstr "Kullanıcı arayüzü"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:20
+msgid ""
+"The most important link to take a look at is probably the basic User "
+"Interface document. This document describes a lot of the basics of using the"
+" UI and provides the majority of the information you should need to get "
+"started using Visual Studio Code for WPILib."
+msgstr ""
+"Göz atılması gereken en önemli bağlantı muhtemelen temel Kullanıcı Arayüzü "
+"belgesidir. Bu belge arayüzü kullanmanın birçok temelini açıklar ve WPILib "
+"için Visual Studio Code'u kullanmaya başlamak için ihtiyaç duyacağınız "
+"bilgilerin çoğunu sağlar."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:23
+msgid "Command Palette"
+msgstr "Komut Paleti"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:25
+msgid ""
+"The Command Palette can be used to access or run almost any function or "
+"feature in Visual Studio Code (including those from the WPILib extension). "
+"The Command Palette can be accessed from the View menu or by pressing "
+":kbd:`Ctrl+Shift+P` (:kbd:`Cmd+Shift+P` on macOS). Typing text into the "
+"window will dynamically narrow the search to relevant commands and show them"
+" in the dropdown."
+msgstr ""
+"Komut Paleti, Visual Studio Code'daki (WPILib uzantısından olanlar dahil) "
+"hemen hemen her işlev veya özelliğe erişmek veya çalıştırmak için "
+"kullanılabilir. Komut Paletine Görünüm menüsünden veya şu tuşlara basılarak "
+"erişilebilir :kbd:`Ctrl+Shift+P` ( :kbd:`Cmd+Shift+P` on macOS). Pencereye "
+"metin yazmak, aramayı dinamik olarak ilgili komutlarla daraltacak ve bunları"
+" açılır menüde gösterecektir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:27
+msgid ""
+"In the following example \"wpilib\" is typed into the search box after "
+"activating the Command Palette, and it narrows the list to functions "
+"containing WPILib."
+msgstr ""
+"Aşağıdaki örnekte \"wpilib\", Komut Paleti etkinleştirildikten sonra arama "
+"kutusuna yazılır ve listeyi WPILib içeren işlevlere daraltır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:30
+msgid "WPILib Extension"
+msgstr "WPILib Uzantısı"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:32
+msgid "|WPILib Commands|"
+msgstr "|WPILib Komutları|"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:49
+msgid "WPILib Commands"
+msgstr "WPILib Komutları"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:34
+msgid ""
+"The WPILib extension provides the WPILib specific functionality related to "
+"creating projects and project components, building, and downloading code to "
+"the Systemcore and more. You can access the WPILib commands one of two ways:"
+msgstr ""
+"WPILib uzantısı; proje ve proje bileşenleri oluşturma, derleme, kodu "
+"Systemcore'a indirme ve daha fazlasıyla ilgili WPILib'e özgü işlevselliği "
+"sağlar. WPILib komutlarına iki yoldan biriyle erişebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:36
+msgid "By typing \"WPILib\" into the Command Palette"
+msgstr "Komut Paletine \"WPILib\" yazarak"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:37
+msgid ""
+"By clicking on the WPILib icon in the top right of most windows. This will "
+"open the Command Palette with \"WPILib\" pre-entered"
+msgstr ""
+"Çoğu pencerenin en sağ üst köşesindeki WPILib simgesine tıklayarak. Bu, "
+"önceden yazılmış gibi \"WPILib\" ile Komut Paletini açacaktır"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:39
+msgid ""
+"It is **not** recommended to install the `Visual Studio IntelliCode "
+"<https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode>`__"
+" plugin with the WPILib installation of VS Code as it is known to break "
+"IntelliSense in odd ways."
+msgstr ""
+"Bilinmedik şekillerde IntelliSense'i bozduğu bilindiği için WPILib VS Code "
+"kurulumuyla `Visual Studio IntelliCode "
+"<https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode>`__"
+" eklentisinin kurulması **önerilmez**."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:41
+msgid ""
+"For more information about specific WPILib extension commands, see the other"
+" articles in this chapter."
+msgstr ""
+"Belirli WPILib uzantı komutları hakkında daha fazla bilgi için bu bölümdeki "
+"diğer makalelere bakın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:44
+msgid "Configuring the extension"
+msgstr "Uzantıyı yapılandırma"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/vscode-basics.rst:46
+msgid ""
+"The extension offers some configuration for how certain actions are "
+"performed. To see all the settings in the extension, open the Command "
+"Palette, type in \"Open Settings (UI)\", hit Enter, and put "
+"`@ext:wpilibsuite.vscode-wpilib` into the search box."
+msgstr ""
+"Uzantı, belirli eylemlerin nasıl gerçekleştirileceğine dair bazı "
+"yapılandırmalar sunar. Uzantıdaki tüm ayarları görmek için Komut Paletini "
+"açın, \"Open Settings (UI)\" yazıp Enter'a basın ve arama kutusuna "
+"`@ext:wpilibsuite.vscode-wpilib` yazın."

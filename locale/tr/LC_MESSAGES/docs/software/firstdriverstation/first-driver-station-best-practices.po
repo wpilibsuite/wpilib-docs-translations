@@ -3,16 +3,625 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
+# Mert Ata BABER, 2026
+# duru hatipoğlu <melek.hatipoglu@tfo.k12.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-20 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:4
+msgid "Driver Station (Operator Console) Best Practices"
+msgstr "Driver Station (Operatör Konsolu) İçin En İyi Uygulamalar"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:7
+msgid ""
+"Want to ensure the driver station isn't a stopper for your team at the FIRST"
+" Robotics Competition (FRC\\ |reg|) or FIRST Tech Challenge (FTC\\ |reg|) "
+"competition? Building and configuring a solid driver station laptop and "
+"peripherals is an easy project. Read on to find lessons learned by many "
+"teams over thousands of matches."
+msgstr ""
+"Sürücü istasyonunun FIRST Robotics Competition (FRC\\ |reg|) veya FIRST Tech"
+" Challenge (FTC\\ |reg|) yarışmasında takımınızın önünde bir engel "
+"olmamasını mı istiyorsunuz? Sağlam bir sürücü istasyonu dizüstü bilgisayarı "
+"ve çevre birimleri kurup yapılandırmak kolay bir projedir. Pek çok takımın "
+"binlerce maç boyunca edindiği deneyimleri öğrenmek için okumaya devam edin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:10
+msgid "Selecting hardware"
+msgstr "Donanım Seçimi"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:12
+msgid ""
+"Dedicate a laptop to be used solely for driving. Many teams do. A dedicated "
+"machine allows you manage the configuration for one goal - being ready to "
+"compete at the field. Dedicated means no other software except the FIRST "
+"Driver Station application and associated Dashboard installed or running."
+msgstr ""
+"Bir dizüstü bilgisayarı yalnızca robot sürmek için ayırın. Pek çok takım "
+"bunu yapar. Ayrılmış bir bilgisayar, yapılandırmayı tek bir amaca göre "
+"yönetmenizi sağlar: sahada yarışmaya hazır olmak. Ayrılmış derken, FIRST "
+"Driver Station uygulaması ve ilgili Dashboard dışında hiçbir yazılımın "
+"kurulu olmaması ya da çalışmaması kastedilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:14
+msgid ""
+"Use a business-class laptop for your driver station laptop. Why? They're "
+"much more durable than the $300 Black Friday special at Best Buy. They'll "
+"survive being banged around at the competition. Business-class laptops have "
+"higher quality device drivers, and the drivers are maintained for a longer "
+"period than consumer laptops. This makes your investment last longer. Lenovo"
+" ThinkPad T series and Dell Latitude are two popular business-class brands "
+"you'll commonly see at competitions."
+msgstr ""
+"Sürücü istasyonu dizüstü bilgisayarı olarak iş sınıfı (business-class) bir "
+"dizüstü kullanın. Neden? Büyük mağazalardaki ucuz kampanya modellerinden çok"
+" daha dayanıklıdırlar. Yarışmada oraya buraya çarpılmaya dayanırlar. İş "
+"sınıfı dizüstülerin aygıt sürücüleri daha kalitelidir ve tüketici "
+"modellerine göre daha uzun süre güncellenir. Bu da yatırımınızın daha uzun "
+"ömürlü olmasını sağlar. Lenovo ThinkPad T serisi ve Dell Latitude, "
+"yarışmalarda sıkça göreceğiniz iki popüler iş sınıfı markadır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:16
+msgid ""
+"Consider used laptops rather than new. The FIRST Driver Station application "
+"and dashboard software uses very few system resources, so you don't need to "
+"buy a new laptop -- instead, buy a cheap 4-5 year old used one.  There are "
+"thousands for sale every day on eBay. You might even get one donated by a "
+"used computer store."
+msgstr ""
+"Yeni yerine ikinci el dizüstü bilgisayarları değerlendirin. FIRST Driver "
+"Station uygulaması ve dashboard yazılımı çok az sistem kaynağı kullanır; bu "
+"yüzden yeni bir dizüstü almanıza gerek yoktur -- bunun yerine 4-5 yıllık "
+"ucuz bir ikinci el alın. İkinci el pazarlarda her gün binlercesi "
+"satılmaktadır. Hatta ikinci el bilgisayar satan bir mağazadan bağış bile "
+"alabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:19
+msgid "Laptop recommended features"
+msgstr "Dizüstü bilgisayarda önerilen özellikler"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:21
+msgid "8GB of RAM or greater"
+msgstr "8GB veya daha fazla RAM"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:22
+msgid "A display size of 14\" or greater, with 1080p minimum resolution"
+msgstr "En az 1080p çözünürlüklü, 14 inç veya daha büyük ekran"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:23
+msgid "Ports"
+msgstr "Portlar"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:25
+msgid ""
+"A built-in Ethernet port is highly preferred. Ensure that it's a full-sized "
+"port. The hinged Ethernet ports don't hold up to repeated use."
+msgstr ""
+"Yerleşik bir Ethernet bağlantı noktası çok tercih edilir. Tam boyutlu bir "
+"bağlantı noktası olduğundan emin olun. Menteşeli Ethernet bağlantı "
+"noktaları, tekrar tekrar kullanıma dayanmaz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:26
+msgid ""
+"If the Ethernet port on your laptop is dodgy, either replace the laptop "
+"(recommended) or buy a USB Ethernet dongle from a reputable brand.  See "
+"`Recommended USB Ethernet adapters`_ for a list. Many teams find that USB "
+"Ethernet is less reliable than built-in Ethernet, primarily due to cheap "
+"hardware and bad drivers. The dongles given to rookies in the KOP have a "
+"reputation for working well."
+msgstr ""
+"Dizüstünüzün Ethernet portu sorunluysa ya dizüstünü değiştirin (önerilen) ya"
+" da güvenilir bir markadan USB Ethernet adaptörü alın. Liste için "
+"`Recommended USB Ethernet adapters`_ bölümüne bakın. Pek çok takım, başta "
+"ucuz donanım ve kötü sürücüler nedeniyle, USB Ethernet'in dahili "
+"Ethernet'ten daha az güvenilir olduğunu görmektedir. Çaylak takımlara KOP'ta"
+" verilen adaptörler iyi çalışmalarıyla bilinir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:27
+msgid ""
+"2 USB ports minimum.  These can be USB-A or USB-C ports, depending on the "
+"peripherals you're using."
+msgstr ""
+"En az 2 USB portu. Kullandığınız çevre birimlerine bağlı olarak bunlar USB-A"
+" veya USB-C portları olabilir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:29
+msgid ""
+"A keyboard. It's hard to quickly do troubleshooting on touch-only computers "
+"at the field."
+msgstr ""
+"Bir klavye. Sahada yalnızca dokunmatik bilgisayarlarla hızlıca sorun "
+"gidermek zordur."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:30
+msgid ""
+"A solid-state disk (SSD), 256 GB or larger. If the laptop has a rotating "
+"disk, spend $50 and replace it with an SSD."
+msgstr ""
+"256 GB veya daha büyük bir katı hal diski (SSD). Dizüstü bilgisayarda dönen "
+"disk (HDD) varsa 50 dolar harcayıp onu bir SSD ile değiştirin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:31
+msgid ""
+"Supports Windows 11.  Given that it is at end of life, don't plan on support"
+" for Windows 10 beyond the 2026 competition year. Linux and macOS are also "
+"supported, but only Windows is supported when the FIRST Driver Station is "
+"connected to the FMS at a competition."
+msgstr ""
+"Windows 11 desteği. Windows 10'un destek ömrü sona erdiğinden, 2026 yarışma "
+"yılından sonra Windows 10 desteğine güvenmeyin. Linux ve macOS da "
+"desteklenir, ancak yarışmada FIRST Driver Station FMS'e bağlıyken yalnızca "
+"Windows desteklenir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:32
+msgid ""
+"A 2.4 and 5 GHz Wi-Fi radio.  6GHz support is optional but not necessary.  "
+"For the 2026 game, the `preferred practice configuration <https://frc-"
+"radio.vivid-hosting.net/overview/practicing-at-home>`__ does not require "
+"6GHz, and the Systemcore has built-in 5 GHz connectivity."
+msgstr ""
+"2,4 ve 5 GHz Wi-Fi telsizi. 6 GHz desteği isteğe bağlıdır, gerekli değildir."
+" 2026 oyunu için `önerilen antrenman yapılandırması <https://frc-"
+"radio.vivid-hosting.net/overview/practicing-at-home>`__ 6 GHz gerektirmez ve"
+" Systemcore'da dahili 5 GHz bağlantı bulunur."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:35
+msgid "Building your driver station"
+msgstr "Sürücü istasyonunuzu oluşturma"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:39
+msgid ""
+"Two level driver station with power and USB hub in lower level.  USB-C "
+"ethernet adapter provides field connectivity."
+msgstr ""
+"Alt katında güç ve USB hub'ı bulunan iki katlı sürücü istasyonu. USB-C "
+"Ethernet adaptörü saha bağlantısını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:43
+msgid ""
+"Driver station with integrated controller holders.  Controllers and field "
+"network are directly connected to laptop."
+msgstr ""
+"Kumanda tutucuları entegre edilmiş sürücü istasyonu. Kumandalar ve saha ağı "
+"doğrudan dizüstüne bağlıdır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:47
+msgid ""
+"Single level driver station with external button controls for task "
+"automation.  USB-C ethernet/hub combo provides field connectivity."
+msgstr ""
+"Görev otomasyonu için harici düğme kontrolleri bulunan tek katlı sürücü "
+"istasyonu. USB-C Ethernet/hub kombinasyonu saha bağlantısını sağlar."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:49
+msgid ""
+"It's best if you combine your driver station laptop and all needed "
+"peripherals into a `single unit <https://www.chiefdelphi.com/t/show-me-your-"
+"operator-station-driver-station/435030>`__."
+msgstr ""
+"Driver station dizüstü bilgisayarınızı ve gerekli tüm çevre birimlerini `tek"
+" bir ünitede <https://www.chiefdelphi.com/t/show-me-your-operator-station-"
+"driver-station/435030>`__ birleştirmeniz en iyisidir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:51
+msgid ""
+"Use an Ethernet port saver to make your Ethernet connection. This extends "
+"the life of the port on the laptop. This is particularly important if you "
+"have a consumer-grade laptop with a hinged Ethernet port."
+msgstr ""
+"Ethernet bağlantınızı yapmak için bir Ethernet bağlantı noktası koruyucusu "
+"kullanın. Bu, dizüstü bilgisayardaki bağlantı noktasının ömrünü uzatır. "
+"Menteşeli Ethernet bağlantı noktasına sahip tüketici sınıfı bir dizüstü "
+"bilgisayarınız varsa, bu özellikle önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:53
+msgid ""
+"Robots often hit the driver station wall with large forces, which can push "
+"your driver station off the shelf.  Put hook tape on the bottom of the "
+"driver station to reduce the chance of that happening.  The Game Manual has "
+"details on the correct location of the tape.  Shorter driver stations have "
+"lower center of gravity and are more likely to stay on the shelf."
+msgstr ""
+"Robotlar sürücü istasyonu duvarına sıklıkla büyük kuvvetle çarpar ve bu, "
+"sürücü istasyonunuzu raftan itebilir. Bunun olma olasılığını azaltmak için "
+"sürücü istasyonunun altına cırt bant (hook tape) yapıştırın. Bandın doğru "
+"konumu Oyun Kılavuzunda ayrıntılı olarak belirtilmiştir. Daha alçak sürücü "
+"istasyonlarının ağırlık merkezi daha aşağıdadır ve rafta kalma olasılıkları "
+"daha yüksektir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:55
+msgid ""
+"When fastening down peripherals, it's best to use hook and loop tape.  This "
+"allows quick changes at the field when needed."
+msgstr ""
+"Çevre birimlerini sabitlerken cırt bant (hook and loop) kullanmak en "
+"iyisidir. Bu, gerektiğinde sahada hızlı değişiklik yapmanızı sağlar."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:57
+msgid "Ensure that the USB ports on the laptop are accessible."
+msgstr "Dizüstündeki USB portlarının erişilebilir olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:60
+msgid "Setting up the laptop"
+msgstr "Dizüstü bilgisayarı kurma"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:62
+msgid "Once you've acquired your laptop, here's a list of things to do."
+msgstr "Dizüstünüzü edindikten sonra yapılacakların listesi aşağıdadır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:64
+msgid ""
+"If you're buying used, ensure you're starting from a fresh Windows install."
+msgstr ""
+"İkinci el alıyorsanız, temiz bir Windows kurulumuyla başladığınızdan emin "
+"olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:65
+msgid ""
+"Create one account to use both for software installation and driving.  This "
+"account must be a member of the Administrator group."
+msgstr ""
+"Hem yazılım kurulumu hem de robot sürmek için kullanılacak tek bir hesap "
+"oluşturun. Bu hesap Administrator (Yönetici) grubunun üyesi olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:66
+msgid ""
+"Remove any 3rd party antivirus or antimalware software. Instead, use Windows"
+" Defender. Since you're only connecting to the internet for Windows and FRC "
+"software updating, the risk is low."
+msgstr ""
+"Üçüncü taraf antivirüs veya kötü amaçlı yazılım koruma programlarını "
+"kaldırın. Bunun yerine Windows Defender kullanın. İnternete yalnızca Windows"
+" ve FRC yazılım güncellemeleri için bağlanacağınızdan risk düşüktür."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:67
+msgid ""
+"Only install software on your driver station laptop that's needed for "
+"driving. Your goal here is to eliminate variables that might interfere with "
+"proper operation. Don't use the driver station laptop for programming.  "
+"Remove any unneeded preinstalled software (\"bloatware\") that came with the"
+" machine. Don't use the laptop for gaming back at the hotel the night before"
+" the event."
+msgstr ""
+"Sürücü istasyonu dizüstüne yalnızca robot sürmek için gereken yazılımları "
+"kurun. Buradaki amacınız, düzgün çalışmayı engelleyebilecek değişkenleri "
+"ortadan kaldırmaktır. Sürücü istasyonu dizüstünü programlama için "
+"kullanmayın. Makineyle birlikte gelen gereksiz önyüklü yazılımları "
+"(\"bloatware\") kaldırın. Etkinlikten önceki gece otelde dizüstünü oyun "
+"oynamak için kullanmayın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:68
+msgid ""
+"Avoid managed Windows installations from the school's IT department. These "
+"deployments are built for the school environment and often come with "
+"unwanted software that interferes with your robot's operation."
+msgstr ""
+"Okulun BT bölümünün yönettiği Windows kurulumlarından kaçının. Bu kurulumlar"
+" okul ortamı için hazırlanır ve çoğu zaman robotunuzun çalışmasını "
+"engelleyen istenmeyen yazılımlarla gelir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:69
+msgid ""
+"Make these power settings for both the Plugged in and On battery profiles, "
+"by navigating to Start -> Settings -> System -> Power and battery"
+msgstr ""
+"Start -> Settings -> System -> Power and battery yolunu izleyerek hem "
+"Plugged in (Prize takılı) hem de On battery (Pilde) profilleri için şu güç "
+"ayarlarını yapın"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:71
+msgid ""
+"Set \"Make my device sleep after\" to Never for both Plugged in and On "
+"battery"
+msgstr ""
+"\"Make my device sleep after\" ayarını hem Plugged in hem de On battery için"
+" Never (Asla) olarak ayarlayın"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:72
+msgid "Turn off Energy Saver"
+msgstr "Energy Saver (Enerji Tasarrufu) özelliğini kapatın"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:73
+msgid "Set Power Mode to Best Performance"
+msgstr ""
+"Power Mode (Güç Modu) ayarını Best Performance (En İyi Performans) yapın"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:74
+msgid ""
+"Ensure the laptop battery can hold a charge for at least an hour after "
+"making the changes above. This allows plenty of time for the robot and drive"
+" team to go through the queue and reach the alliance station without mains "
+"power."
+msgstr ""
+"Yukarıdaki değişiklikleri yaptıktan sonra dizüstü bilgisayar aküsünün en az "
+"bir saat şarj edilebildiğinden emin olun. Bu, robotun ve sürücü ekibinin "
+"kuyruktan geçmesi ve şebeke gücü olmadan ittifak istasyonuna ulaşması için "
+"bolca zaman sağlar."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:76
+msgid ""
+"If you are running a non-English version of Windows, set the user to English"
+" prior to doing any software installation.  If your laptop has a non-English"
+" Single Language Edition, you should install an edition of Windows that is "
+"supported by the FRC Driver Station application and supports English."
+msgstr ""
+"İngilizce olmayan bir Windows sürümü kullanıyorsanız, herhangi bir yazılım "
+"kurmadan önce kullanıcı dilini İngilizce yapın. Dizüstünüzde İngilizce "
+"olmayan tek dilli bir sürüm (Single Language Edition) varsa, FRC Driver "
+"Station uygulamasının desteklediği ve İngilizceyi destekleyen bir Windows "
+"sürümü kurmalısınız."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:79
+msgid "Prior to leaving for the competition"
+msgstr "Yarışmaya gitmeden önce"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:81
+msgid ""
+"Items in this section require internet connectivity and should be done prior"
+" to arriving at the event."
+msgstr ""
+"Bu bölümdeki maddeler internet bağlantısı gerektirir ve etkinliğe varmadan "
+"önce yapılmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:83
+msgid ""
+"Install all Windows updates, then test the driver station with your robot. "
+"Keep running Windows Update until no updates show as pending."
+msgstr ""
+"Tüm Windows güncellemelerini kurun, ardından sürücü istasyonunu robotunuzla "
+"test edin. Bekleyen güncelleme kalmayana kadar Windows Update'i çalıştırmaya"
+" devam edin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:84
+msgid ""
+"Pause updates. Navigate to Start -> Settings -> Windows Update, then set "
+"Pause updates to cover the time of the competition."
+msgstr ""
+"Güncellemeleri duraklatın. Start -> Settings -> Windows Update yolunu "
+"izleyin, ardından Pause updates (Güncellemeleri duraklat) ayarını yarışma "
+"süresini kapsayacak şekilde ayarlayın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:85
+msgid ""
+"Change \"Active Hours\" for Windows Updates to prevent updates from "
+"installing during competition hours. This helps if you forget to pause "
+"updates.  Navigate to Start -> Settings -> Windows Update -> Advanced "
+"options, then select Active Hours. Be sure to take timezone differences at "
+"your competition location into account."
+msgstr ""
+"Yarışma saatlerinde güncellemelerin kurulmasını önlemek için Windows "
+"Update'in \"Active Hours\" (Etkin Saatler) ayarını değiştirin. Bu, "
+"güncellemeleri duraklatmayı unutursanız işe yarar. Start -> Settings -> "
+"Windows Update -> Advanced options yolunu izleyin, ardından Active Hours'u "
+"seçin. Yarışmanın yapıldığı yerdeki saat dilimi farklarını hesaba katmayı "
+"unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:86
+msgid ""
+"Bring a trusted USB and Ethernet cable for use connecting to the roboRIO."
+msgstr ""
+"roboRIO'ya bağlanmak için güvenilir bir USB ve Ethernet kablosu getirin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:89
+msgid "At The Competition"
+msgstr "Yarışmada"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:91
+msgid ""
+"Turn off Windows firewall using :ref:`these instructions "
+"<docs/networking/networking-introduction/windows-firewall-"
+"configuration:Disabling Windows Firewall>`."
+msgstr ""
+"Windows güvenlik duvarını :ref:`bu talimatları <docs/networking/networking-"
+"introduction/windows-firewall-configuration:Disabling Windows Firewall>` "
+"izleyerek kapatın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:92
+msgid ""
+"Turn off the Wi-Fi adapter, either using the dedicated hardware Wi-Fi switch"
+" or by using the Wi-Fi control in Quick Settings."
+msgstr ""
+"Wi-Fi adaptörünü, ya donanımsal Wi-Fi anahtarıyla ya da Quick Settings "
+"(Hızlı Ayarlar) içindeki Wi-Fi denetimiyle kapatın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:93
+msgid "Charge the driver station laptop when it’s in the pit."
+msgstr "Sürücü istasyonu dizüstünü pit alanındayken şarj edin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:94
+msgid ""
+"Ensure everyone on the drive team knows the password. You'd be surprised at "
+"how often drivers arrive at the field without knowing the password."
+msgstr ""
+"Sürüş ekibindeki herkesin parolayı bildiğinden emin olun. Sürücülerin sahaya"
+" parolayı bilmeden ne kadar sık geldiğine şaşırırsınız."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:95
+msgid ""
+"Limit web browsing to FIRST related web sites. This minimizes the chance of "
+"getting malware during the competition."
+msgstr ""
+"İnternette gezinmeyi FIRST ile ilgili web siteleriyle sınırlayın. Bu, "
+"yarışma sırasında kötü amaçlı yazılım bulaşma olasılığını en aza indirir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:96
+msgid ""
+"Don't plan on using internet access at the event to make software updates. "
+"There likely won't be any in the venue, and hotel Wi-Fi varies widely in "
+"quality. If you do need updates, contact a Control System Advisor in the "
+"pit."
+msgstr ""
+"Yazılım güncellemeleri için etkinlikteki internet erişimine güvenmeyin. "
+"Salonda büyük olasılıkla internet olmayacaktır, otel Wi-Fi'ının kalitesi de "
+"çok değişkendir. Güncellemeye ihtiyacınız olursa pit alanındaki bir Control "
+"System Advisor (Kontrol Sistemi Danışmanı) ile iletişime geçin."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:99
+msgid "Before Each Match"
+msgstr "Her Maçtan Önce"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:101
+msgid ""
+"Make sure the laptop is on and logged in prior to the end of the match "
+"before yours."
+msgstr ""
+"Sizin maçınızdan önceki maçın bitiminden önce dizüstü bilgisayarınızın açık "
+"olduğundan ve oturum açtığınızdan emin olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:102
+msgid "Close programs that aren't needed during the match."
+msgstr "Maç sırasında gerekmeyen programları kapatın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:103
+msgid ""
+"Bring your laptop charger to the field. Power is provided in each player "
+"station.  Why?  Windows is less aggressive about power management when the "
+"laptop is plugged in, which means the FIRST Driver Station application "
+"behaves more predictably."
+msgstr ""
+"Dizüstünüzün şarj aletini sahaya getirin. Her oyuncu istasyonunda elektrik "
+"sağlanır. Neden? Windows, dizüstü prize takılıyken güç yönetiminde daha az "
+"agresif davranır; bu da FIRST Driver Station uygulamasının daha "
+"öngörülebilir çalışması anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:104
+msgid ""
+"Fasten your laptop with hook-and-loop tape to the player station shelf. You "
+"never know when your alliance partner will have an autonomous programming "
+"issue and blast the wall."
+msgstr ""
+"Dizüstü bilgisayarınızı cırt cırt bantla oyuncu istasyonu rafına sabitleyin."
+" İttifak ortağınızın ne zaman bir otonom programlama sorunu yaşayıp duvara "
+"çarpacağını asla bilemezsiniz."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:105
+msgid "Ensure joysticks and controllers are functioning."
+msgstr "Joystick ve kumandaların çalıştığından emin olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:107
+msgid ""
+"In the USB tab in the FIRST Driver Station application, drag and drop to "
+"assign joysticks as needed."
+msgstr ""
+"FIRST Driver Station uygulamasının USB sekmesinde, joystickleri gerektiği "
+"gibi atamak için sürükleyip bırakın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:108
+msgid "Verify that buttons are working and joysticks return to zero position."
+msgstr ""
+"Düğmelerin çalıştığını ve joysticklerin sıfır konumuna döndüğünü doğrulayın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:109
+msgid ""
+"Use the rescan button (F1) if joysticks / controllers do not appear green."
+msgstr ""
+"Joystickler / kumandalar yeşil görünmüyorsa yeniden tarama düğmesini (F1) "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:110
+msgid ""
+"Use the rescan button (F1) during competition if joystick or controllers "
+"become unplugged and then are plugged back in or otherwise turn gray during "
+"competition."
+msgstr ""
+"Yarışma sırasında joystick'lerin veya kumandaların bağlantısı kesilip "
+"yeniden takılırsa ya da başka bir nedenle gri görünürlerse yeniden tarama "
+"düğmesini (F1) kullanın."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:112
+msgid ""
+"Ensure your :doc:`Dashboard is connected to the robot "
+"</docs/software/dashboards/troubleshooting-dashboard-connectivity>` after "
+"your driver station laptop connects to the robot."
+msgstr ""
+"Sürücü istasyonu dizüstünüz robota bağlandıktan sonra :doc:`Dashboard'unuzun"
+" robota bağlı olduğundan </docs/software/dashboards/troubleshooting-"
+"dashboard-connectivity>` emin olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:113
+msgid ""
+"Ensure FIRST Driver Station application is fully visible and in focus during"
+" the match to avoid Windows depriortizing it, and to ease troubleshooting."
+msgstr ""
+"Windows'un önceliğini düşürmesini önlemek ve sorun gidermeyi kolaylaştırmak "
+"için maç sırasında FIRST Driver Station uygulamasının tamamen görünür ve "
+"odakta olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:116
+msgid "Recommended USB Ethernet adapters"
+msgstr "Önerilen USB Ethernet Adaptörleri"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:118
+msgid ""
+"Members of the FIRST community report good results with these USB Ethernet "
+"adapters."
+msgstr ""
+"FIRST topluluğunun üyeleri bu USB Ethernet adaptörleriyle iyi sonuçlar "
+"aldıklarını bildirmektedir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:120
+msgid "Henrety USB C to Ethernet Adapter"
+msgstr "Henrety USB C - Ethernet Adaptörü"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:121
+msgid "Siig SuperSpeed USB 3.0 LAN Hub"
+msgstr "Siig SuperSpeed USB 3.0 LAN Hub"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:122
+msgid "TP-Link UE330"
+msgstr "TP-Link UE330"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:123
+msgid "uni USB to Ethernet Adapter with hub (both USB-A and USB-C styles)"
+msgstr "uni hub'lı USB - Ethernet Adaptörü (hem USB-A hem USB-C modelleri)"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:125
+msgid ""
+"Don't be confused and use a USB RJ-45 extender.  These are reported to fry "
+"USB ports."
+msgstr ""
+"Karıştırıp bir USB RJ-45 uzatıcısı kullanmayın. Bunların USB portlarını "
+"yaktığı bildirilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:127
+msgid ""
+"An adapter with a USB-A male connector and an RJ-45 connector, labeled USB "
+"RJ-45 extension adapter, overlaid with BAD in red text."
+msgstr ""
+"USB-A erkek konnektörlü ve RJ-45 konnektörlü, üzerinde USB RJ-45 uzatma "
+"adaptörü yazan, kırmızı BAD (KÖTÜ) yazısıyla işaretlenmiş bir adaptör."
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:132
+msgid "Credits"
+msgstr "Emeği Geçenler"
+
+#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-best-practices.rst:134
+msgid ""
+"The source document for this page was created by Steve Peterson, with "
+"contributions from Juan Chong, James Cole-Henry, Rick Kosbab, Greg McKaskle,"
+" Chris Picone, Chris Roadfeldt, Joe Ross, and Ryan Sjostrand. The original "
+"post and follow-up posts can be found `here "
+"<https://www.chiefdelphi.com/t/paper-driver-station-best-"
+"practices/164429>`__."
+msgstr ""
+"Bu sayfanın kaynak belgesi Steve Peterson tarafından hazırlanmış olup Juan "
+"Chong, James Cole-Henry, Rick Kosbab, Greg McKaskle, Chris Picone, Chris "
+"Roadfeldt, Joe Ross ve Ryan Sjostrand katkıda bulunmuştur. Orijinal gönderi "
+"ve devamındaki gönderiler `burada <https://www.chiefdelphi.com/t/paper-"
+"driver-station-best-practices/164429>`__ bulunabilir."

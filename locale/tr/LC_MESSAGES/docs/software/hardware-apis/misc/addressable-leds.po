@@ -5,17 +5,17 @@
 # 
 # Translators:
 # nesrin serra köşkeroğlu <nsk-2004@hotmail.com>, 2021
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,9 +27,164 @@ msgstr ""
 msgid "Addressable LEDs"
 msgstr "Adreslenebilir LED'ler"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:4
+msgid ""
+"Addressable LEDs are widely used by teams for debugging, visual markers, and"
+" aesthetic appeal."
+msgstr ""
+"Adreslenebilir LED'ler takımlar tarafından hata ayıklama, görsel "
+"işaretleyiciler ve estetik çekicilik için yaygın olarak kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:6
+msgid ""
+"WPILib provides an API for controlling WS2811, WS2812B, SK6812, and other "
+"LEDs that use similar protocols, often called NeoPixels, without the need "
+"for an external LED controller."
+msgstr ""
+"WPILib, harici bir LED kontrolcüsüne gerek kalmadan WS2811, WS2812B, SK6812 "
+"ve benzer protokolleri kullanan, genellikle NeoPixel olarak adlandırılan "
+"diğer LED'leri kontrol etmek için bir API sunar."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:8
+msgid ""
+"Commonly they are in strips, but bars, circles, matrices, and other form "
+"factors are also available. These LEDs are individually controllable (or "
+"controllable by groups on some strips), allowing for a wide variety of "
+"patterns and effects."
+msgstr ""
+"Genellikle şerit hâlindedirler, ancak çubuk, daire, matris ve diğer biçimler"
+" de mevcuttur. Bu LED'ler tek tek kontrol edilebilir (bazı şeritlerde "
+"gruplar hâlinde kontrol edilebilir); bu da çok çeşitli desen ve efektlere "
+"olanak tanır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:10
+msgid ""
+"Wiring addressable LEDs is simple: the DATA pin on the addressable LED "
+"product is connected to the SIGNAL pin of a SMART I/O connector, with power "
+"and ground connected to a good-quality external 5V regulator."
+msgstr ""
+"Adreslenebilir LED'leri kablolamak basittir: adreslenebilir LED ürünündeki "
+"DATA pini bir SMART I/O konektörünün SIGNAL pinine bağlanır; güç ve toprak "
+"ise kaliteli bir harici 5V regülatöre bağlanır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:12
+msgid "These LEDs can be controlled even when the robot is disabled."
+msgstr "Bu LED'ler robot devre dışıyken bile kontrol edilebilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:14
+msgid ""
+"This library supports only WS2812B-compliant LEDs. The LED timings are fixed"
+" and not user-configurable like they are on the roboRIO, so LEDs that do not"
+" follow the below timings may not work correctly. For example, WS2815 & "
+"DotStar LEDs are not supported."
+msgstr ""
+"Bu kütüphane yalnızca WS2812B uyumlu LED'leri destekler. LED zamanlamaları "
+"sabittir ve roboRIO'da olduğu gibi kullanıcı tarafından yapılandırılamaz; bu"
+" yüzden aşağıdaki zamanlamalara uymayan LED'ler düzgün çalışmayabilir. "
+"Örneğin WS2815 ve DotStar LED'leri desteklenmez."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:18
+msgid "T0H: 375ns"
+msgstr "T0H: 375ns"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:19
+msgid "T0L: 875ns"
+msgstr "T0L: 875ns"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:20
+msgid "T1H: 750ns"
+msgstr "T1H: 750ns"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:21
+msgid "T1L: 500ns"
+msgstr "T1L: 500ns"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:23
+msgid ""
+"Systemcore supports multiple addressable LED products simultaneously, unlike"
+" the roboRIO, and allows LED control while the robot is disabled. "
+"Addressable LED data is stored in one shared buffer (up to 1024 LEDs total),"
+" so configure each product with a distinct starting position using "
+"``setStart()`` in Java or ``SetStart()`` in C++."
+msgstr ""
+"Systemcore, roboRIO'dan farklı olarak birden fazla adreslenebilir LED "
+"ürününü aynı anda destekler ve robot devre dışıyken LED kontrolüne izin "
+"verir. Adreslenebilir LED verileri tek bir paylaşılan arabellekte (toplamda "
+"en fazla 1024 LED) saklanır; bu yüzden her ürünü Java'da ``setStart()`` veya"
+" C++'ta ``SetStart()`` kullanarak farklı bir başlangıç konumuyla "
+"yapılandırın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:25
+msgid ""
+"For more detailed information about powering and best practices for "
+"addressable LEDs, see the `Adafruit NeoPixel Überguide "
+"<https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-"
+"neopixels>`__."
+msgstr ""
+"Adreslenebilir LED'lerin beslenmesi ve en iyi uygulamalar hakkında daha "
+"ayrıntılı bilgi için `Adafruit NeoPixel Überguide "
+"<https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-"
+"neopixels>`__'a bakın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:27
+msgid "**Power and Signal Considerations**"
+msgstr "**Güç ve Sinyal Hususları**"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:29
+msgid ""
+"WS281x LEDs are designed for **5V**, but Systemcore ports output **3.3V**. A"
+" logic level shifter, like the `Adafruit Pixel Shifter "
+"<https://www.adafruit.com/product/6066>`__, is necessary if there is "
+"flickering or incorrect behavior."
+msgstr ""
+"WS281x LED'leri **5V** için tasarlanmıştır, ancak Systemcore portları "
+"**3,3V** çıkış verir. Titreme veya hatalı davranış varsa `Adafruit Pixel "
+"Shifter <https://www.adafruit.com/product/6066>`__ gibi bir mantık seviyesi "
+"dönüştürücü gereklidir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:30
+msgid ""
+"Use a **good-quality appropriately sized external 5V regulator** (e.g. "
+"`Redux Zinc-V+ <https://shop.reduxrobotics.com/products/zinc-v>`__, `Pololu "
+"S13VxF5 <https://www.pololu.com/product/4082>`__ or `CTRE VRM 5V output "
+"<https://store.ctr-electronics.com/products/voltage-regulator-module>`__) to"
+" power the LEDs, ensuring the grounds are tied together."
+msgstr ""
+"LED'leri beslemek için **kaliteli, uygun boyutlu harici bir 5V regülatör** "
+"(ör. `Redux Zinc-V+ <https://shop.reduxrobotics.com/products/zinc-v>`__, "
+"`Pololu S13VxF5 <https://www.pololu.com/product/4082>`__ veya `CTRE VRM 5V "
+"output <https://store.ctr-electronics.com/products/voltage-regulator-"
+"module>`__) kullanın ve toprakların birbirine bağlandığından emin olun."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:31
+msgid ""
+"If you have a lot of LEDs, a 300-500 Ohm data line resistor and a 1000μF "
+"capacitor across the power pins are recommended. Too much resistance (>500 "
+"Ohm) can degrade the signal and cause flickering or communication failures. "
+"Power may need to be `distributed throughout the strip "
+"<https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-"
+"neopixels#distributing-power-2894492>`__."
+msgstr ""
+"Çok sayıda LED'iniz varsa 300-500 Ohm'luk bir veri hattı direnci ve güç "
+"pinleri arasına 1000μF'lık bir kondansatör önerilir. Çok fazla direnç (>500 "
+"Ohm) sinyali bozabilir ve titremeye veya iletişim hatalarına neden olabilir."
+" Gücün `distributed throughout the strip "
+"<https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-"
+"neopixels#distributing-power-2894492>`__ gerekebilir."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:34
 msgid "Instantiating the AddressableLED Object"
 msgstr "AddressableLED Nesnesinin Örneklenmesi"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:36
+msgid ""
+"You first create an ``AddressableLED`` object that takes the SMART I/O port "
+"as an argument. Then you set the number of LEDs that are connected, which "
+"can be done with the ``setLength()`` function."
+msgstr ""
+"Önce argüman olarak SMART I/O portunu alan bir ``AddressableLED`` nesnesi "
+"oluşturursunuz. Ardından bağlı LED sayısını ayarlarsınız; bu ``setLength()``"
+" fonksiyonuyla yapılabilir."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:38
 msgid ""
@@ -75,6 +230,23 @@ msgstr "C ++"
 msgid "Controlling Sections of an LED Strip"
 msgstr "LED Şeridinin Belirli Kısımılarının Yönetimi"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:71
+msgid ""
+"Individual sections can be accessed in Java using "
+"``AddressableLEDBufferView``. Buffer views behave like subsections of the "
+"larger buffer, and can be accessed using indices in the typical [0, length) "
+"range. They can also be reversed, to allow for parallel serpentine sections "
+"to be animated in the same physical orientation (i.e. both sections would "
+"animate \"forward\" in the same direction, even if the strips are physically"
+" tip-to-tail)."
+msgstr ""
+"Java'da tek tek bölümlere ``AddressableLEDBufferView`` kullanılarak "
+"erişilebilir. Arabellek görünümleri daha büyük arabelleğin alt bölümleri "
+"gibi davranır ve tipik [0, length) aralığındaki indekslerle erişilebilir. "
+"Paralel yılan biçimli bölümlerin aynı fiziksel yönelimde canlandırılabilmesi"
+" için ters çevrilebilirler de (yani şeritler fiziksel olarak uç uca olsa "
+"bile her iki bölüm de aynı yönde \"ileri\" doğru canlanır)."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:117
 msgid "LED Patterns"
 msgstr "LED Desenleri"
@@ -94,6 +266,20 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:154
 msgid "Creating a Rainbow Effect"
 msgstr "Gökkuşağı Etkisinin Oluşturulması"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:156
+msgid ""
+"Using the built in ``LEDPattern.rainbow`` method, we can create a pattern "
+"that displays a full rainbow across an entire LED strip. Then, by calling "
+"``scrollAtAbsoluteSpeed`` we can make it animate and cycle around the strip."
+" ``rainbow`` accepts two arguments - one for the saturation and one for the "
+"value, expressed as a number from 0 to 255."
+msgstr ""
+"Dahili ``LEDPattern.rainbow`` metodunu kullanarak bütün LED şeridi boyunca "
+"tam bir gökkuşağı gösteren bir desen oluşturabiliriz. Ardından "
+"``scrollAtAbsoluteSpeed`` çağırarak deseni şerit boyunca hareket ettirip "
+"döndürebiliriz. ``rainbow`` iki argüman alır: biri doygunluk, diğeri değer "
+"(value) için; her ikisi de 0 ile 255 arasında bir sayı olarak ifade edilir."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:158
 msgid ""
@@ -134,6 +320,10 @@ msgstr ""
 "zaman durduğunu yönetmek için özel olarak tasarlanmıştır ve çerçeve aynı "
 "anda birden fazla eylemin çalıştırılmasını engellemektedir."
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:270
+msgid "Header:"
+msgstr "Header:"
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:315
 msgid "Basic effects"
 msgstr "Temel efektler"
@@ -153,6 +343,156 @@ msgstr "Düz renk"
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:322
 msgid "A solid red LED pattern"
 msgstr "Düze renkte bir LED deseni"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:326
+msgid ""
+"The solid color pattern sets the target LED buffer to a single solid color."
+msgstr ""
+"Sabit renk deseni, hedef LED arabelleğini tek bir sabit renge ayarlar."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:361
+msgid "Continuous Gradient"
+msgstr "Sürekli Gradyan"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:363
+msgid ""
+"The gradient pattern sets the target buffer to display a smooth gradient "
+"between the specified colors. The gradient wraps around so scrolling effects"
+" can be seamless."
+msgstr ""
+"Gradyan deseni, hedef arabelleği belirtilen renkler arasında yumuşak bir "
+"geçiş gösterecek şekilde ayarlar. Gradyan başa sarar, böylece kaydırma "
+"efektleri kesintisiz olabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:365
+msgid "A continuous red-to-blue-to-red gradient"
+msgstr "Sürekli kırmızıdan maviye ve tekrar kırmızıya geçiş"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:407
+msgid "Discontinuous Gradient"
+msgstr "Süreksiz Gradyan"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:409
+msgid ""
+"The gradient pattern sets the target buffer to display a smooth gradient "
+"between the specified colors. The gradient does not wrap around so it can be"
+" used for non-scrolling patterns that don't care about continuity."
+msgstr ""
+"Gradyan deseni, hedef arabelleği belirtilen renkler arasında yumuşak bir "
+"geçiş gösterecek şekilde ayarlar. Gradyan başa sarmaz, bu nedenle süreklilik"
+" gerektirmeyen, kaydırılmayan desenler için kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:411
+msgid "A discontinuous red-to-blue gradient"
+msgstr "Süreksiz kırmızıdan maviye geçiş"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:451
+msgid "Steps"
+msgstr "Adımlar"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:453
+msgid "Steps of solid red on one half and solid blue on the other"
+msgstr "Bir yarısı sabit kırmızı, diğer yarısı sabit mavi adımlar"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:457
+msgid ""
+"Displays segments of solid colors along the target buffer. This combines "
+"well with mask and overlay combination effects."
+msgstr ""
+"Hedef arabellek boyunca sabit renkli bölümler gösterir. Maske ve bindirme "
+"(overlay) birleşim efektleriyle iyi uyum sağlar."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:459
+msgid ""
+"Steps are specified as a combination of the *starting position* of that "
+"color, as a number between 0 (start of the buffer) and 1 (end of the "
+"buffer)."
+msgstr ""
+"Adımlar, o rengin 0 (arabelleğin başı) ile 1 (arabelleğin sonu) arasında bir"
+" sayı olarak *başlangıç konumu* ile birlikte belirtilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:461
+msgid ""
+"If the first step does not start at zero, every LED before that step starts "
+"will be set to black - effectively, as if there is a default step of ``(0, "
+"Color.kBlack)`` that can be overwritten."
+msgstr ""
+"İlk adım sıfırdan başlamazsa, o adım başlamadan önceki her LED siyaha "
+"ayarlanır; yani üzerine yazılabilen varsayılan bir ``(0, Color.kBlack)`` "
+"adımı varmış gibi davranır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:500
+msgid "Progress mask"
+msgstr "İlerleme maskesi"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:517
+msgid ""
+"Slightly different from the basic color patterns, the progress mask pattern "
+"generates a white-and-black pattern where the white portion is a varying "
+"length depending on the value of the value function. This can be combined "
+"with another pattern using a :ref:`mask <docs/software/hardware-"
+"apis/misc/addressable-leds:Mask>` to display a portion of another base "
+"pattern depending on the progress of some process - such as the position of "
+"a mechanism in its range of motion (eg an elevator's height) or the progress"
+" of a PID controller towards its goal."
+msgstr ""
+"Temel renk desenlerinden biraz farklı olarak ilerleme maskesi deseni, beyaz "
+"kısmın uzunluğunun değer fonksiyonunun değerine göre değiştiği siyah-beyaz "
+"bir desen oluşturur. Bu desen bir :ref:`maske <docs/software/hardware-"
+"apis/misc/addressable-leds:Mask>` kullanılarak başka bir desenle "
+"birleştirilebilir; böylece bir sürecin ilerlemesine bağlı olarak başka bir "
+"temel desenin bir kısmı gösterilebilir. Örneğin bir mekanizmanın hareket "
+"aralığındaki konumu (ör. bir asansörün yüksekliği) veya bir PID "
+"kontrolcüsünün hedefine doğru ilerlemesi."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:554
+msgid "Modifying effects"
+msgstr "Değiştirici efektler"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:556
+msgid ""
+"Basic LED patterns can be combined with modifier effects to create new "
+"patterns with a combination of effects. Multiple modifiers can be used "
+"together to create complex patterns."
+msgstr ""
+"Temel LED desenleri, birçok efektin birleşimiyle yeni desenler yaratmak için"
+" değiştirici efektlerle birleştirilebilmektedir. Birden fazla değiştirici "
+"karmaşık desenler oluşturmak için bir arada kullanılabilmektedir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:558
+msgid ""
+"The built in animating effects like blinking and scrolling are based on the "
+"time returned by ``WPIUtilJNI.now()`` - in effect, they will play as if they"
+" started when the robot booted. Because all built in animation patterns are "
+"periodic, this means that the *first* period of a pattern may be truncated "
+"at any arbitrary point between 0% and 100%, and every period after that will"
+" play normally."
+msgstr ""
+"Yanıp sönme ve kaydırma gibi dahili animasyon efektleri ``WPIUtilJNI.now()``"
+" tarafından döndürülen zamana dayanır; yani robot açıldığında başlamışlar "
+"gibi oynatılırlar. Tüm dahili animasyon desenleri periyodik olduğundan, bir "
+"desenin *ilk* periyodu %0 ile %100 arasında herhangi bir noktada kesik "
+"olabilir; sonraki her periyot normal şekilde oynatılır."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:561
+msgid "Offset"
+msgstr "Ofset"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:563
+msgid "A discontinuous gradient, offset by 40 pixels"
+msgstr "40 piksel ofsetli süreksiz bir gradyan"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:567
+msgid ""
+"Offsets can be used to bias patterns forward or backward by a certain number"
+" of pixels. Offset patterns will wrap around the end of an LED strip; offset"
+" values can be positive (biasing *away* from the start of the strip) or "
+"negative (biasing *towards* the start of the strip)."
+msgstr ""
+"Ofsetler desenleri belirli sayıda piksel ileri veya geri kaydırmak için "
+"kullanılabilir. Ofsetli desenler bir LED şeridinin sonunda başa sarar; ofset"
+" değerleri pozitif (şeridin başından *uzağa* kaydırma) veya negatif (şeridin"
+" başına *doğru* kaydırma) olabilir."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:607
 msgid "Reverse"
@@ -180,6 +520,41 @@ msgstr ""
 "edecektir. Tersine çevrilmiş bir :ref:`kaydırma deseni "
 "<docs/software/hardware-apis/misc/addressable-leds:Scroll>`, sanki hız "
 "değeri tersine çevrilmiş gibi kaydırmayı ters yönden gerçekleştirecektir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:651
+msgid "Scroll"
+msgstr "Kaydırma"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:678
+msgid ""
+"Scrolling can be controlled in two different ways: either at a speed as a "
+"function of the length of the buffer or view to which it is applied (i.e., "
+"the scrolling speed is in terms of percentage per second, or a similar "
+"unit), or as a function of the density of the physical LED strips (i.e. "
+"scrolling speed is in meters per second, or a similar unit). Relative "
+"velocities are particularly useful when a scrolling pattern is applied to "
+"different LED strips with different LED spacing (such as one strip with 120 "
+"LEDs per meter daisy chained to a second strip with 60 or 144 LEDs per "
+"meter), when prototyping before having a particular LED strip in mind (where"
+" the density isn't yet known), or when LED strips are quickly changed out. "
+"Scrolling at a fixed real-world speed (eg ``InchesPerSecond.of(2)``) may be "
+"more understandable to readers, but will move faster or slower when applied "
+"to an LED strip with a lower or higher pixel density, respectively."
+msgstr ""
+"Kaydırma iki farklı şekilde kontrol edilebilir: uygulandığı arabelleğin veya"
+" görünümün uzunluğunun bir fonksiyonu olan bir hızla (yani kaydırma hızı "
+"saniyede yüzde veya benzer bir birim cinsindendir) ya da fiziksel LED "
+"şeritlerinin yoğunluğunun bir fonksiyonu olarak (yani kaydırma hızı saniyede"
+" metre veya benzer bir birim cinsindendir). Göreli hızlar özellikle bir "
+"kaydırma deseni farklı LED aralıklarına sahip farklı LED şeritlerine "
+"uygulandığında (örneğin metre başına 120 LED'li bir şeridin metre başına 60 "
+"veya 144 LED'li ikinci bir şeride zincirleme bağlanması), belirli bir LED "
+"şeridi seçilmeden önce prototip yapılırken (yoğunluk henüz bilinmediğinde) "
+"veya LED şeritleri sık sık değiştirildiğinde kullanışlıdır. Sabit bir gerçek"
+" dünya hızında kaydırma (ör. ``InchesPerSecond.of(2)``) okuyucular için daha"
+" anlaşılır olabilir, ancak daha düşük veya daha yüksek piksel yoğunluğuna "
+"sahip bir LED şeridine uygulandığında sırasıyla daha hızlı veya daha yavaş "
+"hareket eder."
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:721
 msgid "Breathe"
@@ -214,6 +589,14 @@ msgstr ""
 "Her döngüde \"açık\" ve \"kapalı\" durumlarının eşit sürede olmasıyla "
 "simetrik bir şekilde"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:807
+msgid ""
+"Asymmetrically, where the time spent \"on\" can be configured independently "
+"from the time spent \"off\""
+msgstr ""
+"Asimetrik olarak; \"açık\" kalınan süre \"kapalı\" kalınan süreden bağımsız "
+"olarak yapılandırılabilir"
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:808
 msgid ""
 "Synchronously, where the time spent on and off is synchronized with an "
@@ -230,9 +613,214 @@ msgstr "Parlaklık"
 msgid "A discontinuous gradient at half brightness"
 msgstr "Yarım parlaklıkta devamsız bir gradyan"
 
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:868
+msgid ""
+"Patterns can be brightened and dimmed relative to their original brightness;"
+" a brightness value of 100% is identical to the original pattern, a value of"
+" 200% is twice as bright, and a value of 0% is completely turned off. This "
+"can be useful in a pinch to tone down patterns that are too bright "
+"(apologies to the 2024 NE Greater Boston district event staff, who were "
+"subjected to a maximum brightness white flashing pattern with a precursor "
+"version of this library before the brightness modifier was added)."
+msgstr ""
+"Desenler orijinal parlaklıklarına göre parlatılıp karartılabilir; %100 "
+"parlaklık değeri orijinal desenle aynıdır, %200 iki kat daha parlaktır, %0 "
+"ise tamamen kapalıdır. Bu, çok parlak desenleri yumuşatmak için acil "
+"durumlarda yararlı olabilir (parlaklık değiştiricisi eklenmeden önce bu "
+"kütüphanenin bir ön sürümüyle maksimum parlaklıkta beyaz yanıp sönen bir "
+"desene maruz kalan 2024 NE Greater Boston bölge etkinliği ekibinden özür "
+"dileriz)."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:870
+msgid ""
+"For speed, brightness calculations are done naively in the RGB color space "
+"instead of HSL/HSV/Lab. This sacrifices accuracy, so large changes in "
+"brightness may look undersaturated."
+msgstr ""
+"Hız için parlaklık hesaplamaları HSL/HSV/Lab yerine basitçe RGB renk "
+"uzayında yapılır. Bu doğruluktan ödün verir, bu nedenle parlaklıktaki büyük "
+"değişiklikler soluk (az doygun) görünebilir."
+
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:908
 msgid "Combinatory effects"
 msgstr "Birleştirilebilir efektler"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:910
+msgid ""
+"Complex LED patterns are built up from combining simple base patterns (such "
+"as solid colors or gradients) with animating effects (such as scrolling or "
+"breathing) and combinatory effects (like masks and overlays). Multiple "
+"effects can be combined at once, like in the scrolling rainbow effect above "
+"that takes a basic base effect - a static rainbow - and then adds a "
+"scrolling effect to it."
+msgstr ""
+"Karmaşık LED desenleri, basit temel desenlerin (sabit renkler veya "
+"gradyanlar gibi) animasyon efektleri (kaydırma veya nefes alma gibi) ve "
+"birleştirme efektleriyle (maskeler ve bindirmeler gibi) birleştirilmesiyle "
+"oluşturulur. Yukarıdaki kaydırmalı gökkuşağı efektinde olduğu gibi birden "
+"fazla efekt aynı anda birleştirilebilir; bu örnekte temel bir efektin "
+"(durağan bir gökkuşağı) üzerine kaydırma efekti eklenmiştir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:913
+msgid "Mask"
+msgstr "Maske"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:930
+msgid ""
+"Masks work by combining the RGB values of two patterns and keeping only the "
+"values that are shared by both. The combination works on the individual bits"
+" of each color using a bitwise AND operation - for example, if a pixel's red"
+" channel were set to 255 by one pattern (represented as 11111111 in binary),"
+" then the output red color would be identical to the red channel of the "
+"second pattern. If the first pattern sets it to zero (00000000 in binary), "
+"then the output red color would also be zero, regardless of whatever the "
+"second pattern sets. For this reason, black (all zeroes) and white (all "
+"ones) masks are very useful for selectively enabling and disabling parts of "
+"another pattern. Other mask colors can be used as well: masking with solid "
+"red would keep only the red channel of the original pattern, while "
+"discarding all green and blue values."
+msgstr ""
+"Maskeler, iki desenin RGB değerlerini birleştirip yalnızca her ikisinde "
+"ortak olan değerleri koruyarak çalışır. Birleştirme, bit düzeyinde AND "
+"işlemiyle her rengin tek tek bitleri üzerinde yapılır. Örneğin bir pikselin "
+"kırmızı kanalı bir desen tarafından 255'e (ikili sistemde 11111111) "
+"ayarlanmışsa, çıkış kırmızı rengi ikinci desenin kırmızı kanalıyla aynı "
+"olur. İlk desen bunu sıfıra (ikili sistemde 00000000) ayarlarsa, ikinci "
+"desen ne ayarlarsa ayarlasın çıkış kırmızı rengi de sıfır olur. Bu nedenle "
+"siyah (tümü sıfır) ve beyaz (tümü bir) maskeler, başka bir desenin "
+"bölümlerini seçici olarak etkinleştirmek ve devre dışı bırakmak için çok "
+"kullanışlıdır. Başka maske renkleri de kullanılabilir: sabit kırmızıyla "
+"maskelemek orijinal desenin yalnızca kırmızı kanalını korur, tüm yeşil ve "
+"mavi değerleri atar."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:991
+msgid ""
+"Masks can also be animated (see :ref:`progressMask <docs/software/hardware-"
+"apis/misc/addressable-leds:Progress mask>`). Masking a base pattern with a "
+"scrolling pattern will result in a panning effect. The animation above was "
+"generated by masking a rainbow pattern with a scrolling white/black pattern"
+msgstr ""
+"Buna ek olarak maskeler oynatılabilmektedir (bkz. :ref:`progressMask "
+"<docs/software/hardware-apis/misc/addressable-leds:Progress mask>`). Temel "
+"bir desenin kaydırmalı bir desenle maskelenmesi gezinme etkisi yaratacaktır."
+" Yukardaki animasyon bir gökkuşağı deseninin kaydırmalı siyah beyaz bir "
+"desenle maskelenmesi sonucu elde edilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1035
+msgid "Overlay"
+msgstr "Bindirme"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1037
+msgid ""
+"Overlays can be used to \"stack\" patterns atop each other, where black "
+"pixels (set to ``Color.kBlack``, RGB value #000000) are treated as "
+"transparent and allow a lower layer to be displayed. Upper layers are "
+"typically combined with :ref:`masks <docs/software/hardware-"
+"apis/misc/addressable-leds:Mask>` to set transparent sections; recall that "
+"masking a pixel with ``Color.kBlack`` will *set* that pixel to black, which "
+"will then be treated by the overlay as transparent."
+msgstr ""
+"Bindirmeler, desenleri üst üste \"yığmak\" için kullanılabilir; bu durumda "
+"siyah pikseller (``Color.kBlack`` olarak ayarlanmış, RGB değeri #000000) "
+"saydam kabul edilir ve alttaki katmanın görünmesine izin verir. Üst "
+"katmanlar saydam bölümler oluşturmak için genellikle :ref:`maskelerle "
+"<docs/software/hardware-apis/misc/addressable-leds:Mask>` birleştirilir; bir"
+" pikseli ``Color.kBlack`` ile maskelemenin o pikseli siyaha "
+"*ayarlayacağını*, bindirmenin de bunu saydam olarak ele alacağını "
+"hatırlayın."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1040
+msgid "Blend"
+msgstr "Karıştırma"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1042
+msgid ""
+"Blends will combine the output colors of patterns together, by averaging out"
+" the individual RGB colors for every pixel. Like the :ref:`brightness "
+"modifier <docs/software/hardware-apis/misc/addressable-leds:Brightness>`, "
+"this tends to output colors that are more desaturated than its inputs."
+msgstr ""
+"Karıştırma, her piksel için RGB renklerinin ortalamasını alarak desenlerin "
+"çıkış renklerini birleştirir. :ref:`Parlaklık değiştiricisinde "
+"<docs/software/hardware-apis/misc/addressable-leds:Brightness>` olduğu gibi,"
+" bu da girdilerinden daha az doygun renkler üretme eğilimindedir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1045
+msgid "Low Level Access"
+msgstr "Düşük Seviyeli Erişim"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1047
+msgid ""
+"``LEDPattern`` is an easy and convenient way of controlling LEDs, but direct"
+" access to the LED colors is sometimes needed for custom patterns and "
+"animations."
+msgstr ""
+"``LEDPattern``, LED'leri kontrol etmenin kolay ve pratik bir yoludur, ancak "
+"özel desenler ve animasyonlar için bazen LED renklerine doğrudan erişim "
+"gerekir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1049
+msgid ""
+"Color can be set to an individual led on the strip using two methods: "
+"``setRGB()``, which takes RGB values as an input, and ``setHSV()``, which "
+"takes HSV values as an input. Low-level access is typically done with an "
+"indexed for-loop that iterates over each LED index of the section to "
+"control. This method can be used for both ``AddressableLEDBuffer`` and "
+"``AddressableLEDBufferView`` objects in Java, and for ``std::span`` for C++."
+msgstr ""
+"Şerit üzerindeki tek bir LED'in rengi iki metotla ayarlanabilir: RGB "
+"değerlerini girdi olarak alan ``setRGB()`` ve HSV değerlerini girdi olarak "
+"alan ``setHSV()``. Düşük seviyeli erişim genellikle kontrol edilecek "
+"bölümdeki her LED indeksi üzerinde dolaşan indeksli bir for döngüsüyle "
+"yapılır. Bu yöntem Java'da hem ``AddressableLEDBuffer`` hem de "
+"``AddressableLEDBufferView`` nesneleri için, C++'ta ise ``std::span`` için "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1051
+msgid ""
+"RGB stands for Red, Green, and Blue. This is a fairly common color model as "
+"it's quite easy to understand, and it corresponds with a typical LED "
+"configuration that's comprised of one red, one green, and one blue sub-LED. "
+"LEDs can be set with the ``setRGB`` method that takes 4 arguments: index of "
+"the LED, amount of red, amount of green, amount of blue. The amount of red, "
+"green, and blue are integer values between 0-255."
+msgstr ""
+"RGB; Red - Kırmızı, Green - Yeşil ve Blue - Mavi anlamına gelmektedir. "
+"Anlaşılması kolay olduğu için bu gayet yaygın bir modeldir ve bir kırmızı, "
+"bir yeşil, bir de mavi alt LED'lerden oluşan yaygın LED yapılandırmasıyla "
+"örtüşmektedir. LED'ler LED indeksi, kırmızı miktarı, yeşil miktarı ve mavi "
+"miktarı olacak şekilde 4 argüman alan ``setRGB`` metoduyla "
+"ayarlanabilmektedir. Kırmızı, yeşil ve mavi miktarı 0 ve 255 arasında "
+"tamsayı değerlerdir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1053
+msgid ""
+"HSV stands for Hue, Saturation, and Value. Hue describes the color or tint, "
+"saturation being the amount of gray, and value being the brightness. In "
+"WPILib, Hue is an integer from 0 - 180. Saturation and Value are integers "
+"from 0 - 255. If you look at a color picker like `Google's "
+"<https://www.google.com/search?q=color+picker>`__, Hue will be 0 - 360 and "
+"Saturation and Value are from 0% to 100%. This is the same way that OpenCV "
+"handles HSV colors. Make sure the HSV values entered to WPILib are correct, "
+"or the color produced might not be the same as was expected."
+msgstr ""
+"HSV; Hue (Ton), Saturation (Doygunluk) ve Value (Değer) anlamına gelir. Hue "
+"rengi veya renk tonunu, Saturation gri miktarını, Value ise parlaklığı ifade"
+" eder. WPILib'de Hue 0 - 180 arası bir tamsayıdır. Saturation ve Value 0 - "
+"255 arası tamsayılardır. `Google'ınki "
+"<https://www.google.com/search?q=color+picker>`__ gibi bir renk seçiciye "
+"bakarsanız Hue 0 - 360, Saturation ve Value ise %0 ile %100 arasında olur. "
+"Bu, OpenCV'nin HSV renklerini ele alış biçimiyle aynıdır. WPILib'e girilen "
+"HSV değerlerinin doğru olduğundan emin olun, aksi halde üretilen renk "
+"beklenenden farklı olabilir."
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:1055
+msgid ""
+"These examples demonstrate setting an entire LED strip to solid red using "
+"the RGB and HSV methods:"
+msgstr ""
+"Bu örnekler RGB ve HSV metodları kullanılarak bütün bir LED şeridinin nasıl "
+"kırmızı yapıldığını göstermektedir:"
 
 #: ../../wpilib-docs/source/docs/software/hardware-apis/misc/addressable-leds.rst:0
 msgid "Java (RGB)"

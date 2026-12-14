@@ -3,16 +3,121 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:10+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:2
+msgid "Step 4: Updating Odometry and Visualizing Robot Position"
+msgstr "Adım 4: Odometriyi Güncelleme ve Robot Konumunu Görselleştirme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:3
+msgid ""
+"Now that the simulated encoder positions, velocities, and gyro angles are "
+"being updated with accurate information periodically, this data can be used "
+"to update the pose of the robot in a periodic loop (such as the "
+"``periodic()`` method in a ``Subsystem``). In simulation, the periodic loop "
+"will use simulated encoder and gyro readings to update odometry whereas on "
+"the real robot, the same code will use real readings from physical hardware."
+msgstr ""
+"Simüle edilen enkoder konumları, hızları ve gyro açıları artık düzenli "
+"olarak doğru bilgilerle güncellendiğine göre, bu veriler robotun pozunu "
+"periyodik bir döngüde (ör. bir ``Subsystem``'deki ``periodic()`` yöntemi) "
+"güncellemek için kullanılabilir. Simülasyonda periyodik döngü odometriyi "
+"simüle edilmiş enkoder ve gyro okumalarıyla güncellerken, gerçek robotta "
+"aynı kod fiziksel donanımdan gelen gerçek okumaları kullanır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:5
+msgid ""
+"For more information on using odometry, see :ref:`this document "
+"<docs/software/kinematics-and-odometry/differential-drive-"
+"odometry:Differential Drive Odometry>`."
+msgstr ""
+"Odometri kullanımı hakkında daha fazla bilgi için :ref:`bu belgeye "
+"<docs/software/kinematics-and-odometry/differential-drive-"
+"odometry:Differential Drive Odometry>` bakın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:8
+msgid "Robot Pose Visualization"
+msgstr "Robot Pose Görselleştirme"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:9
+msgid ""
+"The robot pose can be visualized on the Simulator GUI (during simulation) or"
+" on a dashboard such as Glass (on a real robot) by sending the odometry pose"
+" over a ``Field2d`` object. A ``Field2d`` can be trivially constructed "
+"without any constructor arguments:"
+msgstr ""
+"Robot pose'u, odometri pose'u bir ``Field2d`` nesnesi üzerinden gönderilerek"
+" Simulator GUI'de (simülasyon sırasında) veya Glass gibi bir dashboard'da "
+"(gerçek robotta) görselleştirilebilir. Bir ``Field2d``, herhangi bir yapıcı "
+"argümanı olmadan kolayca oluşturulabilir:"
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:24
+msgid ""
+"This ``Field2d`` instance must then be sent over NetworkTables. The best "
+"place to do this is in the constructor of your subsystem."
+msgstr ""
+"Bu ``Field2d`` örneği daha sonra NetworkTables üzerinden gönderilmelidir. "
+"Bunu yapmak için en iyi yer, alt sisteminizin yapıcısıdır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:44
+msgid ""
+"Finally, the pose from your odometry must be updated periodically into the "
+"``Field2d`` object. Remember that this should be in a general ``periodic()``"
+" method i.e. one that runs both during simulation and during real robot "
+"operation."
+msgstr ""
+"Son olarak, odometrinizden alınan poz periyodik olarak ``Field2d`` nesnesine"
+" güncellenmelidir. Bunun genel bir ``periodic()`` yöntemi, yani hem "
+"simülasyon sırasında hem de gerçek robot çalışması sırasında çalışan bir "
+"yöntem olması gerektiğini unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:75
+msgid ""
+"It is important that this code is placed in a regular ``periodic()`` method "
+"-- one that is called periodically regardless of mode of operation. If you "
+"are using the Commands v2 library, this method already exists. If not, you "
+"are responsible for calling this method periodically from the main ``Robot``"
+" class."
+msgstr ""
+"Bu kodun normal bir ``periodic()`` yöntemine -- çalışma modundan bağımsız "
+"olarak periyodik çağrılan bir yönteme -- konması önemlidir. Commands v2 "
+"kütüphanesini kullanıyorsanız bu yöntem zaten vardır. Kullanmıyorsanız bu "
+"yöntemi ana ``Robot`` sınıfından periyodik olarak çağırmak sizin "
+"sorumluluğunuzdadır."
+
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:77
+msgid ""
+"At this point we have covered all of the code changes required to run your "
+"code.  You should head to the :ref:`Simulation User Interface page "
+"<docs/software/wpilib-tools/robot-simulation/simulation-gui:Simulation "
+"Specific User Interface Elements>` for more info on how to run the "
+"simulation and the :ref:`Field2d Widget page "
+"<docs/software/dashboards/glass/field2d-widget:Viewing Trajectories with "
+"Glass>` to add the field that your simulated robot will run on to the GUI."
+msgstr ""
+"Şu anda kodunuzun çalıştırılması için gerekli tüm kod değişimlerini ele "
+"almış bulunuyoruz. Simülasyonun nasıl çalıştırıldığına dair daha fazla bilgi"
+" için :ref:`Simülasyon Kullanıcı Arayüzü sayfasına <docs/software/wpilib-"
+"tools/robot-simulation/simulation-gui:Simulation Specific User Interface "
+"Elements>`, Kullanıcı Arayüzünde simüle edilen robotunuzun çalışacağı sahayı"
+" eklemek için :ref:`Field2d Widget sayfasına "
+"<docs/software/dashboards/glass/field2d-widget:Viewing Trajectories with "
+"Glass>` başvurmanız gerekmektedir."

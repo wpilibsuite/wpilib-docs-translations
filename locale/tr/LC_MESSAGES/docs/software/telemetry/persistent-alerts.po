@@ -3,16 +3,151 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2024-09-23 04:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:2
+msgid "Recording Faults with Persistent Alerts"
+msgstr "Kalıcı Uyarılarla (Persistent Alerts) Arızaları Kaydetme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:4
+msgid ""
+"Robots encounter a variety of fault conditions: disconnected sensors/motors,"
+" invalid mechanism states, initialization failures, etc. While the FIRST "
+"Driver Station provides a :ref:`console interface "
+"<docs/software/firstdriverstation/first-driver-station-introduction:Logs "
+"Tab>` for instantaneous alerts, the risk of missing important messages makes"
+" it poorly suited to communicate faults that persist over time."
+msgstr ""
+"Robotlar çeşitli arıza durumlarıyla karşılaşır: bağlantısı kopan "
+"sensörler/motorlar, geçersiz mekanizma durumları, başlatma hataları vb. "
+"FIRST Driver Station anlık uyarılar için bir :ref:`console interface "
+"<docs/software/firstdriverstation/first-driver-station-introduction:Logs "
+"Tab>` sağlasa da önemli mesajları kaçırma riski, onu zaman içinde süren "
+"arızaları bildirmek için pek uygun olmayan bir araç hâline getirir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:6
+msgid ""
+"Instead, the ``Alert`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.util/org/wpilib/util/Alert.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1util_1_1_alert.html>`__,"
+" :py:class:`Python <robotpy:wpiutil.Alert>`) can be used for managing "
+"persistent alerts. Alerts are assigned a priority (*error*, *warning*, or "
+"*info*) and can be *activated* or *deactivated* in robot code. The set of "
+"active alerts can be displayed on the FIRST Driver Station."
+msgstr ""
+"Bunun yerine kalıcı uyarıları yönetmek için ``Alert`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.util/org/wpilib/util/Alert.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1util_1_1_alert.html>`__,"
+" :py:class:`Python <robotpy:wpiutil.Alert>`) kullanılabilir. Uyarılara bir "
+"öncelik (*error*, *warning* veya *info*) atanır ve robot kodunda "
+"*etkinleştirilebilir* veya *devre dışı bırakılabilirler*. Etkin uyarılar "
+"kümesi FIRST Driver Station'da gösterilebilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:8
+msgid ""
+"A screenshot of the alerts in the driver station, with several active "
+"alerts."
+msgstr ""
+"Birkaç etkin uyarı bulunan sürücü istasyonundaki uyarıların ekran görüntüsü."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:11
+msgid ""
+"Active alerts are automatically displayed in order based on priority and how"
+" recently they were activated, with newer and more critical alerts at the "
+"top of the list. This provides a mechanism for drivers (on the field) and "
+"programmers (off the field) to quickly assess the state of the robot and "
+"determine whether it is in a \"match-ready\" state. Highly descriptive "
+"alerts also allow drive teams to adapt to faults in real time, such as "
+"switching strategies in case of a subsystem failure."
+msgstr ""
+"Etkin uyarılar, önceliğe ve ne kadar yakın zamanda etkinleştirildiklerine "
+"göre otomatik olarak sıralanarak gösterilir; daha yeni ve daha kritik "
+"uyarılar listenin en üstündedir. Bu, sürücülerin (sahada) ve programcıların "
+"(saha dışında) robotun durumunu hızlıca değerlendirip \"maça hazır\" durumda"
+" olup olmadığını belirlemesi için bir mekanizma sağlar. Son derece "
+"açıklayıcı uyarılar, sürücü ekiplerinin bir alt sistem arızası durumunda "
+"strateji değiştirmek gibi arızalara gerçek zamanlı olarak uyum sağlamasına "
+"da olanak tanır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:14
+msgid "API Usage"
+msgstr "API Kullanımı"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:16
+msgid ""
+"Alerts are created and managed using the ``Alert`` class. Typically, an "
+"alert should be instantiated once and stored as a class member. The ``set`` "
+"method accepts a boolean for the alert state, which activates or deactivates"
+" the alert. Change detection is built-in, so calling ``set`` multiple times "
+"with the same value does not affect the order in which alerts are displayed."
+msgstr ""
+"Uyarılar ``Alert`` sınıfı kullanılarak oluşturulur ve yönetilir. Genellikle "
+"bir uyarının bir kez örneği oluşturulmalı ve bir sınıf üyesi olarak "
+"saklanmalıdır. ``set`` yöntemi, uyarıyı etkinleştiren veya devre dışı "
+"bırakan uyarı durumu için bir boolean kabul eder. Değişiklik algılama "
+"yerleşiktir; bu yüzden ``set``'i aynı değerle birden çok kez çağırmak "
+"uyarıların gösterilme sırasını etkilemez."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:18
+msgid ""
+"Alert states are often expressed most easily as a conditional, such as "
+"whether the latest signal from a CAN device is up-to-date. In this case, we "
+"recommend calling the ``set`` method in a periodic loop and relying on the "
+"built-in change detection to activate the alert."
+msgstr ""
+"Uyarı durumları çoğu zaman en kolay, bir CAN cihazından gelen son sinyalin "
+"güncel olup olmadığı gibi bir koşul olarak ifade edilir. Bu durumda ``set`` "
+"yöntemini periyodik bir döngüde çağırmanızı ve uyarıyı etkinleştirmek için "
+"yerleşik değişiklik algılamaya güvenmenizi öneririz."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:53
+msgid ""
+"Suggested usage of each alert type (error, warning, or info) is provided in "
+"the enum API documentation."
+msgstr ""
+"Her uyarı türünün (error, warning veya info) önerilen kullanımı enum API "
+"dokümantasyonunda verilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:55
+msgid ""
+"The text description of an alert can be updated after the alert has been "
+"created by calling ``setText``, allowing additional information to be "
+"provided inline. For example, an alert indicating that a motor is "
+"overheating could include the motor's current temperature."
+msgstr ""
+"Bir uyarının metin açıklaması, uyarı oluşturulduktan sonra ``setText`` "
+"çağrılarak güncellenebilir; bu da ek bilginin satır içinde verilmesini "
+"sağlar. Örneğin bir motorun aşırı ısındığını gösteren bir uyarı, motorun "
+"mevcut sıcaklığını içerebilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/persistent-alerts.rst:57
+msgid ""
+"Optionally, a group name can also be provided to the ``Alert`` constructor. "
+"Alerts are published to Network Tables using this name, allowing multiple "
+"sets of alerts to be displayed on separate widgets (such as \"Auto\" and "
+"\"Teleop\" alert sets). If the group name is omitted, the alert is published"
+" to a group called \"Alerts\"."
+msgstr ""
+"İsteğe bağlı olarak ``Alert`` yapıcısına bir grup adı da verilebilir. "
+"Uyarılar bu adla Network Tables'a yayınlanır; bu da birden fazla uyarı "
+"kümesinin ayrı widget'larda (\"Auto\" ve \"Teleop\" uyarı kümeleri gibi) "
+"gösterilmesini sağlar. Grup adı atlanırsa uyarı \"Alerts\" adlı bir gruba "
+"yayınlanır."

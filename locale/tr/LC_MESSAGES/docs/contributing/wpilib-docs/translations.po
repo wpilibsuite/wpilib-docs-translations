@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
 # ceren oktemer <ceren.oktemer@gmail.com>, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 16:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:13+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,3 +21,121 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:2
+msgid "Translations"
+msgstr "Çeviriler"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:4
+msgid ""
+"wpilib-docs supports translations using the web-based `Transifex "
+"<https://www.transifex.com>`__ utility. wpilib-docs has been translated into"
+" Spanish - Mexico (es_MX), French - Canada (fr_CA) and Turkish - Turkey "
+"(tr_TR). Chinese - China (zh_CN), Hebrew - Israel (he_IL), and Portuguese - "
+"Brazil  (pt_BR) have translations in progress. Translators that are fluent "
+"in *both* English and one of the specified languages would be greatly "
+"appreciated to contribute to the translations. Even once a translation is "
+"complete, it needs to be updated to keep up with changes in wpilib-docs."
+msgstr ""
+"wpilib-docs, web tabanlı `Transifex <https://www.transifex.com>`__ aracını "
+"kullanarak çevirileri destekler. wpilib-docs İspanyolca - Meksika (es_MX), "
+"Fransızca - Kanada (fr_CA) ve Türkçe - Türkiye (tr_TR) dillerine "
+"çevrilmiştir. Çince - Çin (zh_CN), İbranice - İsrail (he_IL) ve Portekizce -"
+" Brezilya (pt_BR) çevirileri devam etmektedir. Hem İngilizceyi *hem de* "
+"belirtilen dillerden birini akıcı konuşan çevirmenlerin çevirilere katkıda "
+"bulunması çok takdir edilecektir. Bir çeviri tamamlandıktan sonra bile "
+"wpilib-docs'taki değişikliklere ayak uydurmak için güncellenmesi gerekir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:7
+msgid "Workflow"
+msgstr "İş Akışı"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:9
+msgid "Here are some steps to follow for translating wpilib-docs."
+msgstr "wpilib-docs'u çevirmek için izlenecek bazı adımlar şunlardır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:11
+msgid ""
+"Sign up for `Transifex <https://www.transifex.com/>`__ and ask to join the "
+"`wpilib-docs project <https://explore.transifex.com/wpilib/wpilib-docs/>`__,"
+" and request access to the language you'd like to contribute to."
+msgstr ""
+"`Transifex <https://www.transifex.com/>`__'e kaydolun, `wpilib-docs project "
+"<https://explore.transifex.com/wpilib/wpilib-docs/>`__'ne katılmak için "
+"istekte bulunun ve katkıda bulunmak istediğiniz dile erişim isteyin."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:12
+msgid ""
+"Join GitHub `discussions "
+"<https://github.com/wpilibsuite/allwpilib/discussions>`__! This is a direct "
+"means of communication with the WPILib team. You can use this to ask us "
+"questions in a fast and streamlined fashion."
+msgstr ""
+"GitHub `tartışmalarına "
+"<https://github.com/wpilibsuite/allwpilib/discussions>`__ katılın! Bu, "
+"WPILib ekibi ile doğrudan bir iletişim aracıdır. Bunu bize hızlı ve modern "
+"bir şekilde soru sormak için kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:13
+msgid ""
+"You may be contacted and asked questions involving contributing languages "
+"before being granted access to the wpilib-docs translation project."
+msgstr ""
+"wpilib-docs çeviri projesine erişim verilmeden önce sizinle iletişime "
+"geçilebilir ve katkıda bulunacağınız dillerle ilgili sorular sorulabilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:14
+msgid "Translate your language!"
+msgstr "Dilinizi çevirin!"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:17
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:19
+msgid ""
+"Links must be preserved in their original syntax. To translate a link, you "
+"can replace the TRANSLATE ME text (this will be replaced with the English "
+"title) with the appropriate translation."
+msgstr ""
+"Bağlantılar orijinal sözdizimlerinde korunmalıdır. Bir bağlantıyı çevirmek "
+"için, TRANSLATE ME metnini (bu, İngilizce başlıkla değiştirilecektir) uygun "
+"çeviriyle değiştirebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:21
+msgid "An example of the original text may be"
+msgstr "Özgün metin örneğin şöyle olabilir:"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:27
+msgid ""
+"where the ``Wiring the FRC Control System Document`` then gets translated."
+msgstr "burada ``Wiring the FRC Control System Document`` kısmı çevrilir."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:33
+msgid "Another example is below"
+msgstr "Başka bir örnek aşağıdadır"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:40
+msgid "Publishing Translations"
+msgstr "Çevirileri Yayınlama"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:42
+msgid ""
+"Translations are pulled from Transifex and published automatically each day."
+msgstr "Çeviriler Transifex'ten alınır ve her gün otomatik olarak yayınlanır."
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:45
+msgid "Accuracy"
+msgstr "Doğruluk"
+
+#: ../../wpilib-docs/source/docs/contributing/wpilib-docs/translations.rst:47
+msgid ""
+"Translations should be accurate to the original text. If improvements to the"
+" English text can be made, open a PR or issue on the `wpilib-docs "
+"<https://github.com/wpilibsuite/wpilib-docs>`__ repository. These can then "
+"get translated on merge."
+msgstr ""
+"Çeviriler orijinal metne sadık olmalıdır. İngilizce metinde iyileştirmeler "
+"yapılabiliyorsa `wpilib-docs <https://github.com/wpilibsuite/wpilib-docs>`__"
+" deposunda bir PR veya issue açın. Bunlar daha sonra birleştirildiğinde "
+"çevrilebilir."

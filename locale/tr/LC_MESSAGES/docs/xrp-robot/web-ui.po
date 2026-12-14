@@ -3,16 +3,123 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-10-13 16:07+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:2
+msgid "The XRP Web UI"
+msgstr "XRP Web Arayüzü"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:4
+msgid ""
+"The XRP provides a simple Web UI for configuration. It is accessible at "
+"``http://<IP Address of XRP>:5000``. By default, this is "
+"``http://192.168.42.1:5000``."
+msgstr ""
+"XRP, yapılandırma için basit bir Web Arayüzü sunar. Buna ``http://<IP "
+"Address of XRP>:5000`` adresinden erişilebilir. Varsayılan olarak bu "
+"``http://192.168.42.1:5000``'dir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:6
+msgid ""
+"The XRP configuration is a simple JSON object that allows a user to "
+"configure the network settings of the XRP."
+msgstr ""
+"XRP yapılandırması, kullanıcının XRP'nin ağ ayarlarını yapılandırmasını "
+"sağlayan basit bir JSON nesnesidir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:8
+msgid "XRP Web UI JSON configuration"
+msgstr "XRP Web Arayüzü JSON yapılandırması"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:12
+msgid "Switching Network Modes"
+msgstr "Ağ Modları Arasında Geçiş"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:14
+msgid ""
+"Box 3 in the image above shows the field that needs to be changed in order "
+"to switch the XRP from Access Point mode to/from Station mode. In Access "
+"Point (``AP``) mode, the XRP will broadcast a WiFi network. In Station "
+"(``STA``) mode, the XRP will connect to an existing WiFi network. Update the"
+" ``mode`` field with the appropriate value (``AP``/``STA``)."
+msgstr ""
+"Yukarıdaki görüntüdeki 3 numaralı kutu, XRP'yi Erişim Noktası modundan "
+"İstasyon moduna veya tersine geçirmek için değiştirilmesi gereken alanı "
+"gösterir. Erişim Noktası (``AP``) modunda XRP bir WiFi ağı yayınlar. "
+"İstasyon (``STA``) modunda XRP mevcut bir WiFi ağına bağlanır. ``mode`` "
+"alanını uygun değerle (``AP``/``STA``) güncelleyin."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:17
+msgid "Setting up a default Access Point (AP)"
+msgstr "Varsayılan Bir Erişim Noktası (AP) Kurma"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:19
+msgid ""
+"By default, the XRP will operate in Access Point mode, where it broadcasts a"
+" WiFi network. Box 1 in the image above shows which fields control the "
+"settings for the AP SSID and passphrase."
+msgstr ""
+"Varsayılan olarak XRP, bir WiFi ağı yayınladığı Erişim Noktası modunda "
+"çalışır. Yukarıdaki görüntüdeki 1 numaralı kutu, AP SSID'si ve parolası "
+"ayarlarını hangi alanların kontrol ettiğini gösterir."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:21
+msgid ""
+"If the operating mode is set to ``AP``, the access point information will be"
+" used to create the WiFi Access Point. If the mode is set to ``STA`` "
+"(station) and the XRP is unable to connect to any of the listed WiFi "
+"networks, then it will fall back to AP mode, again, using the information "
+"specified in box 1."
+msgstr ""
+"Çalışma modu ``AP`` olarak ayarlanmışsa, WiFi Erişim Noktasını oluşturmak "
+"için erişim noktası bilgileri kullanılır. Mod ``STA`` (istasyon) olarak "
+"ayarlanmışsa ve XRP listelenen WiFi ağlarından hiçbirine bağlanamazsa, yine "
+"1 numaralı kutuda belirtilen bilgileri kullanarak AP moduna geri döner."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:24
+msgid "Connecting to an existing WiFi network"
+msgstr "Mevcut Bir WiFi Ağına Bağlanma"
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:26
+msgid ""
+"Box 2 in the image above shows an example of listing a WiFi network that you"
+" want the XRP to connect to. The ``networkList`` array can be populated with"
+" as many preferred networks as you would like (following the same format as "
+"Box 2). When set to ``STA`` mode, the XRP will attempt to connect to each "
+"listed network in order. If none of the networks are available, the XRP will"
+" fall back to AP mode."
+msgstr ""
+"Yukarıdaki görüntüdeki 2 numaralı kutu, XRP'nin bağlanmasını istediğiniz bir"
+" WiFi ağını listelemeye bir örnek gösterir. ``networkList`` dizisi "
+"istediğiniz kadar tercih edilen ağla doldurulabilir (2 numaralı kutuyla aynı"
+" biçimi izleyerek). ``STA`` moduna ayarlandığında XRP listelenen her ağa "
+"sırayla bağlanmaya çalışır. Ağlardan hiçbiri mevcut değilse XRP AP moduna "
+"geri döner."
+
+#: ../../wpilib-docs/source/docs/xrp-robot/web-ui.rst:28
+msgid ""
+"If you are unsure about what mode the XRP is operating in, or which WiFi "
+"network it is connected to, you can connect the XRP to a computer via a USB "
+"cable. A USB storage device named ``PICODISK`` will appear, and the ``xrp-"
+"status.txt`` file within it will list the appropriate network information."
+msgstr ""
+"XRP'nin hangi modda çalıştığından veya hangi WiFi ağına bağlı olduğundan "
+"emin değilseniz XRP'yi bir USB kablosuyla bir bilgisayara bağlayabilirsiniz."
+" ``PICODISK`` adlı bir USB depolama cihazı görünür ve içindeki ``xrp-"
+"status.txt`` dosyası ilgili ağ bilgilerini listeler."

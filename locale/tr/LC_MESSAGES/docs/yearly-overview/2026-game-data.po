@@ -3,16 +3,175 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2026
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-01-11 04:24+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:4
+msgid "2026 Game Data Details"
+msgstr "2026 Oyun Verisi Ayrıntıları"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:6
+msgid ""
+"In the 2026 *FIRST*\\ |reg| Robotics Competition game, the first goal to go "
+"inactive is determined by the alliance that scores more Fuel in Auto. The "
+"field will transmit the alliance to all 6 teams using Game Data. This page "
+"details the timing and structure of the sent data and provides examples of "
+"how to access it in the three supported programming languages."
+msgstr ""
+"2026 *FIRST*\\ |reg| Robotics Competition oyununda ilk devre dışı kalacak "
+"hedef, Otonomda daha fazla Fuel puanlayan ittifaka göre belirlenir. Saha, "
+"ittifakı Oyun Verisi (Game Data) kullanarak 6 takımın tamamına iletir. Bu "
+"sayfa gönderilen verilerin zamanlamasını ve yapısını ayrıntılı olarak "
+"açıklar ve desteklenen üç programlama dilinde verilere nasıl erişileceğine "
+"dair örnekler sunar."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:9
+msgid "The Data"
+msgstr "Veri"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:12
+msgid "Timing"
+msgstr "Zamanlama"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:14
+msgid ""
+"Data is sent to both alliances simultaneously after Fuel scored in Auto is "
+"finished being assessed, approximately 3 seconds after the end of Auto. "
+"Between the beginning of the match and this point, the Game Data will be an "
+"empty string."
+msgstr ""
+"Veriler, Otonomda puanlanan Fuel'in değerlendirilmesi bittikten sonra, "
+"Otonomun bitiminden yaklaşık 3 saniye sonra her iki ittifaka aynı anda "
+"gönderilir. Maçın başlangıcı ile bu nokta arasında Oyun Verisi boş bir dize "
+"olur."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:17
+msgid "Data format"
+msgstr "Veri formatı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:19
+msgid ""
+"The alliance will be provided as a single character representing the color "
+"of the alliance whose goal will go inactive first (i.e. 'R' = red, 'B' = "
+"blue). This alliance's goal will be active in Shifts 2 and 4."
+msgstr ""
+"İttifak, hedefi ilk devre dışı kalacak ittifakın rengini temsil eden tek bir"
+" karakter olarak sağlanır (yani 'R' = kırmızı, 'B' = mavi). Bu ittifakın "
+"hedefi 2. ve 4. Vardiyalarda (Shift) etkin olur."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:22
+msgid "Testing Game Specific Data"
+msgstr "Oyuna Özgü Verilerin Test Edilmesi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:24
+msgid ""
+"You can test your Game Specific Data code without :term:`FMS` by using the "
+"Driver Station. Click on the Settings tab of the Driver Station, then enter "
+"the desired test string into the :guilabel:`Game Data` text field. The data "
+"will be transmitted to the robot in one of two conditions: Enable the robot "
+"in Teleop mode, or when the DS reaches the End Game time in a Practice Match"
+" (times are configurable on the Settings tab). It is recommended to run at "
+"least one match using the Practice functionality to verify that your code "
+"works correctly in a full match flow."
+msgstr ""
+"Oyuna Özgü Veri kodunuzu :term:`FMS` olmadan Driver Station kullanarak test "
+"edebilirsiniz. Driver Station'ın Settings sekmesine tıklayın, ardından "
+"istenen test dizesini :guilabel:`Game Data` metin alanına girin. Veriler iki"
+" koşuldan birinde robota iletilir: Robotu Teleop modunda "
+"etkinleştirdiğinizde veya bir Antrenman Maçında DS End Game zamanına "
+"ulaştığında (süreler Settings sekmesinde yapılandırılabilir). Kodunuzun tam "
+"bir maç akışında doğru çalıştığını doğrulamak için Practice işlevini "
+"kullanarak en az bir maç çalıştırmanız önerilir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:26
+msgid "Game Data text box on the Driver Station."
+msgstr "Driver Station'daki Game Data metin kutusu."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:30
+msgid "Accessing the Data"
+msgstr "Verilere Erişim"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:32
+msgid ""
+"The data is accessed using the Game Data methods in each language. Below are"
+" descriptions and examples of how to access the data from each of the three "
+"languages. As the data is provided to the Robot during the Teleop period, "
+"teams will likely want to query the data in Teleop periodic code."
+msgstr ""
+"Verilere her dildeki Game Data yöntemleri kullanılarak erişilir. Aşağıda üç "
+"dilin her birinden verilere nasıl erişileceğine dair açıklamalar ve örnekler"
+" bulunmaktadır. Veriler Robota Teleop döneminde sağlandığından, takımlar "
+"büyük olasılıkla verileri Teleop periyodik kodunda sorgulamak isteyecektir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:35
+msgid "C++/Java/Python"
+msgstr "C++/Java/Python"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:37
+msgid ""
+"In C++, Java, and Python the Game Data is accessed by using the "
+"``GetGameData`` method of the MatchState class  (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/driverstation/MatchState.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_match_state.html>`__,"
+" :py:class:`Python <robotpy:wpilib.MatchState>`). ``GetGameData`` returns an"
+" ``Optional`` type so Teams know that Game Data has been received. Teams "
+"likely want to query the data in a Teleop method such as Teleop Periodic in "
+"order to receive the data after it is sent during the match. Make sure to "
+"handle the case where the data has not been received."
+msgstr ""
+"C++, Java ve Python'da Oyun Verisine MatchState sınıfının (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/driverstation/MatchState.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_match_state.html>`__,"
+" :py:class:`Python <robotpy:wpilib.MatchState>`) ``GetGameData`` yöntemi "
+"kullanılarak erişilir. ``GetGameData``, takımların Oyun Verisinin alındığını"
+" bilmesi için bir ``Optional`` türü döndürür. Takımlar, maç sırasında "
+"gönderildikten sonra verileri almak için büyük olasılıkla verileri Teleop "
+"Periodic gibi bir Teleop yönteminde sorgulamak isteyecektir. Verilerin "
+"alınmadığı durumu ele aldığınızdan emin olun."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:86
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:86
+msgid ""
+"Use RLIs for Java/C++ when "
+"https://github.com/wpilibsuite/allwpilib/pull/9446 is merged"
+msgstr ""
+"https://github.com/wpilibsuite/allwpilib/pull/9446 birleştirildiğinde "
+"Java/C++ için RLI kullan"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:88
+msgid ""
+"You can combine the Game Data with the current match time to determine "
+"whether your own alliance's hub is currently active. Note however the FMS "
+"doesn't send an official match time to robots, only an approximate match "
+"time."
+msgstr ""
+"Kendi ittifakınızın hub'ının şu anda etkin olup olmadığını belirlemek için "
+"Oyun Verisini mevcut maç süresiyle birleştirebilirsiniz. Ancak FMS'in "
+"robotlara resmi bir maç süresi göndermediğini, yalnızca yaklaşık bir maç "
+"süresi gönderdiğini unutmayın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/2026-game-data.rst:90
+msgid "For example:"
+msgstr "Örneğin:"

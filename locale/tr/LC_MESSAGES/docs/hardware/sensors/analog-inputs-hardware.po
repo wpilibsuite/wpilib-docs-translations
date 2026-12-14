@@ -3,16 +3,222 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 01:59+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:2
+msgid "Analog Inputs - Hardware"
+msgstr "Analog Girişler - Donanım"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:4
+msgid ""
+"This section covers analog input hardware.  For a software guide to analog "
+"inputs, see :ref:`docs/software/hardware-apis/sensors/analog-inputs-"
+"software:Analog Inputs - Software`."
+msgstr ""
+"Bu bölüm analog giriş donanımını kapsar. Analog girişlere yönelik bir "
+"yazılım kılavuzu için bkz. :ref:`docs/software/hardware-apis/sensors/analog-"
+"inputs-software:Analog Inputs - Software`."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:6
+msgid ""
+"An `analog signal <https://en.wikipedia.org/wiki/Analog_signal>`__ is a "
+"signal whose value can lie anywhere in a continuous interval.  This lies in "
+"stark contrast to a :doc:`digital signal <digital-inputs-hardware>`, which "
+"can take only one of several discrete values.  The Systemcore's analog input"
+" ports allow the measurement of analog signals with values from 0V to 3.3V."
+msgstr ""
+"Bir `analog signal <https://en.wikipedia.org/wiki/Analog_signal>`__, değeri "
+"sürekli bir aralıkta herhangi bir yerde olabilen bir sinyaldir. Bu, yalnızca"
+" birkaç ayrık değerden birini alabilen bir :doc:`digital signal <digital-"
+"inputs-hardware>` ile keskin bir tezat oluşturur. Systemcore'un analog giriş"
+" portları 0V ile 3,3V arasındaki değerlere sahip analog sinyallerin "
+"ölçülmesini sağlar."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:8
+msgid ""
+"Systemcore Analog Inputs are 3.3 volts, whereas the roboRIO was 5 volts."
+msgstr "Systemcore Analog Girişleri 3,3 volttur, roboRIO'da ise 5 volttu."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:10
+msgid ""
+"In practice, there is no way to measure a \"true\" analog signal with a "
+"digital device such as a computer (like the Systemcore).  Accordingly, the "
+"analog inputs are actually measured as a 12-bit digital signal - however, "
+"this is quite a high resolution [1]_."
+msgstr ""
+"Pratikte bir bilgisayar (Systemcore gibi) gibi dijital bir cihazla "
+"\"gerçek\" bir analog sinyali ölçmenin bir yolu yoktur. Buna bağlı olarak "
+"analog girişler aslında 12 bitlik dijital bir sinyal olarak ölçülür - ancak "
+"bu oldukça yüksek bir çözünürlüktür [1]_."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:12
+msgid ""
+"Analog inputs are typically used with sensors that produce continuously "
+"varying measurements. :doc:`Potentiometers <analog-potentiometers-hardware>`"
+" are a good example, as they can communicate by outputting a voltage "
+"proportional to their measurements."
+msgstr ""
+"Analog girişler genellikle sürekli değişen ölçümler üreten sensörlerle "
+"kullanılır. :doc:`Potentiometers <analog-potentiometers-hardware>` iyi bir "
+"örnektir, çünkü ölçümleriyle orantılı bir gerilim çıkışı vererek iletişim "
+"kurabilirler."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:15
+msgid "Connecting to Systemcore analog input ports"
+msgstr "Systemcore Analog Giriş Portlarına Bağlanma"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:17
+msgid ""
+"Always consult the technical specifications of the sensor you are using "
+"*before* wiring the sensor, to ensure that the correct wire is being "
+"connected to each pin.  Failure to do so can result in damage to the sensor "
+"or the RIO."
+msgstr ""
+"Her bir pime doğru kablonun bağlandığından emin olmak için, sensörü "
+"kablolamadan *önce* kullandığınız sensörün teknik özellik dökümanlarına "
+"daima başvurun. Bunun yapılmaması sensör veya RIO'nun zarar görmesine neden "
+"olabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:19
+msgid ""
+"**Never** directly connect the power pin to the ground pin on any port on "
+"the Systemcore!  This will trigger protection features on the Systemcore and"
+" may result in unexpected behavior."
+msgstr ""
+"Systemcore'un herhangi bir portundaki güç pinini toprak pinine **asla** "
+"doğrudan bağlamayın! Bu, Systemcore'daki koruma özelliklerini tetikler ve "
+"beklenmedik davranışlara yol açabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:21
+msgid "The Systemcore, with the location of the Smart I/O ports highlighted."
+msgstr "Smart I/O portlarının konumu vurgulanmış Systemcore."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:24
+msgid ""
+"The Systemcore has 6 Smart I/O ports (numbered 0-5), as seen in the image "
+"above.  Each port has three pins - signal, power (\"3.3V\"), and ground "
+"(\"gnd\").  The \"power\" and \"ground\" pins are used to power the "
+"peripheral sensors that connect to the analog input ports - there is a "
+"constant 3.3V potential difference between the \"power\" and the \"ground\" "
+"pins [2]_.  The signal pin is the pin on which the signal is actually "
+"measured."
+msgstr ""
+"Systemcore, yukarıdaki görüntüde görüldüğü gibi 6 Smart I/O portuna (0-5 "
+"numaralı) sahiptir. Her portun üç pini vardır - sinyal, güç (\"3.3V\") ve "
+"toprak (\"gnd\"). \"Güç\" ve \"toprak\" pinleri analog giriş portlarına "
+"bağlanan çevresel sensörleri beslemek için kullanılır - \"güç\" ve "
+"\"toprak\" pinleri arasında sabit 3,3V potansiyel farkı vardır [2]_. Sinyal "
+"pini, sinyalin gerçekte ölçüldüğü pindir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
+msgid "Connecting a sensor to a single analog input port"
+msgstr "Bir sensörü tek bir analog giriş bağlantı noktasına bağlama"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:29
+msgid ""
+"Some sensors (such as :doc:`potentiometers <analog-potentiometers-"
+"hardware>`) may have interchangeable power and ground connections."
+msgstr ""
+"Bazı sensörler (örneğin :doc:`potansiyometreler<analog-potentiometers-"
+"hardware>`), değiştirilebilir güç ve toprak bağlantılarına sahip olabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:31
+msgid ""
+"Most analog sensors will have three wires - signal, power, and ground - "
+"corresponding precisely to the three pins of the Smart I/O ports. They "
+"should be connected accordingly."
+msgstr ""
+"Çoğu analog sensörün üç kablosu vardır - sinyal, güç ve toprak - bunlar "
+"Smart I/O portlarının üç pinine tam olarak karşılık gelir. Buna göre "
+"bağlanmalıdırlar."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:33
+msgid ""
+"Hooking a ADXL193 single axis accelerometer to an analog input on the "
+"roboRIO."
+msgstr ""
+"Bir ADXL193 tek eksenli ivmeölçeri roboRIO'daki bir analog girişe bağlama."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:36
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:46
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:36
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:46
+msgid "Update above image to use the Systemcore Smart I/O ports."
+msgstr ""
+"Yukarıdaki görüntüyü Systemcore Smart I/O portlarını kullanacak şekilde "
+"güncelle."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:39
+msgid "Connecting a sensor to multiple analog input ports"
+msgstr "Bir sensörü birden çok analog giriş bağlantı noktasına bağlama"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:41
+msgid ""
+"Some sensors may need to connect to multiple analog input ports in order to "
+"function.  In general, these sensors will only ever require a single power "
+"and a single ground pin - only the signal pin of the additional port(s) will"
+" be needed. The image below shows an analog accelerometer that requires "
+"three analog input ports, but similar wiring can be used for analog sensors "
+"requiring two analog input ports."
+msgstr ""
+"Bazı sensörlerin çalışmak için birden fazla analog giriş portuna bağlanması "
+"gerekebilir. Genel olarak bu sensörler yalnızca tek bir güç ve tek bir "
+"toprak pinine ihtiyaç duyar - ek port(lar)ın yalnızca sinyal pini gerekir. "
+"Aşağıdaki görüntü üç analog giriş portu gerektiren bir analog ivmeölçeri "
+"gösterir, ancak benzer kablolama iki analog giriş portu gerektiren analog "
+"sensörler için de kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:43
+msgid ""
+"Hooking a triple axis accelerometer to three different analog input channels"
+" of the roboRIO."
+msgstr ""
+"roboRIO'nun üç farklı analog giriş kanalına üç eksenli bir ivmeölçer "
+"bağlanması."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
+msgid "Footnotes"
+msgstr "Dipnotlar"
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:51
+msgid ""
+"A 12-bit resolution yields :math:`2^{12}`, or 4096 different values.  For a "
+"3.3V range, that's an effective resolution of approximately 0.8 mV, or "
+".0008V.  The actual accuracy of the measurement will be less, so the "
+"discretization is not the limiting factor in the measurement accuracy."
+msgstr ""
+"12 bitlik bir çözünürlük :math:`2^{12}`, yani 4096 farklı değer verir. "
+"3,3V'luk bir aralık için bu yaklaşık 0,8 mV veya ,0008V'luk etkin bir "
+"çözünürlüktür. Ölçümün gerçek doğruluğu daha düşük olacaktır; bu yüzden "
+"ayrıklaştırma ölçüm doğruluğunda sınırlayıcı etken değildir."
+
+#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:52
+msgid ""
+"All power pins are actually connected to a single rail, as are all ground "
+"pins - there is no need to use the power/ground pins corresponding to a "
+"given signal pin."
+msgstr ""
+"Tüm güç pinleri, tüm toprak pinleri gibi aslında tek bir raya bağlıdır - "
+"belirli bir sinyal pinine karşılık gelen güç / toprak pinlerini kullanmaya "
+"gerek yoktur."

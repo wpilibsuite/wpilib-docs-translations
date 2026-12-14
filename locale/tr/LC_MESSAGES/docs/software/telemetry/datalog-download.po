@@ -3,16 +3,390 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-12-15 04:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:2
+msgid "Downloading & Processing Data Logs"
+msgstr "Veri Günlüklerini İndirme ve İşleme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:4
+msgid ""
+"Data logs can be processed and viewed offline by AdvantageScope, the "
+"DataLogTool, or custom utilities. If data log files are being stored to the "
+"Systemcore integrated flash memory instead of a removable USB flash drive, "
+"it's important to periodically download and delete data logs to avoid the "
+"storage from filling up."
+msgstr ""
+"Veri günlükleri AdvantageScope, DataLogTool veya özel araçlarla çevrimdışı "
+"olarak işlenebilir ve görüntülenebilir. Veri günlüğü dosyaları çıkarılabilir"
+" bir USB flash bellek yerine Systemcore'un dahili flash belleğinde "
+"saklanıyorsa, depolama alanının dolmasını önlemek için veri günlüklerini "
+"düzenli aralıklarla indirmek ve silmek önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:7
+msgid "Managing Data Logs with AdvantageScope"
+msgstr "AdvantageScope ile Veri Günlüklerini Yönetme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:9
+msgid ""
+":ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` is an analysis "
+"tool that supports downloading, visualizing, and exporting data logs. See "
+"the relevant sections of the documentation for more details:"
+msgstr ""
+":ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>`, veri günlüklerini"
+" indirmeyi, görselleştirmeyi ve dışa aktarmayı destekleyen bir analiz "
+"aracıdır. Daha fazla ayrıntı için dokümantasyonun ilgili bölümlerine bakın:"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:11
+msgid ""
+"`Downloading log files <https://docs.advantagescope.org/getting-"
+"started/manage-files>`__"
+msgstr ""
+"`Günlük dosyalarını indirme <https://docs.advantagescope.org/getting-"
+"started/manage-files>`__"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:12
+msgid ""
+"`Exporting to new formats <https://docs.advantagescope.org/more-"
+"features/export>`__"
+msgstr ""
+"`Yeni biçimlere dışa aktarma <https://docs.advantagescope.org/more-"
+"features/export>`__"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:15
+msgid "Managing Data Logs with the DataLogTool"
+msgstr "DataLogTool ile Veri Günlüklerini Yönetme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:17
+msgid ""
+"The DataLogTool desktop application integrates a SFTP client for downloading"
+" data log files from a network device (e.g. Systemcore or coprocessor) to "
+"the local computer."
+msgstr ""
+"DataLogTool masaüstü uygulaması, veri günlüğü dosyalarını bir ağ cihazından "
+"(örn. Systemcore veya yardımcı işlemci) yerel bilgisayara indirmek için bir "
+"SFTP istemcisi içerir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:19
+msgid "This process consists of four steps:"
+msgstr "Bu süreç dört adımdan oluşur:"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:21
+msgid "Connect to Systemcore or coprocessor"
+msgstr "Systemcore'a veya yardımcı işlemciye bağlanın"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:22
+msgid "Navigate to remote directory and select what files to download"
+msgstr "Uzak dizine gidin ve hangi dosyaların indirileceğini seçin"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:23
+msgid "Select download folder"
+msgstr "İndirme klasörünü seçin"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:24
+msgid "Download files and optionally delete remote files after downloading"
+msgstr ""
+"Dosyaları indirin ve isteğe bağlı olarak indirdikten sonra uzak dosyaları "
+"silin"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:27
+msgid "Connecting to Systemcore"
+msgstr "Systemcore'a Bağlanma"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:29
+msgid ""
+"The downloader uses SSH, so it will not be able to connect wirelessly if the"
+" radio firewall is enabled (e.g. when the robot is on the competition "
+"field)."
+msgstr ""
+"İndirici SSH kullandığından, radyo güvenlik duvarı etkinse (örn. robot "
+"yarışma sahasındayken) kablosuz olarak bağlanamaz."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:31
+msgid "Connection display showing team number, username, and password fields."
+msgstr ""
+"Takım numarası, kullanıcı adı ve şifre alanlarını gösteren bağlantı ekranı."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:34
+msgid ""
+"Either a team number, IP address, or hostname can be entered into the "
+":guilabel:`Team Number / Address` field.  This field specifies the remote "
+"host to connect to. If a team number is entered, ``robot.local`` is used as "
+"the connection address."
+msgstr ""
+":guilabel:`Team Number / Address` alanına bir takım numarası, IP adresi veya"
+" ana bilgisayar adı (hostname) girilebilir. Bu alan, bağlanılacak uzak ana "
+"bilgisayarı belirtir. Bir takım numarası girilirse bağlantı adresi olarak "
+"``robot.local`` kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:36
+msgid ""
+"The remote username and password are also entered here.  For Systemcore, the"
+" username and password should both be ``systemcore``."
+msgstr ""
+"Uzak kullanıcı adı ve şifre de buraya girilir. Systemcore için kullanıcı adı"
+" ve şifrenin ikisi de ``systemcore`` olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:38
+msgid ""
+"The tool also supports connecting to network devices other than Systemcore, "
+"such as coprocessors, as long as the device supports SFTP password-based "
+"authentication."
+msgstr ""
+"Araç, SFTP şifre tabanlı kimlik doğrulamayı desteklediği sürece yardımcı "
+"işlemciler gibi Systemcore dışındaki ağ cihazlarına bağlanmayı da destekler."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:40
+msgid ""
+"Click :guilabel:`Connect` to connect to the remote device.  This will "
+"attempt to connect to the device.  The connection attempt can be aborted at "
+"any time by clicking :guilabel:`Disconnect`.  If the application is unable "
+"to connect to the remote device, an error will be displayed above the "
+":guilabel:`Team Number / Address` field and a new connection can be "
+"attempted."
+msgstr ""
+"Uzak cihaza bağlanmak için :guilabel:`Connect` düğmesine tıklayın. Bu, "
+"cihaza bağlanmayı deneyecektir. Bağlantı denemesi :guilabel:`Disconnect` "
+"düğmesine tıklanarak istenildiği zaman iptal edilebilir. Uygulama uzak "
+"cihaza bağlanamazsa :guilabel:`Team Number / Address` alanının üzerinde bir "
+"hata görüntülenir ve yeni bir bağlantı denenebilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:43
+msgid "Downloading Files"
+msgstr "Dosyaları İndirme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:45
+msgid ""
+"After the connection is successfully established, a simplified file browser "
+"will be displayed.  This is used to navigate the remote filesystem and "
+"select which files to download.  The first text box shows the current "
+"directory.  A specific directory can be navigated to by typing it in this "
+"text box and pressing Enter.  Alternatively, directory navigation can be "
+"performed by clicking on one of the directories that are listed below the "
+"remote dir textbox.  Following the list of directories is a table of files."
+"  Only files with a ``.wpilog`` extension are shown, so the table will be "
+"empty if there are no log files in the current directory.  The checkbox next"
+" to each data log file indicates whether the file should be downloaded."
+msgstr ""
+"Bağlantı başarıyla kurulduktan sonra basitleştirilmiş bir dosya tarayıcısı "
+"görüntülenir. Bu, uzak dosya sisteminde gezinmek ve hangi dosyaların "
+"indirileceğini seçmek için kullanılır. İlk metin kutusu mevcut dizini "
+"gösterir. Belirli bir dizine, bu metin kutusuna yazıp Enter tuşuna basarak "
+"gidilebilir. Alternatif olarak, uzak dizin metin kutusunun altında "
+"listelenen dizinlerden birine tıklanarak da dizinler arasında gezinilebilir."
+" Dizin listesinin ardından bir dosya tablosu gelir. Yalnızca ``.wpilog`` "
+"uzantılı dosyalar gösterilir; bu nedenle mevcut dizinde günlük dosyası yoksa"
+" tablo boş olur. Her veri günlüğü dosyasının yanındaki onay kutusu, dosyanın"
+" indirilip indirilmeyeceğini belirtir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:47
+msgid ""
+"On Systemcore, log files are typically saved to either "
+"``/home/systemcore/logs`` or ``/u/logs`` (USB stick location)."
+msgstr ""
+"Systemcore'da günlük dosyaları genellikle ``/home/systemcore/logs`` veya "
+"``/u/logs`` (USB bellek konumu) dizinine kaydedilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:49
+msgid ""
+"Remote file browser showing remote directory, list of directories, and list "
+"of files with checkboxes next to each one."
+msgstr ""
+"Uzak dizini, dizin listesini ve her birinin yanında onay kutusu bulunan "
+"dosya listesini gösteren uzak dosya tarayıcısı."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:52
+msgid ""
+"Click :guilabel:`Select Download Folder...` to bring up a file browser for "
+"the local computer."
+msgstr ""
+"Yerel bilgisayar için bir dosya tarayıcısı açmak üzere :guilabel:`Select "
+"Download Folder...` düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:54
+msgid ""
+"If you want to delete the files from the remote device after they are "
+"downloaded, check the :guilabel:`Delete after download` checkbox."
+msgstr ""
+"Dosyaları indirdikten sonra uzak cihazdan silmek istiyorsanız "
+":guilabel:`Delete after download` onay kutusunu işaretleyin."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:56
+msgid ""
+"Once a download folder is selected, :guilabel:`Download` will appear.  After"
+" clicking this button, the display will change to a download progress "
+"display.  Any errors will be shown next to each file.  Click "
+":guilabel:`Download complete!` to return to the file browser."
+msgstr ""
+"Bir indirme klasörü seçildiğinde :guilabel:`Download` düğmesi görünür. Bu "
+"düğmeye tıkladıktan sonra ekran, indirme ilerleme ekranına dönüşür. Varsa "
+"hatalar her dosyanın yanında gösterilir. Dosya tarayıcısına dönmek için "
+":guilabel:`Download complete!` düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:58
+msgid ""
+"Download status showing 100% completion on the first file and a \"file "
+"exists\" error on the second file."
+msgstr ""
+"İlk dosyada %100 tamamlanmayı ve ikinci dosyada \"file exists\" (dosya "
+"mevcut) hatasını gösteren indirme durumu."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:62
+msgid "Converting Data Logs to CSV"
+msgstr "Veri Günlüklerini CSV'ye Dönüştürme"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:64
+msgid ""
+"As data logs are binary files, the DataLogTool desktop application provides "
+"functionality to convert data logs into CSV files for further processing or "
+"analysis.  Multiple data logs may be simultaneously loaded into the tool for"
+" batch processing, and partial data exports can be performed by selecting "
+"only the data that is desired to be output."
+msgstr ""
+"Veri günlükleri ikili (binary) dosyalar olduğundan, DataLogTool masaüstü "
+"uygulaması daha ileri işleme veya analiz için veri günlüklerini CSV "
+"dosyalarına dönüştürme işlevi sunar. Toplu işleme için araca aynı anda "
+"birden fazla veri günlüğü yüklenebilir ve yalnızca çıktısı istenen veriler "
+"seçilerek kısmi veri dışa aktarımı yapılabilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:66
+msgid ""
+"DataLogTool window showing two open files, a tree view of entries with "
+"corresponding checkboxes and information about each entry, and an output "
+"window with export style option."
+msgstr ""
+"İki açık dosyayı, onay kutuları ve her girdiyle ilgili bilgilerle birlikte "
+"girdilerin ağaç görünümünü ve dışa aktarma stili seçeneği bulunan bir çıktı "
+"penceresini gösteren DataLogTool penceresi."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:69
+msgid ""
+"The conversion process is started by opening data log files in the \"Input "
+"Files\" window.  Files are opened by clicking :guilabel:`Open File(s)...`.  "
+"Summary status on each file (e.g. number of records and entries) is "
+"displayed.  Clicking :guilabel:`X` in the table row closes the file."
+msgstr ""
+"Dönüştürme işlemi, veri günlüğü dosyalarının \"Input Files\" penceresinde "
+"açılmasıyla başlar. Dosyalar :guilabel:`Open File(s)...` düğmesine "
+"tıklanarak açılır. Her dosyanın özet durumu (örn. kayıt ve girdi sayısı) "
+"görüntülenir. Tablo satırındaki :guilabel:`X` düğmesine tıklamak dosyayı "
+"kapatır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:71
+msgid ""
+"After at least one file is loaded, the \"Entries\" window displays a tree "
+"view of the entries (this can be changed to a flat view by right clicking on"
+" the \"Entries\" window title bar and unchecking :guilabel:`Tree View`).  "
+"Individual entries or entire subtrees can be checked or unchecked to "
+"indicate whether they should be included in the export.  The data type "
+"information and initial metadata for each entry is also shown in the table."
+"  As the \"Entries\" view shows a merged view of all entries across all "
+"input files, if more than one input file is open, hovering over an entry's "
+"name will highlight what input files contain that entry."
+msgstr ""
+"En az bir dosya yüklendikten sonra \"Entries\" penceresi girdilerin ağaç "
+"görünümünü gösterir (bu, \"Entries\" penceresinin başlık çubuğuna sağ "
+"tıklayıp :guilabel:`Tree View` işareti kaldırılarak düz görünüme "
+"çevrilebilir). Dışa aktarmaya dahil edilip edilmeyeceklerini belirtmek için "
+"tek tek girdiler veya tüm alt ağaçlar işaretlenebilir ya da işaretleri "
+"kaldırılabilir. Her girdinin veri türü bilgisi ve ilk meta verileri de "
+"tabloda gösterilir. \"Entries\" görünümü tüm giriş dosyalarındaki tüm "
+"girdilerin birleşik bir görünümünü sunduğundan, birden fazla giriş dosyası "
+"açıksa bir girdinin adının üzerine gelindiğinde o girdiyi içeren giriş "
+"dosyaları vurgulanır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:73
+msgid ""
+"The output window is used to specify the output folder (via "
+":guilabel:`Select Output Folder...`) as well as the output style (list or "
+"table).  The list output style outputs a CSV file with 3 columns (timestamp,"
+" entry name, and value) and a row for every value change (for every exported"
+" entry).  The table output style outputs a CSV file with a timestamp column "
+"and a column for every exported entry; a row is output for every value "
+"change (for every exported entry), but the value is placed in the correct "
+"column for that entry.  Clicking :guilabel:`Export CSV` will create a "
+"``.csv`` file in the output folder corresponding to each input file."
+msgstr ""
+"Çıktı penceresi, çıktı klasörünü (:guilabel:`Select Output Folder...` "
+"aracılığıyla) ve çıktı stilini (liste veya tablo) belirtmek için kullanılır."
+" Liste çıktı stili, 3 sütunlu (zaman damgası, girdi adı ve değer) ve her "
+"değer değişikliği için (dışa aktarılan her girdi için) bir satır içeren bir "
+"CSV dosyası üretir. Tablo çıktı stili, bir zaman damgası sütunu ve dışa "
+"aktarılan her girdi için bir sütun içeren bir CSV dosyası üretir; her değer "
+"değişikliği için (dışa aktarılan her girdi için) bir satır yazılır, ancak "
+"değer o girdiye ait doğru sütuna yerleştirilir. :guilabel:`Export CSV` "
+"düğmesine tıklamak, çıktı klasöründe her giriş dosyasına karşılık gelen bir "
+"``.csv`` dosyası oluşturur."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:76
+msgid "Custom Processing of Data Logs"
+msgstr "Veri Günlüklerinin Özel İşlenmesi"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:78
+msgid ""
+"For more advanced processing of data logs (e.g. for processing of binary "
+"values that can't be converted to CSV), WPILib provides a ``DataLogReader`` "
+"class for reading data logs in `Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.datalog/org/wpilib/datalog/DataLogReader.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1log_1_1_data_log_reader.html>`__,"
+" or :external:py:class:`Python <wpilog.DataLogReader>`. There is also a pure"
+" python datalog reader (`datalog.py "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/examples/printlog/datalog.py>`__)."
+" For other languages, the `data log format "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/doc/datalog.adoc>`__"
+" is also documented."
+msgstr ""
+"Veri günlüklerinin daha gelişmiş işlenmesi için (örn. CSV'ye "
+"dönüştürülemeyen ikili değerlerin işlenmesi), WPILib veri günlüklerini `Java"
+" "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.datalog/org/wpilib/datalog/DataLogReader.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1log_1_1_data_log_reader.html>`__"
+" veya :external:py:class:`Python <wpilog.DataLogReader>` ile okumak için bir"
+" ``DataLogReader`` sınıfı sağlar. Ayrıca saf Python ile yazılmış bir veri "
+"günlüğü okuyucusu da vardır (`datalog.py "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/examples/printlog/datalog.py>`__)."
+" Diğer diller için `veri günlüğü biçimi "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/doc/datalog.adoc>`__"
+" da belgelenmiştir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog-download.rst:80
+msgid ""
+"DataLogReader provides a low-level view of a data log, in that it supports "
+"iterating over a data log's control and data records and decoding of common "
+"data types, but does not provide any higher level abstractions such as a "
+"NetworkTables-like map of entries.  The printlog example in `Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/src/printlog/java/printlog/PrintLog.java>`__"
+" and `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/examples/printlog/printlog.cpp>`__"
+" (and the Python ``datalog.py``) demonstrates basic usage."
+msgstr ""
+"DataLogReader, bir veri günlüğünün kontrol ve veri kayıtları üzerinde "
+"gezinmeyi ve yaygın veri türlerinin kodunun çözülmesini desteklemesi "
+"bakımından veri günlüğünün düşük seviyeli bir görünümünü sunar; ancak "
+"NetworkTables benzeri bir girdi haritası gibi daha üst seviye soyutlamalar "
+"sağlamaz. `Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/src/printlog/java/printlog/PrintLog.java>`__"
+" ve `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/examples/printlog/printlog.cpp>`__"
+" dillerindeki printlog örneği (ve Python ``datalog.py``) temel kullanımı "
+"gösterir."

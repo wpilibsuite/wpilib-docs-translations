@@ -3,16 +3,231 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Doruk Akdoğan, 2023
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-04-28 04:06+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:4
+msgid "Running your Test Program"
+msgstr "Test Programınızı Çalıştırma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:7
+msgid "Overview"
+msgstr "Genel Bakış"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:9
+msgid ""
+"You should create and download a Test Program as described for your "
+"programming language:"
+msgstr ""
+"Programlama dilinize göre anlatıldığı şekilde bir Test Programı oluşturup "
+"yüklemelisiniz:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:11
+msgid ""
+":doc:`C++/Java/Python </docs/zero-to-robot/step-4/creating-test-drivetrain-"
+"program-cpp-java-python>`"
+msgstr ""
+":doc:`C++/Java/Python </docs/zero-to-robot/step-4/creating-test-drivetrain-"
+"program-cpp-java-python>`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:14
+msgid "Tethered Operation"
+msgstr "Kablolu Çalışma (Tethered)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:16
+msgid ""
+"Running your test program while tethered to the Driver Station via ethernet "
+"or USB cable will confirm the program was successfully deployed and that the"
+" driver station and roboRIO are properly configured."
+msgstr ""
+"Test programınızı Driver Station'a Ethernet veya USB kablosuyla bağlıyken "
+"çalıştırmak, programın başarıyla yüklendiğini ve sürücü istasyonu ile "
+"roboRIO'nun doğru yapılandırıldığını doğrular."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:18
+msgid ""
+"The roboRIO should be powered on and connected to the PC over Ethernet or "
+"USB."
+msgstr ""
+"roboRIO'nun gücü açık olmalı ve bilgisayara Ethernet veya USB üzerinden "
+"bağlı olmalıdır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:21
+msgid "Starting the FIRST Driver Station"
+msgstr "FIRST Driver Station'ı Başlatma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:23
+msgid "The Driver Station icon found on the desktop."
+msgstr "Masaüstünde bulunan Driver Station simgesi."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:26
+msgid ""
+"The FIRST Driver Station can be launched by double-clicking the icon on the "
+"Desktop or by selecting Start->All Programs->FIRST Driver Station."
+msgstr ""
+"FIRST Driver Station, Masaüstündeki simgeye çift tıklanarak veya Start->All "
+"Programs->FIRST Driver Station seçilerek başlatılabilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:29
+msgid "Setting Up the Driver Station"
+msgstr "Driver Station'ı Kurma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:31
+msgid ""
+"Using the 3rd tab with the gear of the Driver Station to set the team "
+"number."
+msgstr ""
+"Takım numarasını ayarlamak için Driver Station'ın dişli simgeli 3. "
+"sekmesinin kullanılması."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:34
+msgid ""
+"The DS must be set to your team number in order to connect to your robot. In"
+" order to do this click the Setup tab then enter your team number in the "
+"team number box. Press return or click outside the box for the setting to "
+"take effect."
+msgstr ""
+"Robotunuza bağlanmak için DS, takım numaranıza ayarlanmalıdır. Bunu yapmak "
+"için Setup sekmesine tıklayın ve ardından takım numarası kutusuna takım "
+"numaranızı girin. Ayarın etkili olması için Enter tuşuna basın veya kutunun "
+"dışını tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:36
+msgid ""
+"PCs will typically have the correct network settings for the DS to connect "
+"to the robot already, but if not, make sure your Network adapter is set to "
+":term:`DHCP`."
+msgstr ""
+"Bilgisayarlarda genellikle DS'nin robota bağlanması için gereken ağ ayarları"
+" zaten doğrudur; değilse ağ adaptörünüzün :term:`DHCP` olarak "
+"ayarlandığından emin olun."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:40
+msgid "Confirm Connectivity"
+msgstr "Bağlantıyı Onaylayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:42
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:42
+msgid "Update screenshots to show the new Driver Station UI"
+msgstr ""
+"Ekran görüntülerini yeni Driver Station arayüzünü gösterecek şekilde "
+"güncelle"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:46
+msgid "Tethered"
+msgstr "Kablolu"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:50
+msgid "Wireless"
+msgstr "Kablosuz"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:52
+msgid ""
+"Using the Driver Station software, click Diagnostics and confirm that the "
+"Enet Link (or Robot Radio led, if operating wirelessly) and Robot leds are "
+"green."
+msgstr ""
+"Driver Station yazılımını kullanarak Diagnostics'e tıklayın ve Enet Link'in "
+"(veya kablosuz çalışıyorsa Robot Radyo ledinin) ve Robot ledlerinin yeşil "
+"olduğunu onaylayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
+msgid "Operate the Robot"
+msgstr "Robotu Çalıştırın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
+msgid "Highlights the different sections of the Drive Tab (1st)"
+msgstr "Drive sekmesinin (1.) farklı bölümlerini vurgular"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:60
+msgid "Click the Operation Tab"
+msgstr "Operation sekmesine tıklayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:62
+msgid "Confirm that battery voltage is displayed"
+msgstr "Akü voltajının görüntülendiğini onaylayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:63
+msgid "Communications, Robot Code, and Joysticks indicators are green."
+msgstr "Communications, Robot Code ve Joysticks göstergeleri yeşildir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:64
+msgid "Put the robot in Teleop Mode"
+msgstr "Robotu Teleop Moduna getirin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:65
+msgid "Click Enable. Move the joysticks and observe how the robot responds."
+msgstr ""
+"Enable düğmesine tıklayın. Joystick'leri hareket ettirin ve robotun nasıl "
+"tepki verdiğini gözlemleyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:66
+msgid "Click Disable"
+msgstr "Disable düğmesine tıklayın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:69
+msgid "Wireless Operation"
+msgstr "Kablosuz Çalışma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:71
+msgid ""
+"Before attempting wireless operation, tethered operation should have been "
+"confirmed as described in `Tethered Operation`_. Running your test program "
+"while connected to the Driver Station via WiFi will confirm that the access "
+"point is properly configured."
+msgstr ""
+"Kablosuz çalıştırmayı denemeden önce, `Tethered Operation`_ bölümünde "
+"anlatıldığı gibi kablolu çalıştırma doğrulanmış olmalıdır. Test programınızı"
+" Driver Station'a WiFi ile bağlıyken çalıştırmak, erişim noktasının doğru "
+"yapılandırıldığını doğrular."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:74
+msgid "Configuring the Access Point"
+msgstr "Erişim Noktasını Yapılandırma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:76
+msgid ""
+"See the article :ref:`Programming your radio <docs/zero-to-"
+"robot/step-3/radio-programming:Programming your Radio>` for details on "
+"configuring the second VH-109 for use as an access point."
+msgstr ""
+"İkinci VH-109'un erişim noktası olarak kullanılmak üzere yapılandırılmasıyla"
+" ilgili ayrıntılar için :ref:`Telsizinizi programlama <docs/zero-to-"
+"robot/step-3/radio-programming:Programming your Radio>` makalesine bakın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:78
+msgid ""
+"After configuring the access point, connect the driver station via Ethernet "
+"to the VH-109 AP radio."
+msgstr ""
+"Erişim noktasını yapılandırdıktan sonra sürücü istasyonunu Ethernet ile "
+"VH-109 AP telsizine bağlayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:80
+msgid ""
+"You can now confirm wireless operation using the same steps in **Confirm "
+"Connectivity** and **Operate the Robot** above."
+msgstr ""
+"Artık yukarıdaki **Confirm Connectivity** ve **Operate the Robot** "
+"bölümlerindeki adımların aynısını kullanarak kablosuz çalışmayı "
+"doğrulayabilirsiniz."

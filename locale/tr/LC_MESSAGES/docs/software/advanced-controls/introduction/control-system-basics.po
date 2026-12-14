@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -24,6 +24,83 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:2
 msgid "Control System Basics"
 msgstr "Kontrol Sistemi Temelleri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:4
+msgid ""
+"This article includes sections of `Controls Engineering in FRC "
+"<https://file.tavsys.net/control/controls-engineering-in-frc.pdf>`__ by "
+"Tyler Veness with permission."
+msgstr ""
+"Bu makale, Tyler Veness'in `Controls Engineering in FRC "
+"<https://file.tavsys.net/control/controls-engineering-in-frc.pdf>`__ "
+"eserinden izinle alınmış bölümler içerir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:7
+msgid "The Need for Control Systems"
+msgstr "Kontrol Sistemlerine Duyulan İhtiyaç"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:9
+msgid ""
+"Control systems are all around us and we interact with them daily. A small "
+"list of ones you may have seen includes heaters and air conditioners with "
+"thermostats, cruise control, and the anti-lock braking system (ABS) on "
+"automobiles, and fan speed modulation on modern laptops. Control systems "
+"monitor or control the behavior of systems like these and may consist of "
+"humans controlling them directly (manual control), or of only machines "
+"(automatic control)."
+msgstr ""
+"Kontrol sistemleri her yerdedir ve onlarla her gün etkileşim kurarız. Görmüş"
+" olabileceğiniz birkaç örnek arasında termostatlı ısıtıcılar ve klimalar, "
+"hız sabitleyici (cruise control), otomobillerdeki kilitlenme önleyici fren "
+"sistemi (ABS) ve modern dizüstü bilgisayarlardaki fan hızı ayarı "
+"sayılabilir. Kontrol sistemleri bu tür sistemlerin davranışını izler veya "
+"kontrol eder; doğrudan kontrol eden insanlardan (manuel kontrol) veya "
+"yalnızca makinelerden (otomatik kontrol) oluşabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:11
+msgid ""
+"All of these examples have a mechanism which does useful work, but cannot be"
+" *directly* commanded to the state that is desired."
+msgstr ""
+"Bu örneklerin hepsinde faydalı iş yapan bir mekanizma vardır, ancak bu "
+"mekanizmaya istenen duruma geçmesi *doğrudan* komut edilemez."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:13
+msgid ""
+"For example, an air conditioner's fans and compressor have no mechanical or "
+"electrical input where the user specifies a temperature. Rather, some "
+"additional mechanism must compare the current air temperature to some "
+"setpoint, and choose how to cycle the compressor and fans on and off to "
+"achieve that temperature."
+msgstr ""
+"Örneğin bir klimanın fanlarında ve kompresöründe kullanıcının sıcaklık "
+"belirttiği mekanik veya elektriksel bir giriş yoktur. Bunun yerine, ek bir "
+"mekanizmanın mevcut hava sıcaklığını bir ayar noktasıyla karşılaştırması ve "
+"o sıcaklığa ulaşmak için kompresörü ve fanları nasıl açıp kapatacağını "
+"seçmesi gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:15
+msgid ""
+"Similarly, an automobile's engine and transmission have no mechanical lever "
+"which directly sets a particular speed. Rather, some additional mechanism "
+"must measure the current speed of the vehicle, and adjust the transmission "
+"gear and fuel injected into the cylinders to achieve the desired vehicle "
+"speed."
+msgstr ""
+"Benzer şekilde, bir otomobilin motorunda ve şanzımanında belirli bir hızı "
+"doğrudan ayarlayan mekanik bir kol yoktur. Bunun yerine, ek bir mekanizmanın"
+" aracın mevcut hızını ölçmesi ve istenen araç hızına ulaşmak için şanzıman "
+"vitesini ve silindirlere püskürtülen yakıtı ayarlaması gerekir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:17
+msgid ""
+"*Controls Engineering* is the study of how to design those additional "
+"mechanisms to bridge the gap from what the user wants a mechanism to do, to "
+"how the mechanism is actually manipulated."
+msgstr ""
+"*Kontrol Mühendisliği*, kullanıcının bir mekanizmadan istediği ile "
+"mekanizmanın gerçekte nasıl yönlendirildiği arasındaki boşluğu kapatacak bu "
+"ek mekanizmaların nasıl tasarlanacağını inceleyen alandır."
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:19
 msgid ""
@@ -99,6 +176,10 @@ msgstr ""
 "döngü - closed-loop denetleyiciler veya geri bildirim-feedback "
 "denetleyicileri denir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:32
+msgid "A diagram of a basic feedback plant"
+msgstr "Temel bir geri besleme plant'ının diyagramı"
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:35
 msgid ""
 "The input and output of a system are defined from the plant's point of view."
@@ -135,6 +216,47 @@ msgstr ""
 "göstermektedir. Çıkış, girişin genliğinin iki katı olduğu için, sistemin "
 "kazancı ikidir."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:44
+msgid "A system diagram with hypothetical input and output"
+msgstr "Varsayımsal giriş ve çıkışa sahip bir sistem diyagramı"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:48
+msgid "What is a Model?"
+msgstr "Model Nedir?"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:50
+msgid ""
+"A *model* of your mechanism is a mathematical description of its behavior. "
+"Specifically, this mathematical description must define the mechanism's "
+"inputs and outputs, and how the output values change over time as a function"
+" of its input values."
+msgstr ""
+"Mekanizmanızın bir *modeli*, davranışının matematiksel bir tanımıdır. "
+"Özellikle bu matematiksel tanım, mekanizmanın girişlerini ve çıkışlarını ve "
+"çıkış değerlerinin giriş değerlerinin bir fonksiyonu olarak zaman içinde "
+"nasıl değiştiğini tanımlamalıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:52
+msgid ""
+"The mathematical description is often just simple algebra equations. It can "
+"also include some linear algebra, matrices, and differential equations. "
+"WPILib provides a number of classes to help simplify the more complex math."
+msgstr ""
+"Matematiksel tanım çoğu zaman yalnızca basit cebir denklemlerinden oluşur. "
+"Bir miktar doğrusal cebir, matrisler ve diferansiyel denklemler de "
+"içerebilir. WPILib, daha karmaşık matematiği basitleştirmeye yardımcı olacak"
+" çeşitli sınıflar sunar."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:54
+msgid ""
+":term:`Classical Mechanics` defines many of the equations used to build up "
+"models of system behavior. Many of the values inside those equations can be "
+"determined by doing experiments on the mechanism."
+msgstr ""
+":term:`Klasik Mekanik <Classical Mechanics>`, sistem davranışı modellerini "
+"oluşturmak için kullanılan denklemlerin çoğunu tanımlar. Bu denklemlerdeki "
+"değerlerin çoğu mekanizma üzerinde deneyler yapılarak belirlenebilir."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:57
 msgid "Block Diagrams"
 msgstr "Blok Diyagramlar"
@@ -149,6 +271,24 @@ msgstr ""
 "modellemek faydalıdır. Bu amaçla blok diyagramlar kullanılır. Sistematik "
 "olarak manipüle edilebilir ve basitleştirilebilirler."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:61
+msgid "A figure of a block diagram"
+msgstr "Bir blok diyagramı şekli"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:64
+msgid ""
+"The open-loop gain is the total gain from the sum node at the input (the "
+"circle) to the output branch. This would be the system's gain if the "
+"feedback loop was disconnected. The feedback gain is the total gain from the"
+" output back to the input sum node. A sum node's output is the sum of its "
+"inputs."
+msgstr ""
+"Açık döngü kazancı, girişteki toplama düğümünden (daire) çıkış dalına kadar "
+"olan toplam kazançtır. Geri besleme döngüsü bağlantısı kesilseydi sistemin "
+"kazancı bu olurdu. Geri besleme kazancı, çıkıştan girişteki toplama düğümüne"
+" geri dönen toplam kazançtır. Bir toplama düğümünün çıkışı, girişlerinin "
+"toplamıdır."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:66
 msgid ""
 "The below figure is a block diagram with more formal notation in a feedback "
@@ -157,6 +297,10 @@ msgstr ""
 "Aşağıdaki şekil, geri besleme konfigürasyonunda daha resmi gösterime sahip "
 "bir blok diyagramdır."
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:68
+msgid "An image of a block diagram with a more formal notation"
+msgstr "Daha resmi gösterime sahip bir blok diyagramı görüntüsü"
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:71
 msgid ""
 ":math:`\\mp` means \"minus or plus\" where a minus represents negative "
@@ -164,3 +308,86 @@ msgid ""
 msgstr ""
 ":math:`\\mp` \"eksi veya artı\" anlamına gelir; burada eksi, olumsuz geri "
 "bildirimi temsil eder."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:74
+msgid "A Note on Dimensionality"
+msgstr "Boyutluluk Üzerine Bir Not"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:76
+msgid ""
+"For the purposes of the introductory section, all systems and controllers "
+"(except feedforward controllers) are assumed to be \"single-in, single-out\""
+" (SISO) - this means they only map single values to single values.  For "
+"example, a DC motor is considered to take an :term:`input` of a single "
+"scalar value (voltage) and yield an :term:`output` of only a single scalar "
+"value in return (either position or velocity).  This forces us to consider "
+"*position controllers* and *velocity controllers* as separate entities - "
+"this is sometimes a source of confusion in situations when we want to "
+"control both (such as when following a motion profiles).  Limiting ourselves"
+" to SISO systems also means that we are unable to analyze more-complex "
+"\"multiple-in, multiple-out\" (MIMO) systems like drivetrains that cannot be"
+" represented with a single state (there are at least two independent sets of"
+" wheels in a drive)."
+msgstr ""
+"Giriş bölümünün amaçları doğrultusunda, tüm sistemlerin ve kontrolcülerin "
+"(feedforward kontrolcüleri hariç) \"tek girişli, tek çıkışlı\" (SISO) olduğu"
+" varsayılır - yani yalnızca tek değerleri tek değerlere eşlerler. Örneğin "
+"bir DC motorun tek bir skaler değerden (gerilim) oluşan bir :term:`giriş "
+"<input>` aldığı ve karşılığında yalnızca tek bir skaler değerden (konum veya"
+" hız) oluşan bir :term:`çıkış <output>` verdiği kabul edilir. Bu bizi *konum"
+" kontrolcülerini* ve *hız kontrolcülerini* ayrı varlıklar olarak ele almaya "
+"zorlar - bu durum, ikisini birden kontrol etmek istediğimiz durumlarda (bir "
+"hareket profilini izlerken olduğu gibi) bazen kafa karışıklığına yol açar. "
+"Kendimizi SISO sistemlerle sınırlamak, tek bir durumla temsil edilemeyen "
+"drivetrain'ler gibi daha karmaşık \"çok girişli, çok çıkışlı\" (MIMO) "
+"sistemleri analiz edemeyeceğimiz anlamına da gelir (bir sürüş sisteminde en "
+"az iki bağımsız tekerlek grubu vardır)."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:78
+msgid ""
+"Nonetheless, we restrict ourselves to SISO systems here to be able to "
+"present the following tutorials in terms of the PID Controller formalism, "
+"which is commonly featured in introductory course material and has extensive"
+" documentation and many available implementations."
+msgstr ""
+"Yine de burada, aşağıdaki eğitimleri giriş niteliğindeki ders "
+"materyallerinde yaygın olarak yer alan, kapsamlı dokümantasyona ve birçok "
+"mevcut uygulamaya sahip PID Kontrolcüsü biçimciliği üzerinden sunabilmek "
+"için kendimizi SISO sistemlerle sınırlıyoruz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:80
+msgid ""
+"The :ref:`state-space <docs/software/advanced-controls/state-space/state-"
+"space-intro:Introduction to State-Space Control>` formalism is an alternate "
+"way to conceptualize these systems which allows us to easily capture "
+"interactions between different quantities (as well as simultaneously "
+"represent multiple aspects of the same quantity, such as position and "
+"velocity of a motor).  It does this, roughly, by replacing the single-"
+"dimensional scalars (e.g. the :term:`gain`, :term:`input`, and "
+":term:`output`) with multi-dimensional vectors.  In the state-space "
+"formalism, the equivalent of a \"PID\" controller is a vector-proportional "
+"controller on a single vector-valued mechanism state, with a single "
+":term:`gain` vector (instead of three different :term:`gain` scalars)."
+msgstr ""
+":ref:`state-space <docs/software/advanced-controls/state-space/state-space-"
+"intro:Introduction to State-Space Control>` biçimciliği, bu sistemleri "
+"kavramsallaştırmanın, farklı büyüklükler arasındaki etkileşimleri kolayca "
+"yakalamamızı (ve aynı büyüklüğün bir motorun konumu ve hızı gibi birden çok "
+"yönünü aynı anda temsil etmemizi) sağlayan alternatif bir yoludur. Bunu "
+"kabaca tek boyutlu skalerleri (ör. :term:`kazanç <gain>`, :term:`giriş "
+"<input>` ve :term:`çıkış <output>`) çok boyutlu vektörlerle değiştirerek "
+"yapar. Durum uzayı biçimciliğinde bir \"PID\" kontrolcüsünün karşılığı, tek "
+"bir vektör değerli mekanizma durumu üzerinde, tek bir :term:`kazanç <gain>` "
+"vektörüne (üç farklı :term:`kazanç <gain>` skaleri yerine) sahip vektör-"
+"orantısal bir kontrolcüdür."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/control-system-basics.rst:82
+msgid ""
+"If you remember that a state-space controller is really just a PID "
+"controller written with dense notation, many of the principles covered in "
+"this set of introductory articles will transfer seamlessly to the case of "
+"state-space control."
+msgstr ""
+"Bir durum uzayı kontrolcüsünün aslında yoğun bir gösterimle yazılmış bir PID"
+" kontrolcüsü olduğunu hatırlarsanız, bu giriş makaleleri dizisinde ele "
+"alınan ilkelerin çoğu durum uzayı kontrolüne sorunsuzca aktarılacaktır."

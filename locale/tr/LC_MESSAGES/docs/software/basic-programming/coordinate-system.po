@@ -3,16 +3,923 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2024-01-28 04:04+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:2
+msgid "Coordinate System"
+msgstr "Koordinat Sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:4
+msgid ""
+"Coordinate systems are used in FRC programming in several places. A few of "
+"the common places are: robot movement, joystick input, :term:`pose` "
+"estimation, AprilTags, and path planning."
+msgstr ""
+"Koordinat sistemleri FRC programlamasında birçok yerde kullanılır. Bunların "
+"en yaygın olanlarından bazıları şunlardır: robot hareketi, joystick girişi, "
+":term:`pose` tahmini, AprilTag'ler ve yol planlama."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:6
+msgid ""
+"It is important to understand the basics of the coordinate system used "
+"throughout WPILib and other common tools for programming an FRC robot, such "
+"as PathPlanner. Many teams intuitively  think of a coordinate system that is"
+" different from what is used in WPILib, and this leads to problems that need"
+" to be tracked down throughout the season. It is worthwhile to take a few "
+"minutes to understand the coordinate system, and come back here as a "
+"reference when programming. It's not very difficult to get robot movement "
+"with a joystick working without getting the coordinate system right, but it "
+"will be much more difficult to build on code using a different coordinate "
+"system to add :term:`pose estimation` with :term:`AprilTags` and path "
+"planning for autonomous."
+msgstr ""
+"WPILib'de ve PathPlanner gibi FRC robotu programlamada yaygın olarak "
+"kullanılan diğer araçlarda kullanılan koordinat sisteminin temellerini "
+"anlamak önemlidir. Birçok takım sezgisel olarak WPILib'de kullanılandan "
+"farklı bir koordinat sistemi düşünür ve bu da sezon boyunca peşine düşülmesi"
+" gereken sorunlara yol açar. Birkaç dakika ayırıp koordinat sistemini "
+"anlamaya ve programlama yaparken başvuru kaynağı olarak buraya geri dönmeye "
+"değer. Koordinat sistemini doğru kurmadan da robotun joystick ile hareket "
+"etmesini sağlamak çok zor değildir; ancak otonom için :term:`AprilTags` ile "
+":term:`pose estimation` ve yol planlama eklemek üzere farklı bir koordinat "
+"sistemi kullanan kodun üzerine geliştirme yapmak çok daha zor olacaktır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:9
+msgid "WPILib coordinate system"
+msgstr "WPILib koordinat sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:11
+msgid ""
+"In most cases, WPILib uses the NWU axes convention (North-West-Up as "
+"external reference in the world frame.) In the NWU axes convention, where "
+"the positive X axis points ahead, the positive Y axis points left, and the "
+"positive Z axis points up referenced from the floor. When viewed with each "
+"positive axis pointing toward you, counter-clockwise (CCW) is a positive "
+"value and clockwise (CW) is a negative value."
+msgstr ""
+"Çoğu durumda WPILib, NWU eksen kuralını (dünya çerçevesinde dış referans "
+"olarak Kuzey-Batı-Yukarı) kullanır. NWU eksen kuralında pozitif X ekseni "
+"ileriyi, pozitif Y ekseni solu ve pozitif Z ekseni zeminden itibaren "
+"yukarıyı gösterir. Her pozitif eksen size doğru bakacak şekilde "
+"görüntülendiğinde, saat yönünün tersi (CCW) pozitif değer, saat yönü (CW) "
+"ise negatif değerdir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:13
+msgid "NWU axes convention in three dimensions"
+msgstr "Üç boyutta NWU eksen kuralı"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:17
+msgid "Robot coordinate system in three dimensions"
+msgstr "Üç boyutta robot koordinat sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:19
+msgid ""
+"The figure above shows the coordinate system in relation to an FRC robot. "
+"The figure below shows this same coordinate system when viewed from the top "
+"(with the Z axis pointing toward you.) This is how you can think of the "
+"robot's coordinates in 2D."
+msgstr ""
+"Yukarıdaki şekil, koordinat sistemini bir FRC robotuna göre gösterir. "
+"Aşağıdaki şekil ise aynı koordinat sistemini üstten bakıldığında (Z ekseni "
+"size doğru bakarken) gösterir. Robotun koordinatlarını 2B olarak bu şekilde "
+"düşünebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:21
+msgid "NWU axes convention in two dimensions"
+msgstr "İki boyutta NWU eksen kuralı"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:25
+msgid "Robot coordinate system in two dimensions"
+msgstr "İki boyutta robot koordinat sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:28
+msgid "Rotation conventions"
+msgstr "Dönüş kuralları"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:30
+msgid ""
+"In most cases in WPILib programming, 0° is aligned with the positive X axis,"
+" and 180° is aligned with the negative X axis. CCW rotation is positive, so "
+"90° is aligned with the positive Y axis, and -90° is aligned with the "
+"negative Y axis."
+msgstr ""
+"WPILib programlamasında çoğu durumda 0° pozitif X ekseniyle, 180° ise "
+"negatif X ekseniyle hizalıdır. CCW dönüş pozitif olduğundan 90° pozitif Y "
+"ekseniyle, -90° ise negatif Y ekseniyle hizalıdır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:32
+msgid "Unit circle"
+msgstr "Birim çember"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:36
+msgid "Unit circle with common angles"
+msgstr "Yaygın açılarla birim çember"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:38
+msgid ""
+"The figure above shows the unit circle with common angles labeled in degrees"
+" (°) and radians (rad). Notice that rotation to the right is negative, and "
+"the range for the whole unit circle is -180° to 180° (-Pi radians to Pi "
+"radians)."
+msgstr ""
+"Yukarıdaki şekil, yaygın açıları derece (°) ve radyan (rad) cinsinden "
+"etiketlenmiş birim çemberi gösterir. Sağa doğru dönüşün negatif olduğuna ve "
+"birim çemberin tamamı için aralığın -180° ile 180° (-Pi radyan ile Pi "
+"radyan) arasında olduğuna dikkat edin."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:40
+msgid ""
+"The range is (-180, 180], meaning it is exclusive of -180° and inclusive of "
+"180°."
+msgstr ""
+"Aralık (-180, 180] şeklindedir; yani -180° aralığa dahil değil, 180° ise "
+"dahildir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:42
+msgid ""
+"There are some places you may choose to use a different range, such as 0° to"
+" 360° or 0 to 1 rotation, but be aware that many core WPILib classes and FRC"
+" tools are built with the unit circle above."
+msgstr ""
+"0° ile 360° veya 0 ile 1 tur gibi farklı bir aralık kullanmayı "
+"seçebileceğiniz bazı yerler vardır; ancak birçok temel WPILib sınıfının ve "
+"FRC aracının yukarıdaki birim çembere göre oluşturulduğunu unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:44
+msgid ""
+"Some :term:`gyroscope` and :term:`IMU` models use CW positive rotation, such"
+" as the NavX IMU. Care must be taken to handle rotation properly, sensor "
+"values may need to be inverted. Read the documentation and verify that "
+"rotation is CCW positive."
+msgstr ""
+"NavX IMU gibi bazı :term:`gyroscope` ve :term:`IMU` modelleri CW yönünü "
+"pozitif dönüş olarak kullanır. Dönüşü doğru şekilde ele almaya özen "
+"gösterilmelidir; sensör değerlerinin ters çevrilmesi gerekebilir. "
+"Dokümantasyonu okuyun ve dönüşün CCW yönünde pozitif olduğunu doğrulayın."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:46
+msgid ""
+"Many sensors that read rotation around an axis, such as encoders and IMU's, "
+"read continuously. This means they read more than one rotation, so when "
+"rotating past 180° they read 181°, not -179°. Some sensors have "
+"configuration settings where you can choose their wrapping behavior and "
+"range, while others need to be handled in your code. Careful attention "
+"should be paid to make sure sensor readings are consistent and your control "
+"loop handles wrapping in the same way as your sensor."
+msgstr ""
+"Enkoderler ve IMU'lar gibi bir eksen etrafındaki dönüşü okuyan birçok sensör"
+" sürekli okuma yapar. Bu, bir turdan fazlasını okudukları anlamına gelir; "
+"dolayısıyla 180°'yi geçecek şekilde döndüklerinde -179° değil 181° okurlar. "
+"Bazı sensörlerde başa sarma (wrapping) davranışını ve aralığını "
+"seçebileceğiniz yapılandırma ayarları bulunurken, diğerlerinin kodunuzda ele"
+" alınması gerekir. Sensör okumalarının tutarlı olduğundan ve kontrol "
+"döngünüzün başa sarmayı sensörünüzle aynı şekilde ele aldığından emin olmak "
+"için dikkatli olunmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:49
+msgid "Joystick and controller coordinate system"
+msgstr "Joystick ve kumanda koordinat sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:51
+msgid ""
+"Joysticks, including the sticks on controllers, don't use the same NWU "
+"coordinate system. They use the NED (North-East-Down) convention, where the "
+"positive X axis points ahead, the positive Y axis points right, and the "
+"positive Z axis points down. When viewed with each positive axis pointing "
+"toward you, counter-clockwise (CCW) is a positive value and clockwise (CW) "
+"is a negative value."
+msgstr ""
+"Kumandalardaki çubuklar dahil joystick'ler aynı NWU koordinat sistemini "
+"kullanmaz. Pozitif X ekseninin ileriyi, pozitif Y ekseninin sağı ve pozitif "
+"Z ekseninin aşağıyı gösterdiği NED (Kuzey-Doğu-Aşağı) kuralını kullanırlar. "
+"Her pozitif eksen size doğru bakacak şekilde görüntülendiğinde, saat yönünün"
+" tersi (CCW) pozitif değer, saat yönü (CW) ise negatif değerdir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:53
+msgid "NED axes convention"
+msgstr "NED eksen kuralı"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:57
+msgid "Joystick coordinate system"
+msgstr "Joystick koordinat sistemi"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:59
+msgid ""
+"It's important to note that joystick input values are rotations around an "
+"axis, not translations. In practical terms, this means:"
+msgstr ""
+"Joystick giriş değerlerinin öteleme değil, bir eksen etrafındaki dönüşler "
+"olduğunu unutmamak önemlidir. Pratikte bu şu anlama gelir:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:61
+msgid ""
+"pushing forward on the joystick (toward the positive X axis) is a CW "
+"rotation around the Y axis, so you get a negative Y value."
+msgstr ""
+"joystick'i ileri itmek (pozitif X eksenine doğru) Y ekseni etrafında CW "
+"yönde bir dönüştür, bu nedenle negatif bir Y değeri elde edersiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:62
+msgid ""
+"pushing to the right (toward the positive Y axis) is a CCW rotation around "
+"the X axis, so you get a positive X value."
+msgstr ""
+"sağa itmek (pozitif Y eksenine doğru) X ekseni etrafında CCW yönde bir "
+"dönüştür, bu nedenle pozitif bir X değeri elde edersiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:63
+msgid ""
+"twisting the joystick CW (toward the positive Y axis) is a CCW rotation "
+"around the Z axis, so you get a positive Z value."
+msgstr ""
+"joystick'i CW yönde çevirmek (pozitif Y eksenine doğru) Z ekseni etrafında "
+"CCW yönde bir dönüştür, bu nedenle pozitif bir Z değeri elde edersiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:66
+msgid "Using Joystick and controller input to drive a robot"
+msgstr "Robotu sürmek için joystick ve kumanda girişini kullanma"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:68
+msgid ""
+"You may have noticed, the coordinate system used by WPILib for the robot is "
+"not the same as the coordinate system used for joysticks and controllers. "
+"Care needs to be taken to understand the difference, and properly pass "
+"driver input to the drive subsystem."
+msgstr ""
+"Fark etmiş olabileceğiniz gibi, WPILib'in robot için kullandığı koordinat "
+"sistemi joystick'ler ve kumandalar için kullanılan koordinat sistemiyle aynı"
+" değildir. Farkı anlamaya ve sürücü girişini sürüş alt sistemine doğru "
+"şekilde aktarmaya özen gösterilmelidir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:71
+msgid "Differential drivetrain example"
+msgstr "Diferansiyel drivetrain örneği"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:73
+msgid ""
+"Differential drivetrains are non-holonomic, which means the robot drivetrain"
+" cannot move side-to-side (strafe). This type of drivetrain can move forward"
+" and backward along the X axis, and rotate around the Z axis. Consider a "
+"common arcade drive scheme using a single joystick where the driver pushes "
+"the joystick forward/backward for forward/backward robot movement, and push "
+"the joystick left/right to rotate the robot left/right."
+msgstr ""
+"Diferansiyel drivetrain'ler holonomik değildir; bu, robotun drivetrain'in "
+"yana doğru (strafe) hareket edemeyeceği anlamına gelir. Bu tür bir "
+"drivetrain X ekseni boyunca ileri ve geri hareket edebilir ve Z ekseni "
+"etrafında dönebilir. Sürücünün robotu ileri/geri hareket ettirmek için "
+"joystick'i ileri/geri ittiği ve robotu sola/sağa döndürmek için joystick'i "
+"sola/sağa ittiği, tek joystick kullanan yaygın bir arcade sürüş düzenini "
+"düşünün."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:75
+msgid ""
+"The code snippet below uses the ``DifferentialDrive`` and ``Joystick`` "
+"classes to drive the robot with the arcade scheme described above. "
+"``DifferentialDrive`` uses the robot coordinate system defined above, and "
+"``Joystick`` uses the joystick coordinate system."
+msgstr ""
+"Aşağıdaki kod parçacığı, robotu yukarıda açıklanan arcade düzeniyle sürmek "
+"için ``DifferentialDrive`` ve ``Joystick`` sınıflarını kullanır. "
+"``DifferentialDrive`` yukarıda tanımlanan robot koordinat sistemini, "
+"``Joystick`` ise joystick koordinat sistemini kullanır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:102
+msgid ""
+"The code calls the ``DifferentialDrive.arcadeDrive(xSpeed, zRotation)`` "
+"method, with values it gets from the ``Joystick`` class:"
+msgstr ""
+"Kod, ``Joystick`` sınıfından aldığı değerlerle "
+"``DifferentialDrive.arcadeDrive(xSpeed, zRotation)`` metodunu çağırır:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:104
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:146
+msgid "The first argument is ``xSpeed``"
+msgstr "İlk argüman ``xSpeed``'dir"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:105
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:147
+msgid ""
+"Robot: ``xSpeed`` is the speed along the robot's X axis, which is "
+"forward/backward."
+msgstr ""
+"Robot: ``xSpeed``, robotun X ekseni boyunca, yani ileri/geri yöndeki "
+"hızıdır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:106
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:148
+msgid ""
+"Joystick: The driver sets forward/backward speed by rotating the joystick "
+"along its Y axis, which is pushing the joystick forward/backward."
+msgstr ""
+"Joystick: Sürücü ileri/geri hızı, joystick'i Y ekseni boyunca döndürerek, "
+"yani joystick'i ileri/geri iterek ayarlar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:107
+msgid ""
+"Code: Moving the joystick forward is negative Y rotation, whereas moving the"
+" robot forward is along the positive X axis. This means the joystick value "
+"needs to be inverted by placing a - (minus sign) in front of the value."
+msgstr ""
+"Kod: Joystick'i ileri hareket ettirmek negatif Y dönüşüdür; oysa robotu "
+"ileri hareket ettirmek pozitif X ekseni boyuncadır. Bu, değerin önüne bir - "
+"(eksi işareti) konularak joystick değerinin ters çevrilmesi gerektiği "
+"anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:109
+msgid "The second argument is ``zRotation``"
+msgstr "İkinci argüman ``zRotation``'dır"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:110
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:158
+msgid ""
+"Robot: ``zRotation`` is the speed of rotation along the robot's Z axis, "
+"which is rotating left/right."
+msgstr ""
+"Robot: ``zRotation``, robotun Z ekseni boyunca dönüş hızıdır, yani sola/sağa"
+" dönüştür."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:111
+msgid ""
+"Joystick: The driver sets rotation speed by rotating the joystick along its "
+"X axis, which is pushing the joystick left/right."
+msgstr ""
+"Joystick: Sürücü dönüş hızını, joystick'i X ekseni boyunca döndürerek, yani "
+"joystick'i sola/sağa iterek ayarlar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:112
+msgid ""
+"Code: Moving the joystick to the right is positive X rotation, whereas robot"
+" rotation is CCW positive. This means the joystick value needs to be "
+"inverted by placing a - (minus sign) in front of the value."
+msgstr ""
+"Kod: Joystick'i sağa hareket ettirmek pozitif X dönüşüdür; oysa robot dönüşü"
+" CCW yönde pozitiftir. Bu, değerin önüne bir - (eksi işareti) konularak "
+"joystick değerinin ters çevrilmesi gerektiği anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:115
+msgid "Mecanum drivetrain example"
+msgstr "Mecanum drivetrain örneği"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:117
+msgid ""
+"Mecanum drivetrains are holonomic, meaning they have the ability to move "
+"side-to-side. This type of drivetrain can move forward/backward and rotate "
+"around the Z axis like differential drivetrains, but it can also move side-"
+"to-side along the robot's Y axis. Consider a common arcade drive scheme "
+"using a single joystick where the driver pushes the joystick "
+"forward/backward for forward/backward robot movement, pushes the joystick "
+"left/right to move side-to-side, and twists the joystick to rotate the "
+"robot."
+msgstr ""
+"Mecanum drivetrain'ler holonomiktir, yani yana doğru hareket edebilirler. Bu"
+" tür bir drivetrain diferansiyel drivetrain'ler gibi ileri/geri hareket "
+"edebilir ve Z ekseni etrafında dönebilir; ancak ayrıca robotun Y ekseni "
+"boyunca yana doğru da hareket edebilir. Sürücünün robotu ileri/geri hareket "
+"ettirmek için joystick'i ileri/geri ittiği, yana hareket için joystick'i "
+"sola/sağa ittiği ve robotu döndürmek için joystick'i çevirdiği, tek joystick"
+" kullanan yaygın bir arcade sürüş düzenini düşünün."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:144
+msgid ""
+"The code calls the ``MecanumDrive.driveCartesian(xSpeed, ySpeed, "
+"zRotation)`` method, with values it gets from the ``Joystick`` class:"
+msgstr ""
+"Kod, ``Joystick`` sınıfından aldığı değerlerle "
+"``MecanumDrive.driveCartesian(xSpeed, ySpeed, zRotation)`` metodunu çağırır:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:149
+msgid ""
+"Code: Moving the joystick forward is negative Y rotation, whereas robot "
+"forward is along the positive X axis. This means the joystick value needs to"
+" be inverted by placing a - (minus sign) in front of the value."
+msgstr ""
+"Kod: Joystick'i ileri hareket ettirmek negatif Y dönüşüdür; oysa robotun "
+"ileri yönü pozitif X ekseni boyuncadır. Bu, değerin önüne bir - (eksi "
+"işareti) konularak joystick değerinin ters çevrilmesi gerektiği anlamına "
+"gelir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:152
+msgid "The second argument is ``ySpeed``"
+msgstr "İkinci argüman ``ySpeed``'dir"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:153
+msgid ""
+"Robot: ``ySpeed`` is the speed along the robot's Y axis, which is "
+"left/right."
+msgstr ""
+"Robot: ``ySpeed``, robotun Y ekseni boyunca, yani sola/sağa yöndeki hızıdır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:154
+msgid ""
+"Joystick: The driver sets left/right speed by rotating the joystick along "
+"its X axis, which is pushing the joystick left/right."
+msgstr ""
+"Joystick: Sürücü sola/sağa hızı, joystick'i X ekseni boyunca döndürerek, "
+"yani joystick'i sola/sağa iterek ayarlar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:155
+msgid ""
+"Code: Moving the joystick to the right is positive X rotation, whereas robot"
+" right is along the negative Y axis. This means the joystick value needs to "
+"be inverted by placing a - (minus sign) in front of the value."
+msgstr ""
+"Kod: Joystick'i sağa hareket ettirmek pozitif X dönüşüdür; oysa robotun sağ "
+"yönü negatif Y ekseni boyuncadır. Bu, değerin önüne bir - (eksi işareti) "
+"konularak joystick değerinin ters çevrilmesi gerektiği anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:157
+msgid "The third argument is ``zRotation``"
+msgstr "Üçüncü argüman ``zRotation``'dır"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:159
+msgid ""
+"Joystick: The driver sets rotation speed by twisting the joystick along its "
+"Z axis, which is twisting the joystick left/right."
+msgstr ""
+"Joystick: Sürücü dönüş hızını, joystick'i Z ekseni boyunca çevirerek, yani "
+"joystick'i sola/sağa çevirerek ayarlar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:160
+msgid ""
+"Code: Twisting the joystick to the right is positive Z rotation, whereas "
+"robot rotation is CCW positive. This means the joystick value needs to be "
+"inverted by placing a - (minus sign) in front of the value."
+msgstr ""
+"Kod: Joystick'i sağa çevirmek pozitif Z dönüşüdür; oysa robot dönüşü CCW "
+"yönde pozitiftir. Bu, değerin önüne bir - (eksi işareti) konularak joystick "
+"değerinin ters çevrilmesi gerektiği anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:163
+msgid "Swerve drivetrain example"
+msgstr "Swerve drivetrain örneği"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:165
+msgid ""
+"Like mecanum drivetrains, swerve drivetrains are holonomic and have the "
+"ability to move side-to-side. Joystick control can be handled the same way "
+"for all holonomic drivetrains, but WPILib doesn't have a built-in robot "
+"drive class for swerve. Swerve coding is described in other sections of this"
+" documentation, but an example of using joystick input to set "
+"``ChassisSpeeds`` values is included below. Consider the same common arcade "
+"drive scheme described in the mecanum section above. The scheme uses a "
+"single joystick where the driver pushes the joystick forward/backward for "
+"forward/backward robot movement, pushes the joystick left/right to move "
+"side-to-side, and twists the joystick to rotate the robot."
+msgstr ""
+"Mecanum drivetrain'ler gibi swerve drivetrain'ler de holonomiktir ve yana "
+"doğru hareket edebilir. Joystick kontrolü tüm holonomik drivetrain'ler için "
+"aynı şekilde ele alınabilir, ancak WPILib'de swerve için yerleşik bir robot "
+"sürüş sınıfı yoktur. Swerve kodlaması bu dokümantasyonun diğer bölümlerinde "
+"açıklanmıştır; ancak ``ChassisSpeeds`` değerlerini ayarlamak için joystick "
+"girişinin kullanıldığı bir örnek aşağıda yer almaktadır. Yukarıdaki mecanum "
+"bölümünde açıklanan aynı yaygın arcade sürüş düzenini düşünün. Bu düzen, "
+"sürücünün robotu ileri/geri hareket ettirmek için joystick'i ileri/geri "
+"ittiği, yana hareket için joystick'i sola/sağa ittiği ve robotu döndürmek "
+"için joystick'i çevirdiği tek bir joystick kullanır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:187
+msgid ""
+"The three arguments to the ``ChassisSpeeds`` constructor are the same as "
+"``driveCartesian`` in the mecanum section above; ``xSpeed``, ``ySpeed``, and"
+" ``zRotation``. See the description of the arguments, and their joystick "
+"input in the section above."
+msgstr ""
+"``ChassisSpeeds`` yapıcısının üç argümanı, yukarıdaki mecanum bölümündeki "
+"``driveCartesian`` ile aynıdır: ``xSpeed``, ``ySpeed`` ve ``zRotation``. "
+"Argümanların açıklamasına ve joystick girişlerine yukarıdaki bölümden bakın."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:190
+msgid "Robot drive kinematics"
+msgstr "Robot sürüş kinematiği"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:192
+msgid ""
+":doc:`Kinematics is a topic that is covered in a different section "
+"</docs/software/kinematics-and-odometry/intro-and-chassis-velocities>`, but "
+"it's worth discussing here in relation to the coordinate system. It is "
+"critically important that kinematics is configured using the coordinate "
+"system described above. Kinematics is a common starting point for coordinate"
+" system errors that then cascade to basic drivetrain control, field oriented"
+" driving, pose estimation, and path planning."
+msgstr ""
+":doc:`Kinematik, farklı bir bölümde ele alınan bir konudur "
+"</docs/software/kinematics-and-odometry/intro-and-chassis-velocities>`; "
+"ancak koordinat sistemiyle ilişkisi açısından burada ele almaya değer. "
+"Kinematiğin yukarıda açıklanan koordinat sistemi kullanılarak "
+"yapılandırılması kritik derecede önemlidir. Kinematik, koordinat sistemi "
+"hatalarının sık başladığı bir noktadır; bu hatalar daha sonra temel "
+"drivetrain kontrolüne, sahaya göre (field oriented) sürüşe, pose tahminine "
+"ve yol planlamaya zincirleme olarak yayılır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:194
+msgid ""
+"When you construct a ``SwerveDriveKinematics`` or ``MecanumDriveKinematics``"
+" object, you specify a translation from the center of your robot to each "
+"wheel. These translations use the coordinate system above, with the origin "
+"in the center of your robot."
+msgstr ""
+"Bir ``SwerveDriveKinematics`` veya ``MecanumDriveKinematics`` nesnesi "
+"oluşturduğunuzda, robotunuzun merkezinden her bir tekerleğe olan ötelemeyi "
+"belirtirsiniz. Bu ötelemeler, orijini robotunuzun merkezinde olan yukarıdaki"
+" koordinat sistemini kullanır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:196
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:199
+msgid "Kinematics with translation signs"
+msgstr "Öteleme işaretleriyle kinematik"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:201
+msgid ""
+"For the robot in the diagram above, let's assume the distance between the "
+"front and rear wheels (wheelbase) is 2'. Let's also assume the distance "
+"between the left and right wheels (trackwidth) is also 2'. Our translations "
+"(x, y) would be like this:"
+msgstr ""
+"Yukarıdaki diyagramdaki robot için ön ve arka tekerlekler arasındaki "
+"mesafenin (dingil mesafesi) 2' olduğunu varsayalım. Sol ve sağ tekerlekler "
+"arasındaki mesafenin (iz genişliği) de 2' olduğunu varsayalım. "
+"Ötelemelerimiz (x, y) şu şekilde olur:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:203
+msgid "Front left: (1', 1')"
+msgstr "Sol ön: (1', 1')"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:204
+msgid "Front right: (1', -1')"
+msgstr "Sağ ön: (1', -1')"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:205
+msgid "Rear left: (-1', 1')"
+msgstr "Sol arka: (-1', 1')"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:206
+msgid "Rear right: (-1', -1')"
+msgstr "Sağ arka: (-1', -1')"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:208
+msgid ""
+"A common error is to use an incorrect coordinate system where the positive Y"
+" axis points forward on the robot. The correct coordinate system has the "
+"positive X axis pointing forward."
+msgstr ""
+"Yaygın bir hata, pozitif Y ekseninin robotun önünü gösterdiği yanlış bir "
+"koordinat sistemi kullanmaktır. Doğru koordinat sisteminde robotun önünü "
+"pozitif X ekseni gösterir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:211
+msgid "Field coordinate systems"
+msgstr "Saha koordinat sistemleri"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:213
+msgid ""
+"The field coordinate system (or global coordinate system) is an absolute "
+"coordinate system where a point on the field is designated as the origin. "
+"Two common uses of the field coordinate system will be explored in this "
+"document:"
+msgstr ""
+"Saha koordinat sistemi (veya global koordinat sistemi), sahadaki bir "
+"noktanın orijin olarak belirlendiği mutlak bir koordinat sistemidir. Bu "
+"dokümanda saha koordinat sisteminin iki yaygın kullanımı incelenecektir:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:215
+msgid ""
+"Field oriented driving is a drive scheme for holonomic drivetrains, where "
+"the driver moves the controls relative to their perspective of the field, "
+"and the robot moves in that direction regardless of where the front of the "
+"robot is facing. For example, a driver on the red alliance pushes the "
+"joystick forward, the robot will move downfield toward the blue alliance "
+"wall, even if the robot's front is facing the driver."
+msgstr ""
+"Sahaya göre sürüş (field oriented driving), holonomik drivetrain'ler için "
+"bir sürüş düzenidir. Bu düzende sürücü kumandaları kendi saha perspektifine "
+"göre hareket ettirir ve robot, önünün nereye baktığından bağımsız olarak o "
+"yöne hareket eder. Örneğin kırmızı ittifaktaki bir sürücü joystick'i ileri "
+"ittiğinde, robotun önü sürücüye dönük olsa bile robot sahada mavi ittifak "
+"duvarına doğru ilerler."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:216
+msgid ""
+"Pose estimation with odometry and/or AprilTags are used to estimate the "
+"robot's pose on the field."
+msgstr ""
+"Odometri ve/veya AprilTag'lerle pose tahmini, robotun sahadaki pose'unu "
+"tahmin etmek için kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:219
+msgid "Mirrored field vs. rotated field"
+msgstr "Ayna simetrili saha ve döndürülmüş saha"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:221
+msgid ""
+"Historically, FRC has used two types of field layouts in relation to the red"
+" and blue alliance."
+msgstr ""
+"FRC tarihsel olarak kırmızı ve mavi ittifaka göre iki tür saha yerleşimi "
+"kullanmıştır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:223
+msgid ""
+"Games such as Rapid React in 2022 used a rotated layout. A rotated layout "
+"means that, from your perspective from behind your alliance wall, your field"
+" elements and your opponent's elements are in the same location. Notice in "
+"the Rapid React field layout diagram below, whether you are on the red or "
+"blue alliance, your human player station is on your right and your hanger is"
+" on your left."
+msgstr ""
+"2022'deki Rapid React gibi oyunlarda döndürülmüş bir yerleşim kullanıldı. "
+"Döndürülmüş yerleşim, ittifak duvarınızın arkasından bakıldığında sizin saha"
+" elemanlarınızın ve rakibinizin elemanlarının aynı konumda olduğu anlamına "
+"gelir. Aşağıdaki Rapid React saha yerleşimi diyagramında, ister kırmızı "
+"ister mavi ittifakta olun, insan oyuncu istasyonunuzun sağınızda, "
+"hangar'ınızın ise solunuzda olduğuna dikkat edin."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:225
+msgid "Rotated Rapid React field from 2022"
+msgstr "2022'deki döndürülmüş Rapid React sahası"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:228
+msgid "Rotated field from RAPID REACT in 2022 [#]_"
+msgstr "2022 RAPID REACT oyunundaki döndürülmüş saha [#]_"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:230
+msgid ""
+"Games such as CHARGED UP in 2023 and CRESCENDO in 2024 used a mirrored "
+"layout. A mirrored layout means that the red and blue alliance layout are "
+"mirrored across the centerpoint of the field. Refer to the CHARGED UP field "
+"diagram below. When you are standing behind the blue alliance wall, the "
+"charge station is on the right side of the field from your perspective. "
+"However, standing behind the red alliance wall, the charge station is on the"
+" left side of the field from your perspective."
+msgstr ""
+"2023'teki CHARGED UP ve 2024'teki CRESCENDO gibi oyunlarda ayna simetrili "
+"bir yerleşim kullanıldı. Ayna simetrili yerleşim, kırmızı ve mavi ittifak "
+"yerleşiminin sahanın orta noktasına göre birbirinin ayna görüntüsü olduğu "
+"anlamına gelir. Aşağıdaki CHARGED UP saha diyagramına bakın. Mavi ittifak "
+"duvarının arkasında durduğunuzda, charge station sizin perspektifinizden "
+"sahanın sağ tarafındadır. Ancak kırmızı ittifak duvarının arkasında "
+"durduğunuzda, charge station sizin perspektifinizden sahanın sol "
+"tarafındadır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:232
+msgid "Mirrored CHARGED UP field from 2023"
+msgstr "2023'teki ayna simetrili CHARGED UP sahası"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:235
+msgid "Mirrored field from CHARGED UP in 2023 [#]_"
+msgstr "2023 CHARGED UP oyunundaki ayna simetrili saha [#]_"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:238
+msgid "Dealing with red or blue alliance"
+msgstr "Kırmızı veya mavi ittifakla başa çıkma"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:240
+msgid ""
+"There are two primary ways many teams choose to define the field coordinate "
+"system. In both methods, positive rotation (theta) is in the counter-"
+"clockwise (CCW) direction."
+msgstr ""
+"Birçok takımın saha koordinat sistemini tanımlamak için tercih ettiği iki "
+"temel yol vardır. Her iki yöntemde de pozitif dönüş (theta) saat yönünün "
+"tersi (CCW) yöndedir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:242
+msgid ""
+"There are cases where your alliance may change (or appear to change) after "
+"the code is initialized. When you are not connected to the :term:`FMS` at a "
+"competition, you can change your alliance station in the Driver Station "
+"application at any time. Even when you are at a competition, your robot will"
+" usually initialize before connecting to the FMS so you will not have "
+"alliance information."
+msgstr ""
+"Kod başlatıldıktan sonra ittifakınızın değiştiği (veya değişmiş gibi "
+"göründüğü) durumlar vardır. Bir yarışmada :term:`FMS`'ye bağlı değilken, "
+"Driver Station uygulamasında ittifak istasyonunuzu istediğiniz zaman "
+"değiştirebilirsiniz. Yarışmadayken bile robotunuz genellikle FMS'ye "
+"bağlanmadan önce başlatılır, bu nedenle ittifak bilgisine sahip olmazsınız."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:244
+msgid ""
+"At competition events, the FMS will automatically report your Team Station "
+"and alliance color. When you are not connected to an FMS, you can choose "
+"your Team Station and alliance color on the Driver Station "
+":ref:`docs/software/firstdriverstation/first-driver-station-"
+"introduction:Settings Tab`."
+msgstr ""
+"Yarışma etkinliklerinde FMS, Team Station ve ittifak renginizi otomatik "
+"olarak bildirir. Bir FMS'ye bağlı değilken Team Station ve ittifak renginizi"
+" Driver Station :ref:`docs/software/firstdriverstation/first-driver-station-"
+"introduction:Settings Tab` üzerinden seçebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:247
+msgid "Always blue origin"
+msgstr "Her zaman mavi orijin"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:249
+msgid ""
+"You may choose to define the origin of the field on the blue side, and keep "
+"it there regardless of your alliance color. With this solution, positive "
+"x-axis points away from the blue alliance wall."
+msgstr ""
+"Sahanın orijinini mavi tarafta tanımlamayı ve ittifak renginizden bağımsız "
+"olarak orada tutmayı seçebilirsiniz. Bu çözümde pozitif x ekseni mavi "
+"ittifak duvarından uzağa doğru bakar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:251
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:255
+msgid "CHARGED UP with blue origin"
+msgstr "Mavi orijinli CHARGED UP"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:257
+msgid "Some advantages to this approach are:"
+msgstr "Bu yaklaşımın bazı avantajları şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:259
+msgid ""
+"Pose estimation with AprilTags is simplified. AprilTags throughout the field"
+" are unique. If you keep the coordinate system the same regardless of "
+"alliance, there is no need for special logic to deal with the location of "
+"AprilTags on the field relative to your alliance."
+msgstr ""
+"AprilTag'lerle pose tahmini basitleşir. Sahadaki AprilTag'lerin her biri "
+"benzersizdir. Koordinat sistemini ittifaktan bağımsız olarak aynı "
+"tutarsanız, AprilTag'lerin sahadaki konumunu ittifakınıza göre ele almak "
+"için özel bir mantığa gerek kalmaz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:260
+msgid ""
+"Many of the tools and libraries used in FRC follow this convention. Some of "
+"the tools include: PathPlanner, Choreo, and the ShuffleBoard and Glass "
+"Field2d widget."
+msgstr ""
+"FRC'de kullanılan araç ve kütüphanelerin birçoğu bu kurala uyar. Bu "
+"araçlardan bazıları şunlardır: PathPlanner, Choreo ve ShuffleBoard ile Glass"
+" Field2d widget'ı."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:262
+msgid ""
+"In order to use this approach for field oriented driving, driver input needs"
+" to consider the alliance color. When your alliance is red and the driver is"
+" standing behind the red alliance wall, they will want the robot to move "
+"downfield toward the blue alliance wall. However, when your alliance is "
+"blue, the driver will want the robot to go downfield toward the red alliance"
+" wall."
+msgstr ""
+"Bu yaklaşımı sahaya göre sürüş için kullanmak üzere sürücü girişinin ittifak"
+" rengini dikkate alması gerekir. İttifakınız kırmızı olduğunda ve sürücü "
+"kırmızı ittifak duvarının arkasında durduğunda, robotun sahada mavi ittifak "
+"duvarına doğru ilerlemesini isteyecektir. Ancak ittifakınız mavi olduğunda, "
+"sürücü robotun sahada kırmızı ittifak duvarına doğru gitmesini isteyecektir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:264
+msgid ""
+"A simple way to deal with field oriented driving is to check the alliance "
+"color reported by the ``MatchState`` class, and invert the driver's controls"
+" based on the alliance. As noted above, your alliance color can change so it"
+" needs to be checked on every robot iteration."
+msgstr ""
+"Sahaya göre sürüşü ele almanın basit bir yolu, ``MatchState`` sınıfının "
+"bildirdiği ittifak rengini kontrol etmek ve sürücünün kontrollerini ittifaka"
+" göre ters çevirmektir. Yukarıda belirtildiği gibi ittifak renginiz "
+"değişebilir, bu nedenle her robot döngüsünde kontrol edilmesi gerekir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:266
+msgid "Swerve:"
+msgstr "Swerve:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:315
+msgid "Mecanum:"
+msgstr "Mecanum:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:357
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:357
+msgid ""
+"Change to RLIs when https://github.com/wpilibsuite/allwpilib/pull/9501 is "
+"merged"
+msgstr ""
+"https://github.com/wpilibsuite/allwpilib/pull/9501 birleştirildiğinde "
+"RLI'lara geçilecek"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:360
+msgid "Origin follows your alliance"
+msgstr "Orijin ittifakınızı takip eder"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:362
+msgid ""
+"You may choose to define the origin of the field based on the alliance you "
+"are one. With this approach, the positive x-axis always points away from "
+"your alliance wall."
+msgstr ""
+"Sahanın orijinini bulunduğunuz ittifaka göre tanımlamayı seçebilirsiniz. Bu "
+"yaklaşımda pozitif x ekseni her zaman kendi ittifak duvarınızdan uzağa doğru"
+" bakar."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:364
+msgid "When you are on the blue alliance, your origin looks like this:"
+msgstr "Mavi ittifakta olduğunuzda orijininiz şöyle görünür:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:366
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:374
+msgid "CHARGED UP with alliance as origin"
+msgstr "İttifakın orijin olduğu CHARGED UP"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:370
+msgid "CHARGED UP field with blue alliance as origin"
+msgstr "Mavi ittifakın orijin olduğu CHARGED UP sahası"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:372
+msgid "When you are on the red alliance, your origin looks like this:"
+msgstr "Kırmızı ittifakta olduğunuzda orijininiz şöyle görünür:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:378
+msgid "CHARGED UP field with red alliance as origin"
+msgstr "Kırmızı ittifakın orijin olduğu CHARGED UP sahası"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:380
+msgid ""
+"This approach has a few more complications than the previous approach, "
+"especially in years when the field layout is mirrored between alliances."
+msgstr ""
+"Bu yaklaşım, özellikle saha yerleşiminin ittifaklar arasında ayna simetrili "
+"olduğu yıllarda, önceki yaklaşıma göre birkaç ek karmaşıklık içerir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:382
+msgid ""
+"In years when the field layout is rotated, this is a simple approach if you "
+"are not using AprilTags for pose estimation or doing other advanced "
+"techniques. When the field layout is rotated, the field elements appear at "
+"the same coordinates regardless of your alliance."
+msgstr ""
+"Saha yerleşiminin döndürülmüş olduğu yıllarda, pose tahmini için AprilTag "
+"kullanmıyorsanız veya başka ileri teknikler uygulamıyorsanız bu basit bir "
+"yaklaşımdır. Saha yerleşimi döndürülmüş olduğunda saha elemanları, "
+"ittifakınızdan bağımsız olarak aynı koordinatlarda görünür."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:384
+msgid "Some things you need to consider when using this approach are:"
+msgstr ""
+"Bu yaklaşımı kullanırken dikkate almanız gereken bazı noktalar şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:386
+msgid ""
+"As warned above, your alliance color can change after initialization. If you"
+" are not using AprilTags, you may not have anything to adjust when the "
+"alliance changes. However, if you are using AprilTags and your robot has "
+"seen a tag and used it for pose estimation, you will need to adjust your "
+"origin and reset your estimated pose."
+msgstr ""
+"Yukarıda uyarıldığı gibi ittifak renginiz başlatmadan sonra değişebilir. "
+"AprilTag kullanmıyorsanız ittifak değiştiğinde ayarlamanız gereken bir şey "
+"olmayabilir. Ancak AprilTag kullanıyorsanız ve robotunuz bir tag görüp bunu "
+"pose tahmini için kullandıysa, orijininizi ayarlamanız ve tahmini pose'unuzu"
+" sıfırlamanız gerekir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:387
+msgid ""
+"The field image in the ShuffleBoard and Glass Field2d widget follows the "
+"*Always blue origin* approach. Special handling is needed to display your "
+"robot pose correctly when your alliance is red. You will need to change the "
+"origin for your estimated pose to the blue alliance coordinate system before"
+" sending it to the dashboard."
+msgstr ""
+"ShuffleBoard ve Glass Field2d widget'ındaki saha görüntüsü *Her zaman mavi "
+"orijin* yaklaşımını izler. İttifakınız kırmızı olduğunda robot pose'unuzu "
+"doğru görüntülemek için özel bir işlem gerekir. Tahmini pose'unuzu "
+"dashboard'a göndermeden önce orijinini mavi ittifak koordinat sistemine "
+"çevirmeniz gerekir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:389
+msgid ""
+"Rapid React field image from MikLast on Chiefdelphi "
+"`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
+msgstr ""
+"Chiefdelphi'den MikLast'a ait Rapid React saha görüntüsü "
+"`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:390
+msgid ""
+"CHARGED UP field image from MikLast on Chiefdelphi "
+"`<https://www.chiefdelphi.com/t/2023-top-down-field-renders/421365>`__"
+msgstr ""
+"Chiefdelphi'den MikLast'a ait CHARGED UP saha görüntüsü "
+"`<https://www.chiefdelphi.com/t/2023-top-down-field-renders/421365>`__"

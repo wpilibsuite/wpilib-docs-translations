@@ -3,16 +3,1008 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:2
+msgid "Migrating from Commands v2"
+msgstr "Commands v2'den Geçiş"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:4
+msgid ""
+"This page is for teams that already know the commands v2 framework and want "
+"to understand how the same ideas appear in commands v3. The goal is not to "
+"mechanically translate every class name. The goal is to preserve the intent "
+"of the robot code while using the v3 tools that express that intent "
+"directly."
+msgstr ""
+"Bu sayfa, commands v2 çerçevesini zaten bilen ve aynı fikirlerin commands "
+"v3'te nasıl karşılık bulduğunu anlamak isteyen takımlar içindir. Amaç her "
+"sınıf adını mekanik olarak çevirmek değildir. Amaç, bu niyeti doğrudan ifade"
+" eden v3 araçlarını kullanırken robot kodunun niyetini korumaktır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:6
+msgid ""
+"Most of the familiar concepts still exist: commands, requirements, triggers,"
+" default commands, cancellation, and command composition. The major change "
+"is how command logic is written and how composed commands own mechanisms "
+"while they run."
+msgstr ""
+"Tanıdık kavramların çoğu hâlâ mevcuttur: komutlar, gereksinimler, "
+"tetikleyiciler, varsayılan komutlar, iptal ve komut bileşimi. Asıl "
+"değişiklik, komut mantığının nasıl yazıldığı ve bileşik komutların "
+"çalışırken mekanizmalara nasıl sahip olduğudur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:9
+msgid "The Big Shift"
+msgstr "Büyük Değişim"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:11
+msgid ""
+"In commands v2, command behavior is commonly split across lifecycle methods "
+"such as ``initialize()``, ``execute()``, ``isFinished()``, and ``end()``. In"
+" commands v3, command behavior is written as one :term:`coroutine`-backed "
+"function. Setup code goes before the loop, repeated work goes in the loop, "
+"finishing happens by returning from the function, and cleanup code runs at "
+"the end of the function just before it returns."
+msgstr ""
+"Commands v2'de komut davranışı genellikle ``initialize()``, ``execute()``, "
+"``isFinished()`` ve ``end()`` gibi yaşam döngüsü yöntemlerine bölünür. "
+"Commands v3'te komut davranışı :term:`coroutine` destekli tek bir fonksiyon "
+"olarak yazılır. Kurulum kodu döngüden önce gelir, tekrarlanan iş döngünün "
+"içinde yer alır, bitiş fonksiyondan dönülerek gerçekleşir ve temizlik kodu "
+"fonksiyonun sonunda, dönmeden hemen önce çalışır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:13
+msgid ""
+"v3 commands are primarily expected to be created using builder objects, "
+"similar to the v2 fluent API where methods are chained together to configure"
+" the command object. A key change in the fluent API is that command names "
+"are now **required**; it's impossible to create a command without a name. "
+"Names are used in the v3 telemetry data (see :doc:`telemetry`) and are "
+"crucial for debugging."
+msgstr ""
+"v3 komutlarının öncelikle, yöntemlerin komut nesnesini yapılandırmak için "
+"zincirlendiği v2 akıcı (fluent) API'sine benzer şekilde oluşturucu "
+"nesnelerle oluşturulması beklenir. Akıcı API'deki önemli bir değişiklik, "
+"komut adlarının artık **zorunlu** olmasıdır; adsız bir komut oluşturmak "
+"imkânsızdır. Adlar v3 telemetri verilerinde kullanılır (bkz. "
+":doc:`telemetry`) ve hata ayıklama için çok önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:15
+msgid ""
+"The v3 command function is free-form and flexible and promotes standard Java"
+" language features instead of a custom domain-specific language (DSL). If a "
+"command needs to run something repeatedly, use a standard Java ``while`` "
+"loop; if a command needs to do just one thing and exit, then just don't use "
+"``yield``."
+msgstr ""
+"v3 komut fonksiyonu serbest biçimli ve esnektir; özel bir alana özgü dil "
+"(DSL) yerine standart Java dil özelliklerini teşvik eder. Bir komutun bir "
+"şeyi tekrar tekrar çalıştırması gerekiyorsa standart bir Java ``while`` "
+"döngüsü kullanın; bir komutun yalnızca bir şey yapıp çıkması gerekiyorsa "
+"``yield`` kullanmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Class-Based Command"
+msgstr "v2 Sınıf Tabanlı Komut"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Fluent Command"
+msgstr "v2 Akıcı Komut"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Command"
+msgstr "v3 Komutu"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:82
+msgid ""
+"The v3 version reads in the order the robot acts: start moving, wait until "
+"the arm is up, then stop. ``waitUntil()`` yields while it waits, so other "
+"commands and triggers continue to run."
+msgstr ""
+"v3 sürümü robotun hareket ettiği sırayla okunur: hareket etmeye başla, kol "
+"yukarı çıkana kadar bekle, sonra dur. ``waitUntil()`` beklerken yield eder; "
+"böylece diğer komutlar ve tetikleyiciler çalışmaya devam eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:85
+msgid "Subsystems Become Mechanisms"
+msgstr "Alt Sistemler Mekanizma Oluyor"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:87
+msgid ""
+"The v2 ``Subsystem`` corresponds to v3's ``Mechanism`` interface. Most of "
+"the ``Subsystem`` behaviors still apply to ``Mechanism``, such as providing "
+"command factories and acting as requirements for commands."
+msgstr ""
+"v2'deki ``Subsystem``, v3'teki ``Mechanism`` arayüzüne karşılık gelir. "
+"``Subsystem`` davranışlarının çoğu, komut fabrikaları sunmak ve komutlar "
+"için gereksinim işlevi görmek gibi, ``Mechanism`` için de geçerlidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:89
+msgid "v3 provides the following factory methods:"
+msgstr "v3 aşağıdaki fabrika yöntemlerini sunar:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:91
+msgid ""
+"``run(Consumer<Coroutine>)`` - starts building a coroutine-based command. "
+"Add command logic goes in the lambda function passed to this method. Does "
+"not directly correspond with any v2 factory, but acts like ``runOnce`` if "
+"the command body never yields or awaits any child commands."
+msgstr ""
+"``run(Consumer<Coroutine>)`` - coroutine tabanlı bir komut oluşturmaya "
+"başlar. Komut mantığı bu yönteme aktarılan lambda fonksiyonuna yazılır. "
+"Doğrudan herhangi bir v2 fabrikasına karşılık gelmez, ancak komut gövdesi "
+"hiç yield etmiyor veya hiçbir alt komutu beklemiyorsa ``runOnce`` gibi "
+"davranır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:92
+msgid ""
+"``runRepeatedly(Runnable)`` - starts building a command that executes the "
+"same function over and over until the end condition is reached. Corresponds "
+"with v2's ``run`` factory."
+msgstr ""
+"``runRepeatedly(Runnable)`` - bitiş koşuluna ulaşılana kadar aynı fonksiyonu"
+" tekrar tekrar yürüten bir komut oluşturmaya başlar. v2'nin ``run`` "
+"fabrikasına karşılık gelir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:93
+msgid ""
+"``idle()`` - creates a command that does nothing. Users can override this to"
+" do things like explicitly turning off motors."
+msgstr ""
+"``idle()`` - hiçbir şey yapmayan bir komut oluşturur. Kullanıcılar bunu "
+"motorları açıkça kapatmak gibi şeyler yapmak için geçersiz kılabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:94
+msgid ""
+"``idleFor(Time)`` - creates an idle command from ``idle()`` and gives it a "
+"timeout. It can be convenient for simple timed sequences,"
+msgstr ""
+"``idleFor(Time)`` - ``idle()``'dan bir boşta bekleme komutu oluşturur ve ona"
+" bir zaman aşımı verir. Basit zamanlı diziler için kullanışlı olabilir,"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:96
+msgid ""
+"However, there is no similar API to the subsystem-level ``periodic()`` "
+"function. If you need to run a periodic function outside of the commands "
+"framework, such as reading sensor inputs or updating telemetry, call that "
+"function directly in the relevant method (often  ``robotPeriodic()`` in your"
+" main robot class)."
+msgstr ""
+"Ancak alt sistem düzeyindeki ``periodic()`` fonksiyonuna benzer bir API "
+"yoktur. Sensör girdilerini okumak veya telemetriyi güncellemek gibi komut "
+"çerçevesi dışında periyodik bir fonksiyon çalıştırmanız gerekiyorsa, o "
+"fonksiyonu ilgili yöntemde (genellikle ana robot sınıfınızdaki "
+"``robotPeriodic()``) doğrudan çağırın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Subsystem"
+msgstr "v2 Alt Sistem"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Mechanism"
+msgstr "v3 Mekanizma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:188
+msgid ""
+"Reading mechanism state can still be public. Direct actuator control should "
+"usually be private. That keeps hardware-changing actions inside commands, "
+"where the scheduler can enforce requirements."
+msgstr ""
+"Mekanizma durumunu okumak hâlâ public olabilir. Doğrudan eyleyici kontrolü "
+"genellikle private olmalıdır. Bu, donanımı değiştiren eylemleri, "
+"zamanlayıcının gereksinimleri uygulayabileceği komutların içinde tutar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:191
+msgid "Priorities"
+msgstr "Öncelikler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:193
+msgid ""
+"v2 had a simple priority system: a command can either always be interrupted "
+"by a conflicting command (via ``kCancelSelf``, which was the default "
+"setting), or could always ignore a conflicting command (via "
+"``kCancelIncoming``). In effect, a command would either have the absolute "
+"*minimum* priority, always interruptible by other commands, or the absolute "
+"*maximum* priority, never interruptible by other commands."
+msgstr ""
+"v2'nin basit bir öncelik sistemi vardı: bir komut ya her zaman çakışan bir "
+"komut tarafından kesintiye uğratılabilirdi (varsayılan ayar olan "
+"``kCancelSelf`` ile) ya da çakışan bir komutu her zaman yok sayabilirdi "
+"(``kCancelIncoming`` ile). Sonuç olarak bir komut ya her zaman diğer "
+"komutlarca kesintiye uğratılabilen mutlak *en düşük* önceliğe ya da hiçbir "
+"zaman kesintiye uğratılamayan mutlak *en yüksek* önceliğe sahipti."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:195
+msgid ""
+"Commands v3 an integer-based priority system, using the full range of "
+"integer values. The default priority is 0, but can be specified in the full "
+"32-bit integer range of -2^31 through 2^31-1. If two commands conflict:"
+msgstr ""
+"Commands v3, tam sayı değerlerinin tüm aralığını kullanan tam sayı tabanlı "
+"bir öncelik sistemi kullanır. Varsayılan öncelik 0'dır, ancak -2^31 ile "
+"2^31-1 arasındaki tam 32 bitlik tam sayı aralığında belirtilebilir. İki "
+"komut çakışırsa:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:197
+msgid ""
+"A higher-priority scheduled command interrupts the lower-priority running "
+"command."
+msgstr ""
+"Daha yüksek öncelikli zamanlanmış bir komut, daha düşük öncelikli çalışan "
+"komutu kesintiye uğratır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:198
+msgid "An equal-priority scheduled command interrupts the running command."
+msgstr ""
+"Eşit öncelikli zamanlanmış bir komut, çalışan komutu kesintiye uğratır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:199
+msgid "A lower-priority scheduled command is discarded and does not start."
+msgstr "Daha düşük öncelikli zamanlanmış bir komut atılır ve başlamaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:201
+msgid ""
+"Commands in a v3 composition inherit the priority of their parent if it's "
+"higher than their own. This allows for child commands to be \"promoted\" and"
+" take ownership of mechanisms that are owned by otherwise higher-priority "
+"commands."
+msgstr ""
+"Bir v3 bileşimindeki komutlar, üst komutlarının önceliği kendilerininkinden "
+"yüksekse onu devralır. Bu, alt komutların \"yükseltilmesine\" ve aksi hâlde "
+"daha yüksek öncelikli komutların sahip olduğu mekanizmaların sahipliğini "
+"almasına olanak tanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:203
+msgid ""
+"Default commands should usually have priority below ordinary commands, and "
+"never above 0. If a default command has the same or higher priority as "
+"normal controls, it can block behavior that should be allowed to take over "
+"the mechanism."
+msgstr ""
+"Varsayılan komutlar genellikle olağan komutlardan daha düşük önceliğe sahip "
+"olmalı ve asla 0'ın üzerinde olmamalıdır. Bir varsayılan komutun önceliği "
+"normal kontrollerle aynı veya daha yüksekse, mekanizmayı devralmasına izin "
+"verilmesi gereken davranışları engelleyebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Priorities"
+msgstr "v2 Öncelikleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Priorities"
+msgstr "v3 Öncelikleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:265
+msgid "Requirements Still Matter"
+msgstr "Gereksinimler Hâlâ Önemli"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:267
+msgid ""
+"The requirements system is the same as v2: commands declare the mechanisms "
+"they control, and only one running command may require a mechanism at a "
+"time. If a new command is scheduled that conflicts with at least one running"
+" command, the scheduler compares priorities:"
+msgstr ""
+"Gereksinim sistemi v2 ile aynıdır: komutlar kontrol ettikleri mekanizmaları "
+"bildirir ve bir mekanizmayı aynı anda yalnızca çalışan tek bir komut "
+"gerektirebilir. En az bir çalışan komutla çakışan yeni bir komut "
+"zamanlanırsa zamanlayıcı öncelikleri karşılaştırır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:269
+msgid ""
+"If the new command is the same or higher priority as every command it "
+"conflicts with, it is scheduled and the running commands are canceled."
+msgstr ""
+"Yeni komutun önceliği, çakıştığı her komutla aynı veya daha yüksekse "
+"zamanlanır ve çalışan komutlar iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:270
+msgid ""
+"If the new command is lower priority than *any* command it conflicts with, "
+"the new command is not canceled and all conflicting commands continue to "
+"run."
+msgstr ""
+"Yeni komutun önceliği, çakıştığı komutlardan *herhangi birinden* düşükse "
+"yeni komut iptal edilmez ve çakışan tüm komutlar çalışmaya devam eder."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:272
+msgid ""
+"Like v2, a command created with a mechanism's ``run()`` or "
+"``runRepeatedly()`` helper automatically requires that mechanism. If "
+"multiple requirements are needed, use the ``Command.requiring()`` method and"
+" pass it all the required mechanisms. Use ``Command.noRequirements(...)`` "
+"for commands that truly do not own hardware, or for parent commands that "
+"coordinate child commands without inheriting all of their requirements up "
+"front. Good use cases for no-requirement commands include sensor resets or "
+"debugging prints."
+msgstr ""
+"v2'de olduğu gibi, bir mekanizmanın ``run()`` veya ``runRepeatedly()`` "
+"yardımcısıyla oluşturulan komut o mekanizmayı otomatik olarak gerektirir. "
+"Birden fazla gereksinim gerekiyorsa ``Command.requiring()`` yöntemini "
+"kullanın ve gerekli tüm mekanizmaları ona aktarın. Gerçekten donanıma sahip "
+"olmayan komutlar veya alt komutları, tüm gereksinimlerini baştan devralmadan"
+" koordine eden üst komutlar için ``Command.noRequirements(...)`` kullanın. "
+"Gereksinimsiz komutlar için iyi kullanım örnekleri sensör sıfırlamaları veya"
+" hata ayıklama yazdırmalarıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2"
+msgstr "v2"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3"
+msgstr "v3"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:307
+msgid "Default Commands"
+msgstr "Varsayılan Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:309
+msgid ""
+"Default commands still describe what a mechanism should do when no other "
+"command owns it. A drivetrain default command might read joysticks, an "
+"elevator default command might hold position, and an intake default command "
+"might stop the motor."
+msgstr ""
+"Varsayılan komutlar hâlâ, başka hiçbir komut sahip olmadığında bir "
+"mekanizmanın ne yapması gerektiğini tanımlar. Bir drivetrain varsayılan "
+"komutu joystickleri okuyabilir, bir asansör varsayılan komutu konumu "
+"koruyabilir, bir intake varsayılan komutu da motoru durdurabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:311
+msgid "The differences worth remembering are:"
+msgstr "Akılda tutulmaya değer farklar şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:313
+msgid ""
+"A default command must require exactly the mechanism it is assigned to."
+msgstr ""
+"Bir varsayılan komut, atandığı mekanizmayı tam olarak gerektirmelidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:314
+msgid ""
+"Setting a default command does not immediately run it; the scheduler starts "
+"it when the mechanism is otherwise idle."
+msgstr ""
+"Varsayılan komut ayarlamak onu hemen çalıştırmaz; zamanlayıcı onu mekanizma "
+"başka şekilde boştayken başlatır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:315
+msgid ""
+"Default command settings are scoped. A default set inside an OpMode or "
+"command is reverted when that scope exits."
+msgstr ""
+"Varsayılan komut ayarları kapsamlıdır. Bir OpMode veya komut içinde "
+"ayarlanan varsayılan, o kapsam sona erdiğinde geri alınır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:316
+msgid ""
+"Default commands should usually have lower priority than ordinary commands. "
+"Lower-priority commands cannot interrupt higher-priority commands, so the "
+"default command's priority is effectively the minimum priority that's usable"
+" for that mechanism."
+msgstr ""
+"Varsayılan komutlar genellikle olağan komutlardan daha düşük önceliğe sahip "
+"olmalıdır. Düşük öncelikli komutlar yüksek öncelikli komutları kesintiye "
+"uğratamaz; bu yüzden varsayılan komutun önceliği fiilen o mekanizma için "
+"kullanılabilecek en düşük önceliktir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:351
+msgid "Command Logic And Finishing"
+msgstr "Komut Mantığı ve Bitiş"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:353
+msgid ""
+"In v2, ``isFinished()`` decides when a command is done. In v3, ordinary "
+"control flow decides when a command is done. A command finishes naturally "
+"when its command body returns. If a v3 command needs to finish early, use a "
+"``return`` statement."
+msgstr ""
+"v2'de bir komutun ne zaman bittiğine ``isFinished()`` karar verir. v3'te ise"
+" bir komutun ne zaman bittiğine olağan kontrol akışı karar verir. Bir komut,"
+" komut gövdesi döndüğünde doğal olarak biter. Bir v3 komutunun erken bitmesi"
+" gerekiyorsa bir ``return`` deyimi kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:355
+msgid ""
+"For a command that runs until a condition is met, use ``waitUntil(...)``:"
+msgstr ""
+"Bir koşul sağlanana kadar çalışan bir komut için ``waitUntil(...)`` "
+"kullanın:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:391
+msgid ""
+"For a command that updates every scheduler cycle, use a loop and yield:"
+msgstr ""
+"Her zamanlayıcı çevriminde güncellenen bir komut için bir döngü ve yield "
+"kullanın:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:393
+msgid ""
+"The yield is not optional. Commands v3 uses cooperative scheduling: a "
+"command gives other commands time to run by calling ``yield()``, ``wait()``,"
+" ``waitUntil()``, ``await()``, ``awaitAll()``, ``awaitAny``, or ``park()``. "
+"The WPILib compiler plugin detects ``while`` loops without a call to a "
+"yielding method and flags them with a compilation error."
+msgstr ""
+"Yield isteğe bağlı değildir. Commands v3 iş birliğine dayalı zamanlama "
+"kullanır: bir komut, ``yield()``, ``wait()``, ``waitUntil()``, ``await()``, "
+"``awaitAll()``, ``awaitAny`` veya ``park()`` çağırarak diğer komutlara "
+"çalışma zamanı verir. WPILib derleyici eklentisi, yield eden bir yönteme "
+"çağrı içermeyen ``while`` döngülerini tespit eder ve bunları derleme "
+"hatasıyla işaretler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:430
+msgid "One-Shot Commands"
+msgstr "Tek Seferlik Komutlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:432
+msgid ""
+"A v2 ``InstantCommand`` usually becomes a one-shot v3 command: a command "
+"that does a small amount of work and returns without yielding."
+msgstr ""
+"Bir v2 ``InstantCommand``'ı genellikle tek seferlik bir v3 komutuna dönüşür:"
+" küçük bir iş yapıp yield etmeden dönen bir komut."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:434
+msgid ""
+"One-shot commands are appropriate for quick state changes: resetting a "
+"sensor, updating a flag, printing a diagnostic message, or clearing an "
+"alert. They are not appropriate for blocking I/O, expensive calculations, or"
+" anything that may take enough time to delay robot control."
+msgstr ""
+"Tek seferlik komutlar hızlı durum değişiklikleri için uygundur: bir sensörü "
+"sıfırlamak, bir bayrağı güncellemek, bir tanılama mesajı yazdırmak veya bir "
+"uyarıyı temizlemek. Engelleyici G/Ç, maliyetli hesaplamalar veya robot "
+"kontrolünü geciktirecek kadar zaman alabilecek herhangi bir iş için uygun "
+"değildir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:459
+msgid "Command Groups And Coroutine Composition"
+msgstr "Komut Grupları ve Coroutine Bileşimi"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:461
+msgid "Commands v3 has fluent command group builders like v2:"
+msgstr "Commands v3'te v2'deki gibi akıcı komut grubu oluşturucuları vardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:463
+msgid "``Command.sequence(...)`` and ``commandA.andThen(commandB)``"
+msgstr "``Command.sequence(...)`` ve ``commandA.andThen(commandB)``"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:464
+msgid "``Command.parallel(...)`` and ``commandA.alongWith(commandB)``"
+msgstr "``Command.parallel(...)`` ve ``commandA.alongWith(commandB)``"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:465
+msgid "``Command.race(...)`` and ``commandA.raceWith(commandB)``"
+msgstr "``Command.race(...)`` ve ``commandA.raceWith(commandB)``"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:467
+msgid ""
+"These are useful for straightforward compositions, and behave much like "
+"their v2 equivalents."
+msgstr ""
+"Bunlar basit bileşimler için yararlıdır ve v2'deki karşılıklarına çok benzer"
+" davranır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:469
+msgid ""
+"v3's ``SequentialGroup`` and ``ParallelGroup`` retain the v1 and v2 behavior"
+" of owning all mechanisms used by all commands in the group, even when those"
+" inner commands are otherwise not running. This behavior is intentional, "
+"since it allows command groups to be interrupted at any point when a "
+"conflicting command is scheduled, but will result in uncommanded behavior "
+"for mechanisms owned by the group but not controlled by a running command "
+"within the group."
+msgstr ""
+"v3'ün ``SequentialGroup`` ve ``ParallelGroup``'u, v1 ve v2'deki, gruptaki "
+"tüm komutların kullandığı tüm mekanizmalara - o iç komutlar çalışmıyor olsa "
+"bile - sahip olma davranışını korur. Bu davranış kasıtlıdır, çünkü çakışan "
+"bir komut zamanlandığında komut gruplarının herhangi bir noktada kesintiye "
+"uğratılabilmesini sağlar; ancak grubun sahip olduğu ama grup içinde çalışan "
+"bir komut tarafından kontrol edilmeyen mekanizmalarda komutsuz davranışa yol"
+" açar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:471
+msgid ""
+"Complex command sequences can be built using the v3 ``StateMachine`` API "
+"(see :doc:`state-machines`)"
+msgstr ""
+"Karmaşık komut dizileri v3 ``StateMachine`` API'siyle oluşturulabilir (bkz. "
+":doc:`state-machines`)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:473
+msgid ""
+"There are some key improvements in ownership and interruption behavior in v3"
+" to be aware of:"
+msgstr ""
+"v3'te sahiplik ve kesinti davranışında dikkat edilmesi gereken bazı önemli "
+"iyileştirmeler vardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:475
+msgid ""
+"The v3 scheduler is responsible for *every* command. The v2 scheduler only "
+"handled the topmost level of commands, and compositions like "
+"``SequentialCommandGroup`` effectively acted like mini-schedulers to run the"
+" commands inside the group."
+msgstr ""
+"v3 zamanlayıcı *her* komuttan sorumludur. v2 zamanlayıcı yalnızca en üst "
+"düzeydeki komutları ele alıyordu; ``SequentialCommandGroup`` gibi "
+"bileşimler, grubun içindeki komutları çalıştırmak için fiilen küçük "
+"zamanlayıcılar gibi davranıyordu."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:476
+msgid ""
+"v3 compositions do not have to have any requirements. Because the v3 "
+"scheduler tracks parent-child relationships, an interrupt to a child command"
+" will bubble up to its parent (and its parent, and so on). Parent commands "
+"effectively inherit all of a child's requirements *while the child is "
+"running*."
+msgstr ""
+"v3 bileşimlerinin herhangi bir gereksinimi olması gerekmez. v3 zamanlayıcı "
+"üst-alt ilişkilerini takip ettiğinden, bir alt komuta gelen kesinti onun üst"
+" komutuna (ve onun üst komutuna, vb.) kadar yükselir. Üst komutlar, *alt "
+"komut çalışırken* alt komutun tüm gereksinimlerini fiilen devralır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:477
+msgid ""
+"v3 child commands inherit the priority of their parent if it's higher than "
+"their own. See Priorities_ for details."
+msgstr ""
+"v3 alt komutları, üst komutlarının önceliği kendilerininkinden yüksekse onu "
+"devralır. Ayrıntılar için Priorities_ bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:479
+msgid ""
+"The coroutine API is often a better migration target for complex routines "
+"because it lets mechanisms do other things when they're not actively in use "
+"by a child command."
+msgstr ""
+"Coroutine API'si, mekanizmaların bir alt komut tarafından aktif olarak "
+"kullanılmadıkları zamanlarda başka işler yapmasına izin verdiği için "
+"karmaşık rutinlerde çoğu zaman daha iyi bir geçiş hedefidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:482
+msgid "Handling Fork Failures"
+msgstr "Fork Hatalarını Ele Alma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:484
+msgid ""
+"In v2, a proxy command in a command group may fail to be scheduled without "
+"any feedback to the group; the group would just continue as if the proxy "
+"command was successful. This can be problematic if a sequence of proxied "
+"commands relies on earlier commands succeeding; for example, a sequence like"
+" ``sequence(elevator.moveToScoringHeight().asProxy(), claw.open())`` is a "
+"fairly standard pattern that allows the elevator's default command - "
+"typically holding the last setpoint - to run after the elevator gets to the "
+"scoring position. However, if an elevator command with the "
+"``kCancelIncoming`` interrupt behavior is already running when the sequence "
+"starts, the elevator *will not move at all* and the sequence skips straight "
+"to opening the claw - which may damage the claw or something else on the "
+"robot if the elevator isn't in position where it's safe to open the claw."
+msgstr ""
+"v2'de bir komut grubundaki proxy komutu, gruba hiçbir geri bildirim vermeden"
+" zamanlanamayabilir; grup, proxy komut başarılı olmuş gibi devam ederdi. Bu,"
+" proxy komutlardan oluşan bir dizi önceki komutların başarılı olmasına "
+"dayanıyorsa sorun olabilir; örneğin "
+"``sequence(elevator.moveToScoringHeight().asProxy(), claw.open())`` gibi bir"
+" dizi, asansör puanlama konumuna ulaştıktan sonra asansörün varsayılan "
+"komutunun (genellikle son ayar noktasını tutan) çalışmasını sağlayan oldukça"
+" standart bir kalıptır. Ancak dizi başladığında ``kCancelIncoming`` kesinti "
+"davranışına sahip bir asansör komutu zaten çalışıyorsa, asansör *hiç hareket"
+" etmez* ve dizi doğrudan kıskacı açmaya geçer - asansör kıskacın açılmasının"
+" güvenli olduğu konumda değilse bu, kıskaca veya robottaki başka bir şeye "
+"zarar verebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:486
+msgid ""
+"There is no way in v2 to detect and recover from these types of failures."
+msgstr ""
+"v2'de bu tür hataları tespit edip bunlardan kurtulmanın bir yolu yoktur."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:488
+msgid ""
+"In v3, an inner command scheduled via with a coroutine's ``fork``, "
+"``await``, ``awaitAll``, or ``awaitAny`` method will act like a v2 proxy "
+"command (and almost always as a *deferred proxy* because the inner command "
+"is typically created only when the composition is running). These coroutine "
+"methods return a result object that can be queried to see if the commands "
+"were successfully scheduled, as well as which commands succeeded and which "
+"ones failed. However, by default, the v3 framework will detect these types "
+"of failures and automatically interrupt the composition instead of allowing "
+"it to continue in a potentially unsafe way; this behavior can be turned off "
+"via ``coroutine.setCancelOnForkFailure(false)`` in the parent command. Note "
+"that manually handling the failure is delicate and may cause unsafe "
+"operation of the robot unless the failure is properly handled."
+msgstr ""
+"v3'te bir coroutine'in ``fork``, ``await``, ``awaitAll`` veya ``awaitAny`` "
+"yöntemiyle zamanlanan bir iç komut, v2 proxy komutu gibi davranır (ve iç "
+"komut genellikle yalnızca bileşim çalışırken oluşturulduğundan neredeyse her"
+" zaman *ertelenmiş proxy* olarak). Bu coroutine yöntemleri, komutların "
+"başarıyla zamanlanıp zamanlanmadığını ve hangi komutların başarılı, "
+"hangilerinin başarısız olduğunu görmek için sorgulanabilen bir sonuç nesnesi"
+" döndürür. Ancak varsayılan olarak v3 çerçevesi bu tür hataları tespit eder "
+"ve bileşimin potansiyel olarak güvensiz şekilde devam etmesine izin vermek "
+"yerine onu otomatik olarak kesintiye uğratır; bu davranış üst komutta "
+"``coroutine.setCancelOnForkFailure(false)`` ile kapatılabilir. Hatayı elle "
+"ele almanın hassas bir iş olduğunu ve hata düzgün ele alınmazsa robotun "
+"güvensiz çalışmasına yol açabileceğini unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Proxy Commands"
+msgstr "v2 Proxy Komutları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Failure Handing (Automatic Interruption)"
+msgstr "v3 Hata Ele Alma (Otomatik Kesinti)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Failure Handling (Manual)"
+msgstr "v3 Hata Ele Alma (Elle)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:582
+msgid "Sequential Work"
+msgstr "Sıralı İş"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:584
+msgid ""
+"Use ``coroutine.await(...)`` to run a child command and wait until it "
+"finishes."
+msgstr ""
+"Bir alt komutu çalıştırıp bitmesini beklemek için ``coroutine.await(...)`` "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Sequence"
+msgstr "v2 Sırası"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Sequence (builders)"
+msgstr "v3 Sırası (oluşturucular)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Sequence (coroutines)"
+msgstr "v3 Sırası (coroutine'ler)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:628
+msgid ""
+"The parent command above requires no mechanisms. The drivetrain, elevator, "
+"and gripper are only owned while their own commands are running, which "
+"allows other commands to control them when the scoring sequence doesn't "
+"actively control them. This can be a strength because it allows default "
+"commands to run, but it also allows other commands to run that would break "
+"the sequence (such as moving the drivebase out of the scoring location while"
+" the elevator is moving, possibly tipping the robot). Care should be taken "
+"to avoid running sequence-breaking commands, or set default commands within "
+"the command"
+msgstr ""
+"Yukarıdaki üst komut hiçbir mekanizma gerektirmez. Drivetrain, asansör ve "
+"tutucu yalnızca kendi komutları çalışırken sahiplenilir; bu da puanlama "
+"dizisi onları aktif olarak kontrol etmediğinde diğer komutların onları "
+"kontrol etmesine olanak tanır. Bu, varsayılan komutların çalışmasına izin "
+"verdiği için bir güç olabilir; ancak diziyi bozacak diğer komutların da (ör."
+" asansör hareket ederken sürüş tabanını puanlama konumundan uzaklaştırıp "
+"robotu devirme riski yaratmak gibi) çalışmasına izin verir. Diziyi bozan "
+"komutları çalıştırmaktan kaçınmaya veya komutun içinde varsayılan komutlar "
+"ayarlamaya dikkat edilmelidir"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:632
+msgid "Parallel Work"
+msgstr "Paralel İş"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:634
+msgid ""
+"Use ``fork(...)`` to start child commands that should run in the background,"
+" or ``await``, ``awaitAll``, or ``awaitAny`` to fork and then wait for the "
+"child commands to finish."
+msgstr ""
+"Arka planda çalışması gereken alt komutları başlatmak için ``fork(...)``, "
+"fork edip ardından alt komutların bitmesini beklemek için ise ``await``, "
+"``awaitAll`` veya ``awaitAny`` kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Parallel Group"
+msgstr "v2 Paralel Grubu"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Parallel Group (builders)"
+msgstr "v3 Paralel Grubu (oluşturucular)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Parallel (awaitAll)"
+msgstr "v3 Paralel (awaitAll)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:671
+msgid "Race Work"
+msgstr "Yarış İşi"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:673
+msgid ""
+"Use ``awaitAny(...)`` when several child commands should start and the "
+"parent should continue after the first one finishes. The remaining commands "
+"are canceled."
+msgstr ""
+"Birkaç alt komut başlamalı ve üst komut ilk biten komuttan sonra devam "
+"etmeliyse ``awaitAny(...)`` kullanın. Kalan komutlar iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v2 Race Group"
+msgstr "v2 Yarış Grubu"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Race (builders)"
+msgstr "v3 Yarış (oluşturucular)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:0
+msgid "v3 Race (awaitAny)"
+msgstr "v3 Yarış (awaitAny)"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:715
+msgid ""
+"For simple race groups, ``Command.race(...)`` is also available. Use "
+"explicit coroutine logic when the next step depends on which condition won "
+"or when you need additional fallback behavior."
+msgstr ""
+"Basit yarış grupları için ``Command.race(...)`` da kullanılabilir. Sonraki "
+"adım hangi koşulun kazandığına bağlıysa veya ek yedek davranışa ihtiyacınız "
+"varsa açık coroutine mantığı kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:718
+msgid "Proxy Commands And Smart Requirements"
+msgstr "Proxy Komutları ve Akıllı Gereksinimler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:720
+msgid ""
+"In v2, teams often used proxy commands or schedule-command patterns to avoid"
+" a composition inheriting requirements too early. For example, a large "
+"autonomous command might not want to require the elevator for the full "
+"routine if the elevator is only used near the end."
+msgstr ""
+"v2'de takımlar, bir bileşimin gereksinimleri çok erken devralmasını önlemek "
+"için sıklıkla proxy komutları veya schedule-command kalıpları kullanıyordu. "
+"Örneğin büyük bir otonom komutu, asansör yalnızca sona doğru kullanılıyorsa "
+"tüm rutin boyunca asansörü gerektirmek istemeyebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:722
+msgid ""
+"In v3, this pattern is built into coroutine composition. A parent command "
+"can require no mechanisms and ``await()`` child commands as needed. The "
+"child command owns its requirements while it runs, and releases them when it"
+" completes. Child commands can also share requirements with their parents; "
+"the scheduler automatically detects the parent-child relationship and won't "
+"interrupt the parent. In v2, sharing requirements between parent and child "
+"commands would result in the child interrupting its parent."
+msgstr ""
+"v3'te bu kalıp coroutine bileşiminin içine yerleşiktir. Bir üst komut hiçbir"
+" mekanizma gerektirmeyebilir ve alt komutları gerektikçe ``await()`` "
+"edebilir. Alt komut çalışırken gereksinimlerine sahip olur ve "
+"tamamlandığında onları serbest bırakır. Alt komutlar gereksinimleri üst "
+"komutlarıyla da paylaşabilir; zamanlayıcı üst-alt ilişkisini otomatik olarak"
+" tespit eder ve üst komutu kesintiye uğratmaz. v2'de üst ve alt komutlar "
+"arasında gereksinim paylaşmak, alt komutun üst komutunu kesintiye "
+"uğratmasıyla sonuçlanırdı."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:759
+msgid ""
+"This is often the cleanest replacement for v2 proxy-heavy code. The "
+"requirements are local to the actions that actually use them, but the larger"
+" routine still cancels as a unit if one of its children is externally "
+"interrupted."
+msgstr ""
+"Bu, v2'deki yoğun proxy kullanan kodun çoğu zaman en temiz karşılığıdır. "
+"Gereksinimler onları gerçekten kullanan eylemlere yereldir, ancak alt "
+"komutlarından biri dışarıdan kesintiye uğratılırsa daha büyük rutin yine bir"
+" bütün olarak iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:762
+msgid "Triggers And Bindings"
+msgstr "Tetikleyiciler ve Bağlamalar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:764
+msgid ""
+"Most trigger bindings carry over by name or by intent: ``onTrue``, "
+"``onFalse``, ``whileTrue``, ``whileFalse``, and toggle bindings all exist in"
+" v3. The important new idea is :doc:`scopes`: a binding created in the robot"
+" constructor is global and will always be active; a binding created while an"
+" OpMode is running is only active while that OpMode is selected on the "
+"driverstation, and will be deleted when the OpMode changes; and a binding "
+"created inside a running command is removed when that command exits, and any"
+" command attached to that binding is canceled."
+msgstr ""
+"Tetikleyici bağlamalarının çoğu adıyla veya niyetiyle aktarılır: ``onTrue``,"
+" ``onFalse``, ``whileTrue``, ``whileFalse`` ve aç/kapa bağlamalarının hepsi "
+"v3'te vardır. Önemli yeni fikir :doc:`scopes`'tır: robot yapıcısında "
+"oluşturulan bir bağlama globaldir ve her zaman etkindir; bir OpMode "
+"çalışırken oluşturulan bağlama yalnızca o OpMode sürücü istasyonunda "
+"seçiliyken etkindir ve OpMode değiştiğinde silinir; çalışan bir komutun "
+"içinde oluşturulan bağlama ise o komut çıktığında kaldırılır ve o bağlamaya "
+"bağlı her komut iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:781
+msgid ""
+"New in v3 are the ``retryWhileTrue`` and ``retryWhileFalse`` bindings. A "
+"retry binding restarts its command if the command finishes while the trigger"
+" signal is still active, unlike ``whileTrue`` or ``whileFalse`` which will "
+"not restart the command if it finishes or is interrupted before the trigger "
+"condition changes. They act similarly to a v2-style "
+"``whileTrue(command.repeatedly())`` binding."
+msgstr ""
+"v3'te yeni olan ``retryWhileTrue`` ve ``retryWhileFalse`` bağlamalarıdır. "
+"Yeniden deneme bağlaması, tetikleyici sinyali hâlâ etkinken komut biterse "
+"komutunu yeniden başlatır; bu, tetikleyici koşulu değişmeden önce komut "
+"biterse veya kesintiye uğrarsa komutu yeniden başlatmayan ``whileTrue`` veya"
+" ``whileFalse``'tan farklıdır. v2 tarzı bir "
+"``whileTrue(command.repeatedly())`` bağlamasına benzer davranırlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:784
+msgid "Cancellation And Interruption"
+msgstr "İptal ve Kesinti"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:786
+msgid ""
+"The same cancellation and interruption concepts carry over from v2 in v3: "
+"cancellation means the command was stopped before its natural completion; "
+"interruption is a particular kind of cancellation specifically caused by "
+"another command taking ownership of a required mechanism, rather than being "
+"canceled by a trigger binding or a manual call to the scheduler's "
+"``cancel()`` method."
+msgstr ""
+"Aynı iptal ve kesinti kavramları v2'den v3'e aktarılır: iptal, komutun doğal"
+" tamamlanmasından önce durdurulduğu anlamına gelir; kesinti ise bir "
+"tetikleyici bağlaması veya zamanlayıcının ``cancel()`` yöntemine elle "
+"yapılan bir çağrı yerine, özellikle başka bir komutun gerekli bir "
+"mekanizmanın sahipliğini almasından kaynaklanan özel bir iptal türüdür."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:788
+msgid ""
+"Use ``whenCanceled(...)`` for cleanup that must happen when a command is "
+"canceled. Note that this runs regardless of *why* the command was canceled."
+msgstr ""
+"Bir komut iptal edildiğinde yapılması gereken temizlik için "
+"``whenCanceled(...)`` kullanın. Bunun, komutun *neden* iptal edildiğinden "
+"bağımsız olarak çalıştığını unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:801
+msgid ""
+"Do not put long loops in cancellation cleanup. Cancellation cleanup should "
+"be short and single-shot: stop a motor, clear a flag, or close a resource."
+msgstr ""
+"İptal temizliğine uzun döngüler koymayın. İptal temizliği kısa ve tek "
+"seferlik olmalıdır: bir motoru durdurun, bir bayrağı temizleyin veya bir "
+"kaynağı kapatın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:803
+msgid ""
+"Scheduler telemetry reports these cases separately. A command that finishes "
+"normally emits ``Completed``. A command that is interrupted emits "
+"``Interrupted`` followed by ``Canceled``. A command that throws emits "
+"``CompletedWithError`` and the exception still propagates, bubbling up to "
+"the scheduler ``run()`` call and crashing the robot program; the WPILib "
+"framework will print the exception and its stacktrace to the driver station "
+"console for operators to see and debug the program."
+msgstr ""
+"Zamanlayıcı telemetrisi bu durumları ayrı ayrı raporlar. Normal şekilde "
+"biten bir komut ``Completed`` yayınlar. Kesintiye uğratılan bir komut "
+"``Interrupted`` ve ardından ``Canceled`` yayınlar. İstisna fırlatan bir "
+"komut ``CompletedWithError`` yayınlar ve istisna yine de yayılarak "
+"zamanlayıcının ``run()`` çağrısına kadar yükselir ve robot programını "
+"çökertir; WPILib çerçevesi, operatörlerin görüp programda hata "
+"ayıklayabilmesi için istisnayı ve yığın izini sürücü istasyonu konsoluna "
+"yazdırır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:806
+msgid "Common Migration Recipes"
+msgstr "Yaygın Geçiş Tarifleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:809
+msgid "Default Drive Command"
+msgstr "Varsayılan Sürüş Komutu"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:841
+msgid "Timed Command"
+msgstr "Zamanlı Komut"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:873
+msgid "For a timeout around an existing command, use ``withTimeout(...)``:"
+msgstr ""
+"Mevcut bir komutun etrafına zaman aşımı eklemek için ``withTimeout(...)`` "
+"kullanın:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:881
+msgid "Conditional Wait With Fallback"
+msgstr "Yedekli Koşullu Bekleme"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:883
+msgid ""
+"The coroutine ``waitUntil`` method takes an optional timeout parameter so "
+"the wait doesn't last forever. For example, an elevator may be jammed if it "
+"doesn't reach a set position within the expected timeframe."
+msgstr ""
+"Coroutine ``waitUntil`` yöntemi, beklemenin sonsuza kadar sürmemesi için "
+"isteğe bağlı bir zaman aşımı parametresi alır. Örneğin bir asansör beklenen "
+"süre içinde belirlenen konuma ulaşmazsa sıkışmış olabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:902
+msgid "What Not To Carry Over"
+msgstr "Neler Aktarılmamalı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:904
+msgid "Avoid mechanically recreating v2 structure when migrating to v3:"
+msgstr ""
+"v3'e geçerken v2 yapısını mekanik olarak yeniden oluşturmaktan kaçının:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:906
+msgid ""
+"Do not write command classes by default just to preserve lifecycle-method "
+"shape. Use mechanism factory methods unless a class genuinely makes the code"
+" clearer."
+msgstr ""
+"Yalnızca yaşam döngüsü yöntemi biçimini korumak için varsayılan olarak komut"
+" sınıfları yazmayın. Bir sınıf kodu gerçekten daha anlaşılır yapmıyorsa "
+"mekanizma fabrika yöntemlerini kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:907
+msgid ""
+"Do not expose public motor controllers or actuator helpers and call them "
+"directly from unrelated code. Put hardware-changing behavior behind "
+"commands."
+msgstr ""
+"Public motor sürücüleri veya eyleyici yardımcıları açığa çıkarıp bunları "
+"ilgisiz koddan doğrudan çağırmayın. Donanımı değiştiren davranışı komutların"
+" arkasına koyun."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:908
+msgid ""
+"Do not use global trigger bindings for behavior that is only valid in one "
+"OpMode or during one command."
+msgstr ""
+"Yalnızca bir OpMode'da veya bir komut sırasında geçerli olan davranışlar "
+"için global tetikleyici bağlamaları kullanmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:909
+msgid ""
+"Do not treat ``fork()`` as fire-and-forget. Forked commands are children and"
+" are canceled when their parent exits."
+msgstr ""
+"``fork()``'u başlat ve unut (fire-and-forget) olarak ele almayın. Fork "
+"edilen komutlar alt komutlardır ve üst komutları çıktığında iptal edilirler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:910
+msgid ""
+"Do not use command groups everywhere by habit. For complex routines, "
+"coroutine logic is often clearer and can avoid owning mechanisms before they"
+" are needed."
+msgstr ""
+"Alışkanlıkla her yerde komut grupları kullanmayın. Karmaşık rutinler için "
+"coroutine mantığı çoğu zaman daha anlaşılırdır ve mekanizmalara ihtiyaç "
+"duyulmadan önce sahip olunmasını önleyebilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/migration-guide.rst:912
+msgid ""
+"The best migration usually keeps the same robot behavior, but changes the "
+"shape of the code: mechanisms own hardware, command factories describe safe "
+"actions, and larger routines coordinate those actions with ``fork()``, "
+"``await()``, ``awaitAll()``, and ``awaitAny()``."
+msgstr ""
+"En iyi geçiş genellikle aynı robot davranışını korur, ancak kodun biçimini "
+"değiştirir: mekanizmalar donanıma sahip olur, komut fabrikaları güvenli "
+"eylemleri tanımlar ve daha büyük rutinler bu eylemleri ``fork()``, "
+"``await()``, ``awaitAll()`` ve ``awaitAny()`` ile koordine eder."

@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2022-02-28 04:13+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -88,9 +89,82 @@ msgstr ""
 "çalıştırılırken (``Timer.getFPGATimestamp()`` tarafıdan döndürülen zaman "
 "bilgisiyle aynı) FPGA zaman bilgisi kullanılmaktadır."
 
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:13
+msgid ""
+"For more information on the details of the data log file format, see the "
+"`WPILib Data Log File Format Specification "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/doc/datalog.adoc>`__."
+msgstr ""
+"Veri log dosyası biçiminin ayrıntıları hakkında daha fazla bilgi için "
+"`WPILib Data Log File Format Specification "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/doc/datalog.adoc>`__'na"
+" bakın."
+
 #: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:16
 msgid "Standard Data Logging using DataLogManager"
 msgstr "DataLogManager ile Standart Veri Kaydı"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:18
+msgid ""
+"The ``DataLogManager`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`) provides a centralized"
+" data log that provides automatic data log file management.  It "
+"automatically cleans up old files when disk space is low and renames the "
+"file based either on current date/time or (if available) competition match "
+"number.  The data file will be saved to a USB flash drive in a folder called"
+" ``logs`` if one is attached, or to ``/home/lvuser/logs`` otherwise."
+msgstr ""
+"``DataLogManager`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`), otomatik veri log "
+"dosyası yönetimi sağlayan merkezi bir veri log'u sunar. Disk alanı "
+"azaldığında eski dosyaları otomatik olarak temizler ve dosyayı mevcut "
+"tarih/saate veya (varsa) yarışma maç numarasına göre yeniden adlandırır. "
+"Veri dosyası, takılıysa bir USB flash bellekte ``logs`` adlı bir klasöre, "
+"değilse ``/home/lvuser/logs`` konumuna kaydedilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:20
+msgid ""
+"USB flash drives need to be formatted as FAT32 to work with the roboRIO.  "
+"NTFS or exFAT formatted drives will not work. Flash drives of 32GB or "
+"smaller are recommended, as Windows doesn't format drives larger than 32GB "
+"with FAT32."
+msgstr ""
+"USB flash belleklerin roboRIO ile çalışması için FAT32 olarak "
+"biçimlendirilmesi gerekir. NTFS veya exFAT biçimli sürücüler çalışmaz. "
+"Windows 32GB'tan büyük sürücüleri FAT32 ile biçimlendirmediğinden 32GB veya "
+"daha küçük flash bellekler önerilir."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:22
+msgid ""
+"Log files are initially named ``WPILib_TBD_{random}.wpilog`` until the DS "
+"connects.  After the DS connects, the log file is renamed to "
+"``WPILib_yyyyMMdd_HHmmss.wpilog`` (where the date/time is UTC).  If the "
+":term:`FMS` is connected and provides a match number, the log file is "
+"renamed to ``WPILib_yyyyMMdd_HHmmss_{event}_{match}.wpilog``."
+msgstr ""
+"Log dosyaları DS bağlanana kadar başlangıçta ``WPILib_TBD_{random}.wpilog`` "
+"olarak adlandırılır. DS bağlandıktan sonra log dosyası "
+"``WPILib_yyyyMMdd_HHmmss.wpilog`` (tarih/saat UTC) olarak yeniden "
+"adlandırılır. :term:`FMS` bağlıysa ve bir maç numarası sağlıyorsa log "
+"dosyası ``WPILib_yyyyMMdd_HHmmss_{event}_{match}.wpilog`` olarak yeniden "
+"adlandırılır."
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:24
+msgid ""
+"On startup, all existing log files where a DS has not been connected will be"
+" deleted.  If there is less than 50 MB of free space on the target storage, "
+"``WPILib_`` log files are deleted (oldest to newest) until there is 50 MB "
+"free OR there are 10 files remaining."
+msgstr ""
+"Başlangıçta, DS'nin bağlanmadığı tüm mevcut log dosyaları silinir. Hedef "
+"depolamada 50 MB'tan az boş alan varsa, 50 MB boş alan olana VEYA 10 dosya "
+"kalana kadar ``WPILib_`` log dosyaları (en eskiden en yeniye) silinir."
 
 #: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:26
 msgid ""
@@ -152,6 +226,24 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:99
 msgid "Custom Data Logging using DataLog"
 msgstr "DataLog ile Özel Veri Kaydı"
+
+#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:101
+msgid ""
+"The ``DataLog`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.datalog/org/wpilib/datalog/DataLog.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1log_1_1_data_log.html>`__,"
+" :external:py:class:`Python <wpilog.DataLog>`) and its associated LogEntry "
+"classes (e.g. ``BooleanLogEntry``, ``DoubleLogEntry``, etc) provides low-"
+"level access for writing data logs."
+msgstr ""
+"``DataLog`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.datalog/org/wpilib/datalog/DataLog.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1log_1_1_data_log.html>`__,"
+" :external:py:class:`Python <wpilog.DataLog>`) ve ilişkili LogEntry "
+"sınıfları (ör. ``BooleanLogEntry``, ``DoubleLogEntry`` vb.) veri log'ları "
+"yazmak için düşük düzeyli erişim sağlar."
 
 #: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:103
 msgid ""

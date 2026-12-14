@@ -3,16 +3,610 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Lal Serdaroğlu, 2023
+# Mayra Şengel, 2023
+# Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2023-10-29 04:08+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:2
+msgid "Creating your Test Drivetrain Program (Java/C++/Python)"
+msgstr "Test Drivetrain Programınızı Oluşturma (Java/C++/Python)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:4
+msgid ""
+"Once everything is installed, we're ready to create a robot program.  WPILib"
+" comes with several templates for robot programs.  Use of these templates is"
+" highly recommended for new users; however, advanced users are free to write"
+" their own robot code from scratch. This article walks through creating a "
+"project from one of the provided examples which has some code already "
+"written to drive a basic robot."
+msgstr ""
+"Her şey kurulduktan sonra bir robot programı oluşturmaya hazırız. WPILib, "
+"robot programları için çeşitli şablonlarla birlikte gelir. Bu şablonların "
+"kullanımı yeni kullanıcılar için şiddetle tavsiye edilir; ancak, ileri düzey"
+" kullanıcılar kendi robot kodlarını sıfırdan yazmakta özgürdür. Bu makale, "
+"temel bir robotu sürmek için önceden yazılmış bazı kodlara sahip olan "
+"örneklerden birinden bir proje oluşturmayı açıklamaktadır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:6
+msgid ":ref:`create_java_cpp_project`"
+msgstr ":ref:`create_java_cpp_project`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:7
+msgid ":ref:`create_python_project`"
+msgstr ":ref:`create_python_project`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:9
+msgid ""
+"This guide includes code examples that involve vendor hardware for the "
+"convenience of the user. In this document, :term:`PWM` refers to the motor "
+"controller included in the KOP. The CTRE tab references the Talon FX motor "
+"controller (Falcon 500 motor), but usage is similar for TalonSRX and "
+"VictorSPX. The REV tab references the CAN SPARK MAX controlling a brushless "
+"motor, but it's similar for brushed motor. There is an assumption that the "
+"user has already installed the required :doc:`vendordeps "
+"</docs/software/vscode-overview/3rd-party-libraries>` and configured the "
+"device(s) (update firmware, assign CAN IDs, etc.) according to the "
+"manufacturer documentation (`CTRE <https://docs.ctr-electronics.com/>`__ / "
+"`REV <https://docs.revrobotics.com/brushless/spark-max/gs>`__)."
+msgstr ""
+"Bu kılavuz, kullanıcıya kolaylık sağlamak amacıyla üretici donanımlarını "
+"içeren kod örnekleri barındırır. Bu dokümanda :term:`PWM`, KOP'ta bulunan "
+"motor sürücüsünü ifade eder. CTRE sekmesi Talon FX motor sürücüsünü (Falcon "
+"500 motor) ele alır, ancak TalonSRX ve VictorSPX için kullanım benzerdir. "
+"REV sekmesi fırçasız bir motoru kontrol eden CAN SPARK MAX'i ele alır, ancak"
+" fırçalı motor için de benzerdir. Kullanıcının gerekli :doc:`vendordeps "
+"</docs/software/vscode-overview/3rd-party-libraries>` kütüphanelerini zaten "
+"kurduğu ve cihaz(lar)ı üretici dokümantasyonuna göre yapılandırdığı (donanım"
+" yazılımını güncelleme, CAN ID atama vb.) varsayılmaktadır (`CTRE "
+"<https://docs.ctr-electronics.com/>`__ / `REV "
+"<https://docs.revrobotics.com/brushless/spark-max/gs>`__)."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:14
+msgid "Creating a New WPILib Project (Java/C++)"
+msgstr "Yeni Bir WPILib Projesi Oluşturma (Java/C++)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:16
+msgid ""
+"In Visual Studio Code, click the WPILib logo in the top right to launch the "
+"WPILib Command Palette. Select :guilabel:`Create a new project`:"
+msgstr ""
+"Visual Studio Code'da WPILib Komut Paletini açmak için sağ üstteki WPILib "
+"logosuna tıklayın. :guilabel:`Create a new project` seçeneğini seçin:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:18
+msgid "Choose \"WPILib: Create a new project\"."
+msgstr "\"WPILib: Create a new project\" seçeneğini seçin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:21
+msgid "This will bring up the \"WPILib New Project Creator\""
+msgstr "Bu, \"WPILib New Project Creator\" penceresini açacaktır"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:23
+msgid "The project type selector of the WPILib New Project Creator"
+msgstr "WPILib New Project Creator'ın proje türü seçicisi"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:26
+msgid ""
+"The **Project Type** chooses between an empty template project, or a "
+":doc:`WPILib example project </docs/software/examples-tutorials/wpilib-"
+"examples>`. For this example, select :guilabel:`Example` and then choose "
+":guilabel:`Next`."
+msgstr ""
+"**Project Type** (Proje Türü), boş bir şablon proje ile bir :doc:`WPILib "
+"örnek projesi </docs/software/examples-tutorials/wpilib-examples>` arasında "
+"seçim yapar. Bu örnek için :guilabel:`Example` seçeneğini seçin ve ardından "
+":guilabel:`Next` düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:28
+msgid "This will bring up the language and base selection window."
+msgstr "Bu, dil ve taban seçimi penceresini açacaktır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:30
+msgid "The language and base page of the WPILib New Project Creator"
+msgstr "WPILib New Project Creator'ın dil ve taban sayfası"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:33
+msgid ""
+"**Language**: This is the language (C++ or Java) that will be used for this "
+"project."
+msgstr "**Language**: Bu proje için kullanılacak dildir (C++ veya Java)."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:34
+msgid ""
+"**Project Base**: This box is used to select the base class or example to "
+"generate the project from. For this example, select **Getting Started**"
+msgstr ""
+"**Project Base**: Bu kutu, projenin oluşturulacağı temel sınıfı veya örneği "
+"seçmek için kullanılır. Bu örnek için **Getting Started** seçin"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:36
+msgid "After making the selections, click :guilabel:`Next`."
+msgstr "Seçimleri yaptıktan sonra :guilabel:`Next` düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:38
+msgid "This will bring up the Project and Configuration window."
+msgstr "Bu, Proje ve Yapılandırma penceresini açacaktır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:40
+msgid "The project and configuration page of the WPILib New Project Creator"
+msgstr "WPILib New Project Creator'ın proje ve yapılandırma sayfası"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:43
+msgid ""
+"**Base Folder**: This determines the folder in which the robot project will "
+"be located."
+msgstr "**Base Folder**: Robot projesinin bulunacağı klasörü belirler."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:44
+msgid ""
+"**Project Name**: The name of the robot project.  This also specifies the "
+"name that the project folder will be given if the Create New Folder box is "
+"checked."
+msgstr ""
+"**Project Name**: Robot projesinin adı. Create New Folder kutusu işaretliyse"
+" proje klasörüne verilecek adı da belirtir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:45
+msgid ""
+"**Create a New Folder**: If this is checked, a new folder will be created to"
+" hold the project within the previously-specified folder.  If it is *not* "
+"checked, the project will be located directly in the previously-specified "
+"folder.  An error will be thrown if the folder is not empty and this is not "
+"checked."
+msgstr ""
+"**Create a New Folder**: Bu işaretliyse, önceden belirtilen klasör içinde "
+"projeyi barındıracak yeni bir klasör oluşturulur. İşaretli *değilse* proje "
+"doğrudan önceden belirtilen klasöre yerleştirilir. Klasör boş değilse ve bu "
+"seçenek işaretli değilse hata verilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:46
+msgid ""
+"**Team Number**: The team number for the project, which will be used for "
+"package names within the project and to locate the robot when deploying "
+"code."
+msgstr ""
+"**Team Number**: Proje içindeki paket adlarında ve kod yüklenirken robotu "
+"bulmak için kullanılacak takım numarası."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:47
+msgid ""
+"**Enable Desktop Support**: Enables unit test and simulation support (see "
+":doc:`/docs/software/wpilib-tools/robot-simulation/introduction`). While "
+"WPILib supports this, third party software libraries may not. If libraries "
+"do not support desktop, then your code may not compile or may crash. It "
+"should be left unchecked unless unit testing or simulation is needed and all"
+" libraries support it. For this example, do not check this box."
+msgstr ""
+"**Enable Desktop Support** (Masaüstü Desteğini Etkinleştir): Birim testi ve "
+"simülasyon desteğini etkinleştirir (bkz. :doc:`/docs/software/wpilib-"
+"tools/robot-simulation/introduction`). WPILib bunu desteklese de üçüncü "
+"taraf yazılım kütüphaneleri desteklemeyebilir. Kütüphaneler masaüstünü "
+"desteklemiyorsa kodunuz derlenmeyebilir veya çökebilir. Birim testi veya "
+"simülasyon gerekmedikçe ve tüm kütüphaneler bunu desteklemedikçe "
+"işaretlenmemelidir. Bu örnek için bu kutuyu işaretlemeyin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:49
+msgid ""
+"Creating projects on OneDrive is not supported as OneDrive's caching "
+"interferes with the build system. Some Windows installations put the "
+"Documents and Desktop folders on OneDrive by default."
+msgstr ""
+"OneDrive'ın önbelleklemesi derleme sistemiyle çakıştığı için OneDrive "
+"üzerinde proje oluşturmak desteklenmez. Bazı Windows kurulumları Belgeler ve"
+" Masaüstü klasörlerini varsayılan olarak OneDrive'a koyar."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:51
+msgid "Once all the above have been configured, click :guilabel:`Next`."
+msgstr ""
+"Yukarıdakilerin tümü yapılandırıldıktan sonra :guilabel:`Next` düğmesine "
+"tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:53
+msgid "This will bring up the Review and Create window."
+msgstr "Bu, Gözden Geçir ve Oluştur penceresini açacaktır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:55
+msgid "The review and create page of the WPILib New Project Creator"
+msgstr "WPILib New Project Creator'ın gözden geçirme ve oluşturma sayfası"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:58
+msgid ""
+"Double check all the settings and click :guilabel:`Create Project`. If "
+"anything is not correct, click :guilabel:`Back` and make the necessary "
+"corrections."
+msgstr ""
+"Tüm ayarları iki kez kontrol edin ve :guilabel:`Create Project` düğmesine "
+"tıklayın. Herhangi bir şey doğru değilse :guilabel:`Back` düğmesine tıklayın"
+" ve gerekli düzeltmeleri yapın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:60
+msgid ""
+"Any errors in project generation will appear in the bottom right-hand corner"
+" of the screen."
+msgstr ""
+"Proje oluşturmadaki herhangi bir hata, ekranın sağ alt köşesinde "
+"görünecektir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:63
+msgid "Opening The New Project"
+msgstr "Yeni Projeyi Açmak"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:65
+msgid "Open Project Dialog in VS Code"
+msgstr "VS Code'da Proje Açma iletişim kutusu"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:68
+msgid ""
+"After successfully creating your project, VS Code will give the option of "
+"opening the project as shown above. We can choose to do that now or later by"
+" typing :kbd:`Ctrl+K` then :kbd:`Ctrl+O` (or just :kbd:`Command+O` on macOS)"
+" and select the folder where we saved our project."
+msgstr ""
+"Projenizi başarıyla oluşturduktan sonra VS Code, projeyi yukarıda "
+"gösterildiği gibi açma seçeneği sunacaktır. Bunu şimdi veya daha sonra "
+":kbd:`Ctrl+K` ve ardından :kbd:`Ctrl+O` (veya sadece macOS'ta "
+":kbd:`Command+O`) yazarak ve projemizi kaydettiğimiz klasörü seçerek yapmayı"
+" seçebiliriz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:70
+msgid "Trusted Workspace dialog in VS Code."
+msgstr ""
+"VS Code'da Trusted Workspace (Güvenilir Çalışma Alanı) iletişim kutusu."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:73
+msgid "Click :guilabel:`Yes I trust the authors`."
+msgstr ":guilabel:`Yes I trust the authors` seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:75
+msgid ""
+"Once opened we will see the project hierarchy on the left. Double clicking "
+"on the file will open that file in the editor."
+msgstr ""
+"Açıldıktan sonra solda proje hiyerarşisini göreceğiz. Dosyaya çift tıklamak "
+"o dosyayı düzenleyicide açacaktır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:77
+msgid "The robot.java code shown after opening a new project."
+msgstr "Yeni bir proje açıldıktan sonra gösterilen robot.java kodu."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:81
+msgid "C++ Configurations (C++ Only)"
+msgstr "C++ Yapılandırmaları (Yalnızca C++)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:83
+msgid ""
+"For C++ projects, there is one more step to set up IntelliSense.  Whenever "
+"we open a project, we should get a pop-up in the bottom right corner asking "
+"to refresh C++ configurations.  Click \"Yes\" to set up IntelliSense."
+msgstr ""
+"C++ projelerinde IntelliSense'i kurmak için bir adım daha vardır. Bir "
+"projeyi her açtığımızda sağ alt köşede C++ yapılandırmalarını yenilemeyi "
+"soran bir açılır pencere görmeliyiz. IntelliSense'i kurmak için \"Yes\" "
+"seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:85
+msgid "You must choose \"Yes\" to refresh the C++ configurations."
+msgstr "C++ yapılandırmalarını yenilemek için \"Yes\" seçeneğini seçmelisiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:91
+msgid "Creating a New WPILib Project (Python)"
+msgstr "Yeni Bir WPILib Projesi Oluşturma (Python)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:93
+msgid ""
+"Running the ``robotpy init`` command will initialize a new robot project:"
+msgstr ""
+"``robotpy init`` komutunu çalıştırmak yeni bir robot projesi başlatır:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:121
+msgid ""
+"This will create a ``robot.py`` and ``pyproject.toml`` file, but will not "
+"overwrite an existing file."
+msgstr ""
+"Bu, bir ``robot.py`` ve ``pyproject.toml`` dosyası oluşturur, ancak mevcut "
+"bir dosyanın üzerine yazmaz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:123
+msgid ""
+"The ``pyproject.toml`` file contains the requirements for your project, "
+"which are downloaded and installed via the ``robotpy sync`` command."
+msgstr ""
+"``pyproject.toml`` dosyası, projenizin gereksinimlerini içerir; bunlar "
+"``robotpy sync`` komutuyla indirilir ve kurulur."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:124
+msgid "The ``robot.py`` file is where you will put your Robot class."
+msgstr "``robot.py`` dosyası, Robot sınıfınızı yazacağınız yerdir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:126
+msgid ""
+":ref:`docs/zero-to-robot/step-2/python-setup:Download RobotPy for "
+"Systemcore`"
+msgstr ""
+":ref:`docs/zero-to-robot/step-2/python-setup:Download RobotPy for "
+"Systemcore`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:130
+msgid "Basic Drivetrain example"
+msgstr "Temel Drivetrain örneği"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:132
+msgid ""
+"First, here is what simple code can look like for a Drivetrain with PWM "
+"controlled motors (such as SparkMax)."
+msgstr ""
+"İlk olarak, PWM ile kontrol edilen motorlara (SparkMax gibi) sahip bir "
+"drivetrain için basit bir kodun nasıl görünebileceği aşağıdadır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:134
+msgid ""
+"the Python example below is from "
+"`<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/GettingStarted>`__"
+msgstr ""
+"aşağıdaki Python örneği "
+"`<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/GettingStarted>`__"
+" adresinden alınmıştır"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:150
+msgid "Now let's look at various parts of the code."
+msgstr "Şimdi kodun çeşitli bölümlerine bakalım."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:153
+msgid "Imports/Includes"
+msgstr "Imports/Includes (İçe Aktarmalar)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "PWM"
+msgstr "PWM"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "Python"
+msgstr "Python"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "CTRE-Phoenix6"
+msgstr "CTRE-Phoenix6"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "REV"
+msgstr "REV"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "CTRE-Phoenix5"
+msgstr "CTRE-Phoenix5"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:279
+msgid ""
+"Our code needs to reference the components of WPILib that are used. In C++ "
+"this is accomplished using ``#include`` statements; in Java and Python it is"
+" done with ``import`` statements. The program references classes for "
+"``Gamepad`` (for driving), ``PWMSparkMax`` / ``TalonFX`` / ``CANSparkMax`` /"
+" ``WPI_TalonSRX`` (for controlling motors), ``TimedRobot`` (the base class "
+"used for the example), ``Timer`` (used for autonomous), and "
+"``DifferentialDrive`` (for connecting the Gamepad to the motors)."
+msgstr ""
+"Kodumuzun, kullanılan WPILib bileşenlerine referans vermesi gerekir. C++'ta "
+"bu ``#include`` ifadeleriyle, Java ve Python'da ise ``import`` ifadeleriyle "
+"yapılır. Program; ``Gamepad`` (sürüş için), ``PWMSparkMax`` / ``TalonFX`` / "
+"``CANSparkMax`` / ``WPI_TalonSRX`` (motorları kontrol etmek için), "
+"``TimedRobot`` (örnekte kullanılan temel sınıf), ``Timer`` (otonom için "
+"kullanılır) ve ``DifferentialDrive`` (Gamepad'i motorlara bağlamak için) "
+"sınıflarına referans verir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:281
+msgid ""
+"The ``Gamepad`` class is used with the 2027 FIRST Driver station. If you are"
+" using the NI Driver station, you will need to use the "
+"``NiDsXboxController`` class instead."
+msgstr ""
+"``Gamepad`` sınıfı 2027 FIRST Driver Station ile kullanılır. NI Driver "
+"Station kullanıyorsanız bunun yerine ``NiDsXboxController`` sınıfını "
+"kullanmanız gerekir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:284
+msgid "Defining the variables for our sample robot"
+msgstr "Örnek robotumuz için değişkenleri tanımlama"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:464
+msgid ""
+"The sample robot in our examples will have an Xbox Controller (or other "
+"Gamepad) on USB port 0 for arcade drive and two motors on PWM ports 0 and 1 "
+"(Vendor examples use CAN with IDs 1 and 2). Here we create objects of type "
+"``DifferentialDrive`` (robotDrive), ``Gamepad`` (controller) and ``Timer`` "
+"(timer). This section of the code does three things:"
+msgstr ""
+"Örneklerimizdeki robot, arcade sürüş için USB port 0'da bir Xbox "
+"Controller'a (veya başka bir Gamepad'e) ve PWM port 0 ile 1'de iki motora "
+"sahip olacaktır (üretici örneklerinde ID'si 1 ve 2 olan CAN kullanılır). "
+"Burada ``DifferentialDrive`` (robotDrive), ``Gamepad`` (controller) ve "
+"``Timer`` (timer) türünde nesneler oluşturuyoruz. Kodun bu bölümü üç şey "
+"yapar:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+msgid "Defines the variables as members of our Robot class."
+msgstr "Değişkenleri Robot sınıfımızın üyeleri olarak tanımlar."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:467
+msgid "Initializes the variables."
+msgstr "Değişkenleri başlatır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:469
+msgid ""
+"The variable initializations for C++ are in the ``private`` section at the "
+"bottom of the program. This means they are private to the class (``Robot``)."
+msgstr ""
+"C++ için değişken tanımlamaları programın altındaki ``private`` "
+"bölümündedir. Bu, değişkenlerin sınıfa (``Robot``) özel olduğu anlamına "
+"gelir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:472
+msgid "Robot Initialization"
+msgstr "Robot Başlatma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:500
+msgid ""
+"The ``Robot`` constructor for our sample program inverts the right side of "
+"the drivetrain. Depending on your drive setup, you might need to invert the "
+"left side instead."
+msgstr ""
+"Örnek programımızdaki ``Robot`` yapıcısı, drivetrain'in sağ tarafını ters "
+"çevirir. Sürüş düzeninize bağlı olarak bunun yerine sol tarafı ters "
+"çevirmeniz gerekebilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:503
+msgid "Simple Autonomous Example"
+msgstr "Basit Otonom Örneği"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:522
+msgid ""
+"The ``AutonomousInit`` method is run once each time the robot transitions to"
+" autonomous from another mode. In this program, we restart the ``Timer`` in "
+"this method."
+msgstr ""
+"``AutonomousInit`` metodu, robot başka bir moddan otonoma her geçtiğinde bir"
+" kez çalışır. Bu programda ``Timer``'ı bu metotta yeniden başlatıyoruz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:524
+msgid ""
+"``AutonomousPeriodic`` is run once every period while the robot is in "
+"autonomous mode. In the ``TimedRobot`` class the period is a fixed time, "
+"which defaults to 20ms. In this example, the periodic code checks if the "
+"timer is less than 2 seconds and if so, drives forward at half speed using "
+"the ``ArcadeDrive`` method of the ``DifferentialDrive`` class. If more than "
+"2 seconds has elapsed, the code stops the robot drive."
+msgstr ""
+"Robot otonom moddayken ``AutonomousPeriodic``  her periyotta bir kez "
+"çalıştırılır. ``TimedRobot``  sınıfında periyot, varsayılan olarak 20 ms "
+"olan sabit bir zamandır. Bu örnekte, periyodik kod, zamanlayıcının 2 "
+"saniyeden az olup olmadığını kontrol eder ve öyleyse, ``DifferentialDrive`` "
+"sınıfının ``ArcadeDrive`` yöntemini kullanarak yarı hızda ilerler. 2 "
+"saniyeden fazla bir süre geçtiyse, kod robotun sürüşünü durdurur."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:527
+msgid "Joystick Control for Teleoperation"
+msgstr "Teleoperasyon için Joystick Kontrolü"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:546
+msgid ""
+"Like in Autonomous, the Teleop mode has a ``TeleopInit`` and "
+"``TeleopPeriodic`` function. In this example we don't have anything to do in"
+" ``TeleopInit``, it is provided for illustration purposes only. In "
+"``TeleopPeriodic``, the code uses the ``ArcadeDrive`` method to map the "
+"Y-axis of the left thumbstick of the ``Gamepad`` to forward/back motion of "
+"the drive motors and the X-axis to turning motion."
+msgstr ""
+"Otonomda olduğu gibi Teleop modunda da bir ``TeleopInit`` ve "
+"``TeleopPeriodic`` fonksiyonu bulunur. Bu örnekte ``TeleopInit`` içinde "
+"yapacak bir şeyimiz yok; yalnızca açıklama amacıyla verilmiştir. "
+"``TeleopPeriodic`` içinde kod, ``Gamepad``'in sol başparmak çubuğunun Y "
+"eksenini sürüş motorlarının ileri/geri hareketine, X eksenini ise dönüş "
+"hareketine eşlemek için ``ArcadeDrive`` metodunu kullanır."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:549
+msgid "Utility Mode"
+msgstr "Utility Modu"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:568
+msgid ""
+"Utility Mode is used for testing robot functionality or running other code "
+"that shouldn't be run in a match. Similar to ``TeleopInit``, the "
+"``UtilityInit`` and ``UtilityPeriodic`` methods are provided here for "
+"illustrative purposes only."
+msgstr ""
+"Utility Modu, robotun işlevselliğini test etmek veya bir maçta "
+"çalıştırılmaması gereken başka kodları çalıştırmak için kullanılır. "
+"``TeleopInit``'e benzer şekilde ``UtilityInit`` ve ``UtilityPeriodic`` "
+"metotları burada yalnızca açıklama amacıyla verilmiştir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:571
+msgid "Deploying the Project to a Robot"
+msgstr "Projeyi Robota Yükleme (Deploy)"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:0
+msgid "Java/C++"
+msgstr "Java/C++"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:577
+msgid ""
+"In Visual Studio Code, click the WPILib logo in the top right to launch the "
+"WPILib Command Palette. Select :guilabel:`Deploy Robot Code` to deploy the "
+"code to the robot."
+msgstr ""
+"Visual Studio Code'da WPILib Komut Paletini açmak için sağ üstteki WPILib "
+"logosuna tıklayın. Kodu robota yüklemek için :guilabel:`Deploy Robot Code` "
+"seçeneğini seçin."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:579
+msgid ""
+"The run button in VS Code's debug view is not used to run robot code. "
+"Instead, use the :guilabel:`Deploy Robot Code` command as described above. "
+"The debug view's run button is used for running and debugging code on the "
+"local machine in simulation, which is not applicable for robot code that "
+"runs on Systemcore."
+msgstr ""
+"VS Code'un hata ayıklama görünümündeki çalıştır düğmesi robot kodunu "
+"çalıştırmak için kullanılmaz. Bunun yerine yukarıda açıklandığı gibi "
+":guilabel:`Deploy Robot Code` komutunu kullanın. Hata ayıklama görünümünün "
+"çalıştır düğmesi, yerel makinede simülasyonda kod çalıştırmak ve hata "
+"ayıklamak için kullanılır; bu, Systemcore üzerinde çalışan robot kodu için "
+"geçerli değildir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:581
+msgid ""
+"For more detailed instructions, see :ref:`Deploy Java/C++ code "
+"<docs/software/vscode-overview/deploying-robot-code:Building and Deploying "
+"Robot Code>`."
+msgstr ""
+"Daha ayrıntılı talimatlar için :ref:`Java/C++ kodunu yükleme "
+"<docs/software/vscode-overview/deploying-robot-code:Building and Deploying "
+"Robot Code>` sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:585
+msgid ""
+"In the terminal, run the following command to deploy the code to the robot:"
+msgstr "Kodu robota yüklemek için terminalde aşağıdaki komutu çalıştırın:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:613
+msgid ""
+"For more detailed instructions, see :doc:`Deploy Python code "
+"</docs/software/python/subcommands/deploy>`."
+msgstr ""
+"Daha ayrıntılı talimatlar için :doc:`Python kodunu yükleme "
+"</docs/software/python/subcommands/deploy>` sayfasına bakın."

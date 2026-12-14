@@ -5,19 +5,18 @@
 # 
 # Translators:
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
-# Çağan Uslu, 2022
 # Bulut Coşkuner, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-11-03 16:30+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,9 +28,160 @@ msgstr ""
 msgid "Known Issues"
 msgstr "Bilinen Sorunlar"
 
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:6
+msgid ""
+"This article details known issues (and workarounds) for FIRST\\ |reg| "
+"Control System Software."
+msgstr ""
+"Bu makale FIRST\\ |reg| Kontrol Sistemi Yazılımına ilişkin bilinen sorunları"
+" (ve geçici çözümleri) ayrıntılı olarak açıklar."
+
 #: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:9
 msgid "Open Issues"
 msgstr "Açık sorunlar"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:12
+msgid "Unable to deploy on macOS when multiple VS Code versions are installed"
+msgstr ""
+"Birden fazla VS Code sürümü kurulu olduğunda macOS'ta yükleme yapılamıyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:14
+msgid ""
+"**Issue:** On macOS, having multiple installed copies of Visual Studio Code "
+"can cause deploy operations to fail because of `macOS local network privacy "
+"<https://developer.apple.com/documentation/technotes/tn3179-understanding-"
+"local-network-privacy>`__"
+msgstr ""
+"**Sorun:** macOS'ta birden fazla Visual Studio Code kopyasının kurulu "
+"olması, `macOS local network privacy "
+"<https://developer.apple.com/documentation/technotes/tn3179-understanding-"
+"local-network-privacy>`__ nedeniyle yükleme işlemlerinin başarısız olmasına "
+"yol açabilir"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:16
+msgid ""
+"**Workaround:** Open Settings -> Privacy and Security -> Local Network "
+"Access and ensure that all VS Code versions are allowed Local Network "
+"Access."
+msgstr ""
+"**Geçici çözüm:** Settings -> Privacy and Security -> Local Network Access'i"
+" açın ve tüm VS Code sürümlerine Yerel Ağ Erişimi izni verildiğinden emin "
+"olun."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:18
+msgid ""
+"If that doesn't work, you can run the following commands in a terminal and "
+"then reboot. This allows any program to access the robot's network."
+msgstr ""
+"Bu işe yaramazsa bir terminalde aşağıdaki komutları çalıştırıp yeniden "
+"başlatabilirsiniz. Bu, herhangi bir programın robotun ağına erişmesine izin "
+"verir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:25
+msgid ""
+"This also allows any program to access any network with the address in the "
+"range of ``10.x.x.x``, which may be undesirable if you connect to other "
+"networks in that range besides the robot's network. If you only access a "
+"robot with a single team number, you can substitute ``10.TE.AM.0/24`` "
+"(:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
+"configurations:TE.AM IP Address Notation>`). If you only access the robot's "
+"network over Ethernet or WiFi, you can only run the appropriate command."
+msgstr ""
+"Bu ayrıca herhangi bir programın ``10.x.x.x`` aralığındaki adrese sahip "
+"herhangi bir ağa erişmesine izin verir; robotun ağı dışında bu aralıktaki "
+"başka ağlara bağlanıyorsanız bu istenmeyen bir durum olabilir. Yalnızca tek "
+"bir takım numarasına sahip bir robota erişiyorsanız ``10.TE.AM.0/24`` "
+"(:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
+"configurations:TE.AM IP Address Notation>`) ile değiştirebilirsiniz. Robotun"
+" ağına yalnızca Ethernet veya WiFi üzerinden erişiyorsanız yalnızca uygun "
+"komutu çalıştırabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:28
+msgid "Driver Station randomly disabled"
+msgstr "Driver Station'ın rastgele devre dışı kalması"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:30
+msgid ""
+"**Issue:** The Driver Station contains safety mechanisms to protect against "
+"control issues. Some teams have seen this cause the robot to disable."
+msgstr ""
+"**Sorun:** Driver Station, kontrol sorunlarına karşı koruma sağlayan "
+"güvenlik mekanizmaları içerir. Bazı takımlar bunun robotun devre dışı "
+"kalmasına neden olduğunu görmüştür."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:32
+msgid ""
+"**Workaround:** There are multiple potential causes for tripping the safety "
+"mechanisms."
+msgstr ""
+"**Geçici çözüm:** Güvenlik mekanizmalarının tetiklenmesine sebep olan birden"
+" fazla neden bulunmaktadır."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:34
+msgid ""
+"The safety mechanisms will *not* disable the robot when connected to the "
+":term:`FMS`."
+msgstr ""
+"Güvenlik mekanizmaları :term:`FMS`'e bağlıyken robotu devre dışı *bırakmaz*."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:36
+msgid ""
+"Some teams have seen this happen only when the robot is operated wirelessly,"
+" but not when operated via USB or ethernet tether. Some potential "
+"mitigations:"
+msgstr ""
+"Bazı takımlar bu durumun yalnızca robotun kablosuz bir şekilde "
+"çalıştırıldığı durumlarda görüldüğü, ancak USB veya ethernet bağlantısı "
+"üzerinden çalıştırmalarda bir sorun olmadığını gözlemlemiştir. Aşağıda olası"
+" bazı geçici çözümler verilmiştir:"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:38
+msgid ""
+"Try relocating the robot radio to a better location (high in the robot and "
+"away from motors or large amounts of metal). Follow the `manufacturer's "
+"recommended mounting <https://frc-radio.vivid-hosting.net/getting-"
+"started/usage/mounting-your-radio>`__"
+msgstr ""
+"Robot radyosunu daha iyi bir konuma (robotun yüksek bir yerine, motorlardan "
+"ve büyük metal kütlelerinden uzağa) taşımayı deneyin. `Üreticinin önerdiği "
+"montaj şeklini <https://frc-radio.vivid-hosting.net/getting-"
+"started/usage/mounting-your-radio>`__ izleyin."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:39
+msgid ""
+":doc:`Measure your robot's bandwidth </docs/networking/networking-"
+"introduction/measuring-bandwidth-usage>` and ensure you have margin under "
+"the 7 Mbps bandwidth limit"
+msgstr ""
+":doc:`Robotunuzun bant genişliğini ölçün </docs/networking/networking-"
+"introduction/measuring-bandwidth-usage>` ve 7 Mbps bant genişliği sınırının "
+"altında yeterli pay bıraktığınızdan emin olun"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:40
+msgid ""
+"See if the Wi-Fi environment is congested using a tool like `WiFi Analyzer "
+"<https://apps.microsoft.com/detail/9NBLGGH33N0N?hl=en-US&gl=US>`__."
+msgstr ""
+"`WiFi Analyzer <https://apps.microsoft.com/detail/9NBLGGH33N0N?hl=en-"
+"US&gl=US>`__ gibi bir araçla Wi-Fi bölgesinin yoğun trafiğe sahip olup "
+"olmadığını kontrol ediniz."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:41
+msgid ""
+"Utilize the recommended :doc:`2 radio setup </docs/zero-to-"
+"robot/step-3/radio-programming>`. 1. Ensure the DS Radio is mounted high, "
+"away from interference and humans walking between the DS radio and the "
+"robot. 2. Use ethernet to connect the DS computer to the DS Radio"
+msgstr ""
+"Önerilen :doc:`2 radyolu kurulumu </docs/zero-to-robot/step-3/radio-"
+"programming>` kullanın. 1. DS Radyosunun yüksekte, parazitten uzakta ve DS "
+"radyosu ile robot arasından insanların geçmeyeceği bir yere monte "
+"edildiğinden emin olun. 2. DS bilgisayarını DS Radyosuna bağlamak için "
+"ethernet kullanın"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:44
+msgid "Update the Wi-Fi drivers for the DS computer."
+msgstr "DS bilgisayarı için Wi-Fi sürücülerini güncelleyiniz."
 
 #: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:46
 msgid ""
@@ -43,10 +193,101 @@ msgstr ""
 "sürücü istasyonunda çalışan yazılımlardan kaynaklandığını gözlemlemiştir. "
 "Aşağıda olası bazı geçici çözümler verilmiştir:"
 
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:48
+msgid "Reboot the driver station computer"
+msgstr "Driver station bilgisayarını yeniden başlatın"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:49
+msgid "Close software that is running in the background"
+msgstr "Arka planda çalışan yazılımları kapatınız"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:50
+msgid ""
+"Follow the :doc:`Driver Station Best Practices "
+"</docs/software/firstdriverstation/first-driver-station-best-practices>`"
+msgstr ""
+":doc:`Driver Station Best Practices "
+"</docs/software/firstdriverstation/first-driver-station-best-practices>`'nı "
+"izleyin"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:52
+msgid ""
+"While rare, this can be caused by robot code that oversaturates the "
+"Systemcore processor or network connection. If all other troubleshooting "
+"steps fail, you can try running with one of the WPILib example programs to "
+"see if the problem still occurs."
+msgstr ""
+"Nadir olsa da bu, Systemcore işlemcisini veya ağ bağlantısını aşırı doyuran "
+"robot kodundan kaynaklanabilir. Diğer tüm sorun giderme adımları başarısız "
+"olursa, sorunun hâlâ oluşup oluşmadığını görmek için WPILib örnek "
+"programlarından biriyle çalıştırmayı deneyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:54
+msgid ""
+"If you identify software that interferes with driver station, please open an"
+" issue at https://github.com/wpilibsuite/FirstDriverStation-Public/issues"
+msgstr ""
+"Sürücü istasyonunu etkileyen bir yazılım tespit ederseniz lütfen "
+"https://github.com/wpilibsuite/FirstDriverStation-Public/issues adresinde "
+"bir issue açın"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:57
+msgid "Simulation crashes on Mac after updating WPILib"
+msgstr "WPILib'i güncelledikten sonra Mac'te simülasyon çöküyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:59
+msgid ""
+"**Issue:** On macOS, after updating the project to use a newer version of "
+"WPILib, running simulation immediately crashes without the GUI appearing."
+msgstr ""
+"**Sorun:** macOS'te, projeyi WPILib'in daha yeni bir sürümünü kullanacak "
+"şekilde güncelledikten sonra simülasyon çalıştırıldığında arayüz görünmeden "
+"hemen çöküyor."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:61
+msgid ""
+"**Workaround:** In VS Code, run WPILib | Run a command in Gradle, ``clean``."
+" Alternatively, run ``./gradlew clean`` in the terminal or delete the build "
+"directory."
+msgstr ""
+"**Geçici Çözüm:** VS Code'da WPILib | Run a command in Gradle komutunu "
+"çalıştırıp ``clean`` girin. Alternatif olarak terminalde ``./gradlew clean``"
+" çalıştırın veya build dizinini silin."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:64
+msgid "Invalid build due to missing GradleRIO"
+msgstr "Eksik GradleRIO yüzünden geçersiz derleme"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:66
+msgid ""
+"**Issue:** Rarely, a user's Gradle cache will get broken and they will get "
+"shown errors similar to the following:"
+msgstr ""
+"**Sorun:** Nadiren bir kullanıcının Gradle önbelleği bozulup aşağıdakilere "
+"benzer hatalar göstermeye başlayabilmektedir:"
+
 #: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:72
 #: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:81
 msgid "**Workaround:**"
 msgstr "**Geçici Çözüm:**"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:74
+msgid ""
+"Delete your Gradle cache located under ``~$USER_HOME/.gradle``. Windows "
+"machines may need to enable the ability to `view hidden files "
+"<https://support.microsoft.com/en-us/windows/view-hidden-files-and-folders-"
+"in-windows-10-97fbc472-c603-9d90-91d0-1166d1d9f4b5>`__. This issue has only "
+"shown up on Windows so far. Please `report "
+"<https://github.com/wpilibsuite/wpilib-docs/issues/new>`__ this issue if you"
+" get it on an alternative OS."
+msgstr ""
+"``~$USER_HOME/.gradle`` altında bulunan Gradle önbelleğinizi silin. Windows "
+"makinelerde `view hidden files <https://support.microsoft.com/en-"
+"us/windows/view-hidden-files-and-folders-in-"
+"windows-10-97fbc472-c603-9d90-91d0-1166d1d9f4b5>`__ özelliğini "
+"etkinleştirmek gerekebilir. Bu sorun şu ana kadar yalnızca Windows'ta "
+"görülmüştür. Başka bir işletim sisteminde karşılaşırsanız lütfen bu sorunu "
+"`report <https://github.com/wpilibsuite/wpilib-docs/issues/new>`__."
 
 #: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:77
 msgid "C++ Intellisense - Files Open on Launch Don't Work Properly"
@@ -99,3 +340,111 @@ msgid ""
 msgstr ""
 "Ana cpp dosyasını açın (bir başlık dosyası değil). Intellisense şimdi "
 "çalışıyor olmalı"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:91
+msgid "Issues with WPILib Dashboards and Simulation on Windows N Editions"
+msgstr ""
+"Windows N Sürümlerinde WPILib Dashboard'ları ve Simülasyonla İlgili Sorunlar"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:93
+msgid ""
+"**Issue:** WPILib code using CSCore (dashboards and simulated robot code) "
+"will have issues on Education N editions of Windows."
+msgstr ""
+"**Sorun:** CSCore kullanan WPILib kodu (dashboard'lar ve simüle edilmiş "
+"robot kodu), Windows'un Education N sürümlerinde sorun yaşar."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:95
+msgid "Shuffleboard will run, but not load cameras"
+msgstr "Shuffleboard çalışır ancak kameraları yüklemez"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:96
+msgid "SmartDashboard will crash on start-up"
+msgstr "SmartDashboard başlangıçta çöküyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:97
+msgid "Robot Simulation will crash on start-up"
+msgstr "Robot Simülasyonu başlangıçta çöker"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:99
+msgid ""
+"**Solution:** Install the `Media Feature Pack "
+"<https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-"
+"windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a>`__"
+msgstr ""
+"**Çözüm:** `Medya Özellik Paketini <https://support.microsoft.com/en-"
+"us/topic/media-feature-pack-list-for-windows-n-"
+"editions-c1c6fffa-d052-8338-7a79-a4bb980a700a>`__ yükleyiniz."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:102
+msgid "Fixed in WPILib 2027.0.0-alpha-2"
+msgstr "WPILib 2027.0.0-alpha-2'de düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:105
+msgid "I2C numbering backwards"
+msgstr "I2C numaralandırması ters"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:107
+msgid ""
+"The I2C numbering in WPILib is backwards from what the labels are on "
+"Systemcore. This will be fixed in Alpha 2 and later releases."
+msgstr ""
+"WPILib'deki I2C numaralandırması Systemcore'daki etiketlerin tersidir. Bu, "
+"Alpha 2 ve sonraki sürümlerde düzeltilecektir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:110
+msgid "DutyCycle.getOutput crashes"
+msgstr "DutyCycle.getOutput çöküyor"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:112
+msgid ""
+"Attempting to call DutyCycle.getOutput() or DutyCycleEncoder.get() without "
+"calling setAssumedFrequency() will crash. This is because currently the HW "
+"does not report frequency, which doesn't allow us to compute a percentage "
+"output. This also means getFrequency() also will fail."
+msgstr ""
+"setAssumedFrequency() çağrılmadan DutyCycle.getOutput() veya "
+"DutyCycleEncoder.get() çağrılmaya çalışılırsa çöker. Bunun nedeni donanımın "
+"şu anda frekans bildirmemesi ve bu yüzden yüzde çıkış hesaplayamamamızdır. "
+"Bu, getFrequency()'nin de başarısız olacağı anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:114
+msgid ""
+"Use DutyCycle.getHighTime() or DutyCycleEncoder.setAssumedFrequency(), and "
+"use the value specified in the datasheet of the sensor to compute a "
+"percentage output."
+msgstr ""
+"DutyCycle.getHighTime() veya DutyCycleEncoder.setAssumedFrequency() kullanın"
+" ve yüzde çıkışı hesaplamak için sensörün veri sayfasında belirtilen değeri "
+"kullanın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:117
+msgid "Fixed in VH-109 firmware version 2.0.0"
+msgstr "VH-109 firmware sürümü 2.0.0'da düzeltildi"
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:120
+msgid "Systemcore won't get 10.TE.AM.2 address from Radio."
+msgstr "Systemcore Radyodan 10.TE.AM.2 adresini almıyor."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:122
+msgid ""
+"Due to the change in Hostname, the radio will not hand out .2 to Systemcore."
+" Use the IP address displayed on the Systemcore screen if you need to know "
+"the IP address."
+msgstr ""
+"Ana bilgisayar adındaki değişiklik nedeniyle radyo Systemcore'a .2 adresini "
+"vermez. IP adresini bilmeniz gerekiyorsa Systemcore ekranında gösterilen IP "
+"adresini kullanın."
+
+#: ../../wpilib-docs/source/docs/yearly-overview/known-issues.rst:124
+msgid ""
+"Generally, everything should work in this configuration. But if you run into"
+" issues where the DS cannot connect (and you're sure the team number is set,"
+" it's required to connect the DS and can be verified on the screen), you can"
+" manually type the IP address into the team number selector in the DS."
+msgstr ""
+"Genel olarak bu yapılandırmada her şey çalışmalıdır. Ancak DS'nin "
+"bağlanamadığı sorunlarla karşılaşırsanız (ve takım numarasının "
+"ayarlandığından eminseniz; DS'yi bağlamak için gereklidir ve ekranda "
+"doğrulanabilir), IP adresini DS'deki takım numarası seçicisine elle "
+"yazabilirsiniz."

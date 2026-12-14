@@ -3,16 +3,258 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:2
+msgid "State Machines with Commands"
+msgstr "Komutlarla Durum Makineleri"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:4
+msgid ""
+"The `StateMachine "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html>`__"
+" class provides a way to define complex behavior as a series of states and "
+"transitions. Each state in a state machine runs a single ``Command``, and "
+"transitions define when the state machine should move from one state to "
+"another."
+msgstr ""
+"`StateMachine "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html>`__"
+" sınıfı, karmaşık davranışları bir dizi durum ve geçiş olarak tanımlamanın "
+"bir yolunu sunar. Bir durum makinesindeki her durum tek bir ``Command`` "
+"çalıştırır; geçişler ise durum makinesinin bir durumdan diğerine ne zaman "
+"geçeceğini tanımlar."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:6
+msgid ""
+"State machines are commands themselves, so they have a name and can be "
+"scheduled just like any other command. They can even be used as states in "
+"other state machines. However, state machines do **not** have any "
+"requirements of their own: the active state command owns the mechanisms it "
+"requires. This means a state machine can move between states that use "
+"different mechanisms without owning all of them for the entire lifetime of "
+"the machine, but also means that a state machine cannot be used as a default"
+" command."
+msgstr ""
+"Durum makineleri kendileri de birer komuttur; bu yüzden bir adları vardır ve"
+" diğer komutlar gibi zamanlanabilirler. Hatta başka durum makinelerinde "
+"durum olarak da kullanılabilirler. Ancak durum makinelerinin kendilerine ait"
+" **hiçbir** gereksinimi yoktur: etkin durum komutu gerektirdiği "
+"mekanizmalara sahip olur. Bu, bir durum makinesinin farklı mekanizmalar "
+"kullanan durumlar arasında, makinenin tüm ömrü boyunca hepsine sahip olmadan"
+" geçiş yapabileceği anlamına gelir; ancak aynı zamanda bir durum makinesinin"
+" varsayılan komut olarak kullanılamayacağı anlamına da gelir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:9
+msgid "Defining a State Machine"
+msgstr "Durum Makinesi Tanımlama"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:11
+msgid ""
+"To define a state machine, create an instance of ``StateMachine``, add all "
+"of its states, choose an initial state, and then add transitions. Defining "
+"states first makes global transitions easier to reason about because "
+"``switchFromAny()`` without arguments only applies to states that already "
+"exist."
+msgstr ""
+"Bir durum makinesi tanımlamak için bir ``StateMachine`` örneği oluşturun, "
+"tüm durumlarını ekleyin, bir başlangıç durumu seçin ve ardından geçişleri "
+"ekleyin. Önce durumları tanımlamak global geçişleri anlamayı kolaylaştırır, "
+"çünkü argümansız ``switchFromAny()`` yalnızca zaten var olan durumlara "
+"uygulanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:35
+msgid ""
+"Calling `setInitialState() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
+" is **required** - otherwise the state machine wouldn't know where to start."
+" If you forget to set an initial state, the WPILib compiler plugin will "
+"detect it and issue an error."
+msgstr ""
+"`setInitialState() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
+" çağrısı **zorunludur** - aksi hâlde durum makinesi nereden başlayacağını "
+"bilemez. Bir başlangıç durumu ayarlamayı unutursanız WPILib derleyici "
+"eklentisi bunu tespit edip hata verir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:38
+msgid "State Machine States"
+msgstr "Durum Makinesi Durumları"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:40
+msgid ""
+"Each state is a wrapper around a ``Command``. When the state machine enters "
+"a state, it schedules the associated command. When the state machine "
+"transitions away from a state, the command is canceled."
+msgstr ""
+"Her durum bir ``Command`` etrafında bir sarmalayıcıdır. Durum makinesi bir "
+"duruma girdiğinde ilgili komutu zamanlar. Durum makinesi bir durumdan "
+"ayrıldığında komut iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:42
+msgid ""
+"If an external command is scheduled that conflicts with any mechanisms owned"
+" by the currently running state command, the state machine command will be "
+"interrupted. The parent-child relationships section in :doc:`creating-"
+"commands` goes into more detail on how interruptions work."
+msgstr ""
+"O anda çalışan durum komutunun sahip olduğu herhangi bir mekanizmayla "
+"çakışan harici bir komut zamanlanırsa durum makinesi komutu kesintiye "
+"uğratılır. :doc:`creating-commands` içindeki üst-alt ilişkileri bölümü "
+"kesintilerin nasıl çalıştığını daha ayrıntılı anlatır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:44
+msgid ""
+"If a state's command finishes and no completion transition is configured, "
+"the state machine exits. Use ``whenComplete()`` when a finished state should"
+" automatically move to another state. Use ``whenCompleteAnd(condition)`` "
+"when a finished state should choose a next state only if some condition is "
+"also true."
+msgstr ""
+"Bir durumun komutu biterse ve yapılandırılmış bir tamamlanma geçişi yoksa "
+"durum makinesi çıkar. Biten bir durumun otomatik olarak başka bir duruma "
+"geçmesi gerektiğinde ``whenComplete()`` kullanın. Biten bir durumun yalnızca"
+" bir koşul da doğruysa sonraki durumu seçmesi gerektiğinde "
+"``whenCompleteAnd(condition)`` kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:46
+msgid "You can also add enter and exit callbacks to states:"
+msgstr "Durumlara giriş ve çıkış geri çağırmaları da ekleyebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:53
+msgid ""
+"Enter callbacks run immediately after the state's command is scheduled. Exit"
+" callbacks run immediately before the state's command is canceled during a "
+"transition, or immediately after it completes naturally. If an enter "
+"callback schedules commands, those commands are scoped to the lifetime of "
+"the state machine, not to the lifetime of just that state."
+msgstr ""
+"Giriş geri çağırmaları, durumun komutu zamanlandıktan hemen sonra çalışır. "
+"Çıkış geri çağırmaları, bir geçiş sırasında durumun komutu iptal edilmeden "
+"hemen önce veya komut doğal olarak tamamlandıktan hemen sonra çalışır. Bir "
+"giriş geri çağırması komut zamanlarsa, bu komutlar yalnızca o durumun değil,"
+" durum makinesinin ömrünün kapsamına alınır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:56
+msgid "Transitions"
+msgstr "Geçişler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:58
+msgid ""
+"Transitions define the movement between states. They are checked every loop "
+"cycle while the current state's command is running."
+msgstr ""
+"Geçişler durumlar arasındaki hareketi tanımlar. Mevcut durumun komutu "
+"çalışırken her döngü çevriminde kontrol edilirler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:60
+msgid ""
+"`switchTo(targetState).when(condition) "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.TransitionNeedsConditionStage.html#when(java.util.function.BooleanSupplier)>`__:"
+" Transitions to the target state when the condition becomes true."
+msgstr ""
+"`switchTo(targetState).when(condition) "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.TransitionNeedsConditionStage.html#when(java.util.function.BooleanSupplier)>`__:"
+" Koşul doğru olduğunda hedef duruma geçer."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:61
+msgid ""
+"`switchTo(targetState).whenComplete() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.TransitionNeedsConditionStage.html#whenComplete()>`__:"
+" Transitions to the target state when the current state's command finishes."
+msgstr ""
+"`switchTo(targetState).whenComplete() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.TransitionNeedsConditionStage.html#whenComplete()>`__:"
+" Mevcut durumun komutu bittiğinde hedef duruma geçer."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:62
+msgid ""
+"`exitStateMachine().when(condition) "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.State.html#exitStateMachine()>`__:"
+" Finishes the state machine when the condition becomes true."
+msgstr ""
+"`exitStateMachine().when(condition) "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.State.html#exitStateMachine()>`__:"
+" Koşul doğru olduğunda durum makinesini bitirir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:64
+msgid ""
+"Conditional transitions are treated as rising-edge conditions to prevent a "
+"state from repeatedly transitioning to itself in the same scheduler cycle. "
+"If multiple transitions from the same state become true in the same loop, "
+"the first transition that was declared wins and the rest are ignored. "
+"Transitions created with ``when(condition)`` do not fire for one-shot states"
+" that complete without yielding; use ``whenComplete()`` or "
+"``whenCompleteAnd(...)`` for those states."
+msgstr ""
+"Koşullu geçişler, bir durumun aynı zamanlayıcı çevriminde tekrar tekrar "
+"kendisine geçmesini önlemek için yükselen kenar koşulları olarak ele alınır."
+" Aynı durumdan birden fazla geçiş aynı döngüde doğru olursa, ilk bildirilen "
+"geçiş kazanır ve diğerleri yok sayılır. ``when(condition)`` ile oluşturulan "
+"geçişler, yield etmeden tamamlanan tek seferlik durumlar için tetiklenmez; "
+"bu durumlar için ``whenComplete()`` veya ``whenCompleteAnd(...)`` kullanın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:66
+msgid ""
+"You can also define transitions for multiple states at once, which can help "
+"make your code more readable."
+msgstr ""
+"Birden fazla durum için geçişleri tek seferde de tanımlayabilirsiniz; bu, "
+"kodunuzu daha okunabilir yapmaya yardımcı olabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:73
+msgid "Global Transitions with ``switchFromAny()``"
+msgstr "``switchFromAny()`` ile Global Geçişler"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:75
+msgid ""
+"If you call `switchFromAny() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__"
+" without any arguments, it creates a transition that applies to **all** "
+"states in the state machine. This is useful for \"global\" transitions, such"
+" as returning to an initial or home state from anywhere in the state graph."
+msgstr ""
+"`switchFromAny() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__'yı"
+" argümansız çağırırsanız, durum makinesindeki **tüm** durumlara uygulanan "
+"bir geçiş oluşturur. Bu, durum grafiğinin herhangi bir yerinden başlangıç "
+"veya ana duruma dönmek gibi \"global\" geçişler için yararlıdır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:86
+msgid ""
+"``switchFromAny()`` with no arguments only applies to the states that have "
+"**already been defined** on the state machine at the time the method is "
+"called. Any states added with `addState() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#addState(org.wpilib.command3.Command)>`__"
+" *after* the call to ``switchFromAny()`` will not have this transition "
+"applied to them."
+msgstr ""
+"Argümansız ``switchFromAny()`` yalnızca yöntem çağrıldığı anda durum "
+"makinesinde **zaten tanımlanmış** durumlara uygulanır. ``switchFromAny()`` "
+"çağrısından *sonra* `addState() "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#addState(org.wpilib.command3.Command)>`__"
+" ile eklenen durumlara bu geçiş uygulanmaz."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/state-machines.rst:88
+msgid ""
+"For this reason, it is recommended to add all of your states first, and then"
+" define transitions after all states have been added."
+msgstr ""
+"Bu nedenle önce tüm durumlarınızı eklemeniz, ardından tüm durumlar "
+"eklendikten sonra geçişleri tanımlamanız önerilir."

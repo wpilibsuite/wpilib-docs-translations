@@ -6,18 +6,18 @@
 # Translators:
 # Eray Özsaray <erayozsaray@gmail.com>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Melis Uysal, 2022
 # Baran Mutaf, 2024
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Baran Mutaf, 2024\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -47,7 +47,7 @@ msgstr "Akü Bağlantılarını Kontrol Edin"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:13
 msgid "Trying to wiggle the battery terminal by hand."
-msgstr "Batarya terminalini el yordamıyla kımıldatmaya çalışmak"
+msgstr "Akü terminalini el yordamıyla kımıldatmaya çalışmak"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:17
 msgid ""
@@ -55,9 +55,8 @@ msgid ""
 "has been removed to illustrate what is going on. On your robots, the "
 "connections should be covered."
 msgstr ""
-"Bu örneklerde batarya bağlantısını örtmesi gereken bant, neler olup "
-"bittiğini göstermek için çıkarılmıştır. Robotlarınızda bağlantılar örtülü "
-"olmalıdır."
+"Bu örneklerde akü bağlantısını örtmesi gereken bant, neler olup bittiğini "
+"göstermek için çıkarılmıştır. Robotlarınızda bağlantılar örtülü olmalıdır."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:19
 msgid ""
@@ -81,11 +80,11 @@ msgid ""
 " :ref:`article <docs/hardware/hardware-basics/robot-battery:Robot Battery "
 "Basics>` has more detailed battery information."
 msgstr ""
-"Kablonun bataryadan çıkış yönünü hareket ettirmeye çalışmak için batarya "
-"kablosuna 90 derece kuvvet uygulayın, eğer başarılı olursa bağlantı "
-"başlangıçta yeterince sıkı değildir ve yeniden yapılmalıdır. Bu :ref:`makale"
-" <docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` daha "
-"detaylı batarya bilgisine sahiptir."
+"Kablonun aküden çıkış yönünü hareket ettirmeye çalışmak için akü kablosuna "
+"90 derece kuvvet uygulayın, eğer başarılı olursa bağlantı başlangıçta "
+"yeterince sıkı değildir ve yeniden yapılmalıdır. Bu :ref:`makale "
+"<docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` daha "
+"detaylı akü bilgisine sahiptir."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:24
 msgid "Securing the Battery to the Robot"
@@ -93,11 +92,35 @@ msgstr "Aküyü Robota Sabitlemek"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:26
 msgid "Disconnected battery of a robot mid match."
-msgstr "Maç ortasında bağlantısı kesilmiş robotun bataryası"
+msgstr "Maç ortasında bağlantısı kesilmiş robotun aküsü"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:30
+msgid ""
+"In almost every event we see at least one robot where a not properly secured"
+" battery connector (the large Anderson) comes apart and disconnects power "
+"from the robot. This has happened in championship matches on the Einstein "
+"and everywhere else. It's an easy way to ensure that this doesn't happen to "
+"you by securing the two connectors by wrapping a tie wrap around the "
+"connection. 10 or 12 tie wraps for the peace of mind during an event is not "
+"a high price to pay to guarantee that you will not have the problem of this "
+"robot from an actual event after a bumpy ride over a defense. Also, secure "
+"your battery to the chassis with hook and loop tape or another method, "
+"especially in games with rough defense, obstacles, or climbing."
+msgstr ""
+"Neredeyse her etkinlikte, düzgün sabitlenmemiş akü konektörü (büyük "
+"Anderson) ayrılıp robotun gücünü kesen en az bir robot görüyoruz. Bu durum "
+"Einstein'daki şampiyona maçlarında ve başka her yerde yaşandı. Bunun sizin "
+"başınıza gelmemesinin kolay bir yolu, iki konektörü bağlantının etrafına bir"
+" kablo bağı sararak sabitlemektir. Etkinlik boyunca içinizin rahat olması "
+"için harcanan 10-12 kablo bağı, savunma sırasında sarsıntılı bir sürüşün "
+"ardından gerçek bir etkinlikteki bu robotun yaşadığı sorunu yaşamamanızı "
+"garanti etmek için ödenecek yüksek bir bedel değildir. Ayrıca, özellikle "
+"sert savunma, engeller veya tırmanma içeren oyunlarda akünüzü şasiye cırt "
+"cırt bant veya başka bir yöntemle sabitleyin."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:33
 msgid "Securing the Battery Connector & Main Power Leads"
-msgstr "Pil konektörünü ve ana güç kablolarının güvenliğini sağlamak"
+msgstr "Akü konektörünü ve ana güç kablolarının güvenliğini sağlamak"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:35
 msgid ""
@@ -156,8 +179,8 @@ msgid ""
 "battery connector is not attached to the chassis."
 msgstr ""
 "Orijinal somun zamanla yıpranabilen yıldız kilitleme özelliğine sahiptir, bu"
-" durum özellikle batarya konektörü şasiye bağlı değilse bütün eşleştirmeleri"
-" kontrol etmeyi gerektirebilir. "
+" durum özellikle akü konektörü şasiye bağlı değilse bütün eşleştirmeleri "
+"kontrol etmeyi gerektirebilir. "
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:54
 msgid ""
@@ -195,7 +218,19 @@ msgstr "Power Distribution Panel (PDP) - Güç Dağıtım Paneli"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:63
 msgid "Battery terminals on the PDP."
-msgstr "PDP üzerindeki batarya terminalleri."
+msgstr "PDP üzerindeki akü terminalleri."
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:67
+msgid ""
+"Make sure that split washers were placed under the PDP screws, but it is not"
+" easy to visually confirm, and sometimes you can’t.  You can check by "
+"removing the case. Also if you squeeze the red and black wires together, "
+"sometimes you can catch the really loose connections."
+msgstr ""
+"PDP vidalarının altına yaylı rondelaların yerleştirildiğinden emin olun; "
+"ancak bunu gözle doğrulamak kolay değildir ve bazı durumlarda mümkün olmaz. "
+"Kapağı çıkararak kontrol edebilirsiniz. Ayrıca kırmızı ve siyah kabloları "
+"birlikte sıkarsanız bazen çok gevşek bağlantıları yakalayabilirsiniz."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:71
 msgid "Tug Testing"
@@ -330,6 +365,14 @@ msgstr ""
 msgid "Loose Cables"
 msgstr "Gevşek Kablolar"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:117
+msgid ""
+"Cables must be tightened down, particularly the radio power and ethernet "
+"cable."
+msgstr ""
+"Kablolar, özellikle radyo güç kablosu ve Ethernet kablosu sıkıca "
+"sabitlenmelidir."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:119
 msgid ""
 "Ethernet cable is also pretty heavy, if it’s allowed to swing freely, the "
@@ -344,6 +387,20 @@ msgstr ""
 msgid "Reproducing Problems in the Pit"
 msgstr "Sorunları Pitte Simüle Etmek"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:124
+msgid ""
+"Beyond the normal shaking of cables whilst the robot is powered and "
+"tethered, it is suggested that one side of the robot be picked up and "
+"dropped. Driving on the field, especially against defenders, will often be "
+"very violent, and this helps make sure nothing falls out. It is better for "
+"the robot to fail in the pits rather than in the middle of a match."
+msgstr ""
+"Robot açıkken ve kabloyla bağlıyken kabloları her zamanki gibi sallamanın "
+"ötesinde, robotun bir tarafının kaldırılıp bırakılması önerilir. Sahada, "
+"özellikle savunma yapan robotlara karşı sürüş çoğu zaman çok sert olur ve bu"
+" test hiçbir şeyin yerinden çıkmadığından emin olmanıza yardımcı olur. "
+"Robotun bir maçın ortasında değil, pitte arıza vermesi daha iyidir."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:126
 msgid ""
 "When doing this test it’s important to be ethernet tethered and not USB "
@@ -356,18 +413,35 @@ msgstr ""
 msgid "Check Firmware and Versions"
 msgstr "Fabrika Yazılım ve Sürümleri Kontrol Edin"
 
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:131
+msgid ""
+"Robot inspectors do this, but you should do it as well, it helps robot "
+"inspectors out and they appreciate it.  And it guarantees that you are "
+"running with the most recent, bug-fixed code. You wouldn't want to lose a "
+"match because of an out of date piece of control system software on your "
+"robot."
+msgstr ""
+"Robot denetçileri bunu yapar, ancak siz de yapmalısınız; bu, robot "
+"denetçilerinin işini kolaylaştırır ve bunu takdir ederler. Ayrıca en güncel,"
+" hataları giderilmiş kodla çalıştığınızı garanti eder. Robotunuzdaki güncel "
+"olmayan bir kontrol sistemi yazılımı yüzünden maç kaybetmek istemezsiniz."
+
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:134
 msgid "Driver Station Checks"
 msgstr "Driver Station Kontrolleri"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:136
+msgid "We often see problems with the Driver Station. You should:"
+msgstr ""
+"Driver Station ile ilgili sık sık sorunlar görüyoruz. Şunları yapmalısınız:"
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:138
 msgid ""
 "ALWAYS bring the laptop power cable to the field, it doesn’t matter how good"
 " the battery is, you are allowed to plug in at the field."
 msgstr ""
-"HER ZAMAN dizüstü bilgisayarınızın şarj kablosunu sahaya getirin, "
-"bataryanızın ne kadar iyi olduğu önemli değildir, sahada fişe takmanıza izin"
-" verilir."
+"HER ZAMAN dizüstü bilgisayarınızın şarj kablosunu sahaya getirin, akünüzün "
+"ne kadar iyi olduğu önemli değildir, sahada fişe takmanıza izin verilir."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:139
 msgid ""
@@ -409,6 +483,10 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:148
 msgid "Handy Tools"
 msgstr "Kullanışlı Araçlar"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:150
+msgid "A Wago screwdriver and flashlight."
+msgstr "Bir Wago tornavida ve el feneri."
 
 #: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:154
 msgid ""

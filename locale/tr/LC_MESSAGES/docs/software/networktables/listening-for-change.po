@@ -3,16 +3,178 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Lal Serdaroğlu, 2023
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:2
+msgid "Listening for Changes"
+msgstr "Değişiklikleri Dinleme"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:4
+msgid ""
+"A common use case for :term:`NetworkTables` is where a coprocessor generates"
+" values that need to be sent to the robot. For example, imagine that some "
+"image processing code running on a coprocessor computes the heading and "
+"distance to a goal and sends those values to the robot. In this case it "
+"might be desirable for the robot program to be notified when new values "
+"arrive."
+msgstr ""
+":term:`NetworkTables`'ın yaygın bir kullanım senaryosu, bir yardımcı "
+"işlemcinin robota gönderilmesi gereken değerler üretmesidir. Örneğin bir "
+"yardımcı işlemcide çalışan bir görüntü işleme kodunun bir hedefe olan "
+"yönelimi ve mesafeyi hesaplayıp bu değerleri robota gönderdiğini düşünün. Bu"
+" durumda yeni değerler geldiğinde robot programının bilgilendirilmesi "
+"istenebilir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:6
+msgid ""
+"There are a few different ways to detect that a topic's value has changed; "
+"the easiest way is to periodically call a subscriber's ``get()``, "
+"``readQueue()``, or ``readQueueValues()`` function from the robot's periodic"
+" loop, as shown below:"
+msgstr ""
+"Bir topic'in değerinin değiştiğini tespit etmenin birkaç farklı yolu vardır;"
+" en kolayı, aşağıda gösterildiği gibi robotun periyodik döngüsünden bir "
+"subscriber'ın ``get()``, ``readQueue()`` veya ``readQueueValues()`` "
+"fonksiyonunu periyodik olarak çağırmaktır:"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:0
+msgid "C++ (Handle-based)"
+msgstr "C++ (Handle tabanlı)"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:0
+msgid "Python"
+msgstr "Python"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:153
+msgid ""
+"With a command-based robot, it's also possible to use "
+"``NetworkBooleanEvent`` to link boolean topic changes to callback actions "
+"(e.g. running commands)."
+msgstr ""
+"Komut tabanlı bir robotta boolean topic değişikliklerini geri çağırma "
+"eylemlerine (ör. komut çalıştırma) bağlamak için ``NetworkBooleanEvent`` de "
+"kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:155
+msgid ""
+"While these functions suffice for value changes on a single topic, they do "
+"not provide insight into changes to topics (when a topic is published or "
+"unpublished, or when a topic's properties change) or network connection "
+"changes (e.g. when a client connects or disconnects). They also don't "
+"provide a way to get in-order updates for value changes across multiple "
+"topics. For these needs, NetworkTables provides an event listener facility."
+msgstr ""
+"Bu fonksiyonlar tek bir topic'teki değer değişiklikleri için yeterli olsa da"
+" topic'lerdeki değişiklikler (bir topic yayınlandığında veya yayından "
+"kaldırıldığında ya da bir topic'in özellikleri değiştiğinde) veya ağ "
+"bağlantısı değişiklikleri (ör. bir istemci bağlandığında veya bağlantısı "
+"kesildiğinde) hakkında bilgi vermezler. Ayrıca birden fazla topic'teki değer"
+" değişikliklerinin sıralı güncellemelerini almanın bir yolunu da "
+"sağlamazlar. Bu ihtiyaçlar için NetworkTables bir olay dinleyici (listener) "
+"altyapısı sunar."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:157
+msgid ""
+"The easiest way to use listeners is via ``NetworkTableInstance``. For more "
+"automatic control over listener lifetime (particularly in C++), and to "
+"operate without a background thread, NetworkTables also provides separate "
+"classes for both polled listeners (``NetworkTableListenerPoller``), which "
+"store events into an internal queue that must be periodically read to get "
+"the queued events, and threaded listeners (``NetworkTableListener``), which "
+"call a callback function from a background thread."
+msgstr ""
+"Dinleyicileri kullanmanın en kolay yolu ``NetworkTableInstance`` "
+"aracılığıyladır. Dinleyici ömrü üzerinde daha otomatik kontrol (özellikle "
+"C++'ta) ve arka plan iş parçacığı olmadan çalışmak için NetworkTables ayrıca"
+" hem yoklamalı dinleyiciler (``NetworkTableListenerPoller``) - olayları, "
+"kuyruğa alınmış olayları almak için periyodik olarak okunması gereken bir iç"
+" kuyrukta saklar - hem de iş parçacıklı dinleyiciler "
+"(``NetworkTableListener``) - bir arka plan iş parçacığından bir geri çağırma"
+" fonksiyonu çağırır - için ayrı sınıflar sunar."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:160
+msgid "NetworkTableEvent"
+msgstr "NetworkTableEvent"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:162
+msgid ""
+"All listener callbacks take a single ``NetworkTableEvent`` parameter, and "
+"similarly, reading a listener poller returns an array of "
+"``NetworkTableEvent``. The event contains information including what kind of"
+" event it is (e.g. a value update, a new topic, a network disconnect), the "
+"handle of the listener that caused the event to be generated, and more "
+"detailed information that depends on the type of the event (connection "
+"information for connection events, topic information for topic-related "
+"events, value data for value updates, and the log message for log message "
+"events)."
+msgstr ""
+"Tüm dinleyici geri çağırmaları tek bir ``NetworkTableEvent`` parametresi "
+"alır; benzer şekilde bir dinleyici yoklayıcıyı okumak da bir "
+"``NetworkTableEvent`` dizisi döndürür. Olay; ne tür bir olay olduğunu (ör. "
+"bir değer güncellemesi, yeni bir topic, ağ bağlantısının kesilmesi), olayın "
+"oluşturulmasına neden olan dinleyicinin tanıtıcısını (handle) ve olayın "
+"türüne bağlı daha ayrıntılı bilgileri (bağlantı olayları için bağlantı "
+"bilgisi, topic ile ilgili olaylar için topic bilgisi, değer güncellemeleri "
+"için değer verisi ve log mesajı olayları için log mesajı) içerir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:165
+msgid "Using NetworkTableInstance to Listen for Changes"
+msgstr "Değişiklikleri Dinlemek için NetworkTableInstance Kullanma"
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:167
+msgid ""
+"The below example listens to various kinds of events using "
+"``NetworkTableInstance``. The listener callback provided to any of the "
+"addListener functions will be called asynchronously from a background thread"
+" when a matching event occurs."
+msgstr ""
+"Aşağıdaki örnek ``NetworkTableInstance`` kullanarak çeşitli olay türlerini "
+"dinler. addListener fonksiyonlarından herhangi birine verilen dinleyici geri"
+" çağırması, eşleşen bir olay gerçekleştiğinde bir arka plan iş parçacığından"
+" eşzamansız olarak çağrılır."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:169
+msgid ""
+"Because the listener callback is called from a separate background thread, "
+"it's important to use thread-safe synchronization approaches such as mutexes"
+" or atomics to pass data to/from the main code and the listener callback "
+"function."
+msgstr ""
+"Dinleyici geri çağırması ayrı bir arka plan iş parçacığından çağrıldığından,"
+" ana kod ile dinleyici geri çağırma fonksiyonu arasında veri aktarmak için "
+"mutex'ler veya atomik değişkenler gibi iş parçacığı güvenli senkronizasyon "
+"yaklaşımları kullanmak önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/listening-for-change.rst:171
+msgid ""
+"The ``addListener`` functions in NetworkTableInstance return a listener "
+"handle. This can be used to remove the listener later."
+msgstr ""
+"NetworkTableInstance'daki ``addListener`` fonksiyonları bir dinleyici "
+"tanıtıcısı döndürür. Bu, dinleyiciyi daha sonra kaldırmak için "
+"kullanılabilir."

@@ -3,16 +3,182 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2022-11-19 16:06+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:2
+msgid "Migrating from NetworkTables 3.0 to NetworkTables 4.0"
+msgstr "NetworkTables 3.0'dan NetworkTables 4.0'a Geçiş"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:4
+msgid ""
+"NetworkTables 4.0 (new for 2023) has a number of significant API breaking "
+"changes from NetworkTables 3.0, the version of NetworkTables used from "
+"2016-2022."
+msgstr ""
+"NetworkTables 4.0 (2023'te yeni), 2016-2022 arasında kullanılan "
+"NetworkTables sürümü olan NetworkTables 3.0'a göre API'yi bozan çok sayıda "
+"önemli değişiklik içerir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:7
+msgid "NetworkTableEntry"
+msgstr "NetworkTableEntry"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:9
+msgid ""
+"While ``NetworkTableEntry`` can still be used (for backwards compatibility),"
+" users are encouraged to migrate to use of type-specific "
+"Publisher/Subscriber/Entry classes as appropriate, or if necessary, "
+"``GenericEntry`` (see :ref:`docs/software/networktables/publish-and-"
+"subscribe:publishing and subscribing to a topic`). It's important to note "
+"that unlike ``NetworkTableEntry``, these classes need to have appropriate "
+"lifetime management. Some functionality (e.g. persistent settings) has also "
+"moved to ``Topic`` properties (see :ref:`docs/software/networktables/tables-"
+"and-topics:networktables tables and topics`)."
+msgstr ""
+"``NetworkTableEntry`` (geriye dönük uyumluluk için) hâlâ kullanılabilse de "
+"kullanıcıların uygun olduğunda türe özgü Publisher/Subscriber/Entry "
+"sınıflarını veya gerekirse ``GenericEntry``'yi (bkz. "
+":ref:`docs/software/networktables/publish-and-subscribe:publishing and "
+"subscribing to a topic`) kullanmaya geçmeleri teşvik edilir. "
+"``NetworkTableEntry``'den farklı olarak bu sınıfların uygun ömür yönetimine "
+"ihtiyaç duyduğunu not etmek önemlidir. Bazı işlevler (ör. kalıcı ayarlar) "
+"``Topic`` özelliklerine de taşınmıştır (bkz. "
+":ref:`docs/software/networktables/tables-and-topics:networktables tables and"
+" topics`)."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:11
+msgid "NT3 code (was):"
+msgstr "NT3 kodu (eski):"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:77
+msgid "Recommended NT4 equivalent (should be):"
+msgstr "Önerilen NT4 karşılığı (yeni):"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:160
+msgid "Shuffleboard"
+msgstr "Shuffleboard"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:162
+msgid ""
+"In WPILib's Shuffleboard classes, usage of ``NetworkTableEntry`` has been "
+"replaced with use of ``GenericEntry``. In C++, since ``GenericEntry`` is "
+"non-copyable, return values now return a reference rather than a value."
+msgstr ""
+"WPILib'in Shuffleboard sınıflarında ``NetworkTableEntry`` kullanımı "
+"``GenericEntry`` kullanımıyla değiştirilmiştir. C++'ta ``GenericEntry`` "
+"kopyalanamadığından dönüş değerleri artık değer yerine referans döndürür."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:165
+msgid "Force Set Operations"
+msgstr "Zorla Ayarlama (Force Set) İşlemleri"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:167
+msgid ""
+"Force set operations have been removed, as it's no longer possible to change"
+" a topic's type once it's been published. In most cases calls to "
+"``forceSet`` can simply be replaced with ``set``, but more complex scenarios"
+" may require a different design approach (e.g. splitting into different "
+"topics)."
+msgstr ""
+"Bir topic yayınlandıktan sonra türünü değiştirmek artık mümkün olmadığından "
+"zorla ayarlama işlemleri kaldırılmıştır. Çoğu durumda ``forceSet`` çağrıları"
+" basitçe ``set`` ile değiştirilebilir, ancak daha karmaşık senaryolar farklı"
+" bir tasarım yaklaşımı (ör. farklı topic'lere bölmek) gerektirebilir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:170
+msgid "Listeners"
+msgstr "Dinleyiciler"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:172
+msgid ""
+"The separate connection, value, and log listeners/events have been unified "
+"into a single listener/event. The NetworkTable-level listeners have also "
+"been removed. Listeners in many cases can be replaced with subscriber "
+"``readQueue()`` calls, but if listeners are still required, they can be used"
+" via ``NetworkTableInstance`` (see "
+":ref:`docs/software/networktables/listening-for-change:listening for "
+"changes` for more information)."
+msgstr ""
+"Ayrı bağlantı, değer ve log dinleyicileri/olayları tek bir dinleyici/olayda "
+"birleştirilmiştir. NetworkTable düzeyindeki dinleyiciler de kaldırılmıştır. "
+"Dinleyiciler birçok durumda subscriber ``readQueue()`` çağrılarıyla "
+"değiştirilebilir; ancak dinleyiciler hâlâ gerekiyorsa "
+"``NetworkTableInstance`` aracılığıyla kullanılabilirler (daha fazla bilgi "
+"için bkz. :ref:`docs/software/networktables/listening-for-change:listening "
+"for changes`)."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:174
+msgid ""
+"While NetworkTable-level listeners were removed, table-specific listening "
+"functionality can be achieved by using "
+"``NetworkTableInstance.addListener()`` with a topic name prefix filter. By "
+"passing an array of topic name prefixes (such as ``[\"/datatable/\"]``), the"
+" listener will only receive events for topics within that table. This is "
+"demonstrated in the :ref:`docs/software/networktables/listening-for-"
+"change:using networktableinstance to listen for changes` section."
+msgstr ""
+"NetworkTable düzeyindeki dinleyiciler kaldırılmış olsa da tabloya özgü "
+"dinleme işlevi, bir topic adı ön eki filtresiyle "
+"``NetworkTableInstance.addListener()`` kullanılarak elde edilebilir. Bir "
+"topic adı ön ekleri dizisi (``[\"/datatable/\"]`` gibi) verilerek dinleyici "
+"yalnızca o tablodaki topic'ler için olayları alır. Bu, "
+":ref:`docs/software/networktables/listening-for-change:using "
+"networktableinstance to listen for changes` bölümünde gösterilmiştir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:177
+msgid "Client/Server Operations"
+msgstr "İstemci/Sunucu İşlemleri"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:179
+msgid ""
+"Starting a NetworkTable server now requires specifying both the NT3 port and"
+" the NT4 port. For a NT4-only server, the NT3 port can be specified as 0."
+msgstr ""
+"Bir NetworkTable sunucusu başlatmak artık hem NT3 portunu hem de NT4 portunu"
+" belirtmeyi gerektirir. Yalnızca NT4 sunucusu için NT3 portu 0 olarak "
+"belirtilebilir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:181
+msgid ""
+"A NetworkTable client can only operate in NT3 mode or NT4 mode, not both "
+"(there is no provision for automatic fallback). As such, the "
+"``startClient()`` call has been replaced by ``startClient3()`` and "
+"``startClient4()``. The client must also specify a unique name for itself--"
+"the server will reject connection attempts with duplicate names."
+msgstr ""
+"Bir NetworkTable istemcisi yalnızca NT3 modunda veya NT4 modunda "
+"çalışabilir, ikisinde birden değil (otomatik geri dönüş için bir düzenleme "
+"yoktur). Bu nedenle ``startClient()`` çağrısı ``startClient3()`` ve "
+"``startClient4()`` ile değiştirilmiştir. İstemcinin ayrıca kendisi için "
+"benzersiz bir ad belirtmesi gerekir--sunucu yinelenen adlara sahip bağlantı "
+"girişimlerini reddeder."
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:184
+msgid "C++ Changes"
+msgstr "C++ Değişiklikleri"
+
+#: ../../wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:186
+msgid ""
+"C++ values are now returned/used as value objects (plain ``nt::Value``) "
+"instead of shared pointers to them (``std::shared_ptr<nt::Value>``)."
+msgstr ""
+"C++ değerleri artık bunlara yönelik paylaşılan işaretçiler "
+"(``std::shared_ptr<nt::Value>``) yerine değer nesneleri (düz ``nt::Value``) "
+"olarak döndürülür/kullanılır."

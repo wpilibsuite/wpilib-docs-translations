@@ -4,20 +4,131 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Çağan Uslu, 2022
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-12-11 04:11+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:2
+msgid "Including Git Data in Deploy"
+msgstr "Git Verilerini Yüklemeye (Deploy) Dahil Etme"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:4
+msgid ""
+"This article will explain how to include metadata from Git in robot code "
+"using the `gversion <https://github.com/lessthanoptimal/gversion-plugin>`__ "
+"Gradle plugin. This generates a file which can be used for accessing Git "
+"metadata in robot code. This can be used to track what revision of code is "
+"on the robot, such as by printing or logging it."
+msgstr ""
+"Bu makale, `gversion <https://github.com/lessthanoptimal/gversion-plugin>`__"
+" Gradle eklentisini kullanarak Git'teki meta verilerin robot koduna nasıl "
+"dahil edileceğini açıklar. Eklenti, robot kodunda Git meta verilerine "
+"erişmek için kullanılabilecek bir dosya oluşturur. Bu dosya, örneğin "
+"yazdırılarak veya kaydedilerek robotta kodun hangi revizyonunun bulunduğunu "
+"takip etmek için kullanılabilir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:6
+msgid ""
+"For Python teams, Git metadata is always copied to your robot during the "
+"deploy process. You can use "
+":external:py:func:`wpilib.deployinfo.get_deploy_data` to retrieve the stored"
+" information."
+msgstr ""
+"Python takımları için Git meta verileri yükleme sürecinde her zaman "
+"robotunuza kopyalanır. Saklanan bilgileri almak için "
+":external:py:func:`wpilib.deployinfo.get_deploy_data` kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:9
+msgid "Installing gversion"
+msgstr "gversion Kurulumu"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:11
+msgid ""
+"To install gversion add the following line to the plugins block of "
+"``build.gradle``. This tells Gradle to use gversion in the project."
+msgstr ""
+"gversion'u kurmak için ``build.gradle`` dosyasının plugins bloğuna aşağıdaki"
+" satırı ekleyin. Bu, Gradle'a projede gversion kullanmasını söyler."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:20
+msgid ""
+"In order to generate the file when building the project, add the following "
+"block to the bottom of ``build.gradle``."
+msgstr ""
+"Proje derlenirken dosyayı oluşturmak için ``build.gradle`` dosyasının en "
+"altına aşağıdaki bloğu ekleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:34
+msgid ""
+"The ``srcDir``, ``classPackage``, and ``className`` parameters tell the "
+"plugin where to put the manifest file, and what to name it. The ``timeZone``"
+" field can be set to your team's time zone based on `this list of timezone "
+"IDs <https://docs.oracle.com/middleware/12211/wcs/tag-"
+"ref/MISC/TimeZones.html>`__. The ``dateFormat`` parameter is based on `this "
+"Java class "
+"<https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html>`__."
+msgstr ""
+"``srcDir``, ``classPackage`` ve ``className`` parametreleri, eklentiye "
+"manifest dosyasını nereye koyacağını ve nasıl adlandıracağını söyleyecektir."
+" ``timeZone`` bölümü takımınızın `bu listedeki zaman dilimi koduna "
+"<https://docs.oracle.com/middleware/12211/wcs/tag-"
+"ref/MISC/TimeZones.html>`__ göre doldurulabilmektedir. ``dateFormat`` "
+"parametresiyse `bu Java sınıfına "
+"<https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html>`__"
+" dayanmaktadır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:36
+msgid ""
+"To test this, run a build of your project through the WPILib menu in the top"
+" right. Once the code has finished building, there should be a file called "
+"``BuildConstants.java`` in your ``src/main/java`` folder. The following is "
+"an example of what this file should look like:"
+msgstr ""
+"Bunu test etmek için sağ üstteki WPILib menüsünden projenizin bir "
+"derlemesini çalıştırınız. Kod derlendikten sonra ``src/main/java`` "
+"klasörünüzde ``BuildConstants.java`` adında bir dosya olacaktır. Aşağıda bu "
+"dosyanın neye benzediğinin bir örneği bulunmaktadır:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:58
+msgid ""
+"``DIRTY`` indicates whether there are uncommitted changes in the project. A "
+"value of 0 indicates a clean repository, a value of 1 indicates that there "
+"are uncommitted changes, and a value of -1 indicates an error."
+msgstr ""
+"``DIRTY``, projede commit edilmemiş değişiklikler olup olmadığını gösterir. "
+"0 değeri temiz bir depoyu, 1 değeri commit edilmemiş değişiklikler olduğunu,"
+" -1 değeri ise bir hatayı gösterir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:61
+msgid "Ignoring Generated Files with Git"
+msgstr "Oluşturulan Dosyaları Git'te Yoksayma"
+
+#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/deploy-git-data.rst:63
+msgid ""
+"These files are regenerated every time code is built or deployed, so it "
+"isn't necessary to track them with Git. The aptly named `.gitignore "
+"<https://git-scm.com/docs/gitignore>`__ file tells Git not to track any "
+"listed files and should exist by default in any project generated by the "
+"WPILib VS Code extension. Below is the line you should add to ``.gitignore``"
+" to ignore the generated file:"
+msgstr ""
+"Bu dosyalar kod her derlendiğinde veya yüklendiğinde yeniden oluşturulur, bu"
+" yüzden Git ile takip edilmeleri gerekmez. Adı tam da işine uygun olan "
+"`.gitignore <https://git-scm.com/docs/gitignore>`__ dosyası, Git'e "
+"listelenen dosyaları takip etmemesini söyler ve WPILib VS Code eklentisiyle "
+"oluşturulan her projede varsayılan olarak bulunmalıdır. Oluşturulan dosyayı "
+"yoksaymak için ``.gitignore`` dosyasına eklemeniz gereken satır aşağıdadır:"

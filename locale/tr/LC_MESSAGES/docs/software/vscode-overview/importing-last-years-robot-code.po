@@ -5,24 +5,289 @@
 # 
 # Translators:
 # ceren oktemer <ceren.oktemer@gmail.com>, 2024
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2024
-# Tuna Özer, 2024
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2024
-# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2024
-# Deniz Şentürk, 2025
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2024-02-05 04:06+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:2
+msgid "Importing Last Year's Robot Code"
+msgstr "Geçen Yılın Robot Kodunu İçe Aktarma"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:4
+msgid ""
+"Due to changes in the project, it is necessary to update the build files for"
+" a previous year's Gradle project. It is also necessary to import vendor "
+"libraries again, since last year's vendor libraries must be updated to be "
+"compatible with this year's projects."
+msgstr ""
+"Projedeki değişiklikler nedeniyle önceki yılın Gradle projesinin derleme "
+"dosyalarını güncellemek gerekir. Geçen yılın tedarikçi kütüphanelerinin bu "
+"yılın projeleriyle uyumlu olacak şekilde güncellenmesi gerektiğinden "
+"tedarikçi kütüphanelerini yeniden içe aktarmak da gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:7
+msgid "Automatic Import"
+msgstr "Otomatik İçe Aktarma"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:9
+msgid ""
+"To make it easy for teams to import previous year's Gradle projects into the"
+" current year's framework, WPILib includes a wizard for importing previous "
+"year's projects into VS Code. This will generate the necessary gradle "
+"components and load the project into VS Code. In-place upgrades are not "
+"supported."
+msgstr ""
+"Takımların önceki yılın Gradle projelerini mevcut yılın çerçevesine kolayca "
+"aktarabilmesi için WPILib, önceki yılın projelerini VS Code'a aktarmaya "
+"yönelik bir sihirbaz içerir. Bu, gerekli gradle bileşenlerini üretir ve "
+"projeyi VS Code'a yükler. Yerinde yükseltmeler desteklenmez."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:11
+msgid ""
+"The import process copies your project source files from the current "
+"directory to a new directory and completely regenerates the gradle files. "
+"Additionally, it updates the code for the package changes and reorganization"
+" made in 2027. If you made non-standard updates to the ``build.gradle``, you"
+" will need to make those changes again. For this reason, in-place upgrades "
+"are not supported. It is also necessary to import vendor libraries again, "
+"since last year's vendor libraries must be updated to be compatible with "
+"this year's projects."
+msgstr ""
+"İçe aktarma işlemi, proje kaynak dosyalarınızı mevcut dizinden yeni bir "
+"dizine kopyalar ve gradle dosyalarını tamamen yeniden üretir. Ayrıca kodu "
+"2027'de yapılan paket değişiklikleri ve yeniden düzenlemeler için günceller."
+" ``build.gradle``'da standart olmayan güncellemeler yaptıysanız bu "
+"değişiklikleri yeniden yapmanız gerekir. Bu nedenle yerinde yükseltmeler "
+"desteklenmez. Geçen yılın tedarikçi kütüphanelerinin bu yılın projeleriyle "
+"uyumlu olacak şekilde güncellenmesi gerektiğinden tedarikçi kütüphanelerini "
+"yeniden içe aktarmak da gerekir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:14
+msgid "Launching the Import Wizard"
+msgstr "İçe Aktarma Sihirbazını Başlatma"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:18
+msgid ""
+"When you open a previous year's project, you will be prompted to import that"
+" project. Click :guilabel:`yes`."
+msgstr ""
+"Önceki yılın bir projesini açtığınızda, o projeyi içe aktarmanız istenir. "
+":guilabel:`yes` seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:20
+msgid ""
+"Alternately, you can choose to import it from the menu. Press "
+":kbd:`Ctrl+Shift+P` and type \"WPILib\" or click the WPILib icon to locate "
+"the WPILib commands. Begin typing \"Import a WPILib 2025 Gradle project\" "
+"and select it from the dropdown as shown below."
+msgstr ""
+"Alternatif olarak menüden içe aktarmayı seçebilirsiniz. WPILib komutlarını "
+"bulmak için :kbd:`Ctrl+Shift+P` tuşlarına basıp \"WPILib\" yazın veya WPILib"
+" simgesine tıklayın. \"Import a WPILib 2025 Gradle project\" yazmaya "
+"başlayın ve aşağıda gösterildiği gibi açılır listeden seçin."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:24
+msgid "The Select Source Project window of the WPILib Project Importer"
+msgstr "WPILib Project Importer'ın Select Source Project penceresi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:27
+msgid ""
+"You'll be presented with the WPILib Project Importer window. This is similar"
+" to the process of creating a new project."
+msgstr ""
+"WPILib Project Importer penceresiyle karşılaşacaksınız. Bu, yeni bir proje "
+"oluşturma sürecine benzer."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:29
+msgid ""
+"**Gradle Project**: Selects the project to be imported.  Users should select"
+" the build.gradle file in the root directory of the gradle project. If you "
+"started the importer by opening a previous year's project, this will be pre-"
+"populated"
+msgstr ""
+"**Gradle Project**: İçe aktarılacak projeyi seçer. Kullanıcılar gradle "
+"projesinin kök dizinindeki build.gradle dosyasını seçmelidir. İçe aktarıcıyı"
+" önceki yılın bir projesini açarak başlattıysanız bu önceden doldurulur"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:31
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:47
+msgid "After making the selections, click :guilabel:`Next`."
+msgstr "Seçimleri yaptıktan sonra :guilabel:`Next` düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:33
+msgid "This will bring up the Configure Project window."
+msgstr "Bu, Configure Project penceresini açar."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:35
+msgid "The Configure Project window of the WPILib Project Importer"
+msgstr "WPILib Project Importer'ın Configure Project penceresi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:38
+msgid ""
+"**Base Folder**: This determines the folder in which the robot project will "
+"be located."
+msgstr "**Base Folder**: Robot projesinin bulunacağı klasörü belirler."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:39
+msgid ""
+"**Project Name**: The name of the robot project.  This also specifies the "
+"name that the project folder will be given if the Create New Folder box is "
+"checked. This must be a different directory from the original location."
+msgstr ""
+"**Project Name**: Robot projesinin adı. Create New Folder kutusu işaretliyse"
+" proje klasörüne verilecek adı da belirtir. Bu, orijinal konumdan farklı bir"
+" dizin olmalıdır."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:40
+msgid ""
+"**Create a New Folder**: If this is checked, a new folder will be created to"
+" hold the project within the previously-specified folder.  If it is *not* "
+"checked, the project will be located directly in the previously-specified "
+"folder.  An error will be thrown if the folder is not empty and this is not "
+"checked."
+msgstr ""
+"**Create a New Folder**: Bu işaretliyse, önceden belirtilen klasör içinde "
+"projeyi barındıracak yeni bir klasör oluşturulur. İşaretli *değilse* proje "
+"doğrudan önceden belirtilen klasöre yerleştirilir. Klasör boş değilse ve bu "
+"seçenek işaretli değilse hata verilir."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:41
+msgid ""
+"**Team Number**: The team number for the project, which will be used for "
+"package names within the project and to locate the robot when deploying "
+"code."
+msgstr ""
+"**Team Number**: Proje içindeki paket adlarında ve kod yüklenirken robotu "
+"bulmak için kullanılacak takım numarası."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:42
+msgid ""
+"**Enable Desktop Support**: If this is checked, simulation and unit test "
+"support is enabled. However, there are some cases where this will do some "
+"unexpected things. In addition, enabling this option requires that vendor "
+"libraries support desktop simulation, but not all vendor libraries do."
+msgstr ""
+"**Enable Desktop Support**: Bu işaretliyse simülasyon ve birim testi desteği"
+" etkinleştirilir. Ancak bunun beklenmedik şeyler yaptığı bazı durumlar "
+"vardır. Ayrıca bu seçeneği etkinleştirmek tedarikçi kütüphanelerinin "
+"masaüstü simülasyonunu desteklemesini gerektirir, ancak tüm tedarikçi "
+"kütüphaneleri bunu desteklemez."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:43
+msgid ""
+"**Hardware Platform**: Choose where this project will be run, Systemcore, "
+"Romi, or XRP."
+msgstr ""
+"**Hardware Platform**: Bu projenin nerede çalışacağını seçin: Systemcore, "
+"Romi veya XRP."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:45
+msgid ""
+"Creating projects on OneDrive is not supported as OneDrive's caching "
+"interferes with the build system. Some Windows installations put the "
+"Documents and Desktop folders on OneDrive by default."
+msgstr ""
+"OneDrive'ın önbelleklemesi derleme sistemiyle çakıştığı için OneDrive "
+"üzerinde proje oluşturmak desteklenmez. Bazı Windows kurulumları Belgeler ve"
+" Masaüstü klasörlerini varsayılan olarak OneDrive'a koyar."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:49
+msgid "This will bring up the Review & Import window."
+msgstr "Bu, Review & Import penceresini açar."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:51
+msgid "The Review & Import window of the WPILib Project Importer"
+msgstr "WPILib Project Importer'ın Review & Import penceresi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:54
+msgid ""
+"Double check all the settings and click :guilabel:`Import Project` to begin "
+"the upgrade."
+msgstr ""
+"Tüm ayarları tekrar kontrol edin ve yükseltmeyi başlatmak için "
+":guilabel:`Import Project`'e tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:56
+msgid ""
+"The gradle project will be upgraded and copied into the new project "
+"directory. You can then either open the new project immediately using the "
+"pop-up below or open it later using the :kbd:`Ctrl+O` (or :kbd:`Command+O` "
+"for macOS) shortcut."
+msgstr ""
+"Gradle projesi yükseltilip yeni proje dizinine kopyalanır. Ardından yeni "
+"projeyi aşağıdaki açılır pencereyi kullanarak hemen açabilir veya daha sonra"
+" :kbd:`Ctrl+O` (macOS için :kbd:`Command+O`) kısayoluyla açabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:58
+msgid "Opening Project pop-up in VS Code"
+msgstr "VS Code'da proje açma açılır penceresi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:61
+msgid "Trusted Workspace dialog in VS Code."
+msgstr ""
+"VS Code'da Trusted Workspace (Güvenilir Çalışma Alanı) iletişim kutusu."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:64
+msgid "Click :guilabel:`Yes I trust the authors`."
+msgstr ":guilabel:`Yes I trust the authors` seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:67
+msgid "C++ Configurations (C++ Only)"
+msgstr "C++ Yapılandırmaları (Yalnızca C++)"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:69
+msgid ""
+"For C++ projects, there is one more step to set up IntelliSense. Whenever "
+"you open a project, you should get a pop-up in the bottom right corner "
+"asking to refresh C++ configurations.  Click :guilabel:`Yes` to set up "
+"IntelliSense."
+msgstr ""
+"C++ projeleri için IntelliSense'i kurmak için bir adım daha vardır. Bir "
+"projeyi her açtığınızda, sağ alt köşede C ++ yapılandırmalarını yenilemenizi"
+" isteyen bir pencere açmalısınız. IntelliSense'i kurmak için :guilabel:`Yes`"
+" seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:74
+msgid "3rd Party Libraries"
+msgstr "Üçüncü Taraf Kütüphaneler"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:76
+msgid ""
+"It is necessary to update and re-import 3rd party libraries. See :doc:`3rd "
+"Party Libraries <3rd-party-libraries>` for details."
+msgstr ""
+"Üçüncü taraf kütüphanelerin güncellenmesi ve yeniden içe aktarılması "
+"gerekir. Ayrıntılar için :doc:`Üçüncü Taraf Kütüphaneler <3rd-party-"
+"libraries>` bölümüne bakın."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:79
+msgid "Generated Code"
+msgstr "Üretilmiş Kod"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/importing-last-years-robot-code.rst:81
+msgid ""
+"If you are using generated or template code (e.g., from the CTRE Swerve "
+"Generator or YAMS), you will need to update the generator and re-run it or "
+"update the template. Manually updating the generated code is error-prone. "
+"See the documentation for the generator you are using for details on how to "
+"re-run it."
+msgstr ""
+"Üretilmiş veya şablon kod kullanıyorsanız (ör. CTRE Swerve Generator veya "
+"YAMS'tan), üreteci güncelleyip yeniden çalıştırmanız veya şablonu "
+"güncellemeniz gerekir. Üretilmiş kodu elle güncellemek hataya açıktır. Nasıl"
+" yeniden çalıştırılacağına ilişkin ayrıntılar için kullandığınız üretecin "
+"dokümantasyonuna bakın."

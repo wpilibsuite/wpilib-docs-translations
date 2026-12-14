@@ -4,19 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2022
 # Maya Koç, 2022
-# Ela Derin Sakiz, 2022
-# Lal Serdaroğlu, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2022-08-20 04:15+0000\n"
-"Last-Translator: Lal Serdaroğlu, 2022\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -24,6 +22,153 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:4
+msgid "Common Control Loop Tuning Issues"
+msgstr "Yaygın Kontrol Döngüsü Ayarlama Sorunları"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:6
+msgid ""
+"There are a number of common issues which can arise while tuning feedforward"
+" and feedback controllers."
+msgstr ""
+"Feedforward ve geri besleme kontrolcüleri ayarlanırken ortaya çıkabilecek "
+"bir dizi yaygın sorun vardır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:9
+msgid "Integral Term Windup"
+msgstr "İntegral Terimi Birikmesi (Windup)"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:11
+msgid ""
+"Beware that if :math:`K_i` is too large, integral windup can occur. "
+"Following a large change in :term:`setpoint`, the integral term can "
+"accumulate an error larger than the maximal :term:`control effort`. As a "
+"result, the system overshoots and continues to increase until this "
+"accumulated error is unwound."
+msgstr ""
+"Dikkat: :math:`K_i` çok büyükse integral birikmesi (windup) oluşabilir. "
+":term:`Ayar noktasında <setpoint>` büyük bir değişikliğin ardından integral "
+"terimi, en büyük :term:`kontrol çabasından <control effort>` daha büyük bir "
+"hata biriktirebilir. Sonuç olarak sistem hedefi aşar ve bu birikmiş hata "
+"geri sarılana kadar artmaya devam eder."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:13
+msgid "There are a few ways to mitigate this:"
+msgstr "Bunu azaltmanın birkaç yolu vardır:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:15
+msgid "Decrease the value of :math:`K_i`, down to zero if possible."
+msgstr "Mümkünse :math:`K_i` değerini sıfıra kadar azaltın."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:16
+msgid ""
+"Add logic to reset the integrator term to zero if the :term:`output` is too "
+"far from the :term:`setpoint`. Some smart motor controllers and WPILib's "
+"``PIDController`` implement this with a ``setIZone()`` method."
+msgstr ""
+":term:`çıkış <output>` :term:`ayar noktasından <setpoint>` çok uzaksa "
+"integratör terimini sıfırlayan bir mantık ekleyin. Bazı akıllı motor "
+"sürücüleri ve WPILib'in ``PIDController``'ı bunu bir ``setIZone()`` "
+"yöntemiyle uygular."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:17
+msgid ""
+"Cap the integrator at some maximum value. WPILib's ``PIDController`` "
+"implements this with the ``setIntegratorRange()`` method."
+msgstr ""
+"İntegratörü bir azami değerle sınırlayın. WPILib'in ``PIDController`` sınıfı"
+" bunu ``setIntegratorRange()`` yöntemiyle uygular."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:19
+msgid ""
+"Most mechanisms in FRC\\ |reg| & FTC\\ |reg| do not require any integral "
+"control, and systems that seem to require integral control to respond well "
+"probably have an inaccurate feedforward model."
+msgstr ""
+"FRC\\ |reg| & FTC\\ |reg|'deki çoğu mekanizma integral kontrolü gerektirmez;"
+" iyi yanıt vermek için integral kontrolü gerekiyormuş gibi görünen "
+"sistemlerin büyük olasılıkla hatalı bir feedforward modeli vardır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:22
+msgid "Voltage Sag"
+msgstr "Gerilim Çökmesi"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:24
+msgid ""
+"When we operate mechanisms on our robot, we draw current from its battery.  "
+"This causes the available \"bus voltage\" that all the robot mechanisms "
+"operate off of to drop.  This means that the performance of our mechanisms "
+"will vary depending on the loading and action of the robot - this is not "
+"ideal."
+msgstr ""
+"Robotumuzdaki mekanizmaları çalıştırdığımızda aküsünden elektrik akımı "
+"çekeriz.  Bu bütün robot mekanizmalarının sayesinde çalıştığı \"bara "
+"geriliminin\" düşmesine sebep olur.  Bu durum mekanizmalarımızın "
+"performansının robotun yüküne ve hareketine göre değişeceği anlamına gelir -"
+" bu ideal değildir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:26
+msgid ""
+"To fix this, most voltage controllers offer a \"voltage compensation\" "
+"setting for their internal control loops that keep the output voltage of the"
+" control loops constant despite changes in the bus voltage.  The WPILib "
+"``MotorController`` class offers a ``setVoltage`` method that can do the "
+"same thing if the control loops are being run on the RIO (provided you call "
+"it every robot loop iteration)."
+msgstr ""
+"Bunu düzeltmek için çoğu gerilim kontrolcüsü, iç kontrol döngüleri için, "
+"bara gerilimindeki değişikliklere rağmen kontrol döngülerinin çıkış "
+"gerilimini sabit tutan bir \"gerilim kompanzasyonu\" ayarı sunar. WPILib "
+"``MotorController`` sınıfı, kontrol döngüleri RIO üzerinde çalıştırılıyorsa "
+"(her robot döngüsü yinelemesinde çağırmanız koşuluyla) aynı şeyi yapabilen "
+"bir ``setVoltage`` yöntemi sunar."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:28
+msgid ""
+"Keep in mind that voltage compensation cannot increase the voltage applied "
+"to the motor beyond what is available on the bus - if your actuator is "
+"saturating (described below), you'll have to account for that separately."
+msgstr ""
+"Voltaj kompanzasyonunun, motora uygulanan voltajı bara (bus) geriliminde "
+"mevcut olanın üzerine çıkaramayacağını unutmayın; aktüatörünüz doyuma "
+"ulaşıyorsa (aşağıda açıklanmıştır) bunu ayrıca hesaba katmanız gerekir."
+
 #: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:31
 msgid "Actuator Saturation"
 msgstr "Aktüatör Doygunluğu"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:33
+msgid ""
+"A controller calculates its output based on the error between the "
+":term:`setpoint` and the current :term:`state`. :term:`Plants <plant>` in "
+"the real world don't have unlimited control authority available for the "
+"controller to apply - that is to say, real mechanisms have some maximum "
+"achievable torque/acceleration and velocity."
+msgstr ""
+"Bir kontrolcü çıkışını :term:`ayar noktası <setpoint>` ile mevcut "
+":term:`durum <state>` arasındaki hataya göre hesaplar. Gerçek dünyadaki "
+":term:`plant'lar <plant>` kontrolcünün uygulayabileceği sınırsız bir kontrol"
+" yetkisine sahip değildir - yani gerçek mekanizmaların ulaşılabilir bir "
+"maksimum tork/ivmesi ve hızı vardır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:35
+msgid ""
+"If our control gains are too aggressive, our control algorithm might try to "
+"move the mechanism faster than it is capable of actually going.  In this "
+"case, the mechanism will \"saturate\", and behave as if the control gains "
+"were smaller than they are.  This might adversely affect control response "
+"(i.e., result in errors and instability)."
+msgstr ""
+"Kontrol kazançlarımız çok agresifse, kontrol algoritmamız mekanizmayı "
+"gerçekte gidebileceğinden daha hızlı hareket ettirmeye çalışabilir. Bu "
+"durumda mekanizma \"doyuma ulaşır\" ve kontrol kazançları olduğundan daha "
+"küçükmüş gibi davranır. Bu, kontrol yanıtını olumsuz etkileyebilir (yani "
+"hatalara ve kararsızlığa yol açabilir)."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/introduction/common-control-issues.rst:37
+msgid ""
+"If you are encountering problems with actuator saturation, consider "
+"modifying your mechanism gearing or powering it with a bigger motor."
+msgstr ""
+"Aktüatör doygunluğuyla ilgili sorunlar yaşıyorsanız, mekanizmanızın dişli "
+"oranını değiştirmeyi veya daha büyük bir motorla çalıştırmayı düşünün."

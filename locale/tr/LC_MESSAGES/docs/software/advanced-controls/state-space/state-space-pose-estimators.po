@@ -3,16 +3,135 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# duru hatipoğlu <melek.hatipoglu@tfo.k12.tr>, 2022
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2022-11-27 16:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:2
+msgid "Pose Estimators"
+msgstr "Poz Tahmincileri"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:4
+msgid ""
+"WPILib includes pose estimators for differential, swerve, and mecanum "
+"drivetrains. These estimators are designed to be drop-in replacements for "
+"the existing :ref:`odometry <docs/software/kinematics-and-"
+"odometry/index:Kinematics and Odometry>` classes that also support fusing "
+"latency-compensated robot pose estimates with encoder and gyro measurements."
+" These estimators can account for encoder drift and noisy vision data. These"
+" estimators can behave identically to their corresponding odometry classes "
+"if only ``update`` is called on these estimators."
+msgstr ""
+"WPILib, diferansiyel, swerve ve mecanum drivetrain'ler için poz tahmincileri"
+" içerir. Bu tahminciler, mevcut :ref:`odometry <docs/software/kinematics-"
+"and-odometry/index:Kinematics and Odometry>` sınıflarının yerine doğrudan "
+"kullanılabilecek şekilde tasarlanmıştır ve gecikmesi telafi edilmiş robot "
+"poz tahminlerini enkoder ve jiroskop ölçümleriyle birleştirmeyi de "
+"destekler. Bu tahminciler enkoder kaymasını ve gürültülü görüntü işleme "
+"verilerini hesaba katabilir. Bu tahmincilerde yalnızca ``update`` "
+"çağrılırsa, karşılık gelen odometri sınıflarıyla aynı şekilde "
+"davranabilirler."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:6
+msgid ""
+"Pose estimators estimate robot position using a state-space system with the "
+"states :math:`\\begin{bmatrix}x & y & \\theta \\end{bmatrix}^T`, which can "
+"represent robot position as a ``Pose2d``. WPILib includes "
+"``DifferentialDrivePoseEstimator``, ``SwerveDrivePoseEstimator`` and "
+"``MecanumDrivePoseEstimator`` to estimate robot position. In these, users "
+"call ``update`` periodically with encoder and gyro measurements (same as the"
+" odometry classes) to update the robot's estimated position. When the robot "
+"receives measurements of its field-relative position (encoded as a "
+"``Pose2d``) from sensors such as computer vision or V-SLAM, the pose "
+"estimator latency-compensates the measurement to accurately estimate robot "
+"position."
+msgstr ""
+"Poz tahmin edicileri, robot konumunu ``Pose2d`` olarak temsil edebilen "
+":math:`\\begin{bmatrix}x & y & \\theta \\end{bmatrix}^T` durumlarına sahip "
+"bir durum-uzay sistemiyle tahmin eder. WPILib, robot konumunu tahmin etmek "
+"için ``DifferentialDrivePoseEstimator``, ``SwerveDrivePoseEstimator`` ve "
+"``MecanumDrivePoseEstimator`` içerir. Bunlarda kullanıcılar, robotun tahmini"
+" konumunu güncellemek için periyodik olarak enkoder ve cayro ölçümleriyle "
+"(odometri sınıflarıyla aynı) ``update`` çağırır. Robot, bilgisayar görüşü "
+"veya V-SLAM gibi sensörlerden alana göre konumunun (``Pose2d`` olarak "
+"kodlanmış) ölçümlerini aldığında, poz tahmin edici, robot konumunu doğru "
+"tahmin etmek için ölçümdeki gecikmeyi telafi eder."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:8
+msgid "Here's how to initialize a ``DifferentialDrivePoseEstimator``:"
+msgstr ""
+"Bir ``DifferentialDrivePoseEstimator``'ın nasıl başlatılacağı aşağıda "
+"gösterilmiştir:"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:23
+msgid "Add odometry measurements every loop by calling ``Update()``."
+msgstr "Her döngüde ``Update()`` çağırarak odometri ölçümleri ekleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:37
+msgid ""
+"Add vision pose measurements occasionally by calling "
+"``AddVisionMeasurement()``."
+msgstr ""
+"Ara sıra ``AddVisionMeasurement()`` çağırarak görüntü işleme poz ölçümleri "
+"ekleyin."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:52
+msgid "Tuning Pose Estimators"
+msgstr "Poz Tahmincilerini Ayarlama"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:54
+msgid ""
+"All pose estimators offer user-customizable standard deviations for model "
+"and measurements (defaults are used if you don't provide them). Standard "
+"deviation is a measure of how spread out the noise is for a random signal. "
+"Giving a state a smaller standard deviation means it will be trusted more "
+"during data fusion."
+msgstr ""
+"Tüm poz tahmincileri, model ve ölçümler için kullanıcı tarafından "
+"özelleştirilebilen standart sapmalar sunar (sağlamazsanız varsayılanlar "
+"kullanılır). Standart sapma, rastgele bir sinyaldeki gürültünün ne kadar "
+"yayıldığının bir ölçüsüdür. Bir duruma daha küçük bir standart sapma vermek,"
+" veri birleştirme sırasında ona daha çok güvenileceği anlamına gelir."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:56
+msgid ""
+"For example, increasing the standard deviation for measurements (as one "
+"might do for a noisy signal) would lead to the estimator trusting its state "
+"estimate more than the incoming measurements. On the field, this might mean "
+"that the filter can reject noisy vision data well, at the cost of being slow"
+" to correct for model deviations. While these values can be estimated "
+"beforehand, they very much depend on the unique setup of each robot and "
+"global measurement method."
+msgstr ""
+"Örneğin ölçümler için standart sapmayı artırmak (gürültülü bir sinyal için "
+"yapılabileceği gibi), tahmincinin gelen ölçümlerden çok kendi durum "
+"tahminine güvenmesine yol açar. Sahada bu, filtrenin gürültülü görüntü "
+"işleme verilerini iyi bastırabileceği, ancak model sapmalarını düzeltmekte "
+"yavaş kalacağı anlamına gelebilir. Bu değerler önceden tahmin edilebilse de,"
+" büyük ölçüde her robotun ve global ölçüm yönteminin kendine özgü kurulumuna"
+" bağlıdır."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-pose-estimators.rst:58
+msgid ""
+"When incorporating AprilTag poses, make the vision heading standard "
+"deviation very large, make the gyro heading standard deviation small, and "
+"scale the vision x and y standard deviation by distance from the tag."
+msgstr ""
+"AprilTag pozlarını dahil ederken görüntü işleme yönelim standart sapmasını "
+"çok büyük, jiroskop yönelim standart sapmasını küçük yapın ve görüntü işleme"
+" x ve y standart sapmasını etikete olan mesafeye göre ölçekleyin."

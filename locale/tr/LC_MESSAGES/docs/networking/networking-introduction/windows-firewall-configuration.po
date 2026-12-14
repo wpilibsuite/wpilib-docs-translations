@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -68,23 +68,56 @@ msgstr ""
 msgid "Click :guilabel:`Start` -> :guilabel:`Settings`"
 msgstr " :guilabel:`Start` -> :guilabel:`Settings` tıklayın"
 
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:17
+msgid "Setting gear icon under the start menu."
+msgstr "Başlat menüsü altındaki ayarlar dişli simgesi."
+
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:20
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:55
 msgid "Click :guilabel:`Update & Security`"
 msgstr ":guilabel:`Update & Security` tıklayınız"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:22
+msgid "Click the \"Update & Security\" category."
+msgstr "\"Update & Security\" kategorisine tıklayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:25
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:60
+msgid "In the right pane, select :guilabel:`Open Windows Security`"
+msgstr "Sağ panelde :guilabel:`Open Windows Security`'yi seçin"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:27
+msgid "Click the \"Open Windows Security\" button at the top of the right pane."
+msgstr "Sağ panelin üst kısmındaki \"Open Windows Security\" düğmesine tıklayın."
 
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:30
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:65
 msgid "In the left pane, select :guilabel:`Firewall and network protection`"
 msgstr "Sol bölmede,  :guilabel:`Firewall and network protection` seçin"
 
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:32
+msgid "Left pane option on the Security at a glance page."
+msgstr "Security at a glance sayfasındaki sol panel seçeneği."
+
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:35
 msgid "Click on **each** of the highlighted options"
 msgstr "Vurgulanan seçeneklerden **her birine** tıklayın"
 
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:37
+msgid ""
+"Click on the three highlighted options: Domain network, Private network, and"
+" Public Network."
+msgstr ""
+"Vurgulanmış üç seçeneğe tıklayın: Domain network, Private network ve Public "
+"Network."
+
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:40
 msgid "Then click on the **On** toggle to turn it off."
 msgstr "Ardından kapatmak için **On** düğmesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:42
+msgid "The toggle button in the center for each option."
+msgstr "Her seçenek için ortadaki aç/kapa düğmesi."
 
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:46
 msgid "Whitelisting Apps"
@@ -98,9 +131,51 @@ msgstr ""
 "Alternatif olarak, sorun yaşadığınız tüm FRC programları için Güvenlik "
 "Duvarına istisnalar ekleyebilirsiniz."
 
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:52
+msgid "The settings gear icon in the start menu."
+msgstr "Başlat menüsündeki ayarlar dişli simgesi."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:57
+msgid "Update & Security category."
+msgstr "Update & Security kategorisi."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:62
+msgid "Choose \"Open Windows Security\""
+msgstr "\"Open Windows Security\"yi seçin"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:67
+msgid "Choose \"Firewall & Network protection\" in the left pane."
+msgstr "Sol panelde \"Firewall & Network protection\"ı seçin."
+
 #: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:70
 msgid ""
 "At the bottom of the window, select :guilabel:`Allow an app through "
 "firewall`"
 msgstr ""
 "Pencerenin alt kısmında şunu seçin :guilabel:`Allow an app through firewall`"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:72
+msgid "Choose \"Allow an app through firewall\" in the center of the screen."
+msgstr "Ekranın ortasında \"Allow an app through firewall\"ı seçin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:75
+msgid ""
+"For each FRC program you are having an issue with, make sure that it appears"
+" in the list and that it has a check in each of the 3 columns. If you need "
+"to change a setting, you may need to click the :guilabel:`Change settings` "
+"button in the top right before changing the settings. If the program is not "
+"in the list at all, click the :guilabel:`Allow another program...` button "
+"and browse to the location of the program to add it."
+msgstr ""
+"Sorun yaşadığınız her FRC programı için listede göründüğünden ve 3 sütunun "
+"her birinde işaretli olduğundan emin olun. Bir ayarı değiştirmeniz "
+"gerekiyorsa, ayarları değiştirmeden önce sağ üstteki :guilabel:`Change "
+"settings` düğmesine tıklamanız gerekebilir. Program listede hiç yoksa "
+":guilabel:`Allow another program...` düğmesine tıklayın ve eklemek için "
+"programın konumuna gidin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/windows-firewall-configuration.rst:77
+msgid ""
+"Modify the list presented using the checkboxes to the right of each item."
+msgstr ""
+"Sunulan listeyi her öğenin sağındaki onay kutularını kullanarak değiştirin."

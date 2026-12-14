@@ -4,24 +4,78 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2022
 # Lal Serdaroğlu, 2023
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2022-02-08 04:10+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:2
+msgid "Setting Robot Preferences"
+msgstr "Robot Tercihlerinin Ayarlanması"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:4
+msgid ""
+"The Robot Preferences (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/preferences/Preferences.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_preferences.html>`__)"
+" class is used to store values in the flash memory on the roboRIO. The "
+"values might be for remembering preferences on the robot such as calibration"
+" settings for potentiometers, PID values, setpoints, etc. that you would "
+"like to change without having to rebuild the program. The values can be "
+"viewed on SmartDashboard or Shuffleboard and read and written by the robot "
+"program."
+msgstr ""
+"Robot Preferences (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/preferences/Preferences.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_preferences.html>`__)"
+" sınıfı, değerleri roboRIO'daki flash bellekte saklamak için kullanılır. Bu "
+"değerler, programı yeniden derlemek zorunda kalmadan değiştirmek "
+"isteyeceğiniz potansiyometre kalibrasyon ayarları, PID değerleri, ayar "
+"noktaları vb. gibi robottaki tercihleri hatırlamak için olabilir. Değerler "
+"SmartDashboard veya Shuffleboard'da görüntülenebilir ve robot programı "
+"tarafından okunup yazılabilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:6
+msgid ""
+"This example shows how to utilize Preferences to change the setpoint of a "
+"PID controller and the P constant. The code examples are adapted from the "
+"Arm Simulation example (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__)."
+" You can run the Arm Simulation example in the Robot Simulator to see how to"
+" use the preference class and interact with it using the dashboards without "
+"needing a robot."
+msgstr ""
+"Bu örnek, bir PID kontrolcüsünün ayar noktasını ve P sabitini değiştirmek "
+"için Preferences'ın nasıl kullanılacağını gösterir. Kod örnekleri Arm "
+"Simulation örneğinden (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__)"
+" uyarlanmıştır. Preference sınıfının nasıl kullanılacağını ve dashboard'lar "
+"aracılığıyla onunla nasıl etkileşileceğini robota ihtiyaç duymadan görmek "
+"için Arm Simulation örneğini Robot Simülatöründe çalıştırabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:10
+msgid "Initializing Preferences"
+msgstr "Tercihlerin Başlatılması"
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:0
 msgid "Java"
@@ -34,3 +88,76 @@ msgstr "C ++"
 #: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:0
 msgid "Python"
 msgstr "Python"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:47
+msgid ""
+"Preferences are stored using a name, the key. It's helpful to store the key "
+"in a constant, like ``kArmPositionKey`` and ``kArmPKey`` in the code above "
+"to avoid typing it multiple times and avoid typos. We also declare "
+"variables, ``kArmKp`` and ``armPositionDeg`` to hold the data retrieved from"
+" preferences."
+msgstr ""
+"Tercihler, anahtar adı verilen bir adla saklanır. Anahtarı birden çok kez "
+"yazmamak ve yazım hatalarını önlemek için yukarıdaki koddaki "
+"``kArmPositionKey`` ve ``kArmPKey`` gibi bir sabitte saklamak faydalıdır. "
+"Ayrıca tercihlerden alınan verileri tutmak için ``kArmKp`` ve "
+"``armPositionDeg`` değişkenlerini de bildiriyoruz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:49
+msgid ""
+"In ``Arm`` constructor, each key is checked to see if it already exists in "
+"the Preferences database. The ``containsKey`` method takes one parameter, "
+"the key to check if data for that key already exists in the preferences "
+"database. If it doesn't exist, a default value is written. The ``setDouble``"
+" method takes two parameters, the key to write and the data to write. There "
+"are similar methods for other data types like booleans, ints, and strings."
+msgstr ""
+"``Arm`` yapıcısında (constructor), her anahtarın Preferences veritabanında "
+"zaten bulunup bulunmadığı kontrol edilir. ``containsKey`` metodu tek "
+"parametre alır: tercihler veritabanında verisi olup olmadığı kontrol "
+"edilecek anahtar. Anahtar yoksa varsayılan bir değer yazılır. ``setDouble`` "
+"metodu iki parametre alır: yazılacak anahtar ve yazılacak veri. Boolean, int"
+" ve string gibi diğer veri türleri için de benzer metotlar vardır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:51
+msgid ""
+"If using the Command Framework, this type of code could be placed in the "
+"constructor of a Subsystem or Command."
+msgstr ""
+"Command çatısını kullanıyorsanız, bu tür kod bir Subsystem'in veya "
+"Command'ın yapıcısına yerleştirilebilir."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:54
+msgid "Reading Preferences"
+msgstr "Tercihleri Okuma"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:79
+msgid ""
+"Reading a preference is easy. The ``getDouble`` method takes two parameters,"
+" the key to read, and a default value to use in case the preference doesn't "
+"exist. There are similar methods for other data types like booleans, ints, "
+"and strings."
+msgstr ""
+"Bir tercihi okumak kolaydır. ``getDouble`` metodu iki parametre alır: "
+"okunacak anahtar ve tercih yoksa kullanılacak varsayılan değer. Boolean, int"
+" ve string gibi diğer veri türleri için de benzer metotlar vardır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:81
+msgid ""
+"Depending on the data that is stored in preferences, you can use it when you"
+" read it, such as the proportional constant above. Or you can store it in a "
+"variable and use it later, such as the setpoint, which is used in "
+"``teleopPeriodic`` below."
+msgstr ""
+"Preferences'ta saklanan verilere bağlı olarak, yukarıdaki orantısal sabit "
+"gibi, okuduğunuzda kullanabilirsiniz. Ya da aşağıda ``teleopPeriodic`` "
+"içinde kullanılan ayar noktası gibi bir değişkende saklayıp daha sonra "
+"kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:115
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:115
+msgid "add information about using preferences in other dashboards"
+msgstr "diğer dashboard'larda preferences kullanımı hakkında bilgi ekle"

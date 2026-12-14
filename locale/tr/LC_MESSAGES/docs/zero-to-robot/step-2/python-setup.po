@@ -3,16 +3,414 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Ela Derin Sakiz, 2024
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2024-01-08 16:05+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:2
+msgid "Python Installation Guide"
+msgstr "Python Kurulum Kılavuzu"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:4
+msgid ""
+"This guide is intended for Python teams. Java and C++ teams can skip to "
+":doc:`wpilib-setup`."
+msgstr ""
+"Bu kılavuz Python takımları içindir. Java ve C++ takımları doğrudan "
+":doc:`wpilib-setup` sayfasına geçebilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:7
+msgid "Prerequisites"
+msgstr "Önkoşullar"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:9
+msgid ""
+"You must install a supported version of Python on a supported operating "
+"system. Every year we upgrade RobotPy to the latest available version of "
+"Python. In 2027 we support Python 3.12/3.13/3.14/3.15, but only 3.15 is "
+"available for the Systemcore."
+msgstr ""
+"Desteklenen bir işletim sistemine Python'un desteklenen bir sürümünü "
+"kurmalısınız. Her yıl RobotPy'ı Python'un mevcut en son sürümüne "
+"yükseltiyoruz. 2027'de Python 3.12/3.13/3.14/3.15 desteklenmektedir, ancak "
+"Systemcore için yalnızca 3.15 mevcuttur."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:11
+msgid "Supported Operating Systems and Architectures:"
+msgstr "Desteklenen İşletim Sistemleri ve Mimariler:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:12
+msgid "Windows 11, 64 bit only. Arm-based Windows 11 is unsupported."
+msgstr "Windows 11, yalnızca 64 bit. Arm tabanlı Windows 11 desteklenmez."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:13
+msgid "Debian 13 'Trixie', 64 bit only."
+msgstr "Debian 13 'Trixie', yalnızca 64 bit."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:14
+msgid "Ubuntu 26.04, 64 bit only."
+msgstr "Ubuntu 26.04, yalnızca 64 bit."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:15
+msgid "macOS 15 or higher, both Intel and Arm."
+msgstr "macOS 15 veya üzeri, hem Intel hem de Arm."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:17
+msgid ""
+"Linux distributions other than those mentioned above that contain glibc >= "
+"2.41 may work, but are unsupported."
+msgstr ""
+"Yukarıda belirtilenler dışında glibc >= 2.41 içeren Linux dağıtımları "
+"çalışabilir, ancak desteklenmez."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:19
+msgid ""
+"`Windows 10 support from Microsoft ended in October 2025 "
+"<https://www.microsoft.com/en-us/windows/end-of-support>`__. While we will "
+"not explicitly block Windows 10 from being used, future releases may "
+"inadvertently break compatibility with Windows 10. We will not postpone "
+"these changes in order to maintain Windows 10 compatibility, and Windows 10 "
+"support may break as a result."
+msgstr ""
+"`Microsoft'un Windows 10 desteği Ekim 2025'te sona erdi "
+"<https://www.microsoft.com/en-us/windows/end-of-support>`__. Windows 10 "
+"kullanımını açıkça engellemeyecek olsak da, gelecekteki sürümler istemeden "
+"Windows 10 uyumluluğunu bozabilir. Windows 10 uyumluluğunu korumak için bu "
+"değişiklikleri ertelemeyeceğiz ve bunun sonucunda Windows 10 desteği "
+"bozulabilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:21
+msgid ""
+"On Windows and macOS, we recommend using the official Python installers "
+"distributed by python.org."
+msgstr ""
+"Windows ve macOS'ta python.org tarafından dağıtılan resmi Python "
+"yükleyicilerini kullanmanızı öneririz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:23
+msgid "`Python for Windows <https://www.python.org/downloads/windows/>`__"
+msgstr "`Windows için Python <https://www.python.org/downloads/windows/>`__"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:24
+msgid "`Python for macOS <https://www.python.org/downloads/mac-osx/>`__"
+msgstr "`macOS için Python <https://www.python.org/downloads/mac-osx/>`__"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:27
+msgid "Install RobotPy"
+msgstr "RobotPy'ı Kurma"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:29
+msgid ""
+"Once you have installed Python, you can use pip to install RobotPy on your "
+"development computer."
+msgstr ""
+"Python'u kurduktan sonra geliştirme bilgisayarınıza RobotPy'ı kurmak için "
+"pip'i kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:0
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:36
+msgid ""
+"If you previously installed a pre-2024 or 2024 beta version of RobotPy, you "
+"should first uninstall RobotPy via ``py -m pip uninstall robotpy`` before "
+"upgrading."
+msgstr ""
+"Daha önce 2024 öncesi veya 2024 beta sürümü bir RobotPy kurduysanız, "
+"yükseltmeden önce ``py -m pip uninstall robotpy`` ile RobotPy'ı "
+"kaldırmalısınız."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:38
+msgid ""
+"On Windows, the `Visual Studio 2026 redistributable "
+"<https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-"
+"redist?view=msvc-170#latest-supported-redistributable-version>`__ package is"
+" required to be installed."
+msgstr ""
+"Windows'ta `Visual Studio 2026 redistributable "
+"<https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-"
+"redist?view=msvc-170#latest-supported-redistributable-version>`__ paketinin "
+"kurulu olması gerekir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:40
+msgid ""
+"Run the following command from cmd or PowerShell to install the core RobotPy"
+" packages:"
+msgstr ""
+"Temel RobotPy paketlerini kurmak için cmd veya PowerShell'den aşağıdaki "
+"komutu çalıştırın:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:47
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:73
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:108
+msgid "To upgrade, you can run this:"
+msgstr "Yükseltmek için şunu çalıştırabilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:54
+msgid ""
+"If you don't have administrative rights on your computer, either use "
+"`virtualenv/virtualenvwrapper-win <https://docs.python-"
+"guide.org/en/latest/dev/virtualenvs/>`__, or you can install to the user "
+"site-packages directory:"
+msgstr ""
+"Bilgisayarınızda yönetici haklarınız yoksa ya `virtualenv/virtualenvwrapper-"
+"win <https://docs.python-guide.org/en/latest/dev/virtualenvs/>`__ kullanın "
+"ya da kullanıcıya özel site-packages dizinine kurulum yapın:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:0
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:64
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:90
+msgid ""
+"If you previously installed a pre-2024 or 2024 beta version of RobotPy, you "
+"should first uninstall RobotPy via ``python3 -m pip uninstall robotpy`` "
+"before upgrading."
+msgstr ""
+"Daha önce 2024 öncesi veya 2024 beta sürümü bir RobotPy kurduysanız, "
+"yükseltmeden önce ``python3 -m pip uninstall robotpy`` ile RobotPy'ı "
+"kaldırmalısınız."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:66
+msgid ""
+"On a macOS system that has pip installed, just run the following command "
+"from the Terminal application (may require admin rights):"
+msgstr ""
+"pip kurulu bir macOS sisteminde Terminal uygulamasından aşağıdaki komutu "
+"çalıştırmanız yeterlidir (yönetici hakları gerekebilir):"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:80
+msgid ""
+"If you don't have administrative rights on your computer, either use "
+"`virtualenv/virtualenvwrapper <http://docs.python-"
+"guide.org/en/latest/dev/virtualenvs/>`_, or you can install to the user "
+"site-packages directory:"
+msgstr ""
+"Bilgisayarınızda yönetici haklarınız yoksa ya `virtualenv/virtualenvwrapper "
+"<http://docs.python-guide.org/en/latest/dev/virtualenvs/>`_ kullanın ya da "
+"kullanıcıya özel site-packages dizinine kurulum yapın:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:0
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:92
+msgid ""
+"RobotPy distributes manylinux binary wheels on PyPI. However, installing "
+"these requires a distro that has glibc 2.35 or newer, and an installer that "
+"implements :pep:`600`, such as pip 20.3 or newer. You can check your version"
+" of pip with the following command:"
+msgstr ""
+"RobotPy, PyPI üzerinde manylinux ikili wheel paketleri dağıtır. Ancak "
+"bunları kurmak için glibc 2.35 veya daha yeni bir dağıtım ve pip 20.3 veya "
+"üzeri gibi :pep:`600`'ü uygulayan bir yükleyici gerekir. pip sürümünüzü "
+"aşağıdaki komutla kontrol edebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:99
+msgid ""
+"If you need to upgrade your version of pip, it is highly recommended to use "
+"a `virtual environment <https://packaging.python.org/guides/installing-"
+"using-pip-and-virtual-environments/>`__."
+msgstr ""
+"pip sürümünüzü yükseltmeniz gerekiyorsa bir `sanal ortam (virtual "
+"environment) <https://packaging.python.org/guides/installing-using-pip-and-"
+"virtual-environments/>`__ kullanmanız şiddetle önerilir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:101
+msgid "If you have a compatible version of pip, you can simply run:"
+msgstr "Uyumlu bir pip sürümünüz varsa şunu çalıştırmanız yeterlidir:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:115
+msgid ""
+"If you manage to install the packages and get the following error or "
+"something similar, your system is most likely not compatible with RobotPy::"
+msgstr ""
+"Paketleri kurmayı başarır ancak aşağıdaki veya benzeri bir hata alırsanız, "
+"sisteminiz büyük olasılıkla RobotPy ile uyumlu değildir::"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:0
+msgid "Linux ARM Coprocessor"
+msgstr "Linux ARM Yardımcı İşlemci"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:122
+msgid ""
+"We publish prebuilt wheels on artifactory, which can be downloaded by giving"
+" the ``--extra-index-url`` option to pip:"
+msgstr ""
+"Önceden derlenmiş wheel paketlerini artifactory üzerinde yayınlıyoruz; "
+"bunlar pip'e ``--extra-index-url`` seçeneği verilerek indirilebilir:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:129
+msgid "**source install**"
+msgstr "**kaynaktan kurulum**"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:131
+msgid ""
+"Alternatively, if you have a C++23 compiler installed, you may be able to "
+"use pip to install RobotPy from source."
+msgstr ""
+"Alternatif olarak, kurulu bir C++23 derleyiciniz varsa RobotPy'ı pip ile "
+"kaynaktan kurabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:133
+msgid "It may take a very long time to install!"
+msgstr "Kurulum çok uzun sürebilir!"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:135
+msgid ""
+"Mixing our pre-built wheels with source installs may cause runtime errors. "
+"This is due to internal ABI incompatibility between compiler versions."
+msgstr ""
+"Önceden derlenmiş wheel paketlerimizi kaynaktan kurulumlarla karıştırmak "
+"çalışma zamanı hatalarına yol açabilir. Bunun nedeni, derleyici sürümleri "
+"arasındaki dahili ABI uyumsuzluğudur."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:137
+msgid "Our ARM wheels are built for Debian 13 (Trixie) with GCC 14."
+msgstr ""
+"ARM wheel paketlerimiz Debian 13 (Trixie) için GCC 14 ile derlenmiştir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:139
+msgid ""
+"If you need to build with a specific compiler version, you can specify them "
+"using the ``CC`` and ``CXX`` environment variables:"
+msgstr ""
+"Belirli bir derleyici sürümüyle derlemeniz gerekiyorsa bunları ``CC`` ve "
+"``CXX`` ortam değişkenleriyle belirtebilirsiniz:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:147
+msgid "Download RobotPy for Systemcore"
+msgstr "Systemcore için RobotPy'yi İndirme"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:149
+msgid ""
+"After installing the ``robotpy`` project on your computer, there are a "
+"variety of commands available that can be run from the command line via the "
+"``robotpy`` module."
+msgstr ""
+"``robotpy`` projesini bilgisayarınıza kurduktan sonra, ``robotpy`` modülü "
+"aracılığıyla komut satırından çalıştırılabilecek çeşitli komutlar "
+"kullanılabilir hâle gelir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:151
+msgid ""
+":doc:`Documentation for robotpy subcommands "
+"</docs/software/python/subcommands/index>`"
+msgstr ""
+":doc:`robotpy alt komutları dokümantasyonu "
+"</docs/software/python/subcommands/index>`"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:153
+msgid ""
+"If you already have a RobotPy robot project, you can use that to download "
+"the pieces needed to run on the Systemcore. If you don't have a project, "
+"running this command in an empty directory will initialize a new robot "
+"project:"
+msgstr ""
+"Hâlihazırda bir RobotPy robot projeniz varsa, Systemcore'da çalıştırmak için"
+" gereken parçaları indirmek için onu kullanabilirsiniz. Projeniz yoksa bu "
+"komutu boş bir dizinde çalıştırmak yeni bir robot projesi başlatır:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:181
+msgid ""
+"This will create a ``robot.py`` and ``pyproject.toml`` file. The "
+"``robot.py`` file contains a skeleton structure to help you get started "
+"writing your robot code. The ``pyproject.toml`` file should be customized "
+"and details the requirements needed to run your robot code, among other "
+"things."
+msgstr ""
+"Bu, bir ``robot.py`` ve bir ``pyproject.toml`` dosyası oluşturur. "
+"``robot.py`` dosyası, robot kodunuzu yazmaya başlamanıza yardımcı olacak bir"
+" iskelet yapı içerir. ``pyproject.toml`` dosyası özelleştirilmelidir; bu "
+"dosya diğer şeylerin yanı sıra robot kodunuzu çalıştırmak için gereken "
+"gereksinimleri ayrıntılı olarak belirtir."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:183
+msgid ""
+"The ``robotpy deploy`` command requires that you have written working robot "
+"code. The generated ``robot.py`` is just a starting point - you cannot "
+"deploy to the Systemcore until you have implemented your robot-specific "
+"code. See the :doc:`RobotPy Programming Guide </docs/software/python/index>`"
+" for information on writing robot code."
+msgstr ""
+"``robotpy deploy`` komutu, çalışan bir robot kodu yazmış olmanızı "
+"gerektirir. Oluşturulan ``robot.py`` yalnızca bir başlangıç noktasıdır - "
+"robotunuza özel kodu yazana kadar Systemcore'a dağıtım (deploy) "
+"yapamazsınız. Robot kodu yazma hakkında bilgi için :doc:`RobotPy Programlama"
+" Kılavuzu </docs/software/python/index>` sayfasına bakın."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:185
+msgid ""
+"The default ``pyproject.toml`` created for you only contains the version of "
+"RobotPy installed on your computer. If you want to enable vendor packages or"
+" install other python packages from PyPI, see our :doc:`pyproject.toml "
+"documentation </docs/software/python/pyproject_toml>`"
+msgstr ""
+"Sizin için oluşturulan varsayılan ``pyproject.toml`` yalnızca "
+"bilgisayarınızda kurulu olan RobotPy sürümünü içerir. Üretici paketlerini "
+"etkinleştirmek veya PyPI'den başka python paketleri kurmak istiyorsanız "
+":doc:`pyproject.toml dokümantasyonumuza "
+"</docs/software/python/pyproject_toml>` bakın"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:187
+msgid "Next run the ``robotpy sync`` subcommand, which will:"
+msgstr "Ardından ``robotpy sync`` alt komutunu çalıştırın; bu komut:"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:189
+msgid ""
+"Download Python compiled for Systemcore, if it is not already installed"
+msgstr "Systemcore için derlenmiş Python'u (henüz kurulu değilse) indirir"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:190
+msgid ""
+"Download Systemcore compatible python packages as specified by your "
+"``pyproject.toml``"
+msgstr ""
+"``pyproject.toml`` dosyanızda belirtilen Systemcore uyumlu python "
+"paketlerini indirir"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:191
+msgid ""
+"Install the packages specified by your ``pyproject.toml`` into your local "
+"environment"
+msgstr ""
+"``pyproject.toml`` dosyanızda belirtilen paketleri yerel ortamınıza kurar"
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:193
+msgid ""
+"If you aren't using a virtualenv and don't have administrative privileges, "
+"the ``robotpy sync`` command accepts a ``--user`` argument to install to the"
+" user-specific site-packages directory."
+msgstr ""
+"Bir virtualenv kullanmıyorsanız ve yönetici yetkiniz yoksa, ``robotpy sync``"
+" komutu kullanıcıya özel site-packages dizinine kurmak için ``--user`` "
+"argümanını kabul eder."
+
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/python-setup.rst:221
+msgid ""
+"When you deploy your code to the Systemcore, :doc:`the deploy subcommand "
+"</docs/software/python/subcommands/deploy>` will automatically install "
+"Python (if needed) and your robot project requirements on the Systemcore as "
+"part of the deploy process."
+msgstr ""
+"Kodunuzu Systemcore'a dağıttığınızda (deploy), :doc:`deploy alt komutu "
+"</docs/software/python/subcommands/deploy>` dağıtım sürecinin bir parçası "
+"olarak Systemcore'a Python'u (gerekirse) ve robot projenizin "
+"gereksinimlerini otomatik olarak kurar."

@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Deniz Şentürk, 2025\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -89,3 +90,19 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:32
 msgid "Module Numbers"
 msgstr "Modül Numaraları"
+
+#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:34
+msgid ""
+"CAN Devices are identified by their CAN ID. The default CAN ID for PCMs is "
+"0. The default CAN ID for PHs is 1. If using a single module on the bus it "
+"is recommended to leave it at the default CAN ID. Additional modules can be "
+"used where each module's corresponding solenoids are differentiated by the "
+"module number in the constructors of the ``Solenoid``, ``DoubleSolenoid`` "
+"and ``Compressor`` classes."
+msgstr ""
+"CAN Cihazları CAN kimlikleriyle tanımlanır. PCM'ler için varsayılan CAN "
+"kimliği 0'dır. PH'ler için varsayılan CAN kimliği 1'dir. Veri yolunda tek "
+"bir modül kullanılıyorsa varsayılan CAN kimliğinde bırakılması önerilir. Ek "
+"modüller kullanılabilir; bu durumda her modüle karşılık gelen solenoidler "
+"``Solenoid``, ``DoubleSolenoid`` ve ``Compressor`` sınıflarının "
+"yapıcılarındaki modül numarasıyla ayırt edilir."

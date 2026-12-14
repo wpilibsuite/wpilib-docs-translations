@@ -3,16 +3,129 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:2
+msgid "Using Lambda Functions"
+msgstr "Lambda Fonksiyonlarını Kullanma"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:4
+msgid ""
+"Lambda functions are a way of passing code to a function for *that* function"
+" to execute when it needs it. Java allows any object that could be an "
+"interface with a single method (a so-called \"functional interface\") to be "
+"written instead using a lambda function to improve readability and "
+"performance."
+msgstr ""
+"Lambda fonksiyonları, bir fonksiyona, *o* fonksiyonun ihtiyaç duyduğunda "
+"yürütmesi için kod aktarmanın bir yoludur. Java, tek yöntemli bir arayüz "
+"olabilecek her nesnenin (\"fonksiyonel arayüz\" denir) okunabilirliği ve "
+"performansı artırmak için bunun yerine bir lambda fonksiyonuyla yazılmasına "
+"izin verir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:6
+msgid ""
+"Commands v3 uses lambda functions heavily because command builders need to "
+"be supplied with behavior to execute. Note that a command created with a "
+"builder does not run its lambdas immediately, but stores them for the "
+"command to execute once it is scheduled."
+msgstr ""
+"Commands v3 lambda fonksiyonlarını yoğun olarak kullanır, çünkü komut "
+"oluşturuculara yürütülecek davranışın sağlanması gerekir. Bir oluşturucuyla "
+"oluşturulan komutun lambda'larını hemen çalıştırmadığını, komut "
+"zamanlandığında yürütmek üzere sakladığını unutmayın."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:8
+msgid ""
+"For a general introduction to treating functions as data in Java, including "
+"the evolution of callbacks, lambda syntax, and language shorthand rules, see"
+" :doc:`/docs/software/basic-programming/functions-as-data`."
+msgstr ""
+"Geri çağırmaların evrimi, lambda sözdizimi ve dilin kısaltma kuralları dahil"
+" olmak üzere Java'da fonksiyonları veri olarak ele almaya genel bir giriş "
+"için bkz. :doc:`/docs/software/basic-programming/functions-as-data`."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:10
+msgid "The commonly used functional interfaces in v3 are:"
+msgstr "v3'te yaygın olarak kullanılan fonksiyonel arayüzler şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:12
+msgid ""
+"``Consumer<Coroutine>`` - a function that accepts a ``Coroutine`` input with"
+" no return value. Used when defining command bodies with the builder API. "
+"Every occurrence of ``run(coroutine -> ... )`` is a ``Consumer<Coroutine>``."
+msgstr ""
+"``Consumer<Coroutine>`` - dönüş değeri olmayan, bir ``Coroutine`` girdisi "
+"alan fonksiyon. Oluşturucu API'siyle komut gövdeleri tanımlanırken "
+"kullanılır. Her ``run(coroutine -> ... )`` kullanımı bir "
+"``Consumer<Coroutine>``'dir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:13
+msgid ""
+"``Runnable`` - a function with no inputs and no return value. Used when "
+"setting ``whenCanceled``, ``whenExited``, and for ``runRepeatedly(() -> ... "
+")``."
+msgstr ""
+"``Runnable`` - girdisi ve dönüş değeri olmayan fonksiyon. ``whenCanceled``, "
+"``whenExited`` ayarlanırken ve ``runRepeatedly(() -> ... )`` için "
+"kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:14
+msgid ""
+"``BooleanSupplier`` - a function with no inputs that returns a ``boolean`` "
+"value. Heavily used by :doc:`triggers` and for coroutine ``waitUntil(() -> "
+"...)``."
+msgstr ""
+"``BooleanSupplier`` - girdisi olmayan ve bir ``boolean`` değer döndüren "
+"fonksiyon. :doc:`triggers` tarafından ve coroutine ``waitUntil(() -> ...)`` "
+"için yoğun olarak kullanılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:30
+msgid "How Commands Use Lambda Functions"
+msgstr "Komutlar Lambda Fonksiyonlarını Nasıl Kullanır"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:32
+msgid ""
+"Command builders are based around providing a lambda function for the logic "
+"that the command will run. ``Command.noRequirements()`` and "
+"``Command.requiring(...).executing()`` both accept lambda functions for the "
+"command logic. These lambda functions accept a single ``Coroutine`` argument"
+" and perform whatever command logic is needed."
+msgstr ""
+"Komut oluşturucular, komutun çalıştıracağı mantık için bir lambda fonksiyonu"
+" sağlama üzerine kuruludur. ``Command.noRequirements()`` ve "
+"``Command.requiring(...).executing()``'in ikisi de komut mantığı için lambda"
+" fonksiyonları kabul eder. Bu lambda fonksiyonları tek bir ``Coroutine`` "
+"argümanı alır ve gereken komut mantığını yürütür."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:34
+msgid ""
+"If a command does not need the coroutine parameter, name it ``_`` to make "
+"that clear to readers and to the compiler."
+msgstr ""
+"Bir komutun coroutine parametresine ihtiyacı yoksa, bunu okuyuculara ve "
+"derleyiciye açıkça belirtmek için parametreye ``_`` adını verin."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/lambda-functions.rst:45
+msgid ""
+"The optional ``whenCanceled()`` and ``whenExited()`` builder methods also "
+"accept lambda functions (as ``Runnable`` instances) with no arguments:"
+msgstr ""
+"İsteğe bağlı ``whenCanceled()`` ve ``whenExited()`` oluşturucu yöntemleri de"
+" argümansız lambda fonksiyonları (``Runnable`` örnekleri olarak) kabul eder:"

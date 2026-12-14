@@ -3,16 +3,157 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-10-12 04:12+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:4
+msgid "Systemcore SSH"
+msgstr "Systemcore SSH"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:6
+msgid ""
+"This document contains advanced topics not required for typical WPILib "
+"programming"
+msgstr ""
+"Bu belge tipik WPILib programlaması için gerekli olmayan ileri düzey konular"
+" içerir"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:9
+msgid "SSH"
+msgstr "SSH"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:10
+msgid ""
+"SSH (Secure SHell) is a protocol used for secure data communication. When "
+"broadly referred to regarding a Linux system (such as the one running on the"
+" Systemcore) it generally refers to accessing the command line console using"
+" the SSH protocol. This can be used to execute commands on the remote "
+"system. OpenSSH is included by default on Windows, macOS, and Linux."
+msgstr ""
+"SSH (Secure SHell), güvenli veri iletişimi için kullanılan bir protokoldür. "
+"Bir Linux sistemiyle (Systemcore'da çalışan gibi) ilgili olarak genel "
+"anlamda bahsedildiğinde genellikle SSH protokolü kullanılarak komut satırı "
+"konsoluna erişmeyi ifade eder. Bu, uzak sistemde komut çalıştırmak için "
+"kullanılabilir. OpenSSH Windows, macOS ve Linux'ta varsayılan olarak "
+"bulunur."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:12
+msgid ""
+"Changing the default ssh passwords will prevent C++, Java, and Python teams "
+"from uploading code."
+msgstr ""
+"Varsayılan ssh parolalarını değiştirmek C++, Java ve Python takımlarının kod"
+" yüklemesini engeller."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:15
+msgid "Connect via SSH"
+msgstr "SSH ile Bağlanma"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:17
+msgid ""
+"To connect to the Systemcore, open a terminal or command prompt and run:"
+msgstr ""
+"Systemcore'a bağlanmak için bir terminal veya komut istemi açın ve şunu "
+"çalıştırın:"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:23
+msgid ""
+"You can also use the IP address of the Systemcore instead of the mDNS name. "
+"The default IP addresses for the Systemcore are:"
+msgstr ""
+"mDNS adı yerine Systemcore'un IP adresini de kullanabilirsiniz. Systemcore "
+"için varsayılan IP adresleri şunlardır:"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:26
+msgid "Connection Method"
+msgstr "Bağlantı Yöntemi"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:26
+msgid "Default IP"
+msgstr "Varsayılan IP"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:28
+msgid "Systemcore Wi-Fi Access Point IP"
+msgstr "Systemcore Wi-Fi Erişim Noktası IP'si"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:28
+msgid "``172.30.0.1``"
+msgstr "``172.30.0.1``"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:30
+msgid "Systemcore USB IP (Windows)"
+msgstr "Systemcore USB IP'si (Windows)"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:30
+msgid "``172.26.0.1``"
+msgstr "``172.26.0.1``"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:32
+msgid "Systemcore USB IP (Linux, Mac)"
+msgstr "Systemcore USB IP'si (Linux, Mac)"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:32
+msgid "``172.27.0.1``"
+msgstr "``172.27.0.1``"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:34
+msgid "Systemcore Ethernet IP"
+msgstr "Systemcore Ethernet IP'si"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:34
+msgid "Check display"
+msgstr "Ekranı kontrol edin"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:37
+msgid ""
+"Utilize the IP Address that corresponds to the connection method you are "
+"using. For example, if you are connected to the Systemcore via Wi-Fi, use "
+"the Wi-Fi Access Point IP address."
+msgstr ""
+"Kullandığınız bağlantı yöntemine karşılık gelen IP Adresini kullanın. "
+"Örneğin Systemcore'a Wi-Fi üzerinden bağlıysanız Wi-Fi Erişim Noktası IP "
+"adresini kullanın."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:43
+msgid ""
+"If your Systemcore is set to a static IP you can use that IP as the "
+"hostname."
+msgstr ""
+"Systemcore'unuz statik bir IP'ye ayarlıysa ana bilgisayar adı olarak o IP'yi"
+" kullanabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:46
+msgid "Log In"
+msgstr "Oturum Açma (Log In)"
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:48
+msgid ""
+"When you see the password prompt, enter ``systemcore`` and press enter. You "
+"should now be logged in to the Systemcore."
+msgstr ""
+"Parola istemini gördüğünüzde ``systemcore`` girip enter'a basın. Artık "
+"Systemcore'da oturum açmış olmalısınız."
+
+#: ../../wpilib-docs/source/docs/software/systemcore-info/systemcore-ssh.rst:50
+msgid ""
+"If you see a prompt about host authenticity when connecting for the first "
+"time, type ``yes`` and press enter to continue."
+msgstr ""
+"İlk kez bağlanırken ana bilgisayar doğruluğuyla ilgili bir istem görürseniz "
+"devam etmek için ``yes`` yazıp enter'a basın."

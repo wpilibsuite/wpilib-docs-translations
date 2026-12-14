@@ -3,16 +3,278 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Deniz Şentürk, 2026
+# nesrin serra köşkeroğlu <nsk-2004@hotmail.com>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:4
+msgid "Systemcore Network Troubleshooting"
+msgstr "Systemcore Ağ Sorun Giderme"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:6
+msgid ""
+"Systemcore uses dynamic IP addresses (:term:`DHCP`) for network "
+"connectivity. This article describes steps for troubleshooting networking "
+"connectivity between your PC and your Systemcore"
+msgstr ""
+"Systemcore ağ bağlantısı için dinamik IP adresleri (:term:`DHCP`) kullanır. "
+"Bu makale bilgisayarınız ile Systemcore'unuz arasındaki ağ bağlantısı "
+"sorunlarını giderme adımlarını açıklar"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:8
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:8
+msgid "Update images for Systemcore"
+msgstr "Görüntüleri Systemcore için güncelle"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:11
+msgid "Ping Systemcore using mDNS"
+msgstr "mDNS Kullanarak Systemcore'a Ping Atma"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:13
+msgid ""
+"The first step to identifying Systemcore networking issues is to isolate if "
+"it is an application issue or a general network issue. To do this, click "
+"**Start -> type cmd -> press Enter** to open the command prompt. Type ``ping"
+" robot.local`` and press enter. If the ping succeeds, the issue is likely "
+"with the specific application. Verify your connection configuration in the "
+"application, and check your firewall configuration."
+msgstr ""
+"Systemcore ağ sorunlarını belirlemenin ilk adımı, bunun bir uygulama sorunu "
+"mu yoksa genel bir ağ sorunu mu olduğunu ayırt etmektir. Bunu yapmak için "
+"komut istemini açmak üzere **Başlat -> cmd yazın -> Enter'a basın**. ``ping "
+"robot.local`` yazıp enter'a basın. Ping başarılı olursa sorun büyük "
+"olasılıkla belirli uygulamadadır. Uygulamadaki bağlantı yapılandırmanızı "
+"doğrulayın ve güvenlik duvarı yapılandırmanızı kontrol edin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:16
+msgid "Ping the Systemcore IP Address"
+msgstr "Systemcore IP Adresine Ping Atma"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:18
+msgid ""
+"If there is no response, try pinging ``10.TE.AM.2`` (:ref:`TE.AM IP Notation"
+" <docs/networking/networking-introduction/ip-configurations:TE.AM IP Address"
+" Notation>`) using the command prompt as described above. If this works, you"
+" have an issue resolving the mDNS address on your PC. The two most common "
+"causes are not having an mDNS resolver installed on the system and a DNS "
+"server on the network that is trying to resolve the .local address using "
+"regular DNS."
+msgstr ""
+"Yanıt yoksa yukarıda anlatıldığı gibi komut istemini kullanarak "
+"``10.TE.AM.2``'ye (:ref:`TE.AM IP Notation <docs/networking/networking-"
+"introduction/ip-configurations:TE.AM IP Address Notation>`) ping atmayı "
+"deneyin. Bu çalışırsa bilgisayarınızda mDNS adresini çözümlemeyle ilgili bir"
+" sorununuz vardır. En yaygın iki neden, sistemde bir mDNS çözümleyicinin "
+"kurulu olmaması ve ağda .local adresini normal DNS kullanarak çözümlemeye "
+"çalışan bir DNS sunucusunun bulunmasıdır."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:20
+msgid ""
+"Verify that you have an mDNS resolver installed on your system. On Windows, "
+"this functionality is built-in. For more information on mDNS resolvers, see "
+"the :ref:`Network Basics article <docs/networking/networking-"
+"introduction/networking-basics:mDNS>`."
+msgstr ""
+"Sisteminizde bir mDNS çözümleyicinin kurulu olduğunu doğrulayın. Windows'ta "
+"bu işlev yerleşiktir. mDNS çözümleyicileri hakkında daha fazla bilgi için "
+":ref:`Network Basics article <docs/networking/networking-"
+"introduction/networking-basics:mDNS>`'ne bakın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:21
+msgid ""
+"Disconnect your computer from any other networks. Removing any other routers"
+" from the system will help verify that there is not a DNS server causing the"
+" issue."
+msgstr ""
+"Bilgisayarınızın diğer tüm ağlarla bağlantısını kesin. Diğer "
+"yönlendiricileri sistemden çıkarmak, soruna bir DNS sunucusunun neden "
+"olmadığını doğrulamaya yardımcı olur."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:24
+msgid "Ping Fails"
+msgstr "Ping Başarısız"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:26
+msgid "Windows 10+ image of the adapter setting"
+msgstr "Adaptör ayarının Windows 10+ görüntüsü"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:29
+msgid ""
+"If pinging the IP address directly fails, you may have an issue with the "
+"network configuration of the PC. The PC should be configured to "
+"**Automatic**. To check this, click :guilabel:`Start` -> "
+":guilabel:`Settings` -> :guilabel:`Network & Internet`. Depending on your "
+"network, select :guilabel:`Wifi` or :guilabel:`Ethernet`. Then click on your"
+" connected network. Scroll down to **IP settings** and click "
+":guilabel:`Edit` and ensure the :guilabel:`Automatic (DHCP)` option is "
+"selected."
+msgstr ""
+"IP adresine doğrudan ping atmak başarısız olursa, bilgisayarın ağ "
+"yapılandırmasıyla ilgili bir sorun olabilir. Bilgisayar **Automatic** olarak"
+" yapılandırılmalıdır. Bunu kontrol etmek için :guilabel:`Start` -> "
+":guilabel:`Settings` -> :guilabel:`Network & Internet` yolunu izleyin. "
+"Ağınıza göre :guilabel:`Wifi` veya :guilabel:`Ethernet` seçin. Ardından "
+"bağlı olduğunuz ağa tıklayın. Aşağı kaydırarak **IP settings** bölümüne "
+"gelin, :guilabel:`Edit` düğmesine tıklayın ve :guilabel:`Automatic (DHCP)` "
+"seçeneğinin seçili olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:32
+msgid "USB Connection Troubleshooting"
+msgstr "USB Bağlantısı Sorunlarını Giderme"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:34
+msgid ""
+"If you are attempting to troubleshoot the USB connection, try pinging "
+"Systemcore's IP address. As long as there is only one Systemcore connected "
+"to the PC, it should be configured as 172.28.0.1 on Windows and 172.29.0.1 "
+"on Linux/Mac. If this ping fails, make sure you have the Systemcore "
+"connected and powered."
+msgstr ""
+"USB bağlantısıyla ilgili sorunu gidermeye çalışıyorsanız Systemcore'un IP "
+"adresine ping atmayı deneyin. Bilgisayara yalnızca bir Systemcore bağlı "
+"olduğu sürece Windows'ta 172.28.0.1, Linux/Mac'te 172.29.0.1 olarak "
+"yapılandırılmış olmalıdır. Bu ping başarısız olursa Systemcore'un bağlı ve "
+"açık olduğundan emin olun."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:36
+msgid ""
+"If this ping succeeds, but the .local ping fails, it is likely that either "
+"the Systemcore hostname is configured incorrectly, or you are connected to a"
+" DNS server which is attempting to resolve the .local address."
+msgstr ""
+"Bu ping başarılı olur ama .local ping'i başarısız olursa, büyük olasılıkla "
+"ya Systemcore ana bilgisayar adı yanlış yapılandırılmıştır ya da .local "
+"adresini çözümlemeye çalışan bir DNS sunucusuna bağlısınızdır."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:38
+msgid ""
+"Try :ref:`disabling all other network adapters <docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting:Disabling Network Adapters>`"
+msgstr ""
+":ref:`disabling all other network adapters <docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting:Disabling Network Adapters>`"
+" deneyin"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:41
+msgid "Ethernet Connection"
+msgstr "Ethernet Bağlantısı"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:43
+msgid "The IP address from the roboRIO webdashboard."
+msgstr "roboRIO web panosundaki IP adresi."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:46
+msgid ""
+"If you are troubleshooting an Ethernet connection, it may be helpful to "
+"first make sure that you can connect to Systemcore using the USB connection."
+" Using the USB connection, open the :ref:`Systemcore web dashboard "
+"<docs/software/systemcore-info/systemcore-web-dashboard:Systemcore Web "
+"Dashboard>` and verify that Systemcore has an IP address on the Ethernet "
+"interface. If you are tethering to Systemcore directly this should be a "
+"self-assigned ``169.*.*.*`` address, if you are connected to the VH-109 "
+"radio, it should be ``10.TE.AM.2`` where TEAM is your five-digit FRC team "
+"number (:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
+"configurations:TE.AM IP Address Notation>`). If the only IP address here is "
+"the USB address, verify the physical Systemcore ethernet connection."
+msgstr ""
+"Bir Ethernet bağlantısıyla ilgili sorunu gideriyorsanız, önce USB "
+"bağlantısını kullanarak Systemcore'a bağlanabildiğinizden emin olmak yararlı"
+" olabilir. USB bağlantısını kullanarak :ref:`Systemcore web dashboard "
+"<docs/software/systemcore-info/systemcore-web-dashboard:Systemcore Web "
+"Dashboard>`'nu açın ve Systemcore'un Ethernet arayüzünde bir IP adresi "
+"olduğunu doğrulayın. Doğrudan Systemcore'a bağlıysanız bu kendi kendine "
+"atanmış bir ``169.*.*.*`` adresi olmalıdır; VH-109 radyoya bağlıysanız TEAM "
+"beş haneli FRC takım numaranız olmak üzere ``10.TE.AM.2`` olmalıdır "
+"(:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
+"configurations:TE.AM IP Address Notation>`). Buradaki tek IP adresi USB "
+"adresiyse, fiziksel Systemcore ethernet bağlantısını doğrulayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:49
+msgid "Disabling Network Adapters"
+msgstr "Ağ Adaptörlerini Devre Dışı Bırakma"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:51
+msgid ""
+"This is not always the same as turning the adapters off with a physical "
+"button or putting the PC into airplane mode. The following steps provide "
+"more detail on how to disable adapters."
+msgstr ""
+"Bu, adaptörleri fiziksel bir düğme ile kapatmak veya bilgisayarı uçak moduna"
+" almakla her zaman aynı değildir. Aşağıdaki adımlar, adaptörlerin nasıl "
+"devre dışı bırakılacağı hakkında daha fazla ayrıntı sağlar."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:53
+msgid "Windows 10+ settings gear on the left hand side of the start menu."
+msgstr "Başlat menüsünün sol tarafındaki Windows 10+ ayarlar dişlisi."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:56
+msgid "Open the Settings application by clicking on the settings icon."
+msgstr "Ayarlar simgesine tıklayarak Ayarlar uygulamasını açın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:58
+msgid "Clicking the \"Network & Internet\" category under Windows Settings."
+msgstr "Windows Ayarları altındaki \"Network & Internet\" kategorisine tıklama."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:61
+msgid "Choose the :guilabel:`Network & Internet` category."
+msgstr ":guilabel:`Network & Internet` kategorisini seçin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:63
+msgid "Choose \"Change adapter options\" in the bottom of the screen."
+msgstr "Ekranın altında \"Change adapter options\"ı seçin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:66
+msgid "Click on :guilabel:`Change adapter options`."
+msgstr ":guilabel:`Change adapter options` seçeneğine tıklayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:68
+msgid "Click \"change adapter settings\" in the bar on the left hand side."
+msgstr "Sol taraftaki çubukta \"change adapter settings\"e tıklayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:71
+msgid "On the left pane, click :guilabel:`Change Adapter Settings`."
+msgstr "Sol bölmede :guilabel:`Change Adapter Settings` öğesine tıklayın."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:73
+msgid ""
+"Right clicking on the adapter in question and choosing the first option "
+"\"Disable\"."
+msgstr "İlgili adaptöre sağ tıklayıp ilk seçenek olan \"Disable\"ı seçme."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:76
+msgid ""
+"For each adapter other than the one connected to the radio, right click on "
+"the adapter and select :guilabel:`Disable` from the menu."
+msgstr ""
+"Radyoya bağlı olan dışındaki her adaptöre sağ tıklayın ve menüden "
+":guilabel:`Disable` seçin."
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:79
+msgid "Proxies"
+msgstr "Proxy'ler (Vekil Sunucular)"
+
+#: ../../wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:81
+msgid ""
+"Proxies. Having a proxy enabled may cause issues with Systemcore networking."
+msgstr ""
+"Proxy'ler. Etkin bir proxy'nin olması Systemcore ağ iletişiminde sorunlara "
+"neden olabilir."

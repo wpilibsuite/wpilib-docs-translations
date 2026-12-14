@@ -3,16 +3,132 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2022
+# Lal Serdaroğlu, 2023
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:2
+msgid "NetworkTables Instances"
+msgstr "NetworkTables Örnekleri"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:4
+msgid ""
+"The NetworkTables implementation supports simultaneous operation of multiple"
+" \"instances.\" Each instance has a completely independent set of topics, "
+"publishers, subscribers, and client/server state. This feature is mainly "
+"useful for unit testing. It allows a single program to be a member of two "
+":term:`NetworkTables` \"networks\" that contain different (and unrelated) "
+"sets of topics, or running both client and server instances in a single "
+"program."
+msgstr ""
+"NetworkTables uygulaması birden fazla \"örneğin\" (instance) eş zamanlı "
+"çalışmasını destekler. Her örneğin tamamen bağımsız bir topic, publisher, "
+"subscriber ve istemci/sunucu durumu kümesi vardır. Bu özellik esas olarak "
+"birim testi için yararlıdır. Tek bir programın farklı (ve ilgisiz) topic "
+"kümeleri içeren iki :term:`NetworkTables` \"ağının\" üyesi olmasına veya tek"
+" bir programda hem istemci hem de sunucu örnekleri çalıştırmasına olanak "
+"tanır."
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:6
+msgid ""
+"For most general usage, you should use the \"default\" instance, as all "
+"current dashboard programs can only connect to a single NetworkTables server"
+" at a time. Normally the default instance is set up on the robot as a "
+"server, and used for communication with the dashboard program running on "
+"your driver station computer. This is what the SmartDashboard and LiveWindow"
+" classes use."
+msgstr ""
+"Genel kullanımın çoğu için \"varsayılan\" örneği kullanmalısınız, çünkü "
+"mevcut tüm dashboard programları aynı anda yalnızca tek bir NetworkTables "
+"sunucusuna bağlanabilir. Normalde varsayılan örnek robotta sunucu olarak "
+"kurulur ve sürücü istasyonu bilgisayarınızda çalışan dashboard programıyla "
+"iletişim için kullanılır. SmartDashboard ve LiveWindow sınıflarının "
+"kullandığı budur."
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:8
+msgid ""
+"However, if you wanted to do unit testing of your robot program's "
+"NetworkTables communications, you could set up your unit tests such that "
+"they create a separate client instance (still within the same program) and "
+"have it connect to the server instance that the main robot code is running."
+msgstr ""
+"Ancak robot programınızın NetworkTables iletişimlerini birim testine tabi "
+"tutmak isterseniz, birim testlerinizi ayrı bir istemci örneği (yine aynı "
+"program içinde) oluşturacak ve onu ana robot kodunun çalıştırdığı sunucu "
+"örneğine bağlayacak şekilde kurabilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:10
+msgid ""
+"The ``NetworkTableInstance`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
+" :external:py:class:`Python <ntcore.NetworkTableInstance>`) class provides "
+"the API abstraction for instances. The number of instances that can be "
+"simultaneously created is limited to 16 (including the default instance), so"
+" when using multiple instances in cases such as unit testing code, it's "
+"important to destroy instances that are no longer needed."
+msgstr ""
+"``NetworkTableInstance`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
+" :external:py:class:`Python <ntcore.NetworkTableInstance>`) sınıfı, örnekler"
+" için API soyutlamasını sağlar. Aynı anda oluşturulabilecek örnek sayısı 16 "
+"ile sınırlıdır (varsayılan örnek dahil); bu yüzden birim testi kodu gibi "
+"durumlarda birden fazla örnek kullanırken artık gerekmeyen örnekleri yok "
+"etmek önemlidir."
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:12
+msgid ""
+"Destroying a NetworkTableInstance frees all resources related to the "
+"instance. All classes or handles that reference the instance (e.g. Topics, "
+"Publishers, and Subscribers) are invalidated and may result in unexpected "
+"behavior if used after the instance is destroyed--in particular, instance "
+"handles are reused so it's possible for a handle \"left over\" from a "
+"previously destroyed instance to refer to an unexpected resource in a newly "
+"created instance."
+msgstr ""
+"Bir NetworkTableInstance'ı yok etmek, örnekle ilgili tüm kaynakları serbest "
+"bırakır. Örneğe başvuran tüm sınıflar veya tanıtıcılar (ör. Topic'ler, "
+"Publisher'lar ve Subscriber'lar) geçersiz hâle gelir ve örnek yok edildikten"
+" sonra kullanılırsa beklenmedik davranışlara yol açabilir--özellikle örnek "
+"tanıtıcıları yeniden kullanıldığından, daha önce yok edilmiş bir örnekten "
+"\"artakalan\" bir tanıtıcının yeni oluşturulmuş bir örnekteki beklenmedik "
+"bir kaynağa başvurması mümkündür."
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+msgid "C++ (Handle-based)"
+msgstr "C++ (Handle tabanlı)"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+msgid "C"
+msgstr "C"
+
+#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+msgid "Python"
+msgstr "Python"

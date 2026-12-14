@@ -3,16 +3,84 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-08-20 04:14+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:2
+msgid "Using Utility Mode"
+msgstr "Utility Modunu Kullanma"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:4
+msgid ""
+"Utility mode is designed to enable programmers to have a place to put code "
+"to verify that all systems on the robot are functioning. In each of the "
+"robot program templates there is a place to add test code to the robot."
+msgstr ""
+"Utility modu, programcıların robottaki tüm sistemlerin çalıştığını "
+"doğrulayan kodu koyabilecekleri bir yer olması için tasarlanmıştır. Robot "
+"programı şablonlarının her birinde robota test kodu eklemek için bir yer "
+"vardır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:7
+msgid "Enabling Utility Mode"
+msgstr "Utility Modunu Etkinleştirme"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:9
+msgid "Selecting the \"Util\" button on the Driver Station and then \"Enable\"."
+msgstr "Driver Station'da \"Util\" düğmesini, ardından \"Enable\"ı seçmek."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:12
+msgid ""
+"Utility mode on the robot can be enabled from the Driver Station just like "
+"autonomous or teleop. To enable utility mode in the Driver Station, select "
+"the :guilabel:`Util` button and enable the robot. The utility mode code will"
+" then run."
+msgstr ""
+"Robottaki utility modu, otonom veya teleop gibi Driver Station'dan "
+"etkinleştirilebilir. Driver Station'da utility modunu etkinleştirmek için "
+":guilabel:`Util` düğmesini seçin ve robotu etkinleştirin. Utility modu kodu "
+"ardından çalışacaktır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:15
+msgid "Adding Utility mode code to your robot code"
+msgstr "Robot Kodunuza Utility Modu Kodu Ekleme"
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:17
+msgid ""
+"When in utility mode, the ``utilityInit`` method is run once, and the "
+"``utilityPeriodic`` method is run once per tick, in addition to "
+"``robotPeriodic``, similar to teleop and autonomous control modes."
+msgstr ""
+"Utility modundayken, teleop ve otonom kontrol modlarına benzer şekilde "
+"``robotPeriodic``'e ek olarak ``utilityInit`` yöntemi bir kez, "
+"``utilityPeriodic`` yöntemi ise her tick'te bir kez çalıştırılır."
+
+#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:19
+msgid ""
+"Adding utility mode software can be as painless as calling your already "
+"written Teleop methods from Utility. Or you can write special code to try "
+"out a new feature that is only run in Utility mode, before integrating it "
+"into your teleop or autonomous code. You could even write code to move all "
+"motors and check all sensors to help the pit crew!"
+msgstr ""
+"Utility modu yazılımı eklemek, önceden yazılmış Teleop yöntemlerinizi "
+"Utility'den çağırmak kadar zahmetsiz olabilir. Ya da teleop veya otonom "
+"kodunuza entegre etmeden önce yalnızca Utility modunda çalışan yeni bir "
+"özelliği denemek için özel kod yazabilirsiniz. Pit ekibine yardımcı olmak "
+"için tüm motorları hareket ettiren ve tüm sensörleri kontrol eden bir kod "
+"bile yazabilirsiniz!"

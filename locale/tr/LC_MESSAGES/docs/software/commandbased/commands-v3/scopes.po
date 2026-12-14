@@ -3,16 +3,251 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2026-09-29 04:03+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:2
+msgid "Scopes"
+msgstr "Kapsamlar"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:4
+msgid ""
+"Scopes are how the commands library tracks the lifetime of commands, trigger"
+" bindings, default commands, and other scheduler resources. A scope "
+"represents a period during which certain actions are valid and safe. When a "
+"scope exits or becomes inactive, the scheduler automatically cleans up the "
+"resources associated with it."
+msgstr ""
+"Kapsamlar (scope), komut kütüphanesinin komutların, tetikleyici "
+"bağlamalarının, varsayılan komutların ve diğer zamanlayıcı kaynaklarının "
+"ömrünü takip etme yoludur. Bir kapsam, belirli eylemlerin geçerli ve güvenli"
+" olduğu bir dönemi temsil eder. Bir kapsam sona erdiğinde veya etkinliğini "
+"yitirdiğinde zamanlayıcı onunla ilişkili kaynakları otomatik olarak "
+"temizler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:6
+msgid ""
+"This automatic cleanup is a critical safety feature. It ensures that "
+"commands and bindings do not leak from one part of the robot program to "
+"another. A teleop-only binding should not keep scheduling commands in "
+"autonomous, and a trigger created by a command should not keep controlling "
+"hardware after the command that created it is gone."
+msgstr ""
+"Bu otomatik temizlik kritik bir güvenlik özelliğidir. Komutların ve "
+"bağlamaların robot programının bir bölümünden diğerine sızmamasını sağlar. "
+"Yalnızca teleop'a ait bir bağlama otonomda komut zamanlamaya devam etmemeli,"
+" bir komutun oluşturduğu tetikleyici de onu oluşturan komut ortadan "
+"kalktıktan sonra donanımı kontrol etmeye devam etmemelidir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:8
+msgid "Scopes are used to manage several resources:"
+msgstr "Kapsamlar birkaç kaynağı yönetmek için kullanılır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:10
+msgid ""
+"**Commands**: A command scheduled in a scope will be canceled when the scope"
+" exits."
+msgstr ""
+"**Komutlar**: Bir kapsamda zamanlanan komut, kapsam sona erdiğinde iptal "
+"edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:11
+msgid ""
+"**Triggers** A trigger created in a scope will stop being polled when the "
+"scope exits."
+msgstr ""
+"**Tetikleyiciler** Bir kapsamda oluşturulan tetikleyici, kapsam sona "
+"erdiğinde yoklanmayı bırakır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:12
+msgid ""
+"**Trigger Bindings**: Trigger bindings created in a scope will be "
+"deactivated when the scope exits, and any running commands bound to the "
+"trigger will be canceled."
+msgstr ""
+"**Tetikleyici Bağlamaları**: Bir kapsamda oluşturulan tetikleyici "
+"bağlamaları kapsam sona erdiğinde devre dışı bırakılır ve tetikleyiciye "
+"bağlı çalışan tüm komutlar iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:13
+msgid ""
+"**Default Commands**: Setting a mechanism's default command in a scope will "
+"only be applied during that scope."
+msgstr ""
+"**Varsayılan Komutlar**: Bir kapsamda bir mekanizmanın varsayılan komutunu "
+"ayarlamak yalnızca o kapsam boyunca uygulanır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:15
+msgid ""
+"When the library needs to create a scope, it chooses the narrowest one "
+"available: code running inside a command gets the command scope, code "
+"running inside an OpMode, but not inside a command, gets the OpMode scope, "
+"and code running outside a command and with no OpMode selected"
+msgstr ""
+"Kütüphanenin bir kapsam oluşturması gerektiğinde mevcut en dar kapsamı "
+"seçer: bir komutun içinde çalışan kod komut kapsamını, bir komutun içinde "
+"değil ama bir OpMode içinde çalışan kod OpMode kapsamını, bir komutun "
+"dışında ve hiçbir OpMode seçili değilken çalışan kod ise"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:17
+msgid "The framework has three hierarchical scopes, from narrowest to widest:"
+msgstr "Çerçevede en dardan en genişe doğru üç hiyerarşik kapsam vardır:"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:20
+msgid "The Command Scope"
+msgstr "Komut Kapsamı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:22
+msgid ""
+"The command scope is tied to the lifetime of a specific running command. Any"
+" resources created *inside* a command's logic are automatically scoped to "
+"that command."
+msgstr ""
+"Komut kapsamı, belirli bir çalışan komutun ömrüne bağlıdır. Bir komutun "
+"mantığının *içinde* oluşturulan tüm kaynaklar otomatik olarak o komutun "
+"kapsamına alınır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:24
+msgid ""
+"**Child Commands**: If a command schedules another command (a \"child\"), "
+"the child is automatically canceled if the parent command finishes or is "
+"canceled."
+msgstr ""
+"**Alt Komutlar**: Bir komut başka bir komutu (bir \"alt komut\") zamanlarsa,"
+" üst komut bittiğinde veya iptal edildiğinde alt komut otomatik olarak iptal"
+" edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:25
+msgid ""
+"**Trigger Bindings**: If you create a trigger binding (e.g., "
+"``trigger.onTrue(anotherCommand)``) inside a command, that binding is only "
+"active while the parent command is running."
+msgstr ""
+"**Tetikleyici Bağlamaları**: Bir komutun içinde bir tetikleyici bağlaması "
+"(ör. ``trigger.onTrue(anotherCommand)``) oluşturursanız, o bağlama yalnızca "
+"üst komut çalışırken etkindir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:26
+msgid ""
+"**Default Commands**: If a command sets a mechanism's default command, the "
+"previous default command will be restored when the command exits. The parent"
+" command also inherits ownership of that mechanism, even when the default "
+"command isn't running. Normal interruption rules apply, so the parent will "
+"be interrupted if an external command of the same or higher priority is "
+"scheduled that requires the mechanism."
+msgstr ""
+"**Varsayılan Komutlar**: Bir komut bir mekanizmanın varsayılan komutunu "
+"ayarlarsa, komut çıktığında önceki varsayılan komut geri yüklenir. Üst "
+"komut, varsayılan komut çalışmıyor olsa bile o mekanizmanın sahipliğini de "
+"devralır. Olağan kesinti kuralları geçerlidir; bu nedenle mekanizmayı "
+"gerektiren aynı veya daha yüksek öncelikli harici bir komut zamanlanırsa üst"
+" komut kesintiye uğratılır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:28
+msgid ""
+"Command scope is useful for temporary controls. For example, an aiming "
+"command can create a binding that fires only while the robot is actively "
+"aimed at the target. Once the aiming command completes or is canceled, the "
+"binding disappears and any command it started is canceled."
+msgstr ""
+"Komut kapsamı geçici kontroller için yararlıdır. Örneğin bir nişan alma "
+"komutu, yalnızca robot hedefe aktif olarak nişan almışken ateşleyen bir "
+"bağlama oluşturabilir. Nişan alma komutu tamamlandığında veya iptal "
+"edildiğinde bağlama ortadan kalkar ve başlattığı her komut iptal edilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:42
+msgid "The OpMode Scope"
+msgstr "OpMode Kapsamı"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:44
+msgid ""
+"The OpMode scope is tied to the current robot mode (e.g., Autonomous, "
+"Teleop, Utility). Resources created while an OpMode is active are scoped to "
+"that mode."
+msgstr ""
+"OpMode kapsamı mevcut robot moduna (ör. Autonomous, Teleop, Utility) "
+"bağlıdır. Bir OpMode etkinken oluşturulan kaynaklar o modun kapsamına "
+"alınır."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:46
+msgid ""
+"When the robot transitions to a different mode, all commands and bindings "
+"scoped to the previous OpMode are automatically canceled and removed. This "
+"prevents an autonomous command from continuing to run into teleop, for "
+"example."
+msgstr ""
+"Robot farklı bir moda geçtiğinde, önceki OpMode'un kapsamındaki tüm komutlar"
+" ve bağlamalar otomatik olarak iptal edilip kaldırılır. Bu, örneğin bir "
+"otonom komutunun teleop'ta çalışmaya devam etmesini önler."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:48
+msgid ""
+"OpMode scope is where mode-specific setup belongs. Autonomous path commands,"
+" autonomous-only safety bindings, and autonomous default commands can be "
+"created in an autonomous OpMode without needing manual cleanup in teleop."
+msgstr ""
+"OpMode kapsamı, moda özgü kurulumun ait olduğu yerdir. Otonom yol komutları,"
+" yalnızca otonoma ait güvenlik bağlamaları ve otonom varsayılan komutları, "
+"teleop'ta elle temizlik gerektirmeden bir otonom OpMode'unda "
+"oluşturulabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:70
+msgid "The Global Scope"
+msgstr "Global Kapsam"
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:72
+msgid ""
+"The global scope is the widest scope and is active for the entire duration "
+"of the robot program."
+msgstr ""
+"Global kapsam en geniş kapsamdır ve robot programının tüm süresi boyunca "
+"etkindir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:76
+msgid ""
+"The global scope is used only when code is running outside of a command and "
+"when the robot program hasn't received an OpMode selection from the "
+"driverstation. WPILib only guarantees the latter condition in the main robot"
+" class constructor and field initialization, and any code called by it "
+"(often Mechanism class constructions). Any code called in robot mode methods"
+" such as ``robotPeriodic()`` may be in either the global or OpMode scope "
+"depending on when the robot connects to the driverstation and when an OpMode"
+" selection is made there."
+msgstr ""
+"Global kapsam yalnızca kod bir komutun dışında çalışırken ve robot programı "
+"sürücü istasyonundan bir OpMode seçimi almamışken kullanılır. WPILib ikinci "
+"koşulu yalnızca ana robot sınıfının yapıcısında ve alan başlatmalarında ve "
+"bunların çağırdığı kodlarda (çoğu zaman Mechanism sınıfı oluşturmaları) "
+"garanti eder. ``robotPeriodic()`` gibi robot modu yöntemlerinde çağrılan "
+"kod, robotun sürücü istasyonuna ne zaman bağlandığına ve orada ne zaman bir "
+"OpMode seçildiğine bağlı olarak global veya OpMode kapsamında olabilir."
+
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:78
+msgid ""
+"Global resources are never automatically cleaned up by the scheduler. Use "
+"the global scope for things that should always be available, such as default"
+" commands for mechanisms, driver controls, and basic safety bindings. Avoid "
+"putting mode-specific behavior in global scope unless it explicitly checks "
+"the current mode or enable state."
+msgstr ""
+"Global kaynaklar zamanlayıcı tarafından hiçbir zaman otomatik olarak "
+"temizlenmez. Global kapsamı mekanizmaların varsayılan komutları, sürücü "
+"kontrolleri ve temel güvenlik bağlamaları gibi her zaman kullanılabilir "
+"olması gereken şeyler için kullanın. Mevcut modu veya etkinleştirme durumunu"
+" açıkça kontrol etmiyorsa moda özgü davranışları global kapsama koymaktan "
+"kaçının."

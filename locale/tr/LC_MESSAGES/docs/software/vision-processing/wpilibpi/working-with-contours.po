@@ -3,16 +3,112 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
+# Deniz Şentürk, 2025
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:2
+msgid "Working with Contours"
+msgstr "Konturlarla Çalışma"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:4
+msgid ""
+"After thresholding and removing noise with morphological operations, you are"
+" now ready to use OpenCV's ``findContours`` method. This method allows you "
+"to generate contours based on your binary image."
+msgstr ""
+"Morfolojik işlemlerle gürültüyü eşikledikten ve kaldırdıktan sonra, artık "
+"OpenCV'nin ``findContours``  yöntemini kullanmaya hazırsınız. Bu yöntem, "
+"ikili görüntünüze göre konturlar oluşturmanıza olanak tanır."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:7
+msgid "Finding and Filtering Contours"
+msgstr "Konturları Bulma ve Filtreleme"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:16
+msgid ""
+"In cases where there is only one vision target, you can just take the "
+"largest contour and assume that is the target you are looking for. When "
+"there is more than one vision target, you can use size, shape, fullness, and"
+" other properties to filter unwanted contours out."
+msgstr ""
+"Sadece tek bir görüntü hedefinin bulunduğu durumlarda en büyük konturu seçip"
+" aradığınız hedefin bu olduğu varsayımında bulunabilirsiniz. Birden fazla "
+"görüntü hedefi bulunduğunda ise boyut, şekil, dolgunluk ve diğer özelliklere"
+" başvurarak istenmeyen konturları filtreleyebilirsiniz."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:32
+msgid ""
+"If you draw the contour you just found, it should look something like this:"
+msgstr "Yeni bulduğunuz konturu çizerseniz, şuna benzemelidir:"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:34
+msgid ""
+"Retroreflective tape outlined in red by the image processing algorithm."
+msgstr ""
+"Görüntü işleme algoritması tarafından kırmızıyla ana hatları belirlenmiş bir"
+" reflektif bant."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:38
+msgid "Extracting Information from Contours"
+msgstr "Konturlardan Bilgi Çıkarma"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:40
+msgid ""
+"Now that you've found the contour(s) that you want, you now want to get "
+"information about it, such as the center, corners, and rotation."
+msgstr ""
+"Artık istediğiniz kontur(ları) bulduğunuza göre, artık bununla ilgili "
+"merkez, köşeler ve dönüş gibi bilgiler almak istiyorsunuz."
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:43
+msgid "Center"
+msgstr "Merkez"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:55
+msgid "Corners"
+msgstr "Kornerler"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:66
+msgid "Rotation"
+msgstr "Rotasyon"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:75
+msgid ""
+"For more information on how you can use these values, see "
+":ref:`docs/software/vision-processing/introduction/identifying-and-"
+"processing-the-targets:Measurements`"
+msgstr ""
+"Bu değerleri nasıl kullanabileceğiniz hakkında daha fazla bilgi için bkz "
+":ref:`docs/software/vision-processing/introduction/identifying-and-"
+"processing-the-targets:Measurements`"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:78
+msgid "Publishing to NetworkTables"
+msgstr "NetworkTables'da yayınlama"
+
+#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:80
+msgid ""
+"You can use NetworkTables to send these properties to the Driver Station and"
+" the RoboRIO. Additional processing could be done on the Raspberry Pi, or "
+"the RoboRIO itself."
+msgstr ""
+"Bu özellikleri Driver Station ve RoboRIO'ya göndermek için NetworkTables'ı "
+"kullanabilirsiniz. Raspberry Pi'de veya RoboRIO'nun kendisinde ek işlemler "
+"yapılabilir."
