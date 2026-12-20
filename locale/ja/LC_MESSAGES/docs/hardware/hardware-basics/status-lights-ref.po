@@ -3,16 +3,98 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# 伊藤原野, 2023
+# Hirose Yuto, 2023
+# Jacob Lubecki, 2023
+# 中本慧思, 2023
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 01:59+0000\n"
+"Last-Translator: 中本慧思, 2023\n"
 "Language-Team: Japanese (https://app.transifex.com/wpilib/teams/109324/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
+msgid "Status Light Quick Reference"
+msgstr "Status Light Quick Reference"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:11
+msgid "Robot Signal Light (RSL)"
+msgstr "Robot Signal Light (RSL)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:86
+msgid "Power Distribution Panel"
+msgstr "Power Distribution Panel"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:208
+msgid "LED"
+msgstr "LED"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:160
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:240
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:265
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:417
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+msgid "Status"
+msgstr "ステータス"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:170
+msgid "Voltage Regulator Module"
+msgstr "電圧レギュレータモジュール"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:176
+msgid ""
+"The status LEDs on the VRM indicate the state of the two power supplies. If "
+"the supply is functioning properly the LED should be lit bright green. If "
+"the LED is not lit or is dim, the output may be shorted or drawing too much "
+"current."
+msgstr ""
+"VRMのステータスLEDは、電源の状態を教えてくれます。電源が正常に機能している場合、LEDは明るい緑色に点灯します。LEDが点灯しないか、薄暗い場合は、出力が短絡しているか、電流が多すぎる可能性があります。"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:179
+msgid "Pneumatics Control Module (PCM)"
+msgstr "Pneumatics Control Module (PCM)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:220
+msgid ""
+"This is the Compressor LED. This LED is green when the compressor output is "
+"active (compressor is currently on) and off when the compressor output is "
+"not active."
+msgstr ""
+"コンプレッサーLEDです。このLEDは、コンプレッサー出力がアクティブ（コンプレッサーが現在オン）のときは緑色、コンプレッサー出力がアクティブでないときは消灯します。"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:402
+msgid "REV Robotics SPARK"
+msgstr "REV Robotics SPARK"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:414
+msgid ""
+"Brake/Coast/Cal Button/LED - Red if the controller is in brake mode, off if "
+"the controller is in coast mode"
+msgstr "ブレーキ/コースト/カルボタン/LED - コントローラーがブレーキモードの場合は赤、コーストモードの場合は消灯します。"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:436
+msgid "Talon Motor Controller"
+msgstr "Talon Motor Controller"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
+msgid "Venom Motor Controller"
+msgstr "Venom Motor Controller"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+msgid "REV Robotics Servo Power Module"
+msgstr "REV Robotics Servo Power Module"

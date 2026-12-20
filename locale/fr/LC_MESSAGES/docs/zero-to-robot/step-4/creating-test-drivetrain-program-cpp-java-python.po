@@ -6,19 +6,19 @@
 # Translators:
 # Sidney Lavoie, 2023
 # Dalton Smith <daltzsmith@gmail.com>, 2023
-# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2023
 # Austin Shalit <austinshalit@gmail.com>, 2024
 # Marc Lalonde, 2024
 # Andre Theberge <atheberge2@videotron.ca>, 2026
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2023-10-29 04:08+0000\n"
-"Last-Translator: Andre Theberge <atheberge2@videotron.ca>, 2026\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -263,33 +263,23 @@ msgstr "REV"
 msgid "Defining the variables for our sample robot"
 msgstr "Définition des variables de notre prototype de robot"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:468
 msgid "Defines the variables as members of our Robot class."
 msgstr "Définit les variables en tant que membres de notre classe Robot."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:467
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:469
 msgid "Initializes the variables."
 msgstr "Initialise les variables."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:472
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:474
 msgid "Robot Initialization"
 msgstr "Initialisation du robot"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:503
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:505
 msgid "Simple Autonomous Example"
 msgstr "Exemple de mode autonome simple"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:522
-msgid ""
-"The ``AutonomousInit`` method is run once each time the robot transitions to"
-" autonomous from another mode. In this program, we restart the ``Timer`` in "
-"this method."
-msgstr ""
-"La méthode ``AutonomousInit`` est exécutée une seule fois au moment où le "
-"robot passe au mode autonomie à partir d’un autre mode. Dans le programme, "
-"nous redémarrons le ``Timer`` dans cette méthode."
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:524
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:526
 msgid ""
 "``AutonomousPeriodic`` is run once every period while the robot is in "
 "autonomous mode. In the ``TimedRobot`` class the period is a fixed time, "
@@ -306,10 +296,10 @@ msgstr ""
 "``ArcadeDrive`` de la classe ``DifferentialDrive``. S'il s'est écoulé plus "
 "de 2 secondes, le code met fin au déplacement du robot."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:527
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:529
 msgid "Joystick Control for Teleoperation"
 msgstr "Contrôle par Joystick pendant le mode téléopéré"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:571
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:573
 msgid "Deploying the Project to a Robot"
 msgstr "Déploiement du code projet sur un robot"

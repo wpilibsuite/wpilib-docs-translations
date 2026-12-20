@@ -3,16 +3,260 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Ofek Ashery, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:02+0000\n"
+"Last-Translator: Ofek Ashery, 2026\n"
 "Language-Team: Hebrew (Israel) (https://app.transifex.com/wpilib/teams/109324/he_IL/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: he_IL\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 && n % 1 == 0) ? 0 : (n == 2 && n % 1 == 0) ? 1: 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:17
+msgid "Device Type"
+msgstr "סוג המכשיר"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:19
+msgid ""
+"This is a 5-bit value describing the type of device being addressed. A table"
+" of currently assigned device types can be found below. If you wish to have "
+"a new device type assigned from the ``Reserved`` pool, please submit a "
+"request to FIRST."
+msgstr ""
+"זוהי ערך בגודל 5 ביטים המתאר את סוג המכשיר. להלן טבלה של סוגי המכשירים "
+"שמוקצים כרגע. אם ברצונך להקצות סוג מכשיר חדש מהקבוצה``שמור``, אנא שלח בקשה "
+"ל-FIRST."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:25
+msgid "Device Types"
+msgstr "סוגי מכשירים"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:27
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:159
+msgid "Broadcast Messages"
+msgstr "הודעות שידור (Broadcast)"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:27
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:56
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:105
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:126
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:169
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:216
+msgid "0"
+msgstr "0"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:28
+msgid "Robot Controller"
+msgstr "Robot Controller"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:28
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:57
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:106
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:127
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:170
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:217
+msgid "1"
+msgstr "1"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:29
+msgid "Motor Controller"
+msgstr "Motor Controller"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:29
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:58
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:107
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:128
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:218
+msgid "2"
+msgstr "2"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:30
+msgid "Relay Controller"
+msgstr "Relay Controller"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:30
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:59
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:108
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:129
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+msgid "3"
+msgstr "3"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:31
+msgid "Gyro Sensor"
+msgstr "חיישן ג'יירו"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:31
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:60
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:109
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:130
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:216
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:217
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:218
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:220
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:221
+msgid "4"
+msgstr "4"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:32
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:61
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:110
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:131
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:222
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:223
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:224
+msgid "5"
+msgstr "5"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:33
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:62
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:111
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:132
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:225
+msgid "6"
+msgstr "6"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:34
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:63
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:112
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:133
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:224
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:226
+msgid "7"
+msgstr "7"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:35
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:64
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:113
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:134
+msgid "8"
+msgstr "8"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:36
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:65
+msgid "9"
+msgstr "9"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:37
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:66
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:135
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:171
+msgid "10"
+msgstr "10"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:38
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:67
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:136
+msgid "11"
+msgstr "11"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:39
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:68
+msgid "12"
+msgstr "12"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:40
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:69
+msgid "13"
+msgstr "13"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:41
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:79
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:215
+msgid "Reserved"
+msgstr "שמור"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:42
+msgid "Firmware Update"
+msgstr "עדכון קושחה"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:42
+msgid "31"
+msgstr "31"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:46
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:54
+msgid "Manufacturer"
+msgstr "יצרן"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:57
+msgid "NI"
+msgstr "NI"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:60
+msgid "CTR Electronics"
+msgstr "CTR Electronics"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:61
+msgid "REV Robotics"
+msgstr "REV Robotics"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:62
+msgid "Grapple"
+msgstr "Grapple"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:63
+msgid "MindSensors"
+msgstr "MindSensors"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:64
+msgid "Team Use"
+msgstr "Team Use"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:65
+msgid "Kauai Labs"
+msgstr "Kauai Labs"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:66
+msgid "Copperforge"
+msgstr "Copperforge"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:67
+msgid "Playing With Fusion"
+msgstr "Playing With Fusion"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:68
+msgid "Studica"
+msgstr "Studica"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:69
+msgid "The Thrifty Bot"
+msgstr "The Thrifty Bot"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:70
+msgid "Redux Robotics"
+msgstr "Redux Robotics"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:70
+msgid "14"
+msgstr "14"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:71
+msgid "AndyMark"
+msgstr "AndyMark"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:71
+msgid "15"
+msgstr "15"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:72
+msgid "Vivid Hosting"
+msgstr "Vivid Hosting"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:72
+msgid "16"
+msgstr "16"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:113
+msgid "Ack"
+msgstr "Ack"

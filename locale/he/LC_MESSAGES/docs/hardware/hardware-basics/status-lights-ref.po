@@ -3,16 +3,160 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Starlight220 <yotamshlomi@gmail.com>, 2020
+# Ofek Ashery, 2022
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 01:59+0000\n"
+"Last-Translator: Ofek Ashery, 2022\n"
 "Language-Team: Hebrew (Israel) (https://app.transifex.com/wpilib/teams/109324/he_IL/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: he_IL\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 && n % 1 == 0) ? 0 : (n == 2 && n % 1 == 0) ? 1: 2;\n"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
+msgid "Status Light Quick Reference"
+msgstr "הסבר קצר על Status Light"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:11
+msgid "Robot Signal Light (RSL)"
+msgstr "Robot Signal Light (RSL)"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
+msgid "Solid ON"
+msgstr "דולק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
+msgid "Robot On and Disabled"
+msgstr "הרובוט דולק ומושבת"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:426
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:452
+msgid "Blinking"
+msgstr "מהבהב"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
+msgid "Robot On and Enabled"
+msgstr "הרובוט דולק ופועל"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:62
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:72
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:162
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:343
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:392
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:455
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:530
+msgid "Off"
+msgstr "כבוי"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+msgid "**Mode**"
+msgstr "**Mode**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+msgid "**Status**"
+msgstr "**Status**"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
+msgid "Power"
+msgstr "Power"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:191
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:420
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
+msgid "Green"
+msgstr "ירוק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
+msgid "On or Powering up"
+msgstr "דולק או נדלק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:450
+msgid "Orange"
+msgstr "כתום"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:102
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:424
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+msgid "Red"
+msgstr "אדום"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:115
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:210
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
+msgid "Red/Orange"
+msgstr "אדום/כתום"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:117
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:212
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+msgid "Green/Orange"
+msgstr "ירוק/כתום"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:244
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:267
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:278
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:511
+msgid "Green Solid"
+msgstr "ירוק דולק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:164
+msgid "Red Solid"
+msgstr "אדום דולק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:166
+msgid "Red Blinking"
+msgstr "אדום מהבהב"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+msgid "Long"
+msgstr "ארוך"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+msgid "Off/Red"
+msgstr "כבוי/אדום"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:341
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:484
+msgid "Solid Red"
+msgstr "אדום דולק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:402
+msgid "REV Robotics SPARK"
+msgstr "REV Robotics SPARK"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
+msgid "Red/Green"
+msgstr "אדום/ירוק"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:482
+msgid "Blinking Amber"
+msgstr "כתום מהבהב"
+
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:486
+msgid "Solid Amber"
+msgstr "כתום דולק"

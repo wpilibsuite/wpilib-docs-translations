@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2024-01-28 04:04+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,60 +26,9 @@ msgstr ""
 msgid "Coordinate System"
 msgstr "Koordinat Sistemi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:4
-msgid ""
-"Coordinate systems are used in FRC programming in several places. A few of "
-"the common places are: robot movement, joystick input, :term:`pose` "
-"estimation, AprilTags, and path planning."
-msgstr ""
-"Koordinat sistemleri FRC programlamasında birçok yerde kullanılır. Bunların "
-"en yaygın olanlarından bazıları şunlardır: robot hareketi, joystick girişi, "
-":term:`pose` tahmini, AprilTag'ler ve yol planlama."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:6
-msgid ""
-"It is important to understand the basics of the coordinate system used "
-"throughout WPILib and other common tools for programming an FRC robot, such "
-"as PathPlanner. Many teams intuitively  think of a coordinate system that is"
-" different from what is used in WPILib, and this leads to problems that need"
-" to be tracked down throughout the season. It is worthwhile to take a few "
-"minutes to understand the coordinate system, and come back here as a "
-"reference when programming. It's not very difficult to get robot movement "
-"with a joystick working without getting the coordinate system right, but it "
-"will be much more difficult to build on code using a different coordinate "
-"system to add :term:`pose estimation` with :term:`AprilTags` and path "
-"planning for autonomous."
-msgstr ""
-"WPILib'de ve PathPlanner gibi FRC robotu programlamada yaygın olarak "
-"kullanılan diğer araçlarda kullanılan koordinat sisteminin temellerini "
-"anlamak önemlidir. Birçok takım sezgisel olarak WPILib'de kullanılandan "
-"farklı bir koordinat sistemi düşünür ve bu da sezon boyunca peşine düşülmesi"
-" gereken sorunlara yol açar. Birkaç dakika ayırıp koordinat sistemini "
-"anlamaya ve programlama yaparken başvuru kaynağı olarak buraya geri dönmeye "
-"değer. Koordinat sistemini doğru kurmadan da robotun joystick ile hareket "
-"etmesini sağlamak çok zor değildir; ancak otonom için :term:`AprilTags` ile "
-":term:`pose estimation` ve yol planlama eklemek üzere farklı bir koordinat "
-"sistemi kullanan kodun üzerine geliştirme yapmak çok daha zor olacaktır."
-
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:9
 msgid "WPILib coordinate system"
 msgstr "WPILib koordinat sistemi"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:11
-msgid ""
-"In most cases, WPILib uses the NWU axes convention (North-West-Up as "
-"external reference in the world frame.) In the NWU axes convention, where "
-"the positive X axis points ahead, the positive Y axis points left, and the "
-"positive Z axis points up referenced from the floor. When viewed with each "
-"positive axis pointing toward you, counter-clockwise (CCW) is a positive "
-"value and clockwise (CW) is a negative value."
-msgstr ""
-"Çoğu durumda WPILib, NWU eksen kuralını (dünya çerçevesinde dış referans "
-"olarak Kuzey-Batı-Yukarı) kullanır. NWU eksen kuralında pozitif X ekseni "
-"ileriyi, pozitif Y ekseni solu ve pozitif Z ekseni zeminden itibaren "
-"yukarıyı gösterir. Her pozitif eksen size doğru bakacak şekilde "
-"görüntülendiğinde, saat yönünün tersi (CCW) pozitif değer, saat yönü (CW) "
-"ise negatif değerdir."
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:13
 msgid "NWU axes convention in three dimensions"
@@ -88,18 +37,6 @@ msgstr "Üç boyutta NWU eksen kuralı"
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:17
 msgid "Robot coordinate system in three dimensions"
 msgstr "Üç boyutta robot koordinat sistemi"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:19
-msgid ""
-"The figure above shows the coordinate system in relation to an FRC robot. "
-"The figure below shows this same coordinate system when viewed from the top "
-"(with the Z axis pointing toward you.) This is how you can think of the "
-"robot's coordinates in 2D."
-msgstr ""
-"Yukarıdaki şekil, koordinat sistemini bir FRC robotuna göre gösterir. "
-"Aşağıdaki şekil ise aynı koordinat sistemini üstten bakıldığında (Z ekseni "
-"size doğru bakarken) gösterir. Robotun koordinatlarını 2B olarak bu şekilde "
-"düşünebilirsiniz."
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:21
 msgid "NWU axes convention in two dimensions"
@@ -271,23 +208,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:71
 msgid "Differential drivetrain example"
 msgstr "Diferansiyel drivetrain örneği"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:73
-msgid ""
-"Differential drivetrains are non-holonomic, which means the robot drivetrain"
-" cannot move side-to-side (strafe). This type of drivetrain can move forward"
-" and backward along the X axis, and rotate around the Z axis. Consider a "
-"common arcade drive scheme using a single joystick where the driver pushes "
-"the joystick forward/backward for forward/backward robot movement, and push "
-"the joystick left/right to rotate the robot left/right."
-msgstr ""
-"Diferansiyel drivetrain'ler holonomik değildir; bu, robotun drivetrain'in "
-"yana doğru (strafe) hareket edemeyeceği anlamına gelir. Bu tür bir "
-"drivetrain X ekseni boyunca ileri ve geri hareket edebilir ve Z ekseni "
-"etrafında dönebilir. Sürücünün robotu ileri/geri hareket ettirmek için "
-"joystick'i ileri/geri ittiği ve robotu sola/sağa döndürmek için joystick'i "
-"sola/sağa ittiği, tek joystick kullanan yaygın bir arcade sürüş düzenini "
-"düşünün."
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:75
 msgid ""
@@ -623,196 +543,35 @@ msgstr ""
 "Odometri ve/veya AprilTag'lerle pose tahmini, robotun sahadaki pose'unu "
 "tahmin etmek için kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:219
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:265
 msgid "Mirrored field vs. rotated field"
 msgstr "Ayna simetrili saha ve döndürülmüş saha"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:221
-msgid ""
-"Historically, FRC has used two types of field layouts in relation to the red"
-" and blue alliance."
-msgstr ""
-"FRC tarihsel olarak kırmızı ve mavi ittifaka göre iki tür saha yerleşimi "
-"kullanmıştır."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:223
-msgid ""
-"Games such as Rapid React in 2022 used a rotated layout. A rotated layout "
-"means that, from your perspective from behind your alliance wall, your field"
-" elements and your opponent's elements are in the same location. Notice in "
-"the Rapid React field layout diagram below, whether you are on the red or "
-"blue alliance, your human player station is on your right and your hanger is"
-" on your left."
-msgstr ""
-"2022'deki Rapid React gibi oyunlarda döndürülmüş bir yerleşim kullanıldı. "
-"Döndürülmüş yerleşim, ittifak duvarınızın arkasından bakıldığında sizin saha"
-" elemanlarınızın ve rakibinizin elemanlarının aynı konumda olduğu anlamına "
-"gelir. Aşağıdaki Rapid React saha yerleşimi diyagramında, ister kırmızı "
-"ister mavi ittifakta olun, insan oyuncu istasyonunuzun sağınızda, "
-"hangar'ınızın ise solunuzda olduğuna dikkat edin."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:225
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:271
 msgid "Rotated Rapid React field from 2022"
 msgstr "2022'deki döndürülmüş Rapid React sahası"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:228
-msgid "Rotated field from RAPID REACT in 2022 [#]_"
-msgstr "2022 RAPID REACT oyunundaki döndürülmüş saha [#]_"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:230
-msgid ""
-"Games such as CHARGED UP in 2023 and CRESCENDO in 2024 used a mirrored "
-"layout. A mirrored layout means that the red and blue alliance layout are "
-"mirrored across the centerpoint of the field. Refer to the CHARGED UP field "
-"diagram below. When you are standing behind the blue alliance wall, the "
-"charge station is on the right side of the field from your perspective. "
-"However, standing behind the red alliance wall, the charge station is on the"
-" left side of the field from your perspective."
-msgstr ""
-"2023'teki CHARGED UP ve 2024'teki CRESCENDO gibi oyunlarda ayna simetrili "
-"bir yerleşim kullanıldı. Ayna simetrili yerleşim, kırmızı ve mavi ittifak "
-"yerleşiminin sahanın orta noktasına göre birbirinin ayna görüntüsü olduğu "
-"anlamına gelir. Aşağıdaki CHARGED UP saha diyagramına bakın. Mavi ittifak "
-"duvarının arkasında durduğunuzda, charge station sizin perspektifinizden "
-"sahanın sağ tarafındadır. Ancak kırmızı ittifak duvarının arkasında "
-"durduğunuzda, charge station sizin perspektifinizden sahanın sol "
-"tarafındadır."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:232
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:286
 msgid "Mirrored CHARGED UP field from 2023"
 msgstr "2023'teki ayna simetrili CHARGED UP sahası"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:235
-msgid "Mirrored field from CHARGED UP in 2023 [#]_"
-msgstr "2023 CHARGED UP oyunundaki ayna simetrili saha [#]_"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:238
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:300
 msgid "Dealing with red or blue alliance"
 msgstr "Kırmızı veya mavi ittifakla başa çıkma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:240
-msgid ""
-"There are two primary ways many teams choose to define the field coordinate "
-"system. In both methods, positive rotation (theta) is in the counter-"
-"clockwise (CCW) direction."
-msgstr ""
-"Birçok takımın saha koordinat sistemini tanımlamak için tercih ettiği iki "
-"temel yol vardır. Her iki yöntemde de pozitif dönüş (theta) saat yönünün "
-"tersi (CCW) yöndedir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:242
-msgid ""
-"There are cases where your alliance may change (or appear to change) after "
-"the code is initialized. When you are not connected to the :term:`FMS` at a "
-"competition, you can change your alliance station in the Driver Station "
-"application at any time. Even when you are at a competition, your robot will"
-" usually initialize before connecting to the FMS so you will not have "
-"alliance information."
-msgstr ""
-"Kod başlatıldıktan sonra ittifakınızın değiştiği (veya değişmiş gibi "
-"göründüğü) durumlar vardır. Bir yarışmada :term:`FMS`'ye bağlı değilken, "
-"Driver Station uygulamasında ittifak istasyonunuzu istediğiniz zaman "
-"değiştirebilirsiniz. Yarışmadayken bile robotunuz genellikle FMS'ye "
-"bağlanmadan önce başlatılır, bu nedenle ittifak bilgisine sahip olmazsınız."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:244
-msgid ""
-"At competition events, the FMS will automatically report your Team Station "
-"and alliance color. When you are not connected to an FMS, you can choose "
-"your Team Station and alliance color on the Driver Station "
-":ref:`docs/software/firstdriverstation/first-driver-station-"
-"introduction:Settings Tab`."
-msgstr ""
-"Yarışma etkinliklerinde FMS, Team Station ve ittifak renginizi otomatik "
-"olarak bildirir. Bir FMS'ye bağlı değilken Team Station ve ittifak renginizi"
-" Driver Station :ref:`docs/software/firstdriverstation/first-driver-station-"
-"introduction:Settings Tab` üzerinden seçebilirsiniz."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:247
-msgid "Always blue origin"
-msgstr "Her zaman mavi orijin"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:249
-msgid ""
-"You may choose to define the origin of the field on the blue side, and keep "
-"it there regardless of your alliance color. With this solution, positive "
-"x-axis points away from the blue alliance wall."
-msgstr ""
-"Sahanın orijinini mavi tarafta tanımlamayı ve ittifak renginizden bağımsız "
-"olarak orada tutmayı seçebilirsiniz. Bu çözümde pozitif x ekseni mavi "
-"ittifak duvarından uzağa doğru bakar."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:251
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:255
-msgid "CHARGED UP with blue origin"
-msgstr "Mavi orijinli CHARGED UP"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:257
-msgid "Some advantages to this approach are:"
-msgstr "Bu yaklaşımın bazı avantajları şunlardır:"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:259
-msgid ""
-"Pose estimation with AprilTags is simplified. AprilTags throughout the field"
-" are unique. If you keep the coordinate system the same regardless of "
-"alliance, there is no need for special logic to deal with the location of "
-"AprilTags on the field relative to your alliance."
-msgstr ""
-"AprilTag'lerle pose tahmini basitleşir. Sahadaki AprilTag'lerin her biri "
-"benzersizdir. Koordinat sistemini ittifaktan bağımsız olarak aynı "
-"tutarsanız, AprilTag'lerin sahadaki konumunu ittifakınıza göre ele almak "
-"için özel bir mantığa gerek kalmaz."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:260
-msgid ""
-"Many of the tools and libraries used in FRC follow this convention. Some of "
-"the tools include: PathPlanner, Choreo, and the ShuffleBoard and Glass "
-"Field2d widget."
-msgstr ""
-"FRC'de kullanılan araç ve kütüphanelerin birçoğu bu kurala uyar. Bu "
-"araçlardan bazıları şunlardır: PathPlanner, Choreo ve ShuffleBoard ile Glass"
-" Field2d widget'ı."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:262
-msgid ""
-"In order to use this approach for field oriented driving, driver input needs"
-" to consider the alliance color. When your alliance is red and the driver is"
-" standing behind the red alliance wall, they will want the robot to move "
-"downfield toward the blue alliance wall. However, when your alliance is "
-"blue, the driver will want the robot to go downfield toward the red alliance"
-" wall."
-msgstr ""
-"Bu yaklaşımı sahaya göre sürüş için kullanmak üzere sürücü girişinin ittifak"
-" rengini dikkate alması gerekir. İttifakınız kırmızı olduğunda ve sürücü "
-"kırmızı ittifak duvarının arkasında durduğunda, robotun sahada mavi ittifak "
-"duvarına doğru ilerlemesini isteyecektir. Ancak ittifakınız mavi olduğunda, "
-"sürücü robotun sahada kırmızı ittifak duvarına doğru gitmesini isteyecektir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:264
-msgid ""
-"A simple way to deal with field oriented driving is to check the alliance "
-"color reported by the ``MatchState`` class, and invert the driver's controls"
-" based on the alliance. As noted above, your alliance color can change so it"
-" needs to be checked on every robot iteration."
-msgstr ""
-"Sahaya göre sürüşü ele almanın basit bir yolu, ``MatchState`` sınıfının "
-"bildirdiği ittifak rengini kontrol etmek ve sürücünün kontrollerini ittifaka"
-" göre ters çevirmektir. Yukarıda belirtildiği gibi ittifak renginiz "
-"değişebilir, bu nedenle her robot döngüsünde kontrol edilmesi gerekir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:266
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:316
 msgid "Swerve:"
 msgstr "Swerve:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:315
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:365
 msgid "Mecanum:"
 msgstr "Mecanum:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:357
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:407
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:357
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:407
 msgid ""
 "Change to RLIs when https://github.com/wpilibsuite/allwpilib/pull/9501 is "
 "merged"
@@ -820,95 +579,7 @@ msgstr ""
 "https://github.com/wpilibsuite/allwpilib/pull/9501 birleştirildiğinde "
 "RLI'lara geçilecek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:360
-msgid "Origin follows your alliance"
-msgstr "Orijin ittifakınızı takip eder"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:362
-msgid ""
-"You may choose to define the origin of the field based on the alliance you "
-"are one. With this approach, the positive x-axis always points away from "
-"your alliance wall."
-msgstr ""
-"Sahanın orijinini bulunduğunuz ittifaka göre tanımlamayı seçebilirsiniz. Bu "
-"yaklaşımda pozitif x ekseni her zaman kendi ittifak duvarınızdan uzağa doğru"
-" bakar."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:364
-msgid "When you are on the blue alliance, your origin looks like this:"
-msgstr "Mavi ittifakta olduğunuzda orijininiz şöyle görünür:"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:366
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:374
-msgid "CHARGED UP with alliance as origin"
-msgstr "İttifakın orijin olduğu CHARGED UP"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:370
-msgid "CHARGED UP field with blue alliance as origin"
-msgstr "Mavi ittifakın orijin olduğu CHARGED UP sahası"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:372
-msgid "When you are on the red alliance, your origin looks like this:"
-msgstr "Kırmızı ittifakta olduğunuzda orijininiz şöyle görünür:"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:378
-msgid "CHARGED UP field with red alliance as origin"
-msgstr "Kırmızı ittifakın orijin olduğu CHARGED UP sahası"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:380
-msgid ""
-"This approach has a few more complications than the previous approach, "
-"especially in years when the field layout is mirrored between alliances."
-msgstr ""
-"Bu yaklaşım, özellikle saha yerleşiminin ittifaklar arasında ayna simetrili "
-"olduğu yıllarda, önceki yaklaşıma göre birkaç ek karmaşıklık içerir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:382
-msgid ""
-"In years when the field layout is rotated, this is a simple approach if you "
-"are not using AprilTags for pose estimation or doing other advanced "
-"techniques. When the field layout is rotated, the field elements appear at "
-"the same coordinates regardless of your alliance."
-msgstr ""
-"Saha yerleşiminin döndürülmüş olduğu yıllarda, pose tahmini için AprilTag "
-"kullanmıyorsanız veya başka ileri teknikler uygulamıyorsanız bu basit bir "
-"yaklaşımdır. Saha yerleşimi döndürülmüş olduğunda saha elemanları, "
-"ittifakınızdan bağımsız olarak aynı koordinatlarda görünür."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:384
-msgid "Some things you need to consider when using this approach are:"
-msgstr ""
-"Bu yaklaşımı kullanırken dikkate almanız gereken bazı noktalar şunlardır:"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:386
-msgid ""
-"As warned above, your alliance color can change after initialization. If you"
-" are not using AprilTags, you may not have anything to adjust when the "
-"alliance changes. However, if you are using AprilTags and your robot has "
-"seen a tag and used it for pose estimation, you will need to adjust your "
-"origin and reset your estimated pose."
-msgstr ""
-"Yukarıda uyarıldığı gibi ittifak renginiz başlatmadan sonra değişebilir. "
-"AprilTag kullanmıyorsanız ittifak değiştiğinde ayarlamanız gereken bir şey "
-"olmayabilir. Ancak AprilTag kullanıyorsanız ve robotunuz bir tag görüp bunu "
-"pose tahmini için kullandıysa, orijininizi ayarlamanız ve tahmini pose'unuzu"
-" sıfırlamanız gerekir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:387
-msgid ""
-"The field image in the ShuffleBoard and Glass Field2d widget follows the "
-"*Always blue origin* approach. Special handling is needed to display your "
-"robot pose correctly when your alliance is red. You will need to change the "
-"origin for your estimated pose to the blue alliance coordinate system before"
-" sending it to the dashboard."
-msgstr ""
-"ShuffleBoard ve Glass Field2d widget'ındaki saha görüntüsü *Her zaman mavi "
-"orijin* yaklaşımını izler. İttifakınız kırmızı olduğunda robot pose'unuzu "
-"doğru görüntülemek için özel bir işlem gerekir. Tahmini pose'unuzu "
-"dashboard'a göndermeden önce orijinini mavi ittifak koordinat sistemine "
-"çevirmeniz gerekir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:389
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:422
 msgid ""
 "Rapid React field image from MikLast on Chiefdelphi "
 "`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
@@ -916,7 +587,7 @@ msgstr ""
 "Chiefdelphi'den MikLast'a ait Rapid React saha görüntüsü "
 "`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:390
+#: ../../wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:424
 msgid ""
 "CHARGED UP field image from MikLast on Chiefdelphi "
 "`<https://www.chiefdelphi.com/t/2023-top-down-field-renders/421365>`__"

@@ -6,17 +6,17 @@
 # Translators:
 # Andre Theberge <atheberge2@videotron.ca>, 2021
 # Austin Shalit <austinshalit@gmail.com>, 2021
-# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021
 # Marc Lalonde, 2024
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:04+0000\n"
-"Last-Translator: Marc Lalonde, 2024\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -61,11 +61,11 @@ msgstr ""
 "Cet article explorera certains des outils et techniques impliqués dans la "
 "recherche et la correction de ces bogues."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:13
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
 msgid "What's a \"Stack Trace\"?"
 msgstr "Qu'est-ce qu'une «trace de pile»?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:17
 msgid ""
 "The ``unexpected error has occurred`` message is a signal that a *stack "
 "trace* has been printed out."
@@ -73,7 +73,7 @@ msgstr ""
 "Le message ``une erreur inattendue s'est produite`` est un signal qu'une "
 "*trace de pile* a été imprimée."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:19
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:21
 msgid ""
 "A *stack trace* prints information about what was on this stack when the "
 "unhandled exception occurred. This points you to the lines of code which "
@@ -88,11 +88,11 @@ msgstr ""
 "exacte de votre problème, c'est généralement le meilleur endroit pour "
 "commencer à chercher."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:22
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
 msgid "What's an \"Unhandled Exception\"?"
 msgstr "Qu'est-ce qu'une «exception non gérée»?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
 msgid ""
 "An unrecoverable error is any condition which arises where the processor "
 "cannot continue executing code. It almost always implies that, even though "
@@ -104,7 +104,7 @@ msgstr ""
 "toujours que, même si le code a été compilé et a commencé à s'exécuter, il "
 "n'est plus logique que l'exécution se poursuive."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:28
 msgid ""
 "In almost all cases, the root cause of an unhandled exception is code that "
 "isn't correctly implemented. It almost never implies that any hardware has "
@@ -114,15 +114,15 @@ msgstr ""
 "un code qui n'est pas correctement implémenté. Cela n'implique presque "
 "jamais qu'un matériel a mal fonctionné."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:29
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:31
 msgid "So How Do I Fix My Issue?"
 msgstr "Alors, comment puis-je résoudre mon problème ?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:32
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
 msgid "Read the Stack Trace"
 msgstr "Lire la trace de la pile"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:36
 msgid ""
 "To start, search above the ``unexpected error has occurred`` for the stack "
 "trace."
@@ -134,42 +134,42 @@ msgstr ""
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:41
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:43
 msgid "In Java, it should look something like this:"
 msgstr "En Java, cela devrait ressembler à ceci :"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:53
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:101
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:55
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:103
 msgid "There's a few important things to pick out of here:"
 msgstr "Il y a quelques éléments importants à retenir ici :"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:55
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:57
 msgid "There was an ``Error``"
 msgstr "Il y a eu une ``Erreur``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:57
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:59
 msgid "The error was due to an ``Unhandled exception``"
 msgstr ""
 "L'erreur était due à une ``Exception non gérée`` (Unhandled Exception)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:59
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
 msgid "The exception was a ``java.lang.NullPointerException``"
 msgstr "L'exception était une ``java.lang.NullPointerException``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:63
 msgid "The error happened while running line ``24`` inside of ``Robot.java``"
 msgstr ""
 "L'erreur s'est produite lors de l'exécution de la ligne ``24`` à l'intérieur"
 " de ``Robot.java``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:62
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:64
 msgid ""
 "``robotInit`` was the name of the method executing when the error happened."
 msgstr ""
 "``robotInit`` était le nom de la méthode en cours d'exécution lorsque "
 "l'erreur s'est produite."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:64
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:66
 msgid ""
 "``robotInit`` is a function in the ``frc.robot.Robot`` package (AKA, your "
 "team's code)"
@@ -177,7 +177,7 @@ msgstr ""
 "``robotInit`` est une fonction du package ``frc.robot.Robot`` (AKA, le code "
 "de votre équipe)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:66
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:68
 msgid ""
 "``robotInit`` was called from a number of functions from the "
 "``edu.wpi.first.wpilibj`` package (AKA, the WPILib libraries)"
@@ -185,7 +185,7 @@ msgstr ""
 "``robotInit`` a été appelé à partir d'un certain nombre de fonctions du "
 "package ``edu.wpi.first.wpilibj`` (AKA, les bibliothèques WPILib)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:68
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:70
 msgid ""
 "The list of indented lines starting with the word ``at`` represent the state"
 " of the *stack* at the time the error happened. Each line represents one "
@@ -195,7 +195,7 @@ msgstr ""
 "l'état de la *pile* au moment où l'erreur s'est produite. Chaque ligne "
 "représente une méthode, qui a été *appelée par* la méthode juste en dessous."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:70
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:72
 msgid ""
 "For example, If the error happened deep inside your codebase, you might see "
 "more entries on the stack:"
@@ -203,7 +203,7 @@ msgstr ""
 "Par exemple, si l'erreur s'est produite profondément dans votre base de "
 "code, vous pourriez voir plus d'entrées sur la pile:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:85
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:87
 msgid ""
 "In this case: ``robotInit`` called ``fooInit``, which in turn called "
 "``barInit``, which in turn called ``buggyMethod``. Then, during the "
@@ -217,7 +217,7 @@ msgstr ""
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:89
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:91
 msgid ""
 "Java will usually produce stack traces automatically when programs run into "
 "issues. C++ will require more digging to extract the same info. Usually, a "
@@ -229,49 +229,49 @@ msgstr ""
 "extraire les mêmes informations. Habituellement, un débogueur en une seule "
 "étape devra être connecté au programme du robot en cours d'exécution."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:91
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:93
 msgid "Stack traces can be found in the debugger tab of VS Code:"
 msgstr ""
 "Les traces de pile peuvent être trouvées dans l'onglet du débogueur de VS "
 "Code:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:93
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:95
 msgid "VS Code Stack Trace location"
 msgstr "Emplacement de trace de la pile VS Code"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:96
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:98
 msgid "Stack traces in C++ will generally look similar to this:"
 msgstr "Les traces de pile en C++ ressembleront généralement à ceci:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:98
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:238
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:100
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:240
 msgid "Stack Trace associated with a null-related error"
 msgstr "Trace de pile associée à une erreur liée à la valeur NULL"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:104
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:106
 msgid "The code execution is currently paused."
 msgstr "L'exécution du code est actuellement en pause."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:106
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:108
 msgid "The reason it paused was one thread having an ``exception``"
 msgstr ""
 "La raison pour laquelle il s'est arrêté était un thread ayant une "
 "``exception``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:108
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:110
 msgid "The error happened while running line ``20`` inside of ``Robot.cpp``"
 msgstr ""
 "L'erreur s'est produite lors de l'exécution de la ligne ``20`` à l'intérieur"
 " de ``Robot.cpp``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:109
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:111
 msgid ""
 "``RobotInit`` was the name of the method executing when the error happened."
 msgstr ""
 "``RobotInit`` était le nom de la méthode en cours d'exécution lorsque "
 "l'erreur s'est produite."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:111
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:113
 msgid ""
 "``RobotInit`` is a function in the ``Robot::`` namespace (AKA, your team's "
 "code)"
@@ -279,7 +279,7 @@ msgstr ""
 "``RobotInit`` est une fonction dans l'espace de noms ``Robot ::`` (AKA, le "
 "code de votre équipe)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:116
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:118
 msgid ""
 "This \"call stack\" window represents the state of the *stack* at the time "
 "the error happened. Each line represents one method, which was *called by* "
@@ -289,7 +289,7 @@ msgstr ""
 "l'erreur s'est produite. Chaque ligne représente une méthode, qui a été "
 "*appelée par* la méthode juste en dessous."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:118
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:120
 msgid ""
 "The examples in this page assume you are running code examples in "
 "simulation, with the debugger connected and watching for unexpected errors. "
@@ -300,11 +300,11 @@ msgstr ""
 "inattendues. Des techniques similaires devraient s'appliquer lors de "
 "l'exécution sur un vrai robot."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:122
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:124
 msgid "Perform Code Analysis"
 msgstr "Effectuer une analyse de code"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:124
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:126
 msgid ""
 "Once you've found the stack trace, and found the lines of code which are "
 "triggering the unhandled exception, you can start the process of determining"
@@ -314,7 +314,7 @@ msgstr ""
 "code qui déclenchent l'exception non gérée, vous pouvez commencer le "
 "processus de détermination de la cause première."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:126
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:128
 msgid ""
 "Often, just looking in (or near) the problematic location in code will be "
 "fruitful. You may notice things you forgot, or lines which don't match an "
@@ -325,7 +325,7 @@ msgstr ""
 "choses que vous avez oubliées ou des lignes qui ne correspondent pas à un "
 "exemple auquel vous faites référence."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:128
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:130
 msgid ""
 "Developers who have lots of experience working with code will often have "
 "more luck looking at code than newer folks. That's ok, don't be discouraged!"
@@ -335,20 +335,20 @@ msgstr ""
 "plus de chance d'examiner le code que les nouveaux. C'est bon, ne vous "
 "découragez pas ! L'expérience viendra avec le temps."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:130
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:132
 msgid "A key strategy for analyzing code is to ask the following questions:"
 msgstr ""
 "Une stratégie clé pour analyser le code consiste à poser les questions "
 "suivantes :"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:133
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:135
 msgid ""
 "What has changed in the code between the last working version, and now?"
 msgstr ""
 "Qu'est-ce qui a changé dans le code entre la dernière version de travail et "
 "maintenant?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:135
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:137
 msgid ""
 "Frequent testing and careful code changes help make this particular strategy"
 " more effective."
@@ -356,11 +356,11 @@ msgstr ""
 "Des tests fréquents et des modifications minutieuses du code contribuent à "
 "rendre cette stratégie particulière plus efficace."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:138
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:140
 msgid "Run the Single Step Debugger"
 msgstr "Exécuter le débogueur en une seule étape"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:140
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:142
 msgid ""
 "Sometimes, just looking at code isn't enough to spot the issue. The "
 ":ref:`single-step debugger <docs/software/vscode-overview/debugging-robot-"
@@ -374,15 +374,15 @@ msgstr ""
 "cas - il vous permet d'inspecter la série d'événements menant à l'exception "
 "non gérée."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:143
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:145
 msgid "Search for More Information"
 msgstr "Rechercher plus d'informations"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:148
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:150
 msgid "Seeking Outside Help"
 msgstr "Chercher de l'aide extérieure"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:150
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:152
 msgid ""
 "If all else fails, you can seek out advice and help from others (both in-"
 "person and online). When working with folks who aren't familiar with your "
@@ -393,7 +393,7 @@ msgstr ""
 " qui ne connaissent pas votre base de code, il est très important de fournir"
 " les informations suivantes:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:152
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:154
 msgid ""
 "Access to your source code, (EX: :ref:`on github.com <docs/software/basic-"
 "programming/git-getting-started:Git Version Control Introduction>`)"
@@ -401,27 +401,27 @@ msgstr ""
 "Accès à votre code source, (Ex: :ref:`on github.com <docs/software/basic-"
 "programming/git-getting-started:Git Version Control Introduction>`)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:153
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:155
 msgid "The **full text** of the error, including the full stack trace."
 msgstr ""
 "Le **texte complet** de l'erreur, y compris la trace de la pile complète."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:156
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:158
 msgid "Common Examples & Patterns"
 msgstr "Exemples et modèles courants"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:158
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:160
 msgid ""
 "There are a number of common issues which result in runtime exceptions."
 msgstr ""
 "Il existe un certain nombre de problèmes courants qui entraînent des "
 "exceptions d'exécution."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:161
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:163
 msgid "Null Pointers and References"
 msgstr "Pointeurs nuls et références"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:163
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:165
 msgid ""
 "Both C++ and Java have the concept of \"null\" - they use it to indicate "
 "something which has not yet been initialized, and does not refer to anything"
@@ -431,23 +431,23 @@ msgstr ""
 "indiquer quelque chose qui n'a pas encore été initialisé, et ne fait "
 "référence à rien de significatif."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:165
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:167
 msgid "Manipulating a \"null\" reference will produce a runtime error."
 msgstr "La manipulation d'une référence \"null\" produira une erreur d'exécution."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:167
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:286
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:414
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:169
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:288
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:416
 msgid "For example, consider the following code:"
 msgstr "Par exemple, considérons le code suivant:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:196
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:318
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:446
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:198
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:320
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:448
 msgid "When run, you'll see output that looks like this:"
 msgstr "Lors de l'exécution, vous verrez une sortie qui ressemble à ceci:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:218
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:220
 msgid ""
 "Reading the stack trace, you can see that the issue happened inside of the "
 "``robotInit()`` function, on line 23, and the exception involved \"Null "
@@ -457,7 +457,7 @@ msgstr ""
 "produit à l'intérieur de la fonction ``robotInit()``, à la ligne 23, et que "
 "l'exception impliquait \"Null Pointer\"."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:220
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:222
 msgid ""
 "By going to line 23, you can see there is only one thing which could be null"
 " - ``armMotorCtrl``. Looking further up, you can see that the "
@@ -467,7 +467,7 @@ msgstr ""
 " pourrait être nulle - ``armMotorCtrl``. En regardant plus haut, vous pouvez"
 " voir que l'objet ``armMotorCtrl`` est déclaré, mais jamais instancié."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:222
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:224
 msgid ""
 "Alternatively, you can step through lines of code with the single step "
 "debugger, and stop when you hit line 23. Inspecting the ``armMotorCtrl`` "
@@ -478,8 +478,8 @@ msgstr ""
 "L'inspection de l'objet ``armMotorCtrl`` à ce stade montrerait qu'il est "
 "nul."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:234
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:353
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:236
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:355
 msgid ""
 "In Simulation, this will show up in a debugger window that points to line 20"
 " in the above buggy code."
@@ -487,15 +487,15 @@ msgstr ""
 "Dans Simulation, cela apparaîtra dans une fenêtre de débogueur qui pointe "
 "vers la ligne 20 dans le code bogué ci-dessus."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:236
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:355
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:238
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:357
 msgid ""
 "You can view the full stack trace by clicking the debugger tab in VS Code:"
 msgstr ""
 "Vous pouvez afficher la trace complète de la pile en cliquant sur l'onglet "
 "du débogueur dans VS Code:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:241
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:243
 msgid ""
 "The error is specific - our member variable ``motorRef`` was declared, but "
 "never assigned a value. Therefore, when we attempt to use it to call a "
@@ -506,15 +506,15 @@ msgstr ""
 "essayons de l'utiliser pour appeler une méthode à l'aide de l'opérateur "
 "``->``, l'exception se produit."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:243
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:245
 msgid "The exception states its type was ``nullptr``."
 msgstr "L'exception indique que son type était ``nullptr``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:246
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:248
 msgid "Fixing Null Object Issues"
 msgstr "Résoudre les problèmes d'objets nuls"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:248
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:250
 msgid ""
 "Generally, you will want to ensure each reference has been initialized "
 "before using it. In this case, there is a missing line of code to "
@@ -526,16 +526,16 @@ msgstr ""
 "pour instancier le ``armMotorCtrl`` avant d'appeler la méthode "
 "``setInverted()``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:250
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:373
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:252
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:375
 msgid "A functional implementation could look like this:"
 msgstr "Une implémentation fonctionnelle pourrait ressembler à ceci:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:282
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:284
 msgid "Divide by Zero"
 msgstr "Division par zéro"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:284
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:286
 msgid ""
 "It is not generally possible to divide an integer by zero, and expect "
 "reasonable results. Most processors (including the roboRIO) will raise an "
@@ -545,7 +545,7 @@ msgstr ""
 "d'attendre des résultats raisonnables. La plupart des processeurs (y compris"
 " le roboRIO) lèveront une exception non gérée."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:340
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:342
 msgid ""
 "Looking at the stack trace, we can see a ``java.lang.ArithmeticException: / "
 "by zero`` exception has occurred on line 24. If you look at the two "
@@ -563,7 +563,7 @@ msgstr ""
 "valeur nulle est utilisée dans le dénominateur d'une opération de division. "
 "Par conséquent, l'erreur de division par zéro se produit."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:342
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:344
 msgid ""
 "Alternatively, by running the single-step debugger and stopping on line 24, "
 "you could inspect the value of all variables to discover "
@@ -573,11 +573,11 @@ msgstr ""
 "arrêtant à la ligne 24, vous pouvez inspecter la valeur de toutes les "
 "variables pour découvrir que ``shoulderToElbow_in`` a une valeur de ``0``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:357
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:359
 msgid "Stack Trace associated with a divide by zero error"
 msgstr "Trace de pile associée à une erreur de division par zéro"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:360
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:362
 msgid ""
 "Looking at the message, we see the error is described as ``Integer division "
 "by zero``. If you look at the two variables which are used on the right-hand"
@@ -594,15 +594,15 @@ msgstr ""
 " est utilisée dans le dénominateur d'une opération de division. Par "
 "conséquent, l'erreur de division par zéro se produit."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:367
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:369
 msgid "Fixing Divide By Zero Issues"
 msgstr "Résoudre les problèmes de division par zéro"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:371
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:373
 msgid "Sometimes, you just need to use a different number other than 0."
 msgstr "Parfois, il vous suffit d'utiliser un nombre différent de 0."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:404
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:406
 msgid ""
 "Alternatively, if zero *is* a valid value, adding ``if/else`` statements "
 "around the calculation can help you define alternate behavior to avoid "
@@ -612,7 +612,7 @@ msgstr ""
 "``if/else`` autour du calcul peut vous aider à définir un comportement "
 "alternatif pour éviter que le processeur effectue une division par zéro."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:406
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:408
 msgid ""
 "Finally, changing variable types to be ``float`` or ``double`` can help you "
 "get around the issue - floating-point numbers have special values like "
@@ -626,11 +626,11 @@ msgstr ""
 "division par zéro opération. Cependant, vous devrez peut-être toujours gérer"
 " cela dans le code qui utilise la valeur de ce calcul."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:410
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:412
 msgid "HAL Resource Already Allocated"
 msgstr "Ressource HAL déjà allouée"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:480
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:482
 msgid ""
 "This stack trace shows that a ``edu.wpi.first.hal.util.AllocationException``"
 " has occurred. It also gives the helpful message: ``PWM or DIO 0 previously "
@@ -641,7 +641,7 @@ msgstr ""
 "également le message utile: ``PWM or DIO 0 previously allocated.`` ou ``PWM "
 "ou DIO préalablement alloué``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:489
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:491
 msgid ""
 "In C++, you won't specifically see a stacktrace from this issue. Instead, "
 "you'll get messages which look like the following:"
@@ -649,7 +649,7 @@ msgstr ""
 "En C++, vous ne verrez pas spécifiquement de trace de pile de ce problème. "
 "Au lieu de cela, vous recevrez des messages qui ressemblent à ce qui suit :"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:527
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:529
 msgid ""
 "The key thing to notice here is the string, ``PWM or DIO 0 previously "
 "allocated.``. That string is your primary clue that something in code has "
@@ -660,7 +660,7 @@ msgstr ""
 " chose dans le code a incorrectement \"doublement assigné\" l’utilisation de"
 " la broche 0."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:529
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:531
 msgid ""
 "The message example above was generated on a roboRIO. If you are running in "
 "simulation, it might look different."
@@ -668,11 +668,11 @@ msgstr ""
 "L’exemple de message ci-dessus a été généré sur un roboRIO. Si vous "
 "l'exécutez en simulation, cela peut sembler différent."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:533
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:535
 msgid "Fixing HAL Resource Already Allocated Issues"
 msgstr "Résoudre les problèmes de ressources HAL déjà allouées"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:535
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:537
 msgid ""
 "``HAL: Resource already allocated`` are some of the most straightforward "
 "errors to fix. Just spend a bit of time looking at the electrical wiring on "
@@ -682,11 +682,11 @@ msgstr ""
 " simples à corriger. Passez juste un peu de temps à regarder le câblage "
 "électrique du robot et comparez-le à ce qui est dans le code."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:571
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:573
 msgid "gradlew is not recognized..."
 msgstr "gradlew n'est pas reconnu..."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:573
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:575
 msgid ""
 "``gradlew is not recognized as an internal or external command`` is a common"
 " error that can occur when the project or directory that you are currently "
@@ -699,14 +699,14 @@ msgstr ""
 "``gradlew``. Cela se produit généralement lorsque vous ouvrez le mauvais "
 "répertoire."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:575
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:577
 msgid ""
 "Image containing that the left-hand VS Code sidebar does not contain gradlew"
 msgstr ""
 "Image indiquant que la barre latérale gauche de VS Code ne contient pas "
 "gradlew"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:578
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:580
 msgid ""
 "In the above screenshot, you can see that the left-hand sidebar does not "
 "contain many files. At a minimum, VS Code needs a couple of files to "
@@ -716,19 +716,19 @@ msgstr ""
 " gauche ne contient pas beaucoup de fichiers. Au minimum, VS Code a besoin "
 "de quelques fichiers pour créer et déployer correctement votre projet."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:580
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:582
 msgid "``gradlew``"
 msgstr "``gradlew``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:581
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:583
 msgid "``build.gradle``"
 msgstr "``build.gradle``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:582
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:584
 msgid "``gradlew.bat``"
 msgstr "``gradlew.bat``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:584
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:586
 msgid ""
 "If you do not see any one of the above files in your project directory, then"
 " you have two possible causes."
@@ -736,19 +736,19 @@ msgstr ""
 "Si vous ne voyez aucun des fichiers ci-dessus dans votre répertoire de "
 "projet, alors vous avez deux causes possibles."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:586
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:588
 msgid "A corrupt or bad project."
 msgstr "Un projet corrompu ou mauvais."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:587
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:589
 msgid "You are in the wrong directory."
 msgstr "Vous êtes dans le mauvais répertoire."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:590
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:592
 msgid "Fixing gradlew is not recognized..."
 msgstr "La correction de gradlew n'est pas reconnue..."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:592
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:594
 msgid ""
 "``gradlew is not recognized...`` is a fairly easy problem to fix. First "
 "identify the problem source:"
@@ -756,7 +756,7 @@ msgstr ""
 "``gradlew n'est pas reconnu...`` est un problème assez facile à résoudre. "
 "Identifiez d'abord la source du problème :"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:594
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:596
 msgid ""
 "**Are you in the wrong directory?** - Verify that the project directory is "
 "the correct directory and open this."
@@ -764,7 +764,7 @@ msgstr ""
 "**Êtes-vous dans le mauvais répertoire ?** - Vérifiez que le répertoire du "
 "projet est le bon répertoire et ouvrez-le."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:597
+#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:599
 msgid ""
 "**Is your project missing essential files?** - This issue is more complex to"
 " solve. The recommended solution is to :ref:`recreate your project "

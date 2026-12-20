@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -156,24 +156,6 @@ msgstr ""
 "frekansıyla çalıştığından, periyodik komut ve alt sistem yöntemleri bu "
 "frekansta çağrılır. Yeni kullanıcıların bu yöntemi kodlarının başka bir "
 "yerinden çağırmaları önerilmez."
-
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:71
-msgid ""
-"The ``autonomousInit()`` method schedules an autonomous command returned by "
-"the ``RobotContainer`` instance. The logic for selecting which autonomous "
-"command to run can be handled inside of ``RobotContainer``."
-msgstr ""
-"``autonomousInit()`` yöntemi, ``RobotContainer`` örneğinin döndürdüğü otonom"
-" komutu zamanlar. Hangi otonom komutun çalıştırılacağını seçme mantığı "
-"``RobotContainer`` içinde ele alınabilir."
-
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:91
-msgid ""
-"The ``teleopInit()`` method cancels any still-running autonomous commands. "
-"This is generally good practice."
-msgstr ""
-"``teleopInit()`` yöntemi hâlâ çalışan otonom komutları iptal eder. Bu "
-"genellikle iyi bir uygulamadır."
 
 #: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:93
 msgid ""
