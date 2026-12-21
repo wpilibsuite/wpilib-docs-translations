@@ -17,9 +17,15 @@ Clone this repo using the following command:
 
 Translated documents can be built by running
 
-- ``uv run --project wpilib-docs sphinx-build -D language=LANG -b html . _build/html``
+- ``uv run --project wpilib-docs/wpilib-docs sphinx-build -D language=LANG -b html . _build/html``
+
+Translated FRC docs can be built by running
+
+- ``uv run --project wpilib-docs/frc-docs sphinx-build -D language=LANG -b html frc-docs _build/frc-html``
 
 where ``LANG`` is the locale code of your language. You can view a list of supported locales, by checking the ``locale`` directory.
+
+Translations for pages that are only in the FRC docs are in ``frc-docs/locale``. Pages that are in both the WPILib and FRC docs are translated once, in ``locale``, and both sites use those translations.
 
 ## Updating Translations
 
@@ -52,7 +58,9 @@ Install the Transifex CLI following the [installation instructions](https://deve
 The first step is to generate all translatable files from Sphinx. This can be done with the ``gettext`` builder. Type the below command to generate translatable POT files.
 
 ```
-uv run --project wpilib-docs sphinx-build -T -b gettext wpilib-docs/source locale/pot
+uv run --project wpilib-docs/wpilib-docs sphinx-build -T -b gettext wpilib-docs/wpilib-docs/source locale/pot
+uv run --project wpilib-docs/frc-docs sphinx-build -T -b gettext wpilib-docs/frc-docs/source frc-docs/locale/pot
+(cd locale/pot && find . -name '*.pot' -exec rm -f ../../frc-docs/locale/pot/{} \;)
 ```
 
 Go ahead and run the below command to save your transifex token to the python transifex client.
@@ -67,6 +75,7 @@ Now we need to grab a list of currently used resources (and their slugs) to grab
 
 ```
 uvx sphinx-intl update-txconfig-resources -p locale/pot -d locale --transifex-project-name wpilib-docs
+uvx sphinx-intl update-txconfig-resources -p frc-docs/locale/pot -d frc-docs/locale --transifex-project-name wpilib-docs
 ```
 
 In the translation project directory, the below command can be used to grab all reviewed French (Canada) translations.
