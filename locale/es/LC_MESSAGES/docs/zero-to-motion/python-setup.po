@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-21 16:01+0000\n"
 "PO-Revision-Date: 2026-12-21 04:47+0000\n"
 "Last-Translator: Román Hernandez sosa, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -23,3 +23,168 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:2
+msgid "Python Installation Guide"
+msgstr "Guía de instalación de Python"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:7
+msgid "Prerequisites"
+msgstr "Requisitos previos "
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:11
+msgid "Supported Operating Systems and Architectures:"
+msgstr "Sistemas operativos y arquitecturas compatibles:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:21
+msgid ""
+"On Windows and macOS, we recommend using the official Python installers "
+"distributed by python.org."
+msgstr ""
+"En Windows y macOS, nosotros recomendamos utilizar los instaladores de "
+"Python oficiales distribuidos por python.org."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:23
+msgid "`Python for Windows <https://www.python.org/downloads/windows/>`__"
+msgstr "`Python para Windows <https://www.python.org/downloads/windows/>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:24
+msgid "`Python for macOS <https://www.python.org/downloads/mac-osx/>`__"
+msgstr "`Python para macOS <https://www.python.org/downloads/mac-osx/>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:27
+msgid "Install RobotPy"
+msgstr "Instalar RobotPy"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:29
+msgid ""
+"Once you have installed Python, you can use pip to install RobotPy on your "
+"development computer."
+msgstr ""
+"Una vez que usted tenga instalado Python, usted puede usar pip para instalar"
+" RobotPy en su computadora de desarrollo."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:0
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:36
+msgid ""
+"If you previously installed a pre-2024 or 2024 beta version of RobotPy, you "
+"should first uninstall RobotPy via ``py -m pip uninstall robotpy`` before "
+"upgrading."
+msgstr ""
+"Si usted tiene previamente instalada una pre-2024 o una versión 2024 beta de"
+" RobotPy, debería primero desinstalar RobotPy mediante ``py -m pip uninstall"
+" robotpy`` antes de actualizar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:108
+msgid "To upgrade, you can run this:"
+msgstr "Para actualizar, puede correr esto:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:0
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:90
+msgid ""
+"If you previously installed a pre-2024 or 2024 beta version of RobotPy, you "
+"should first uninstall RobotPy via ``python3 -m pip uninstall robotpy`` "
+"before upgrading."
+msgstr ""
+"Si usted tiene previamente instalada una pre-2024 o una versión 2024 beta de"
+" RobotPy, debería primero desinstalar RobotPy mediante ``python3 -m pip "
+"uninstall robotpy`` antes de actualizar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:66
+msgid ""
+"On a macOS system that has pip installed, just run the following command "
+"from the Terminal application (may require admin rights):"
+msgstr ""
+"En un sistema de macOS que tenga pip instalado, solo corra el siguiente "
+"comando desde la aplicación de la terminal(podría requerir derechos de "
+"administrador):"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:80
+msgid ""
+"If you don't have administrative rights on your computer, either use "
+"`virtualenv/virtualenvwrapper <http://docs.python-"
+"guide.org/en/latest/dev/virtualenvs/>`_, or you can install to the user "
+"site-packages directory:"
+msgstr ""
+"Si usted no tiene derechos de administración en su computadora, utilice "
+"`virtualenv/virtualenvwrapper <http://docs.python-"
+"guide.org/en/latest/dev/virtualenvs/>`_, o puede instalar al directorio de "
+"usuario site-packages:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:0
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:92
+msgid ""
+"RobotPy distributes manylinux binary wheels on PyPI. However, installing "
+"these requires a distro that has glibc 2.35 or newer, and an installer that "
+"implements :pep:`600`, such as pip 20.3 or newer. You can check your version"
+" of pip with the following command:"
+msgstr ""
+"RobotPy distribuye ruedas binarias manylinux en PyPi. Pero, instalar estas "
+"requieren una distribucion que tenga glibc 2.35 o nuevo, y un instalador que"
+" implementa :pep:`600`,  como pip 20.3 o más nuevo.  Usted puede checar su "
+"versión de pip con el siguiente comando:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:99
+msgid ""
+"If you need to upgrade your version of pip, it is highly recommended to use "
+"a `virtual environment <https://packaging.python.org/guides/installing-"
+"using-pip-and-virtual-environments/>`__."
+msgstr ""
+"Si usted necesita actualizar su versión de pip, es muy recomendable que "
+"utilice un `ambiente virtual "
+"<https://packaging.python.org/guides/installing-using-pip-and-virtual-"
+"environments/>`__."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:101
+msgid "If you have a compatible version of pip, you can simply run:"
+msgstr ""
+"Si usted tiene una versión compatible de pip, puede simplemente correr:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:115
+msgid ""
+"If you manage to install the packages and get the following error or "
+"something similar, your system is most likely not compatible with RobotPy::"
+msgstr ""
+"Si usted logra instalar los paquetes y obtener el siguiente error o algo "
+"similar, su sistema probablemente no es compatible con RobotPy::"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:0
+msgid "Linux ARM Coprocessor"
+msgstr "Coprocesador Linux ARM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:122
+msgid ""
+"We publish prebuilt wheels on artifactory, which can be downloaded by giving"
+" the ``--extra-index-url`` option to pip:"
+msgstr ""
+"Nosotros publicamos llantas pre hechas en artefactorio, que pueden ser "
+"descargadas al dar la opción ``--extra-index-url`` a pip:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:129
+msgid "**source install**"
+msgstr "**Instalación fuente**"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:133
+msgid "It may take a very long time to install!"
+msgstr "¡Podría durar un tiempo muy largo para instalar!"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/python-setup.rst:135
+msgid ""
+"Mixing our pre-built wheels with source installs may cause runtime errors. "
+"This is due to internal ABI incompatibility between compiler versions."
+msgstr ""
+"Mesclando nuestras llantas pre hechas con instalaciones de raíz pueden "
+"causar errores de runtime. Esto se debe a la incompatibilidad interna ABI "
+"entre versiones de compilador."
