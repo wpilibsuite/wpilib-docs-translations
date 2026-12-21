@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Román Hernandez sosa, 2023\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -24,21 +24,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:2
 msgid "Sensor Overview - Software"
 msgstr "Descripción general del sensor- software"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:4
-msgid ""
-"This section covers using sensors in software.  For a guide to sensor "
-"hardware, see :ref:`docs/hardware/sensors/sensor-overview-hardware:Sensor "
-"Overview - Hardware`."
-msgstr ""
-"Esta sección cubre el uso de sensores en el software. Para obtener una guía "
-"sobre el hardware del sensor, vea :ref:`docs/hardware/sensors/sensor-"
-"overview-hardware:Sensor Overview - Hardware`."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:6
 msgid ""
 "While cameras may definitely be considered \"sensors\", vision processing is"
 " a sufficiently-complicated subject that it is covered in :ref:`its own "
@@ -51,7 +41,7 @@ msgstr ""
 "processing/introduction/strategies-for-vision-programming:Strategies for "
 "Vision Programming>`, en vez de aquí."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:8
 msgid ""
 "In order to be effective, it is often vital for robots to be able to gather "
 "information about their surroundings.  Devices that provide feedback to the "
@@ -69,11 +59,11 @@ msgstr ""
 "guía para usar ambos tipos de sensores comunes a través de WPILib, así como "
 "escribir código para sensores sin soporte oficial."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:15
 msgid "WPILib provides native support for:"
 msgstr "WPILib proporciona soporte nativo para:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:23
 msgid ""
 "Additionally, WPILib includes lower-level classes for interfacing directly "
 "with the FPGA's digital and analog inputs and outputs."

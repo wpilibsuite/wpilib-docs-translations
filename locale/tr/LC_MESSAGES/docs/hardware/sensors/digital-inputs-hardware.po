@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:2
 msgid "Digital Inputs - Hardware"
 msgstr "Dijital Girişler - Donanım"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:4
 msgid ""
 "This section covers digital input hardware.  For a software guide to digital"
 " inputs, see :ref:`docs/software/hardware-apis/sensors/digital-inputs-"
@@ -37,7 +37,7 @@ msgstr ""
 "yazılım rehberi için bkz. :ref:`docs/software/hardware-apis/sensors/digital-"
 "inputs-software:Digital Inputs - Software`."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:6
 msgid ""
 "A `digital signal <https://en.wikipedia.org/wiki/Digital_signal>`__ is a "
 "signal that can be in one of several discrete states.  In the vast majority "
@@ -50,7 +50,7 @@ msgstr ""
 "teldeki voltajdır ve dijital sinyalin yalnızca iki durumu vardır: yüksek "
 "veya düşük (sırasıyla 1 ve 0 ya da doğru ve yanlış olarak da gösterilir)."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:8
 msgid ""
 "The Systemcore's built-in Smart Input/Output ports (or \"Smart I/O\") ports "
 "function on 3.3V, so \"high\" corresponds to a signal of 3.3V, and \"low\" "
@@ -60,11 +60,11 @@ msgstr ""
 "3,3V'ta çalışır; bu yüzden \"yüksek\" 3,3V'luk bir sinyale, \"düşük\" ise "
 "0V'luk bir sinyale karşılık gelir [1]_."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:11
 msgid "Connecting to the Systemcore Smart I/O ports"
 msgstr "Systemcore Smart I/O Portlarına Bağlanma"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:13
 msgid ""
 "Always consult the technical specifications of the sensor you are using "
 "*before* wiring the sensor, to ensure that the correct wire is being "
@@ -74,7 +74,7 @@ msgstr ""
 "kablolamadan *önce* kullandığınız sensörün teknik özelliklerine daima "
 "başvurun. Bunun yapılmaması, cihazda hasara neden olabilir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:15
 msgid ""
 "**Never** directly connect the power pin to the ground pin on any port on "
 "the Systemcore!  This will trigger protection features on the Systemcore and"
@@ -84,11 +84,11 @@ msgstr ""
 "doğrudan bağlamayın! Bu, Systemcore'daki koruma özelliklerini tetikler ve "
 "beklenmedik davranışlara yol açabilir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:17
 msgid "The Systemcore, with the location of the Smart I/O ports highlighted."
 msgstr "Smart I/O portlarının konumu vurgulanmış Systemcore."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:20
 msgid ""
 "The Systemcore has 6 Smart I/O ports (numbered 0-5), as seen in the image "
 "above.  Each port has three pins - signal, power (\"3.3V\"), and ground "
@@ -105,7 +105,7 @@ msgstr ""
 "\"toprak\" pinleri arasında sabit 3,3V potansiyel farkı vardır [2]_. Sinyal "
 "pini, sinyalin gerçekte ölçüldüğü pindir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:22
 msgid ""
 "All Smart I/O ports have built-in \"pull-down\" resistors between the power "
 "pins and the signal pins - these ensure that when the signal pin is "
@@ -117,7 +117,7 @@ msgstr ""
 "(yani herhangi bir devreye bağlı olmadığında) tutarlı bir şekilde \"düşük\" "
 "durumda kalmalarını sağlar."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:24
 msgid ""
 "The roboRIO had pull-up resistors instead of pull-down resistors, so the "
 "behavior of the Smart I/O ports is different from that of the roboRIO's "
@@ -130,25 +130,11 @@ msgstr ""
 "sensörlerin Smart I/O portları için farklı kablolamaya sahip olabileceği "
 "anlamına gelir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:27
 msgid "Connecting a simple switch to a DIO port"
 msgstr "Basit bir anahtarı bir DIO bağlantı noktasına bağlama"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:29
-msgid ""
-"The simplest device that can be connected to a DIO port is a switch (such as"
-" a :ref:`limit switch <docs/hardware/sensors/proximity-switches:Mechanical "
-"proximity switches (\"limit switches\")>`).  When a switch is connected "
-"correctly to a DIO port, the port will read \"low\" when the circuit is "
-"open, and \"high\" when the circuit is closed."
-msgstr ""
-"Bir DIO portuna bağlanabilecek en basit cihaz bir anahtardır (bir "
-":ref:`limit switch <docs/hardware/sensors/proximity-switches:Mechanical "
-"proximity switches (\"limit switches\")>` gibi). Bir anahtar DIO portuna "
-"doğru bağlandığında, devre açıkken port \"düşük\", devre kapalıyken "
-"\"yüksek\" okur."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:31
 msgid ""
 "A simple switch does not need to be powered, and thus only has two wires.  "
 "Switches should be wired between the *signal* and the *power* pins of the "
@@ -163,19 +149,19 @@ msgstr ""
 "down direnci onun \"düşük\" okumasını sağlar. Anahtar devresi kapalıyken "
 "doğrudan güç hattına bağlanır ve bu nedenle \"yüksek\" okur."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:33
 msgid ""
 "Connecting a normally open limit switch to a DIO channel of the roboRIO."
 msgstr ""
 "Normalde açık bir limit anahtarını roboRIO'nun bir DIO kanalına bağlama."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:36
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:46
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:58
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:36
 msgid ""
 "Update above image to use the Systemcore Smart I/O ports and wiring for "
 "pull-down resistors."
@@ -183,11 +169,11 @@ msgstr ""
 "Yukarıdaki görüntüyü Systemcore Smart I/O portlarını ve pull-down dirençleri"
 " için kablolamayı kullanacak şekilde güncelle."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:39
 msgid "Connecting a powered sensor to a DIO port"
 msgstr "Elektrikli bir sensörü bir DIO bağlantı noktasına bağlama"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:41
 msgid ""
 "Many digital sensors (such as most no-contact proximity switches) require "
 "power in order to work.  A powered sensor will generally have three wires - "
@@ -199,18 +185,18 @@ msgstr ""
 "vardır - sinyal, güç ve toprak. Bunlar, DIO portunun ilgili pinlerine "
 "bağlanmalıdır."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:43
 msgid "Connecting a Hall Effect sensor to a roboRIO DIO channel."
 msgstr "Bir Hall Etkisi sensörünü roboRIO DIO kanalına bağlama."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:46
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:58
 msgid "Update above image to use the Systemcore Smart I/O ports."
 msgstr ""
 "Yukarıdaki görüntüyü Systemcore Smart I/O portlarını kullanacak şekilde "
 "güncelle."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:48
 msgid ""
 "The roboRIO provided 5V power to the \"power\" pin of its DIO ports, whereas"
 " the Systemcore provides 3.3V.  Sensors designed for the roboRIO's DIO ports"
@@ -223,33 +209,20 @@ msgstr ""
 " ile çalışabildiğinden emin olmak için lütfen sensörün veri sayfasına "
 "başvurun."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:51
 msgid "Connecting a sensor that uses multiple DIO ports"
 msgstr "Birden çok DIO bağlantı noktası kullanan bir sensörü bağlama"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:53
-msgid ""
-"Some sensors (such as :doc:`quadrature encoders <encoders-hardware>`) may "
-"need to connect to multiple DIO ports in order to function.  In general, "
-"these sensors will only ever require a single power and a single ground pin "
-"- only the signal pin of the additional port(s) will be needed."
-msgstr ""
-"Bazı sensörlerin (örneğin :doc:`quadrature encoders <encoders-hardware>`) "
-"çalışması için birden çok DIO bağlantı noktasına bağlanması gerekebilir. "
-"Genel olarak, bu sensörler yalnızca tek bir güç ve tek bir toprak pini "
-"gerektirecektir - yalnızca ek bağlantı nokta(larının) sinyal pinlerine "
-"ihtiyaç duyulacaktır."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:55
 msgid ""
 "Connecting an E4T Optical Encoder to two different DIO ports of the roboRIO."
 msgstr "Bir E4T Optik Enkoderi roboRIO'nun iki farklı DIO portuna bağlama."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:61
 msgid "Footnotes"
 msgstr "Dipnotlar"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:63
 msgid ""
 "More precisely, the signal reads \"high\" when it rises above 2.0V, and "
 "reads \"low\" when it falls back below 0.8V - behavior between these two "
@@ -259,7 +232,7 @@ msgstr ""
 "0,8V'un altına düştüğünde \"düşük\" okur - bu iki eşik arasındaki davranışın"
 " tutarlı olması garanti edilmez."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:64
 msgid ""
 "All power pins are actually connected to a single rail, as are all ground "
 "pins - there is no need to use the power/ground pins corresponding to a "

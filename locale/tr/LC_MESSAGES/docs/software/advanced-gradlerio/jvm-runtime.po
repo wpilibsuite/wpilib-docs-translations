@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2025-01-17 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:2
 msgid "JVM Runtime error"
 msgstr "JVM Çalışma Zamanı hatası"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:4
 msgid ""
 "Programs compiled with Microsoft Visual C++ (MSVC) require a MSVC runtime "
 "that is equal to or newer than the newest library being executed. WPILib is "
@@ -35,7 +35,7 @@ msgstr ""
 "kütüphaneye eşit veya ondan daha yeni bir MSVC çalışma zamanı gerektirir. "
 "WPILib, MSVC'nin yeni bir sürümüyle derlenmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:6
 msgid ""
 "In the past, this hasn't really been used, but a change in the runtime in "
 "2024 actually took advantage of this requirement."
@@ -43,7 +43,7 @@ msgstr ""
 "Geçmişte bu pek kullanılmadı, ancak 2024'teki bir çalışma zamanı değişikliği"
 " bu gereksinimden gerçekten yararlandı."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:8
 msgid ""
 "Most JDKs ship with an MSVC runtime, and many of them are old. Additionally,"
 " many of them don't actually include the full runtime. Both of these are a "
@@ -56,7 +56,7 @@ msgstr ""
 " büyük kısmını kullanır hem de temelde en yeni çalışma zamanına karşı "
 "derlenmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:10
 msgid ""
 "For the JDK shipped with WPILib, the newest runtime is installed to ensure "
 "this issue isn't run into. But other JDKs will fail. So in 2025, much more "
@@ -67,7 +67,7 @@ msgstr ""
 "2025'te, önceki yıllardan çok daha önemli olarak, WPILib JDK'sının "
 "kullanılması gerekir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:12
 msgid ""
 "The following error will be seen if a JDK with an incompatible MSVC runtime "
 "is used. This only affects Windows users."
@@ -75,11 +75,11 @@ msgstr ""
 "Uyumsuz bir MSVC çalışma zamanına sahip bir JDK kullanılırsa aşağıdaki hata "
 "görülür. Bu yalnızca Windows kullanıcılarını etkiler."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:32
 msgid "Setting Gradle to use WPILib JDK"
 msgstr "Gradle'ı WPILib JDK'sını Kullanacak Şekilde Ayarlama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:34
 msgid ""
 "This is not necessary if using the WPILib VS Code, which is the supported "
 "way to run. The following methods may be used for other Windows users."
@@ -88,19 +88,11 @@ msgstr ""
 "değildir. Diğer Windows kullanıcıları için aşağıdaki yöntemler "
 "kullanılabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:36
-msgid ""
-"Ensure you've :doc:`installed WPILib </docs/zero-to-robot/step-2/wpilib-"
-"setup>` before proceeding."
-msgstr ""
-"Devam etmeden önce :doc:`installed WPILib </docs/zero-to-"
-"robot/step-2/wpilib-setup>` emin olun."
-
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:39
 msgid "Commandline Parameter"
 msgstr "Komut Satırı Parametresi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:41
 msgid ""
 "To ensure that Gradle uses the WPILib JDK, you must set "
 ":code:`org.gradle.java.home` to the WPILib JDK. This can be done by passing "
@@ -111,11 +103,11 @@ msgstr ""
 "gradle'a bir parametre aktarılarak yapılabilir (YEAR mevcut WPILib "
 "kurulumudur):"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:48
 msgid "gradle.properties"
 msgstr "gradle.properties"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:50
 msgid ""
 "It can also be done by putting ``gradle.properties`` in the project root "
 "with the following contents (where YEAR is the current WPILib installation):"
@@ -123,7 +115,7 @@ msgstr ""
 "Bu, proje kök dizinine aşağıdaki içeriğe sahip bir ``gradle.properties`` "
 "konarak da yapılabilir (YEAR mevcut WPILib kurulumudur):"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:52
 msgid ""
 "``gradle.properties`` should not be checked into git or other version "
 "management tools. This will only work if you only use your project on "
@@ -133,11 +125,11 @@ msgstr ""
 "eklenmemelidir. Konum Windows'taki konuma sabit kodlandığından bu yalnızca "
 "projenizi yalnızca Windows'ta kullanıyorsanız çalışır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:59
 msgid "IDE"
 msgstr "IDE"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/jvm-runtime.rst:61
 msgid ""
 "Some IDEs have a method to set the JDK used. Consult the documentation for "
 "your IDE."

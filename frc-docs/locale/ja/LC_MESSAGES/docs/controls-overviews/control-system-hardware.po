@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -11,9 +11,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Hydra Hydra, 2025\n"
 "Language-Team: Japanese (https://app.transifex.com/wpilib/teams/109324/ja/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:4
 msgid "Hardware Component Overview"
 msgstr "ハードウェアコンポーネントの概要"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:6
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:6
 msgid ""
 "The goal of this document is to provide a brief overview of the hardware "
 "components that make up the FRC\\ |reg| Control System. Each component will "
@@ -37,7 +37,7 @@ msgstr ""
 "このドキュメントの目的は、FRC\\ |reg| "
 "のコントロールシステムの構築するためのハードウェアの簡単な概要を提供することです。それぞれのコンポーネントには機能の簡単な説明や、より詳しいドキュメントへのリンクがあります。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:8
 msgid ""
 "For wiring instructions/diagrams, please see the :doc:`Wiring the FRC "
 "Control System </docs/zero-to-robot/step-1/intro-to-frc-robot-wiring>` "
@@ -46,51 +46,51 @@ msgstr ""
 "配線の説明や図については、 :doc:`Wiring the FRC Control System </docs/zero-to-"
 "robot/step-1/intro-to-frc-robot-wiring>` をご覧ください。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:11
 msgid "Overview of Control System"
 msgstr "制御システムの概要"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:21
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:30
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:39
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:21
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:30
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:41
 msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
 msgstr "FRC\\ |reg| Team 3161 および Stefen Acepcion 提供の図"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "REV"
 msgstr "REV"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:26
 msgid ""
 "Layout of all popular components of the control system including REV Control"
 " System Components"
 msgstr "REVの制御システムコンポーネントを含む、制御システムのよくあるレイアウト"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "CTRE"
 msgstr "CTRE"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:51
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:53
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:55
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:57
 msgid "CTRE Power Distribution Panel"
 msgstr "CTRE Power Distribution Panel"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:71
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:73
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:75
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:77
 msgid "REV Power Distribution Hub"
 msgstr "REV Power Distribution Hub"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:91
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:93
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:95
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:97
 msgid "CTRE Voltage Regulator Module"
 msgstr "CTRE Voltage Regulator Module"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:109
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:111
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:115
 msgid "120A Circuit Breaker"
 msgstr "120A Circuit Breaker"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:119
 msgid ""
 "The 120A Main Circuit Breaker serves two roles on the robot: the main robot "
 "power switch and a protection device for downstream robot wiring and "
@@ -105,20 +105,20 @@ msgstr ""
 "<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__"
 " をご覧ください。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:118
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:122
 msgid "Snap Action Circuit Breakers"
 msgstr "Snap Action Circuit Breakers"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:120
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:124
 msgid "Snap Action Circuit Breakers to be inserted in the PDP."
 msgstr "Snap Action Circuit BreakersはPDPに挿入されます。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:145
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:147
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:149
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:151
 msgid "Robot Battery"
 msgstr "Robot Battery"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:151
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:155
 msgid ""
 "The power supply for an FRC robot is a single 12V 18Ah Sealed Lead Acid "
 "(SLA) battery, capable of meeting the high current demands of an FRC robot. "
@@ -129,45 +129,45 @@ msgstr ""
 " page <docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` "
 "をご覧ください。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:156
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:160
 msgid "Robot Signal Light"
 msgstr "Robot Signal Light"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "Allen-Bradley"
 msgstr "Allen-Bradley"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:162
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:166
 msgid "Orange Robot Signal Light (Allen-Bradley)"
 msgstr "Orange Robot Signal Light (Allen-Bradley)"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:166
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:170
 msgid "Allen-Bradley 855PB-B12ME522"
 msgstr "Allen-Bradley 855PB-B12ME522"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "AndyMark"
 msgstr "AndyMark"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:170
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:174
 msgid "Orange Robot Signal Light (AndyMark)"
 msgstr "Orange Robot Signal Light (AndyMark)"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:174
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:178
 msgid "AndyMark am-3583"
 msgstr "AndyMark am-3583"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:179
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:181
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:183
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:185
 msgid "CTRE Pneumatics Control Module"
 msgstr "CTRE Pneumatics Control Module"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:188
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:190
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:192
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:194
 msgid "REV Pneumatic Hub"
 msgstr "REV Pneumatic Hub"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:196
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:200
 msgid ""
 "Digital and analog pressure sensor ports are built into the device, "
 "increasing the flexibility and feedback functionality of the pneumatic "
@@ -178,77 +178,68 @@ msgstr ""
 "デジタルあるいはアナログの圧力センサーポートはデバイスについており、空気圧システムの柔軟さやフィードバック機能を増強しています。HubのUSB-"
 "Cは、REV Hardware Clientのために利用され、追加のロボットコントローラなしでの空気圧システムのテストを行うことが出来ます。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:199
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:203
 msgid "Motor Controllers"
 msgstr "Motor Controllers"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:203
-msgid ""
-"3rd Party CAN control is not supported from WPILib. See this section on "
-":ref:`docs/software/can-devices/third-party-devices:Third-Party CAN Devices`"
-" for more information."
-msgstr ""
-"サードパーティのCAN制御はWPILibではサポートされていません。詳しくは、 :ref:`docs/software/can-"
-"devices/third-party-devices:Third-Party CAN Devices` をご覧ください。"
-
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:206
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:208
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:210
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:212
 msgid "SPARK MAX Motor Controller"
 msgstr "SPARK MAX Motor Controller"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:215
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:217
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:219
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:221
 msgid "TalonFX Motor Controller"
 msgstr "TalonFX Motor Controller"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:224
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:226
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:228
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:230
 msgid "Victor SPX"
 msgstr "Victor SPX"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:233
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:235
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:237
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:239
 msgid "Talon SRX"
 msgstr "Talon SRX"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:242
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:244
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:246
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:248
 msgid "SPARK Motor Controller"
 msgstr "SPARK Motor Controller"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:248
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:259
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:278
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:252
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:263
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:282
 msgid ""
 "While this motor controller is still legal for FRC use, the manufacturer has"
 " discontinued this product."
 msgstr "このモーターコントローラーはFRCで利用できますが、製造は中止されています。"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:253
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:255
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:257
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:259
 msgid "Victor SP"
 msgstr "Victor SP"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:273
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:275
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:277
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:279
 msgid "Talon Motor Controller"
 msgstr "Talon Motor Controller"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:283
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:285
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:287
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:289
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Controller"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:329
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:331
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:333
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:335
 msgid "Servo Power Module"
 msgstr "Servo Power Module"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:338
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:340
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:342
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:344
 msgid "Microsoft Lifecam HD3000"
 msgstr "Microsoft Lifecam HD3000"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:347
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:351
 msgid "Image Credits"
 msgstr "画像の権利"

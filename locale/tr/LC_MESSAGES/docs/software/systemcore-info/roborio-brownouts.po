@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:4
 msgid "roboRIO Brownout and Understanding Current Draw"
 msgstr "roboRIO Brownout (Voltaj Düşmesi) ve Akım Çekişini Anlama"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:6
 msgid ""
 "In order to help maintain battery voltage to preserve itself and other "
 "control system components such as the radio during high current draw events,"
@@ -43,11 +43,11 @@ msgstr ""
 "robotunuzda brownout olayları yaşanırsa bunları anlamak için PDP'nin yeni "
 "işlevlerinin ve DS Log File Viewer'ın nasıl kullanılacağını açıklar."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:9
 msgid "roboRIO Brownout Protection"
 msgstr "roboRIO Brownout Koruması"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:11
 msgid ""
 "The roboRIO uses a staged brownout protection scheme to attempt to preserve "
 "the input voltage to itself and other control system components in order to "
@@ -59,15 +59,15 @@ msgstr ""
 "sistemi bileşenlerine korumaya çalışmak için aşamalı bir kesinti koruma "
 "şeması kullanır."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:14
 msgid "Stage 1 - 6v output drop"
 msgstr "Aşama 1 - 6V çıkış düşüşü"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:16
 msgid "**Voltage Trigger - 6.8V**"
 msgstr "**Voltaj Tetikleyici - 6.8V**"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:18
 msgid ""
 "When the voltage drops below 6.8V, the 6V output on the :term:`PWM` pins "
 "will start to drop."
@@ -75,15 +75,15 @@ msgstr ""
 "Gerilim 6,8V'un altına düştüğünde :term:`PWM` pinlerindeki 6V çıkış düşmeye "
 "başlar."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:21
 msgid "Stage 2 - Output Disable"
 msgstr "Aşama 2 - Çıkışı Devre Dışı Bırakma"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:23
 msgid "**Voltage Trigger - 6.3V**"
 msgstr "**Voltaj Tetikleyici - 6.3V**"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:25
 msgid ""
 "When the voltage drops below 6.3V, the controller will enter the brownout "
 "protection state. The following indicators will show that this condition has"
@@ -92,27 +92,27 @@ msgstr ""
 "Voltaj 6.3V'un altına düştüğünde kontrolcü brownout koruma durumuna girer. "
 "Aşağıdaki göstergeler bu durumun oluştuğunu gösterir:"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:27
 msgid "Power LED on the roboRIO will turn Amber"
 msgstr "roboRIO üzerindeki güç LED'i kehribar rengine döner"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:28
 msgid "Background of the voltage display on the Driver Station will turn red"
 msgstr "Driver Station'daki voltaj göstergesinin arka planı kırmızıya döner"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:29
 msgid "Mode display on the Driver Station will change to Voltage Brownout"
 msgstr "Driver Station'daki mod göstergesi Voltage Brownout olarak değişir"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:30
 msgid "The CAN/Power tab of the DS will increment the 12V fault counter by 1."
 msgstr "DS'nin CAN/Güç sekmesi 12V arıza sayacını 1 artıracaktır."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:31
 msgid "The DS will record a brownout event in the DS log."
 msgstr "DS, DS log'una bir brownout olayı kaydeder."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:33
 msgid ""
 "The controller will take the following steps to attempt to preserve the "
 "battery voltage:"
@@ -120,7 +120,7 @@ msgstr ""
 "Denetleyici, akü voltajını korumaya çalışmak için aşağıdaki adımları "
 "atacaktır:"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:35
 msgid ""
 "PWM outputs will be disabled. For PWM outputs which have set their neutral "
 "value (all motor controllers in WPILib) a single neutral pulse will be sent "
@@ -130,7 +130,7 @@ msgstr ""
 "çıkışları için (WPILib'deki tüm motor sürücüleri), çıkış devre dışı "
 "bırakılmadan önce tek bir nötr puls gönderilecektir."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:36
 msgid ""
 "6V, 5V, 3.3V User Rails disabled (This includes the 6V outputs on the PWM "
 "pins, the 5V pins in the DIO connector bank, the 5V pins in the Analog bank,"
@@ -142,20 +142,20 @@ msgstr ""
 "pinleri, SPI ve I2C bankasındaki 3.3V pinleri ve MXP bankasındaki 5V ve 3.3V"
 " pinlerini içerir)"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:37
 msgid "GPIO configured as outputs go to High-Z"
 msgstr "Çıkışlar olarak yapılandırılan GPIO, High-Z'ye gider"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:38
 msgid "Relay Outputs are disabled (driven low)"
 msgstr "Röle Çıkışları devre dışı bırakılır (düşük sürülür)"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:39
 msgid "CAN-based motor controllers are sent an explicit disable command"
 msgstr ""
 "CAN tabanlı motor sürücülerine açık bir devre dışı bırakma komutu gönderilir"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:40
 msgid ""
 "Pneumatic Devices such as the CTRE Pneumatics Control Module and REV "
 "Pneumatic Hub are disabled"
@@ -163,7 +163,7 @@ msgstr ""
 "CTRE Pneumatics Control Module ve REV Pneumatic Hub gibi Pnömatik Cihazlar "
 "devre dışı bırakılır"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:42
 msgid ""
 "**The controller will remain in this state until the voltage rises to "
 "greater than 7.5V or drops below the trigger for the next stage of the "
@@ -172,15 +172,15 @@ msgstr ""
 "**Kontrolcü, voltaj 7.5V'un üzerine çıkana veya brownout'un bir sonraki "
 "aşamasının tetikleme değerinin altına düşene kadar bu durumda kalır**"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:45
 msgid "Stage 3 - Device Blackout"
 msgstr "Aşama 3 - Cihazın Kapanması (Blackout)"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:47
 msgid "**Voltage Trigger - 4.5V**"
 msgstr "**Voltaj Tetikleyici - 4.5V**"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:49
 msgid ""
 "Below 4.5V the device may blackout. The exact voltage may be lower than this"
 " and depends on the load on the device."
@@ -188,7 +188,7 @@ msgstr ""
 "4.5V'nin altında cihaz tamamen kapanabilir (blackout). Kesin voltaj bundan "
 "daha düşük olabilir ve cihazdaki yüke bağlıdır."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:51
 msgid ""
 "**The controller will remain in this state until the voltage rises above "
 "4.65V when the device will begin the normal boot sequence.**"
@@ -196,11 +196,11 @@ msgstr ""
 "**Kontrolcü, voltaj 4.65V'un üzerine çıkana kadar bu durumda kalır; bu "
 "noktada cihaz normal açılış sürecini başlatır.**"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:54
 msgid "Avoiding Brownout - Proactive Current Draw Planning"
 msgstr "Brownout'u Önleme - Akım Çekişini Önceden Planlama"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:59
 msgid ""
 "The key to avoiding a brownout condition is to proactively plan for the "
 "current draw of your robot. The best way to do this is to create some form "
@@ -216,46 +216,7 @@ msgstr ""
 "süreyi ölçmeye çalışan karmaşık bir belge olabilir veya mevcut kullanımın "
 "basit bir envanteri olabilir. Bunu yapmak için:"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:61
-msgid ""
-"Establish the max \"sustained\" current draw (with sustained being loosely "
-"defined here as not momentary). This is probably the most difficult part of "
-"creating the power budget. The exact current draw a battery can sustain "
-"while maintaining a voltage of 7+ volts is dependent on a variety of factors"
-" such as battery health (see :ref:`this <docs/hardware/hardware-"
-"basics/robot-battery:Robot Battery Basics>` article for measuring battery "
-"health) and state of charge. As shown in the `NP18-12 data sheet "
-"<https://www.farnell.com/datasheets/575631.pdf>`__, the terminal voltage "
-"chart gets very steep as state of charge decreases, especially as current "
-"draw increases. This datasheet shows that at 3CA continuous load (54A) a "
-"brand new battery can be continuously run for over 6 minutes while "
-"maintaining a terminal voltage of over 7V. As shown in the image above (used"
-" with permission from `Team 234s Drive System Testing document "
-"<https://www.chiefdelphi.com/t/paper-new-control-functions-drive-system-"
-"testing/139165>`__), even with a fresh battery, drawing 240A for more than a"
-" second or two is likely to cause an issue. This gives us some bounds on "
-"setting our sustained current draw. For the purposes of this exercise, we'll"
-" set our limit at 180A."
-msgstr ""
-"Maksimum \"sürekli\" akım çekişini belirleyin (sürekli burada kabaca anlık "
-"olmayan şeklinde tanımlanmıştır). Bu muhtemelen güç bütçesi oluşturmanın en "
-"zor kısmıdır. Bir akünün 7+ voltluk gerilimi korurken sürdürebileceği kesin "
-"akım çekişi, akü sağlığı (akü sağlığını ölçmek için :ref:`this "
-"<docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` makaleye"
-" bakın) ve şarj durumu gibi çeşitli etkenlere bağlıdır. `NP18-12 data sheet "
-"<https://www.farnell.com/datasheets/575631.pdf>`__'nde gösterildiği gibi, "
-"şarj durumu azaldıkça, özellikle akım çekişi arttıkça terminal gerilimi "
-"grafiği çok dikleşir. Bu veri sayfası, 3CA sürekli yükte (54A) yepyeni bir "
-"akünün 7V'un üzerinde terminal gerilimini koruyarak 6 dakikadan fazla "
-"sürekli çalışabileceğini gösterir. Yukarıdaki görüntüde gösterildiği gibi "
-"(`Team 234s Drive System Testing document "
-"<https://www.chiefdelphi.com/t/paper-new-control-functions-drive-system-"
-"testing/139165>`__'nden izinle kullanılmıştır), yeni bir aküyle bile bir iki"
-" saniyeden uzun süre 240A çekmek muhtemelen sorun yaratır. Bu, sürekli akım "
-"çekişimizi belirlemek için bize bazı sınırlar verir. Bu alıştırmanın "
-"amaçları doğrultusunda sınırımızı 180A olarak belirleyeceğiz."
-
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:62
 msgid ""
 "List out the different functions of your robot such as drivetrain, "
 "manipulator, main game mechanism, etc."
@@ -263,7 +224,7 @@ msgstr ""
 "Robotunuzun drivetrain, manipülatör, ana oyun mekanizması vb. Gibi farklı "
 "işlevlerini listeleyin."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:63
 msgid ""
 "Start assigning your available current to these functions. You will likely "
 "find that you run out pretty quickly. Many teams gear their drivetrain to "
@@ -299,7 +260,7 @@ msgstr ""
 "üzerindeki :term:`torque` yükü belirlenip motorların akım çekişini "
 "belirlemek için tork-akım eğrisi kullanılarak bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:65
 msgid ""
 "If you have determined mutually exclusive functions in your analysis, "
 "consider enforcing the exclusion in software. You may also use the current "
@@ -316,11 +277,11 @@ msgstr ""
 "ayrıntılı olarak ele alınmıştır) kullanabilirsiniz. drivetrain akımı Y'nin "
 "üzerinde olduğunda çıkışın yarısına kadar çalıştırın."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:68
 msgid "Settable Brownout"
 msgstr "Ayarlanabilir Brownout"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:70
 msgid ""
 "The NI roboRIO 1.0 does not support custom brownout voltages. It is fixed at"
 " 6.3V as mentioned in Stage 2 above."
@@ -328,7 +289,7 @@ msgstr ""
 "NI roboRIO 1.0 özel brownout gerilimlerini desteklemez. Yukarıda Aşama 2'de "
 "belirtildiği gibi 6,3V'ta sabittir."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:72
 msgid ""
 "The NI roboRIO 2.0 adds the option for a software settable brownout level.  "
 "The default brownout level (Stage 2) of the roboRIO 2.0 is 6.75V."
@@ -336,11 +297,11 @@ msgstr ""
 "NI roboRIO 2.0, yazılımla ayarlanabilir bir brownout seviyesi seçeneği "
 "ekler. roboRIO 2.0'ın varsayılan brownout seviyesi (Aşama 2) 6,75V'tur."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:87
 msgid "Measuring Current Draw using the PDP/PDH"
 msgstr "PDP/PDH Kullanarak Akım Çekişini Ölçme"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:89
 msgid ""
 "The FIRST\\ |reg| Driver Station works in conjunction with the roboRIO and "
 "PDP/PDH to extract logged data from the PDP/PDH and log it on your DS PC "
@@ -352,7 +313,7 @@ msgstr ""
 "viewer>`'da görülebilen DS bilgisayarınıza kaydetmek için roboRIO ve PDP/PDH"
 " ile birlikte çalışır"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:91
 msgid ""
 "In the meantime, teams can use their robot code and manual logging or "
 "AdvantageScope to visualize current draw on their robot as mechanisms are "
@@ -375,7 +336,7 @@ msgstr ""
 "verimlilik varsayımları veya sıkışma gibi mekanizma sorunları nedeniyle) "
 "bulmanıza yardımcı olabilir."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:93
 msgid ""
 "Only the CTRE PDP and Rev PDH have built-in current logging. The CTRE PDP "
 "2.0 and AndyMark AMPD do not have current measurement capabilities, and "
@@ -389,11 +350,11 @@ msgstr ""
 "uygulamaları gerekir. Çoğu CAN motor sürücüsünde bunun için kullanılabilecek"
 " akım sensörleri vardır."
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:96
 msgid "Identifying Brownouts"
 msgstr "Brownout'ları Belirleme"
 
-#: ../../wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/roborio-brownouts.rst:101
 msgid ""
 "The easiest way to identify a brownout is by clicking on the CAN\\\\Power "
 "tab of the DS and checking the 12V fault count. Alternately, you can review "

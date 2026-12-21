@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:4
 msgid "Software Component Overview"
 msgstr "Yazılım Bileşenine Genel Bakış"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:6
 msgid ""
 "The FRC\\ |reg| & FTC\\ |reg| software consists of a wide variety of "
 "mandatory and optional components. These elements are designed to assist you"
@@ -46,11 +46,11 @@ msgstr ""
 "dair kısa bir genel bakış, uygunsa paket indirme bağlantısı ve mevcutsa ek "
 "dokümantasyon bağlantısı sağlar."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:9
 msgid "Operating System Compatibility"
 msgstr "İşletim Sistemi Uyumluluğu"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:11
 msgid ""
 "The WPILib tools for C++/Java/Python programming are also supported and "
 "tested on Windows, and Linux x64, and macOS x64 and Arm64. Many tools "
@@ -66,39 +66,26 @@ msgstr ""
 "Operating Systems section <docs/software/what-is-wpilib:platform "
 "support>`'ne bakın."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:14
 msgid "Visual Studio Code"
 msgstr "Visual Studio Kodu"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:16
 msgid "Welcome screen of Visual Studio Code."
 msgstr "Visual Studio Code Başlangıç Ekranı"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:19
-msgid ""
-"Visual Studio Code is the supported development environment for C++, Java.  "
-"A guide to getting started with WPILib programming for Java and C++, "
-"including the installation and configuration of Visual Studio Code can be "
-"found :ref:`here <docs/zero-to-robot/step-2/wpilib-setup:WPILib Installation"
-" Guide>`."
-msgstr ""
-"Visual Studio Code, C++ ve Java için desteklenen geliştirme ortamıdır. "
-"Visual Studio Code'un kurulumu ve yapılandırması dahil Java ve C++ için "
-"WPILib programlamaya başlama rehberi :ref:`here <docs/zero-to-"
-"robot/step-2/wpilib-setup:WPILib Installation Guide>` bulunabilir."
-
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:22
 msgid "FIRST Driver Station"
 msgstr "FIRST Driver Station"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:24
 msgid ""
 "Driver Station on the first tab with the robot disabled and disconnected."
 msgstr ""
 "İlk sekmesi açık, robot devre dışı ve bağlantısı kesik durumdaki Driver "
 "Station."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:27
 msgid ""
 "This is the only software allowed to be used for the purpose of controlling "
 "the state of the robot during competition. This software sends data to your "
@@ -114,15 +101,15 @@ msgstr ""
 "daha fazla bilgi :doc:`here </docs/software/firstdriverstation/first-driver-"
 "station-introduction>` bulunabilir."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:30
 msgid "Dashboard Options"
 msgstr "Gösterge Tablosu Seçenekleri"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:33
 msgid "Glass"
 msgstr "Glass"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:35
 msgid ""
 "Glass connected and showing NetworkTables, a Field2D window, and a plot of a"
 " couple of signals."
@@ -130,7 +117,7 @@ msgstr ""
 "Bağlı ve NetworkTables'ı, bir Field2D penceresini ve birkaç sinyalin "
 "grafiğini gösteren Glass."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:38
 msgid ""
 ":ref:`Glass <docs/software/dashboards/glass/index:Glass>` is a Dashboard "
 "focused on being a programmer's tool for debugging.  The primary advantages "
@@ -141,11 +128,11 @@ msgstr ""
 "Glass'ın başlıca avantajı alan görünümü, poz görselleştirmesi ve gelişmiş "
 "sinyal çizim araçlarıdır"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:41
 msgid "AdvantageScope"
 msgstr "AdvantageScope"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:43
 msgid ""
 "Screenshot of an AdvantageScope window displaying a line graph, a list of "
 "fields, and a series of miscellaneous tabs."
@@ -153,7 +140,7 @@ msgstr ""
 "Bir çizgi grafiği, bir alanlar listesi ve bir dizi çeşitli sekmeleri "
 "gösteren AdvantageScope penceresinin ekran görüntüsü."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:46
 msgid ""
 "AdvantageScope is a data visualization tool for :doc:`NetworkTables "
 "</docs/software/networktables/networktables-intro>`, :doc:`WPILib data logs "
@@ -174,11 +161,11 @@ msgstr ""
 "kullanılabilir. Daha fazla bilgi için :doc:`AdvantageScope section "
 "</docs/software/dashboards/advantagescope>`'ne bakın."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:49
 msgid "Elastic"
 msgstr "Elastic"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:51
 msgid ""
 "Screenshot of an Elastic showing field trajectory, match time, and several "
 "other widgets"
@@ -186,7 +173,7 @@ msgstr ""
 "Saha yörüngesi, maç süresi ve başka birkaç araç görüntüleyen Elastic'in "
 "ekran görüntüsü."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:54
 msgid ""
 "Elastic is a simple and modern dashboard made by Team 353. It is meant to "
 "serve as a dashboard for competition but can also be used for testing. It "
@@ -202,11 +189,11 @@ msgstr ""
 "dashboard olması hedeflenmiştir. Daha fazla bilgi için :doc:`Elastic "
 "bölümüne </docs/software/dashboards/elastic>` bakın."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:57
 msgid "Robot Simulation"
 msgstr "Robot Simülasyonu"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:59
 msgid ""
 "The Simulation GUI similar to Glass but also has Joysticks and control over "
 "the robot state and a few other features."
@@ -214,7 +201,7 @@ msgstr ""
 "Simülasyon kullanıcı arayüzü Glass'a benzemekte, ancak oyun kollarına ve "
 "robot durumuna dair kontrol ile başka birkaç özelliğe de sahiptir."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:62
 msgid ""
 "Robot Simulation offers a way for Java, C++, and Python teams to verify "
 "their actual robot code is working in a simulated environment.  This "
@@ -231,15 +218,15 @@ msgstr ""
 "<docs/software/wpilib-tools/robot-simulation/introduction:Introduction to "
 "Robot Simulation>`."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:65
 msgid "System Identification"
 msgstr "System Identification - Sistem Tanımlama"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:67
 msgid "SysId UI showing diagnostics and analysis for a flywheel."
 msgstr "Bir volan için teşhis ve analiz gösteren Sysld arayüzü."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:70
 msgid ""
 "This tool helps teams automatically calculate constants that can be used to "
 "describe the physical properties of your robot for use in features like "
@@ -255,15 +242,15 @@ msgstr ""
 "<docs/software/advanced-controls/system-"
 "identification/introduction:Introduction to System Identification>`."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:73
 msgid "OutlineViewer"
 msgstr "OutlineViewer"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:75
 msgid "OutlineViewer with the preferences dialog box."
 msgstr "Tercihler iletişim kutusu açık OutlineViewer."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:78
 msgid ""
 "OutlineViewer is a utility used to view, modify, and add to all of the "
 "contents of the NetworkTables for debugging purposes.  For more information "
@@ -275,15 +262,15 @@ msgstr ""
 "araçtır. Daha fazla bilgi için :ref:`Outline Viewer section "
 "<docs/software/wpilib-tools/outlineviewer/index:OutlineViewer>`'ne bakın."
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:81
 msgid "WPIcal"
 msgstr "WPIcal"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:83
 msgid "WPIcal tool."
 msgstr "WPIcal aracı"
 
-#: ../../wpilib-docs/source/docs/controls-overviews/control-system-software.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/controls-overviews/control-system-software.rst:86
 msgid ""
 "WPIcal is a cross-platform utility that can be used to calibrate the "
 "Apriltags on FRC fields to correct for field setup error.  For more "

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:2
 msgid "Building and Deploying Robot Code"
 msgstr "Robot Kodunun Oluşturulması ve Yüklenmesi"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:4
 msgid ""
 "Robot projects must be compiled (\"built\") and deployed in order to run on "
 "Systemcore.  Since the code is not compiled natively on the robot "
@@ -36,15 +36,15 @@ msgstr ""
 "yüklenmesi (deploy) gerekir. Kod robot kontrolcüsünde yerel olarak "
 "derlenmediğinden buna \"çapraz derleme\" denir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:7
 msgid "Build"
 msgstr "Derleme (Build)"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:9
 msgid "To build a robot project, do one of:"
 msgstr "Bir robot projesini derlemek için şunlardan birini yapın:"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:11
 msgid ""
 "In Visual Studio Code, click the WPILib logo in the top right to launch the "
 "WPILib Command Palette (or press :kbd:`ctrl+shift+p` and then type WPILib) "
@@ -54,7 +54,7 @@ msgstr ""
 "WPILib logosuna tıklayın (veya :kbd:`ctrl+shift+p` tuşlarına basıp WPILib "
 "yazın) ve :guilabel:`Build Robot Code`'u girin/seçin"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:12
 msgid ""
 "Open the shortcut menu indicated by the ellipses in the top right corner of "
 "the VS Code window and select :guilabel:`Build Robot Code`"
@@ -62,7 +62,7 @@ msgstr ""
 "VS Code penceresinin sağ üst köşesindeki üç noktayla gösterilen kısayol "
 "menüsünü açın ve :guilabel:`Build Robot Code`'u seçin"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:13
 msgid ""
 "Right-click on the build.gradle file in the project hierarchy and select "
 ":guilabel:`Build Robot Code`"
@@ -70,11 +70,11 @@ msgstr ""
 "Proje hiyerarşisindeki build.gradle dosyasına sağ tıklayın ve "
 ":guilabel:`Build Robot Code`'u seçin"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:16
 msgid "Deploy"
 msgstr "Yükleme (Deploy)"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:18
 msgid ""
 "To deploy a robot program, select :guilabel:`Deploy Robot Code` from any of "
 "the three locations from the previous instructions (or press "
@@ -86,19 +86,7 @@ msgstr ""
 ":kbd:`shift+f5` tuşlarına basın). Bu, robot programını (gerekirse) derler ve"
 " Systemcore'a yükler."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:22
-msgid ""
-"Avoid powering off the robot while deploying robot code. Interrupting the "
-"deployment process can corrupt the Systemcore filesystem and prevent your "
-"code from working until the Systemcore is :doc:`re-imaged </docs/zero-to-"
-"robot/step-3/imaging-your-systemcore>`."
-msgstr ""
-"Robot kodunu yüklerken robotu kapatmaktan kaçının. Yükleme işlemini kesmek "
-"Systemcore dosya sistemini bozabilir ve Systemcore :doc:`re-imaged "
-"</docs/zero-to-robot/step-3/imaging-your-systemcore>` kadar kodunuzun "
-"çalışmasını engelleyebilir."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:24
 msgid ""
 "If successful, we will see a \"Build Successful\" message (1) and the RioLog"
 " will open with the console output from the robot program as it runs (2)."
@@ -106,7 +94,7 @@ msgstr ""
 "İşlem başarılı olursa \"Build Successful\" mesajını (1) görürüz ve robot "
 "programı çalışırken konsol çıktısıyla RioLog açılır (2)."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:28
 msgid ""
 "The run button in VS Code's debug view is not used to run robot code. "
 "Instead, use the :guilabel:`Deploy Robot Code` command as described above. "
@@ -120,11 +108,11 @@ msgstr ""
 "çalıştır düğmesi kodu yerel makinede simülasyonda çalıştırmak ve hata "
 "ayıklamak için kullanılır; robot kodunu bir Systemcore'da çalıştırmaz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:31
 msgid "Build vs Deploy"
 msgstr "Derleme ve Yükleme Karşılaştırması"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:33
 msgid ""
 "Choosing to deploy robot code will first build the code if it has not been "
 "built since the last change. If the code has already been built, it will "
@@ -140,7 +128,7 @@ msgstr ""
 "Code` komutunu çalıştırmak ile :guilabel:`Deploy Robot Code` komutunu "
 "çalıştırmak arasında bazı farklar vardır:"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:35
 msgid ""
 ":guilabel:`Build Robot Code` will download dependencies from the internet, "
 "while :guilabel:`Deploy Robot Code` will not. If you have not built the code"
@@ -156,7 +144,7 @@ msgstr ""
 "yapabilmeden önce bağımlılıkları indirmek için internete bağlıyken "
 ":guilabel:`Build Robot Code`'u çalıştırmalısınız."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:36
 msgid ""
 ":guilabel:`Build Robot Code` will run unit tests, if your project has unit "
 "tests, while :guilabel:`Deploy Robot Code` will not."
@@ -164,11 +152,11 @@ msgstr ""
 ":guilabel:`Build Robot Code`, projenizde birim testleri varsa bunları "
 "çalıştırır, :guilabel:`Deploy Robot Code` ise çalıştırmaz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:39
 msgid "Clean"
 msgstr "Temizleme (Clean)"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/deploying-robot-code.rst:41
 msgid ""
 "If you want to force a full rebuild of the code, you can select "
 ":guilabel:`Run Gradle Clean` from the WPILib Menu. This will delete all "

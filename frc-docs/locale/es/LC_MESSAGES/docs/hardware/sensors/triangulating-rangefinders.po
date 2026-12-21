@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -11,9 +11,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Javier Torres Castañeda, 2021\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:4
 msgid "Triangulating Rangefinders"
 msgstr "Telémetros triangulados"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:11
 msgid ""
 "Unlike :doc:`LIDAR <lidar>`, triangulating rangefinders do not measure the "
 "time between the emission of a pulse and the receiving of a reflection.  "
@@ -43,25 +43,15 @@ msgstr ""
 "contacto del haz reflejado está del emisor, más cerca estará el sensor del "
 "objetivo."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:14
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:14
 msgid "Using IR rangefinders"
 msgstr "Uso de los telémetros IR"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:19
-msgid ""
-"IR Rangefinders generally output an analog voltage proportional to the "
-"distance to the target, and thus connect to the :doc:`analog input <analog-"
-"inputs-hardware>` ports on the RIO."
-msgstr ""
-"Los telémetro IR por lo regular sacan un voltaje análogo proporcional con la"
-" distancia del objetivo para así ser conectado al puerto de entrada análoga "
-"de la roboRIO :doc:`analog input <analog-inputs-hardware>`."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:22
 msgid "Caveats"
 msgstr "Advertencias"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
 msgid ""
 "IR rangefinders suffer similar drawbacks to 1D LIDAR sensors - they are very"
 " sensitive to the reflectivity of the target in the wavelength of the "
@@ -71,7 +61,7 @@ msgstr ""
 "son muy sensibles al reflejo del objetivo en la longitud de onda emitida por"
 " el láser."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
 msgid ""
 "Additionally, while IR rangefinders tend to offer better resolution than "
 "LIDAR sensors when measuring at short distances, they are also usually more "

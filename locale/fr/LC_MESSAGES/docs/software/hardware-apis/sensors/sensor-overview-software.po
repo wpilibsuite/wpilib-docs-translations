@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Andre Theberge <atheberge2@videotron.ca>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,22 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:2
 msgid "Sensor Overview - Software"
 msgstr "Un bref aperçu du logiciel associé aux capteurs"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:4
-msgid ""
-"This section covers using sensors in software.  For a guide to sensor "
-"hardware, see :ref:`docs/hardware/sensors/sensor-overview-hardware:Sensor "
-"Overview - Hardware`."
-msgstr ""
-"Cette section couvre l'usage des capteurs dans le logiciel. Pour un guide "
-"sur le branchement électrique des capteurs, voir "
-":ref:`docs/hardware/sensors/sensor-overview-hardware:Sensor Overview - "
-"Hardware`."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:6
 msgid ""
 "While cameras may definitely be considered \"sensors\", vision processing is"
 " a sufficiently-complicated subject that it is covered in :ref:`its own "
@@ -50,7 +39,7 @@ msgstr ""
 "processing/introduction/strategies-for-vision-programming:Strategies for "
 "Vision Programming>`, plutôt qu'ici."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:8
 msgid ""
 "In order to be effective, it is often vital for robots to be able to gather "
 "information about their surroundings.  Devices that provide feedback to the "
@@ -69,11 +58,11 @@ msgstr ""
 " via WPILib, ainsi que sur l'écriture de code pour les capteurs sans support"
 " officiel."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:15
 msgid "WPILib provides native support for:"
 msgstr "WPILib fournit un support intégré pour les capteurs suivants:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:17
 msgid ""
 ":ref:`Accelerometers <docs/software/hardware-apis/sensors/accelerometers-"
 "software:Accelerometers - Software>`"
@@ -81,7 +70,7 @@ msgstr ""
 ":ref:`Acceleromètres <docs/software/hardware-apis/sensors/accelerometers-"
 "software:Accelerometers - Software>`"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:18
 msgid ""
 ":ref:`Gyroscopes <docs/software/hardware-apis/sensors/gyros-"
 "software:Gyroscopes - Software>`"
@@ -89,7 +78,7 @@ msgstr ""
 ":ref:`Gyroscopes <docs/software/hardware-apis/sensors/gyros-"
 "software:Gyroscopes - Software>`"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:19
 msgid ""
 ":ref:`Potentiometers <docs/software/hardware-apis/sensors/analog-"
 "potentiometers-software:Analog Potentiometers - Software>`"
@@ -97,7 +86,7 @@ msgstr ""
 ":ref:`Potentiomètres <docs/software/hardware-apis/sensors/analog-"
 "potentiometers-software:Analog Potentiometers - Software>`"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:20
 msgid ""
 ":ref:`Quadrature encoders <docs/software/hardware-apis/sensors/encoders-"
 "software:Encoders - Software>`"
@@ -105,7 +94,7 @@ msgstr ""
 ":ref:`Encodeurs <docs/software/hardware-apis/sensors/encoders-"
 "software:Encoders - Software>`"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:21
 msgid ""
 ":ref:`Limit switches <docs/software/hardware-apis/sensors/digital-inputs-"
 "software:Digital Inputs - Software>`"
@@ -113,7 +102,7 @@ msgstr ""
 ":ref:`Interrupteurs fin de course <docs/software/hardware-"
 "apis/sensors/digital-inputs-software:Digital Inputs - Software>`"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/sensor-overview-software.rst:23
 msgid ""
 "Additionally, WPILib includes lower-level classes for interfacing directly "
 "with the FPGA's digital and analog inputs and outputs."

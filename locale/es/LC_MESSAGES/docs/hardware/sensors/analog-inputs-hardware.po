@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -25,11 +25,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:2
 msgid "Analog Inputs - Hardware"
 msgstr "Entradas analógicas - Hardware"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:17
 msgid ""
 "Always consult the technical specifications of the sensor you are using "
 "*before* wiring the sensor, to ensure that the correct wire is being "
@@ -41,27 +41,19 @@ msgstr ""
 "conectando el cable correcto a cada pin. Si no lo hace, puede dañar el "
 "sensor o el RIO."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
 msgid "Connecting a sensor to a single analog input port"
 msgstr "Conectar un sensor a un solo puerto de entrada analógica"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:29
-msgid ""
-"Some sensors (such as :doc:`potentiometers <analog-potentiometers-"
-"hardware>`) may have interchangeable power and ground connections."
-msgstr ""
-"Algunos sensores (como :doc:`potentiometers <analog-potentiometers-"
-"hardware>`) pueden tener conexiones de energía y de tierra intercambiables."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:39
 msgid "Connecting a sensor to multiple analog input ports"
 msgstr "Conectar un sensor a múltiples puertos de entrada analógica"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
 msgid "Footnotes"
 msgstr "Pie de nota"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:52
 msgid ""
 "All power pins are actually connected to a single rail, as are all ground "
 "pins - there is no need to use the power/ground pins corresponding to a "

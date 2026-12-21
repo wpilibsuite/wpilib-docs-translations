@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -11,9 +11,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2023-04-30 04:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,21 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:2
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:2
 msgid "Wiring Pneumatics - REV Pneumatic Hub"
 msgstr "Pnömatik Kablolama - REV Pneumatic Hub"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:4
-msgid ""
-"This page describes wiring pneumatics with the REV Pneumatic Hub "
-"(:term:`PH`). For instructions on wiring pneumatics with the CTRE Pneumatic "
-"Control Module (:term:`PCM`) see :doc:`this page <wiring-pneumatics-pcm>`."
-msgstr ""
-"Bu sayfa REV Pneumatic Hub (:term:`PH`) ile pnömatik kablolamayı anlatır. "
-"CTRE Pneumatic Control Module (:term:`PCM`) ile pnömatik kablolamaya ilişkin"
-" talimatlar için :doc:`this page <wiring-pneumatics-pcm>` bakın."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:6
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:6
 msgid ""
 "For pneumatics safety & mechanical requirements, consult this year's Robot "
 "Construction rules. For mechanical design guidelines, refer to the `FIRST "
@@ -51,7 +41,7 @@ msgstr ""
 "<https://info.firstinspires.org/hubfs/web/program/frc/resources/pneumatics-"
 "manual.pdf>`__'na başvurun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:8
 msgid ""
 "For Pneumatic Hub configuration, firmware updates, and detailed technical "
 "specifications, see the `REV Pneumatic Hub Documentation "
@@ -61,23 +51,11 @@ msgstr ""
 "özellikler için `REV Pneumatic Hub Documentation "
 "<https://docs.revrobotics.com/ion-control-system/ph>`__'na bakın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:17
 msgid "Wiring Overview"
 msgstr "Kablolamaya Genel Bakış"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:19
-msgid ""
-"A single PH will support most pneumatics applications, providing an output "
-"for the compressor, input for a pressure switch, and outputs for up to 16 "
-"solenoid channels (12V or 24V selectable). The module is connected to the "
-"roboRIO over the :term:`CAN` bus and powered via 12V from the PDP/PDH."
-msgstr ""
-"Tek bir PH, kompresör için bir çıkış, bir basınç anahtarı için bir giriş ve "
-"16'ya kadar solenoid kanalı (12V veya 24V seçilebilir) için çıkışlar "
-"sağlayarak çoğu pnömatik uygulamayı destekler. Modül roboRIO'ya :term:`CAN` "
-"veri yolu üzerinden bağlanır ve PDP/PDH'den 12V ile beslenir."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:21
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:21
 msgid ""
 "For complicated robot designs requiring more channels or multiple solenoid "
 "voltages, additional PHs, or PCMs can be added to the control system."
@@ -85,15 +63,15 @@ msgstr ""
 "Daha fazla kanal veya birden fazla solenoid gerilimi gerektiren karmaşık "
 "robot tasarımları için kontrol sistemine ek PH'ler veya PCM'ler eklenebilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:24
 msgid "PH Power and Control Wiring"
 msgstr "PH Güç ve Kontrol Kablolaması"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:26
 msgid "Pneumatics wiring diagram showing all of the connections to the PH."
 msgstr "PH'ye yapılan tüm bağlantıları gösteren pnömatik kablolama şeması."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:29
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:29
 msgid ""
 "The first PH on your robot can be wired from the PDP VRM/PCM connectors on "
 "the end of the PDP or from a 15A or 20A port on the PDH (20 amp recommended "
@@ -111,7 +89,7 @@ msgstr ""
 "için bkz. :ref:`docs/zero-to-robot/step-1/basic-robot-wiring:Pneumatics "
 "Power (Optional)`"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:31
 msgid ""
 "Additional PHs can be wired to a standard WAGO connector on the side of the "
 "PDP and protected with a 20A or smaller circuit breaker or to a 15A port on "
@@ -123,11 +101,11 @@ msgstr ""
 "porta bağlanabilir. Ek PH'ler de CAN zincirinin ortasında herhangi bir yere "
 "yerleştirilmelidir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:34
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:34
 msgid "The Compressor"
 msgstr "Kompresör"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:36
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:36
 msgid ""
 "The compressor can be wired directly to the Compressor connectors on the PH."
 " If additional length is required, make sure to use 18 AWG wire or larger "
@@ -137,11 +115,11 @@ msgstr ""
 "uzunluk gerekiyorsa uzatma için 18 AWG veya daha kalın kablo "
 "kullandığınızdan emin olun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:39
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:39
 msgid "The Pressure Switch"
 msgstr "Basınç Anahtarı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:41
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:41
 msgid ""
 "The PH has two options for detecting pressure, a digital pressure switch, or"
 " an analog pressure switch."
@@ -149,11 +127,11 @@ msgstr ""
 "PH'nin basıncı algılamak için iki seçeneği vardır: dijital bir basınç "
 "anahtarı veya analog bir basınç anahtarı."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:44
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:44
 msgid "Digital"
 msgstr "Dijital"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:46
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:46
 msgid ""
 "A digital pressure switch should be connected directly to the digital "
 "pressure sensor input terminals on the PH. There is no polarity on the input"
@@ -171,11 +149,11 @@ msgstr ""
 "görüntüde gösterilen terminaller gibi #6 vida için delikli bir halka "
 "terminalden geçirilebileceğini unutmayın)."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:49
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:49
 msgid "Analog"
 msgstr "Analog"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:51
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:51
 msgid ""
 "An analog pressure switch (`REV-11-1107 "
 "<https://www.revrobotics.com/rev-11-1107/>`__ can be connected directly to "
@@ -190,7 +168,7 @@ msgstr ""
 "kompresörü açıp kapatmak için özel tetikleme eşikleri ayarlanmasına olanak "
 "tanır."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:53
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:53
 msgid ""
 "The Analog Pressure Sensor port is a very tight fit and requires special "
 "attention. See `REV Wiring an Analog Pressure Sensor "
@@ -202,11 +180,11 @@ msgstr ""
 "<https://docs.revrobotics.com/ion-control-system/ph/gs/wiring#wiring-an-"
 "analog-pressure-sensor>`__'a bakın"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:56
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:56
 msgid "Solenoids"
 msgstr "Solenoidler"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:58
 msgid ""
 "Each solenoid channel should be wired directly to a numbered pair of "
 "terminals on the PH. A single acting solenoid will use one numbered terminal"
@@ -220,11 +198,11 @@ msgstr ""
 "kodlu kablolarla gelmiyorsa, doğru kutupla kabloladığınızdan emin olmak için"
 " veri sayfasını kontrol edin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:61
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:61
 msgid "Solenoid Voltage Switch"
 msgstr "Solenoid Gerilim Anahtarı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:63
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:63
 msgid ""
 "The PH is capable of powering either 12V or 24V solenoids, but all solenoids"
 " connected to a single PH must be the same voltage. Set the voltage switch "

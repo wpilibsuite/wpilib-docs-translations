@@ -1,6 +1,6 @@
 [main]
 host     = https://www.transifex.com
-lang_map = es_MX: es, fr_CA: fr, he_IL: he, tr_TR: tr
+lang_map = fr_CA: fr, he_IL: he, tr_TR: tr, es_MX: es
 
 [o:wpilib:p:wpilib-docs:r:404]
 file_filter   = locale/<lang>/LC_MESSAGES/404.po
@@ -80,8 +80,8 @@ minimum_perc  = 0
 resource_name = docs--contributing--wpilib-docs--translations
 
 [o:wpilib:p:wpilib-docs:r:docs--controls-overviews--control-system-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/controls-overviews/control-system-hardware.po
-source_file   = locale/pot/docs/controls-overviews/control-system-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/controls-overviews/control-system-hardware.po
+source_file   = frc-docs/locale/pot/docs/controls-overviews/control-system-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--controls-overviews--control-system-hardware
@@ -94,99 +94,99 @@ minimum_perc  = 0
 resource_name = docs--controls-overviews--control-system-software
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--can-wiring-basics]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/can-wiring-basics.po
-source_file   = locale/pot/docs/hardware/hardware-basics/can-wiring-basics.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/can-wiring-basics.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/can-wiring-basics.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--can-wiring-basics
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/index.po
-source_file   = locale/pot/docs/hardware/hardware-basics/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/index.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--index
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--preemptive-troubleshooting]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/preemptive-troubleshooting.po
-source_file   = locale/pot/docs/hardware/hardware-basics/preemptive-troubleshooting.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/preemptive-troubleshooting.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/preemptive-troubleshooting.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--preemptive-troubleshooting
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--robot-battery]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/robot-battery.po
-source_file   = locale/pot/docs/hardware/hardware-basics/robot-battery.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/robot-battery.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/robot-battery.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--robot-battery
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--status-lights-ref]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/status-lights-ref.po
-source_file   = locale/pot/docs/hardware/hardware-basics/status-lights-ref.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/status-lights-ref.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/status-lights-ref.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--status-lights-ref
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--wiring-best-practices]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-best-practices.po
-source_file   = locale/pot/docs/hardware/hardware-basics/wiring-best-practices.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-best-practices.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/wiring-best-practices.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--wiring-best-practices
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--wiring-pneumatics-pcm]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-pneumatics-pcm.po
-source_file   = locale/pot/docs/hardware/hardware-basics/wiring-pneumatics-pcm.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-pneumatics-pcm.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/wiring-pneumatics-pcm.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--wiring-pneumatics-pcm
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-basics--wiring-pneumatics-ph]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-pneumatics-ph.po
-source_file   = locale/pot/docs/hardware/hardware-basics/wiring-pneumatics-ph.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-basics/wiring-pneumatics-ph.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-basics/wiring-pneumatics-ph.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-basics--wiring-pneumatics-ph
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-tutorials--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/index.po
-source_file   = locale/pot/docs/hardware/hardware-tutorials/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/index.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-tutorials/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-tutorials--index
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-tutorials--motors]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/motors.po
-source_file   = locale/pot/docs/hardware/hardware-tutorials/motors.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/motors.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-tutorials/motors.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-tutorials--motors
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-tutorials--pneumatics]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/pneumatics.po
-source_file   = locale/pot/docs/hardware/hardware-tutorials/pneumatics.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/pneumatics.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-tutorials/pneumatics.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-tutorials--pneumatics
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-tutorials--sensors]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/sensors.po
-source_file   = locale/pot/docs/hardware/hardware-tutorials/sensors.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/sensors.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-tutorials/sensors.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-tutorials--sensors
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--hardware-tutorials--transmissions]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/transmissions.po
-source_file   = locale/pot/docs/hardware/hardware-tutorials/transmissions.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/hardware-tutorials/transmissions.po
+source_file   = frc-docs/locale/pot/docs/hardware/hardware-tutorials/transmissions.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--hardware-tutorials--transmissions
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--accelerometers-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/accelerometers-hardware.po
-source_file   = locale/pot/docs/hardware/sensors/accelerometers-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/accelerometers-hardware.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/accelerometers-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--accelerometers-hardware
@@ -199,8 +199,8 @@ minimum_perc  = 0
 resource_name = docs--hardware--sensors--analog-inputs-hardware
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--analog-potentiometers-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/analog-potentiometers-hardware.po
-source_file   = locale/pot/docs/hardware/sensors/analog-potentiometers-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/analog-potentiometers-hardware.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/analog-potentiometers-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--analog-potentiometers-hardware
@@ -213,57 +213,57 @@ minimum_perc  = 0
 resource_name = docs--hardware--sensors--digital-inputs-hardware
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--encoders-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/encoders-hardware.po
-source_file   = locale/pot/docs/hardware/sensors/encoders-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/encoders-hardware.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/encoders-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--encoders-hardware
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--gyros-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/gyros-hardware.po
-source_file   = locale/pot/docs/hardware/sensors/gyros-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/gyros-hardware.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/gyros-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--gyros-hardware
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/index.po
-source_file   = locale/pot/docs/hardware/sensors/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/index.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--index
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--lidar]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/lidar.po
-source_file   = locale/pot/docs/hardware/sensors/lidar.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/lidar.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/lidar.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--lidar
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--proximity-switches]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/proximity-switches.po
-source_file   = locale/pot/docs/hardware/sensors/proximity-switches.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/proximity-switches.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/proximity-switches.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--proximity-switches
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--sensor-overview-hardware]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/sensor-overview-hardware.po
-source_file   = locale/pot/docs/hardware/sensors/sensor-overview-hardware.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/sensor-overview-hardware.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/sensor-overview-hardware.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--sensor-overview-hardware
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--serial-buses]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/serial-buses.po
-source_file   = locale/pot/docs/hardware/sensors/serial-buses.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/serial-buses.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/serial-buses.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--serial-buses
 
 [o:wpilib:p:wpilib-docs:r:docs--hardware--sensors--triangulating-rangefinders]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/hardware/sensors/triangulating-rangefinders.po
-source_file   = locale/pot/docs/hardware/sensors/triangulating-rangefinders.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/hardware/sensors/triangulating-rangefinders.po
+source_file   = frc-docs/locale/pot/docs/hardware/sensors/triangulating-rangefinders.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--hardware--sensors--triangulating-rangefinders
@@ -2158,121 +2158,135 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--yearly-overview--yearly-changelog
 
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--imaging-your-systemcore]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/imaging-your-systemcore.po
+source_file   = locale/pot/docs/zero-to-motion/imaging-your-systemcore.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--imaging-your-systemcore
+
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--index]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/index.po
+source_file   = locale/pot/docs/zero-to-motion/index.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--index
+
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--offline-installation-preparations]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/offline-installation-preparations.po
+source_file   = locale/pot/docs/zero-to-motion/offline-installation-preparations.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--offline-installation-preparations
+
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--python-setup]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/python-setup.po
+source_file   = locale/pot/docs/zero-to-motion/python-setup.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--python-setup
+
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--robotpy-systemcore]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/robotpy-systemcore.po
+source_file   = locale/pot/docs/zero-to-motion/robotpy-systemcore.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--robotpy-systemcore
+
+[o:wpilib:p:wpilib-docs:r:docs--zero-to-motion--wpilib-setup]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-motion/wpilib-setup.po
+source_file   = locale/pot/docs/zero-to-motion/wpilib-setup.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--zero-to-motion--wpilib-setup
+
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--introduction]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/introduction.po
-source_file   = locale/pot/docs/zero-to-robot/introduction.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/introduction.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/introduction.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--introduction
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-1--basic-robot-wiring]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/basic-robot-wiring.po
-source_file   = locale/pot/docs/zero-to-robot/step-1/basic-robot-wiring.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/basic-robot-wiring.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-1/basic-robot-wiring.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-1--basic-robot-wiring
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-1--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/index.po
-source_file   = locale/pot/docs/zero-to-robot/step-1/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/index.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-1/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-1--index
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-1--intro-to-frc-robot-wiring]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.po
-source_file   = locale/pot/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-1--intro-to-frc-robot-wiring
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--first-driver-station-installation]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/first-driver-station-installation.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/first-driver-station-installation.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/first-driver-station-installation.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-2/first-driver-station-installation.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-2--first-driver-station-installation
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/index.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/index.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-2/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-2--index
 
-[o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--offline-installation-preparations]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/offline-installation-preparations.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/offline-installation-preparations.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--zero-to-robot--step-2--offline-installation-preparations
-
-[o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--python-setup]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/python-setup.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/python-setup.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--zero-to-robot--step-2--python-setup
-
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--step-2-next-steps]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/step-2-next-steps.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/step-2-next-steps.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/step-2-next-steps.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-2/step-2-next-steps.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-2--step-2-next-steps
 
-[o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-2--wpilib-setup]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-2/wpilib-setup.po
-source_file   = locale/pot/docs/zero-to-robot/step-2/wpilib-setup.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--zero-to-robot--step-2--wpilib-setup
-
-[o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--imaging-your-systemcore]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/imaging-your-systemcore.po
-source_file   = locale/pot/docs/zero-to-robot/step-3/imaging-your-systemcore.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--zero-to-robot--step-3--imaging-your-systemcore
-
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/index.po
-source_file   = locale/pot/docs/zero-to-robot/step-3/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/index.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-3/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-3--index
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--openmesh]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/openmesh.po
-source_file   = locale/pot/docs/zero-to-robot/step-3/openmesh.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/openmesh.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-3/openmesh.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-3--openmesh
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--radio-programming]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/radio-programming.po
-source_file   = locale/pot/docs/zero-to-robot/step-3/radio-programming.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/radio-programming.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-3/radio-programming.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-3--radio-programming
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-4--creating-test-drivetrain-program-cpp-java-python]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.po
-source_file   = locale/pot/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-4--creating-test-drivetrain-program-cpp-java-python
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-4--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/index.po
-source_file   = locale/pot/docs/zero-to-robot/step-4/index.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/index.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-4/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-4--index
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-4--running-test-program]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/running-test-program.po
-source_file   = locale/pot/docs/zero-to-robot/step-4/running-test-program.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-4/running-test-program.po
+source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-4/running-test-program.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-4--running-test-program
@@ -2299,8 +2313,8 @@ minimum_perc  = 0
 resource_name = stubs--api-docs-stub
 
 [o:wpilib:p:wpilib-docs:r:stubs--hardware-stub]
-file_filter   = locale/<lang>/LC_MESSAGES/stubs/hardware-stub.po
-source_file   = locale/pot/stubs/hardware-stub.pot
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/stubs/hardware-stub.po
+source_file   = frc-docs/locale/pot/stubs/hardware-stub.pot
 type          = PO
 minimum_perc  = 0
 resource_name = stubs--hardware-stub

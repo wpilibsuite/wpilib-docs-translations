@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -9,9 +9,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,21 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:4
 msgid "Sensor Overview - Hardware"
 msgstr "Sensöre Genel Bakış - Donanım"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:6
-msgid ""
-"This section covers sensor hardware, not the use of sensors in code. For a "
-"software sensor guide, see :ref:`docs/software/hardware-apis/sensors/sensor-"
-"overview-software:Sensor Overview - Software`."
-msgstr ""
-"Bu bölüm sensör donanımını kapsar, sensörlerin kodda kullanımını kapsamaz. "
-"Yazılım tarafındaki sensör kılavuzu için bkz. :ref:`docs/software/hardware-"
-"apis/sensors/sensor-overview-software:Sensor Overview - Software`."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:8
 msgid ""
 "In order to be effective, it is often vital for robots to be able to gather "
 "information about their surroundings.  Devices that provide feedback to the "
@@ -56,7 +46,7 @@ msgstr ""
 "en iyi robotlar oyun görevlerini olabildiğince hızlı ve güvenilir şekilde "
 "gerçekleştirmek için büyük ölçüde sensörlere güvenir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:10
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:10
 msgid ""
 "Additionally, sensors can be extremely important for robot safety - many "
 "robot mechanisms are capable of breaking themselves if used incorrectly.  "
@@ -68,11 +58,11 @@ msgstr ""
 "Sensörler buna karşı bir koruma sağlar ve robotların, örneğin bir mekanizma "
 "bir ani duruşla karşılaşırsa bir motoru devre dışı bırakmasına izin verir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:13
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:13
 msgid "Types of Sensors"
 msgstr "Sensör Türleri"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:15
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:15
 msgid ""
 "Sensors can be generally categorized in two different ways: by function, and"
 " by communication protocol.  The former categorization is relevant for robot"
@@ -82,11 +72,11 @@ msgstr ""
 " ve iletişim protokolüne göre. İlk kategorizasyon robot tasarımı için, "
 "ikincisi ise kablolama ve programlama için önemlidir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:18
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:18
 msgid "Sensors by Function"
 msgstr "İşlevlerine Göre Sensörler"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:20
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:20
 msgid ""
 "Sensors can provide feedback on a variety of different aspects of the "
 "robot's state:"
@@ -94,63 +84,63 @@ msgstr ""
 "Sensörler robotun durumunun çeşitli farklı yönleri hakkında geri bildirim "
 "sağlayabilir:"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:22
 msgid ":doc:`Proximity switches <proximity-switches>`"
 msgstr ":doc:`Yakınlık Anahtarları<proximity-switches>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:23
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:23
 msgid "Mechanical proximity switches (\"limit switches\")"
 msgstr "Mekanik yakınlık anahtarları (\"sınır anahtarları\")"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:24
 msgid "Magnetic proximity switches"
 msgstr "Manyetik yakınlık anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:25
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:25
 msgid "Inductive proximity switches"
 msgstr "Endüktif yaklaşım anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:26
 msgid "Photoelectric proximity switches"
 msgstr "Fotoelektrik yakınlık anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:28
 msgid "Distance sensors"
 msgstr "Mesafe sensörleri"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:30
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:30
 msgid ":doc:`Triangulating rangefinders <triangulating-rangefinders>`"
 msgstr ":doc:`Triangulating mesafe ölçerler<triangulating-rangefinders>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:31
 msgid ":doc:`LIDAR <lidar>`"
 msgstr ":doc:`LIDAR <lidar>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:33
 msgid "Shaft rotation sensors"
 msgstr "Mil dönüş sensörleri"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:34
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:34
 msgid ":doc:`Encoders <encoders-hardware>`"
 msgstr ":doc:`Enkoderler <encoders-hardware>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:35
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:35
 msgid ":doc:`Potentiometers <analog-potentiometers-hardware>`"
 msgstr ":doc:`Potansiyometreler<analog-potentiometers-hardware>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:37
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:37
 msgid ":doc:`Accelerometers <accelerometers-hardware>`"
 msgstr ":doc:`Accelerometers-İvme ölçerler <accelerometers-hardware>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:39
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:39
 msgid ":doc:`Gyroscopes <gyros-hardware>`"
 msgstr ":doc:`Jiroskoplar <gyros-hardware>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:42
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:42
 msgid "Sensors by Communication Protocol"
 msgstr "İletişim Protokolüne Göre Sensörler"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:44
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:44
 msgid ""
 "In order for a sensor to be useful, it must be able to \"talk\" to the "
 "roboRIO.  There are several main methods by which sensors can communicate "
@@ -159,19 +149,11 @@ msgstr ""
 "Bir sensörün yararlı olabilmesi için roboRIO ile \"konuşabilmesi\" gerekir. "
 "Sensörlerin okumalarını roboRIO'ya iletebileceği birkaç ana yöntem vardır:"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:46
-msgid ":doc:`Analog input <analog-inputs-hardware>`"
-msgstr ":doc:`Analog giriş<analog-inputs-hardware>`"
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:47
-msgid ":doc:`Digital input <digital-inputs-hardware>`"
-msgstr ":doc:`Digital giriş<digital-inputs-hardware>`"
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:48
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:48
 msgid ":doc:`Serial bus <serial-buses>`"
 msgstr ":doc:`Seri veri yolu<serial-buses>`"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:50
 msgid ""
 "In general, support for sensors that communicate via analog and digital "
 "inputs is straightforward, while communication over serial bus can be more "

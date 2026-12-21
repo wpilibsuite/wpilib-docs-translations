@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,15 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:2
 msgid "Pneumatics APIs"
 msgstr "Pnömatik API'ları"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:11
 msgid "Using the FRC Control System to Control Pneumatics"
 msgstr "Pnömatiğin Yönetimi için FRC Kontrol Sisteminin Kullanılması"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:13
 msgid ""
 "There are two options for operating solenoids to control pneumatic "
 "cylinders, the CTRE Pneumatics Control Module and the REV Robotics "
@@ -39,11 +39,11 @@ msgstr ""
 "Pnömatik silindirleri yönetmek için solenoidleri kullanmak için iki seçenek "
 "vardır, CTRE Pnömatik Control Modülü ve  REV Robotics Pnömatik Merkezi"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:15
 msgid "The Pneumatics Control Module (PCM)"
 msgstr "The Pneumatics Control Module - Pnömatik Kontrol Modülü (PCM)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:19
 msgid ""
 "The CTRE Pneumatics Control Module (PCM) is a CAN-based device that provides"
 " control over the compressor and up to 8 solenoids per module."
@@ -51,11 +51,11 @@ msgstr ""
 "CTRE Pnömatik Kontrol Modülü (PCM), kompresör ve modül başı 8 adede kadar "
 "solenoidin yönetilmesini sağlayan CAN temelli bir cihazdır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:21
 msgid "The Pneumatic Hub (PH)"
 msgstr "Pneumatic Hub - Pnömatik Merkezi (PH)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:25
 msgid ""
 "The REV Pneumatic Hub (PH) is a CAN-based device that provides control over "
 "the compressor and up to 16 solenoids per module."
@@ -63,7 +63,7 @@ msgstr ""
 "REV Robotics Pnömatik Merkezi (PH), kompresör ve modül başı 16 adede kadar "
 "solenoidin yönetilmesini sağlayan CAN temelli bir cihazdır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:27
 msgid ""
 "These devices are integrated into WPILib through a series of classes that "
 "make them simple to use. The closed loop control of the Compressor and "
@@ -75,23 +75,11 @@ msgstr ""
 "kontrolü PCM donanımı tarafından idare edilirken Solenoidler, solenoid "
 "kanallarını yöneten ``Solenoid`` sınıfı tarafından idare edilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:29
-msgid ""
-"These modules are responsible for regulating the robot's pressure using a "
-"pressure switch and a compressor and switching solenoids on and off. They "
-"communicate with the roboRIO over CAN. For more information, see "
-":doc:`/docs/controls-overviews/control-system-hardware`."
-msgstr ""
-"Bu modüller; bir basınç şalteri ve kompresör aracılığıyla robot basıncının "
-"düzenlenmesinin yanı sıra solenoidlerin açılıp kapatılmasından sorumludur. "
-"Modüller CAN üzerinden roboRIO ile iletişi kurmaktadır. Daha fazla bilgi "
-"için bkz. :doc:`/docs/controls-overviews/control-system-hardware`."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:32
 msgid "Module Numbers"
 msgstr "Modül Numaraları"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/pneumatics/index.rst:34
 msgid ""
 "CAN Devices are identified by their CAN ID. The default CAN ID for PCMs is "
 "0. The default CAN ID for PHs is 1. If using a single module on the bus it "

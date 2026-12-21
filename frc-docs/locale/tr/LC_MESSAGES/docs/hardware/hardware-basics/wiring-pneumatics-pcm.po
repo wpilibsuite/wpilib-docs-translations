@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -12,9 +12,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2023-04-30 04:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:2
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:2
 msgid "Wiring Pneumatics - CTRE Pneumatic Control Module"
 msgstr "Pnömatik Kablolama - CTRE Pneumatic Control Module"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:4
 msgid ""
 "This page describes wiring pneumatics with the CTRE Pneumatic Control Module"
 " (PCM). For instructions on wiring pneumatics with the REV Pneumatic Hub "
@@ -38,7 +38,7 @@ msgstr ""
 "anlatır. REV Pneumatic Hub (PH) ile pnömatik kablolamaya ilişkin talimatlar "
 "için :doc:`this page <wiring-pneumatics-ph>` bakın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:6
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:6
 msgid ""
 "For pneumatics safety & mechanical requirements, consult this year's Robot "
 "Construction rules. For mechanical design guidelines, refer to the `FIRST "
@@ -52,7 +52,7 @@ msgstr ""
 "<https://info.firstinspires.org/hubfs/web/program/frc/resources/pneumatics-"
 "manual.pdf>`__'na başvurun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:8
 msgid ""
 "For Pneumatic Control Module configuration and firmware updates using "
 "Phoenix Tuner, see the CTRE documentation:"
@@ -60,7 +60,7 @@ msgstr ""
 "Phoenix Tuner kullanarak Pneumatic Control Module yapılandırması ve firmware"
 " güncellemeleri için CTRE dokümantasyonuna bakın:"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:10
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:10
 msgid ""
 "`CAN Bus Setup <https://v5.docs.ctr-"
 "electronics.com/en/stable/ch08_BringUpCAN.html>`__ - Device IDs, firmware "
@@ -70,7 +70,7 @@ msgstr ""
 "electronics.com/en/stable/ch08_BringUpCAN.html>`__ - Cihaz kimlikleri, "
 "firmware güncellemeleri ve sorun giderme"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:11
 msgid ""
 "`PCM Bring-Up <https://v5.docs.ctr-"
 "electronics.com/en/stable/ch09_BringUpPCM.html>`__ - Testing solenoids and "
@@ -80,23 +80,11 @@ msgstr ""
 "electronics.com/en/stable/ch09_BringUpPCM.html>`__ - Solenoidleri ve "
 "kompresör çalışmasını test etme"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:14
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:14
 msgid "Wiring Overview"
 msgstr "Kablolamaya Genel Bakış"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:16
-msgid ""
-"A single PCM will support most pneumatics applications, providing an output "
-"for the compressor, input for the pressure switch, and outputs for up to 8 "
-"solenoid channels (12V or 24V selectable). The module is connected to the "
-"roboRIO over the :term:`CAN` bus and powered via 12V from the PDP or PDH."
-msgstr ""
-"Tek bir PCM, kompresör için bir çıkış, basınç anahtarı için bir giriş ve 8'e"
-" kadar solenoid kanalı (12V veya 24V seçilebilir) için çıkışlar sağlayarak "
-"çoğu pnömatik uygulamayı destekler. Modül roboRIO'ya :term:`CAN` veri yolu "
-"üzerinden bağlanır ve PDP veya PDH'den 12V ile beslenir."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:18
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:18
 msgid ""
 "For complicated robot designs requiring more channels or multiple solenoid "
 "voltages, additional PCMs, or PHs can be added to the control system."
@@ -104,17 +92,17 @@ msgstr ""
 "Daha fazla kanal veya birden fazla solenoid gerilimi gerektiren karmaşık "
 "robot tasarımları için kontrol sistemine ek PCM'ler veya PH'ler eklenebilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:21
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:21
 msgid "PCM Power and Control Wiring"
 msgstr "PCM Güç ve Kontrol Kablolaması"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:23
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:23
 msgid "Pneumatics wiring diagram showing all of the connections to the PCM."
 msgstr ""
 "PCM'ye yapılan tüm elektrik bağlantılarını gösteren pnömatik bağlantı "
 "şeması."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:26
 msgid ""
 "The first PCM on your robot can be wired from the PDP VRM/PCM connectors on "
 "the end of the PDP or from a 15 amp or 20 amp port on the PDH (20 amp "
@@ -132,7 +120,7 @@ msgstr ""
 "hakkında daha fazla ayrıntı için bkz. :ref:`docs/zero-to-robot/step-1/basic-"
 "robot-wiring:Pneumatics Power (Optional)`"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:28
 msgid ""
 "Additional PCMs can be wired to a standard WAGO connector on the side of the"
 " PDP and protected with a 20A or smaller circuit breaker. Additional PCMs "
@@ -143,11 +131,11 @@ msgstr ""
 "PCM'ler ayrıca CAN zincirinin ortasında herhangi bir yere "
 "yerleştirilmelidir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:31
 msgid "The Compressor"
 msgstr "Kompresör"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:33
 msgid ""
 "The compressor can be wired directly to the Compressor Out connectors on the"
 " PCM. If additional length is required, make sure to use 18 AWG wire or "
@@ -157,11 +145,11 @@ msgstr ""
 " uzunluk gerekirse, uzatma için 18 AWG veya daha büyük kablo "
 "kullandığınızdan emin olun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:36
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:36
 msgid "The Pressure Switch"
 msgstr "Basınç Anahtarı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:38
 msgid ""
 "The pressure switch should be connected directly to the pressure switch "
 "input terminals on the PCM. There is no polarity on the input terminals or "
@@ -179,11 +167,11 @@ msgstr ""
 " olduğunu, ancak resimde gösterilenler gibi #6 vida delikli bir halka "
 "terminalden geçirilebileceğini unutmayın)."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:41
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:41
 msgid "Solenoids"
 msgstr "Solenoidler"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:43
 msgid ""
 "Each solenoid channel should be wired directly to a numbered pair of "
 "terminals on the PCM. A single acting solenoid will use one numbered "
@@ -197,11 +185,11 @@ msgstr ""
 "kablolarla gelmiyorsa, doğru kutuplarla bağladığınızdan emin olmak için veri"
 " sayfasını kontrol edin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:46
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:46
 msgid "Solenoid Voltage Jumper"
 msgstr "Solenoid Voltaj Bağlantı Köprüsü"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:48
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:48
 msgid ""
 "The \"VSOL\" jumper in the center of the PCM with the 12V and 24V showing "
 "the left and right positions of the jumper respectively."
@@ -209,7 +197,7 @@ msgstr ""
 "PCM'nin ortasındaki \"VSOL\" jumper'ı; 12V ve 24V, sırasıyla jumper'ın sol "
 "ve sağ konumlarını gösterir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:51
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-pcm.rst:51
 msgid ""
 "The PCM is capable of powering either 12V or 24V solenoids, but all "
 "solenoids connected to a single PCM must be the same voltage. The PCM ships "

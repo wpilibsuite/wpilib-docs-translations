@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:2
 msgid "Analog Inputs - Hardware"
 msgstr "Entrées analogiques"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:4
 msgid ""
 "This section covers analog input hardware.  For a software guide to analog "
 "inputs, see :ref:`docs/software/hardware-apis/sensors/analog-inputs-"
@@ -36,7 +36,7 @@ msgstr ""
 " sur les entrées analogiques, voir :ref:`docs/software/hardware-"
 "apis/sensors/analog-inputs-software:Analog Inputs - Software`."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:17
 msgid ""
 "Always consult the technical specifications of the sensor you are using "
 "*before* wiring the sensor, to ensure that the correct wire is being "
@@ -48,24 +48,15 @@ msgstr ""
 "fil est connecté à la bonne broche. Ne pas le faire peut endommager le "
 "capteur ou le roboRIO."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
 msgid "Connecting a sensor to a single analog input port"
 msgstr "Connexion d'un capteur à un seul port d'entrée analogique"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:29
-msgid ""
-"Some sensors (such as :doc:`potentiometers <analog-potentiometers-"
-"hardware>`) may have interchangeable power and ground connections."
-msgstr ""
-"Certains capteurs (tels que :doc:`potentiomètres<analog-potentiometers-"
-"hardware>`) peuvent avoir des connexions d'alimentation et de masse "
-"interchangeables."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:39
 msgid "Connecting a sensor to multiple analog input ports"
 msgstr "Connexion d'un capteur à plusieurs ports d'entrée analogique"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:43
 msgid ""
 "Hooking a triple axis accelerometer to three different analog input channels"
 " of the roboRIO."
@@ -73,11 +64,11 @@ msgstr ""
 "Branchement d’un accéléromètre à trois ports d’entrée analogiques différents"
 " du roboRIO."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
 msgid "Footnotes"
 msgstr "Notes de bas de page"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:52
 msgid ""
 "All power pins are actually connected to a single rail, as are all ground "
 "pins - there is no need to use the power/ground pins corresponding to a "

@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -10,9 +10,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2026-09-20 04:04+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:2
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:2
 msgid "Installing the FIRST Driver Station"
 msgstr "FIRST Driver Station'ı Kurma"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:4
 msgid ""
 "This guide will walk you through installing the FIRST Driver Station on your"
 " computer."
@@ -34,11 +34,11 @@ msgstr ""
 "Bu kılavuz, FIRST Driver Station'ı bilgisayarınıza kurma adımlarında size "
 "yol gösterecektir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:7
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:7
 msgid "Downloading Install Files"
 msgstr "Kurulum Dosyalarını İndirme"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:9
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:9
 msgid ""
 "Navigate to the `FIRST Driver Station Releases Page "
 "<https://github.com/wpilibsuite/FirstDriverStation-"
@@ -52,15 +52,15 @@ msgstr ""
 " ``.pkg`` dosyasını, Windows platformlarında doğru ``.exe`` dosyasını "
 "indirin. Linux cihazlar için yalnızca arşiv dosyaları sağlanmaktadır."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:12
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:12
 msgid "Per Platform Setup"
 msgstr "Platforma Göre Kurulum"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:15
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:15
 msgid "Windows"
 msgstr "Windows"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:17
 msgid ""
 "On Windows, the app has everything configured by default. Just run the "
 "installer, and then run the application."
@@ -68,11 +68,11 @@ msgstr ""
 "Windows'ta uygulama varsayılan olarak her şeyi yapılandırılmış hâlde gelir. "
 "Yükleyiciyi çalıştırın, ardından uygulamayı başlatın."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:20
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:20
 msgid "macOS"
 msgstr "macOS"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:22
 msgid ""
 "There are 3 permissions that macOS requires. It requires Input Monitoring, "
 "Local Network access, and data access from other apps. You will get popups "
@@ -89,18 +89,18 @@ msgstr ""
 "uygulamayı yeniden başlatmanız gerekir. Ardından Local Network iznini kabul "
 "edebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:24
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:41
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:41
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:24
 msgid ""
 "add description of what the symptoms would be if these permissions are not "
 "granted."
 msgstr "Bu izinler verilmezse ortaya çıkacak belirtilerin açıklamasını ekle."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:26
 msgid ""
 "If Local Network access is declined, the app will still seem to function "
 "normally, as Apple does not provide a way to detect if the permission has "
@@ -110,7 +110,7 @@ msgstr ""
 "algılamanın bir yolunu sunmadığından uygulama yine de normal çalışıyor gibi "
 "görünür."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:28
 msgid ""
 "macOS will also prompt with \"FirstDriverStation\" would like to access data"
 " from other apps. This permission is required for launching dashboards and "
@@ -121,7 +121,7 @@ msgstr ""
 "izin, dashboard'ları başlatmak ve günlük dosyası yazmak için gereklidir. Bu "
 "istem göründüğünde Allow (İzin Ver) seçeneğine tıklamalısınız."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:30
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:30
 msgid ""
 "If you decline any of these, you can fix the settings in the ``Privacy & "
 "Security`` tab of System Settings."
@@ -129,7 +129,7 @@ msgstr ""
 "Bunlardan herhangi birini reddederseniz, ayarları System Settings'teki "
 "``Privacy & Security`` sekmesinden düzeltebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:32
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:32
 msgid ""
 "If Local Network access still does not work after re-enabling it there, see "
 ":ref:`docs/zero-to-robot/step-2/first-driver-station-installation:macos "
@@ -139,26 +139,26 @@ msgstr ""
 "çalışmıyorsa, terminal tabanlı bir geçici çözüm için bkz. :ref:`docs/zero-"
 "to-robot/step-2/first-driver-station-installation:macos permissions`."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:35
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:35
 msgid "Linux"
 msgstr "Linux"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:37
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:37
 msgid ""
 "root or sudo access is required to install the FIRST Driver Station on "
 "Linux."
 msgstr ""
 "FIRST Driver Station'ı Linux'a kurmak için root veya sudo erişimi gerekir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:39
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:39
 msgid "The following packages must be installed in order for linux to work:"
 msgstr "Linux'ta çalışması için aşağıdaki paketlerin kurulu olması gerekir:"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:41
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:41
 msgid "update when the FirstDriverStation docs update"
 msgstr "FirstDriverStation dokümantasyonu güncellendiğinde güncelle"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:43
 msgid ""
 "Additionally, the app needs to be a part of the input group in order to have"
 " input access. That can be done with the following commands."
@@ -166,7 +166,7 @@ msgstr ""
 "Ayrıca, uygulamanın girdi erişimine sahip olabilmesi için input grubunun bir"
 " parçası olması gerekir. Bu, aşağıdaki komutlarla yapılabilir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:50
 msgid ""
 "Finally, for proper controller access, the current user needs access to "
 "hidraw. To do that, create a ``/etc/udev/rules.d/72-hidraw.rules`` "
@@ -176,15 +176,15 @@ msgstr ""
 "erişimine ihtiyacı vardır. Bunun için şu içeriğe sahip bir "
 "``/etc/udev/rules.d/72-hidraw.rules`` dosyası oluşturun"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:57
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:57
 msgid "Then reload udev rules:"
 msgstr "Ardından udev kurallarını yeniden yükleyin:"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:64
 msgid "macOS Permissions"
 msgstr "macOS İzinleri"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:66
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:66
 msgid ""
 "macOS requires both Input Monitoring and Local Network access for the Driver"
 " Station to function correctly. If you decline one of these prompts, first "
@@ -203,7 +203,7 @@ msgstr ""
 "``172.16.x.x`` ile ``172.31.x.x`` arasındaki herhangi bir adrese erişime "
 "izin verir:"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:75
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:75
 msgid ""
 "After running these commands, reboot macOS before starting the Driver "
 "Station again."
@@ -211,26 +211,7 @@ msgstr ""
 "Bu komutları çalıştırdıktan sonra Driver Station'ı yeniden başlatmadan önce "
 "macOS'u yeniden başlatın."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:77
-msgid ""
-"This also allows any program to access any network with the address in the "
-"range of ``10.x.x.x``, which may be undesirable if you connect to other "
-"networks in that range besides the robot's network. If you only access a "
-"robot with a single team number, you can substitute ``10.TE.AM.0/24`` "
-"(:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
-"configurations:TE.AM IP Address Notation>`). If you only access the robot's "
-"network over Ethernet or WiFi, you can only run the appropriate command."
-msgstr ""
-"Bu ayrıca herhangi bir programın ``10.x.x.x`` aralığındaki herhangi bir ağa "
-"erişmesine de izin verir; robot ağının dışında bu aralıkta başka ağlara "
-"bağlanıyorsanız bu istenmeyen bir durum olabilir. Yalnızca tek bir takım "
-"numarasına sahip bir robota erişiyorsanız bunun yerine ``10.TE.AM.0/24`` "
-"kullanabilirsiniz (:ref:`TE.AM IP Gösterimi <docs/networking/networking-"
-"introduction/ip-configurations:TE.AM IP Address Notation>`). Robot ağına "
-"yalnızca Ethernet veya yalnızca WiFi üzerinden erişiyorsanız yalnızca ilgili"
-" komutu çalıştırabilirsiniz."
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:79
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/first-driver-station-installation.rst:79
 msgid ""
 "For more information, see Apple's documentation on `understanding local "
 "network privacy "

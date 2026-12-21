@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:4
 msgid "Git Version Control Introduction"
 msgstr "Git Sürüm Kontrolüne Giriş"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:6
 msgid ""
 "A more in-depth guide on Git is available on the `Git website <https://git-"
 "scm.com/book/en/v2>`__."
@@ -36,7 +36,7 @@ msgstr ""
 "Git hakkında daha ayrıntılı bir kılavuz `Git web sitesinde <https://git-"
 "scm.com/book/en/v2>`__ bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:8
 msgid ""
 "`Git <https://git-scm.com/about>`__ is a Distributed Version Control System "
 "(VCS) created by Linus Torvalds, also known for creating and maintaining the"
@@ -49,49 +49,49 @@ msgstr ""
 "değişikliklerini takip eden bir sistemdir. Git Sürüm Kontrolünün avantajları"
 " şunlardır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:10
 msgid "Separation of testing environments into *branches*"
 msgstr "Test ortamlarının *dallara* ayrılması"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:11
 msgid "Ability to navigate to a particular *commit* without removing history"
 msgstr "Geçmişi silmeden belirli bir *işlemeye* gitme yeteneği"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:12
 msgid "Ability to manage *commits* in various ways, including combining them"
 msgstr ""
 "*Taahhütleri* çeşitli şekillerde, bunları birleştirmek de dahil olmak üzere "
 "yönetme yeteneği"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:13
 msgid "Various other features, see `here <https://git-scm.com/about>`__"
 msgstr "Çeşitli diğer özellikler, bkz. `here <https://git-scm.com/about>`__"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:16
 msgid "Prerequisites"
 msgstr "Önkoşullar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:18
 msgid "This tutorial uses the Windows operating system"
 msgstr "Bu eğitici Windows işletim sistemini kullanır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:20
 msgid "You have to download and install Git from the following links:"
 msgstr "Git'i aşağıdaki bağlantılardan indirip kurmanız gerekir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:22
 msgid "`Windows <https://git-scm.com/download/win>`__"
 msgstr "`Windows <https://git-scm.com/download/win>`__"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:23
 msgid "`macOS <https://git-scm.com/download/mac>`__"
 msgstr "`macOS <https://git-scm.com/download/mac>`__"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:24
 msgid "`Linux <https://git-scm.com/download/linux>`__"
 msgstr "`Linux <https://git-scm.com/download/linux>`__"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:26
 msgid ""
 "You may need to add Git to your `path "
 "<https://www.google.com/search?q=adding+git+to+path>`__"
@@ -99,15 +99,15 @@ msgstr ""
 "`<https://www.google.com/search?q=adding+git+to+path>`__ yolunuza Git "
 "eklemeniz gerekebilir"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:29
 msgid "Git Vocabulary"
 msgstr "Git Kelime Bilgisi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:31
 msgid "Git revolves around several core data structures and commands:"
 msgstr "Git, birkaç temel veri yapısı ve komutu etrafında döner:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:33
 msgid ""
 "**Repository:** the data structure of your code, including a ``.git`` folder"
 " in the root directory"
@@ -115,7 +115,7 @@ msgstr ""
 "**Repository (Depo):** Kök dizindeki ``.git`` klasörü dahil kodunuzun veri "
 "yapısı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:34
 msgid ""
 "**Commit:** a particular saved state of the repository, which includes all "
 "files and additions"
@@ -123,7 +123,7 @@ msgstr ""
 "**Commit:** deponun tüm dosyaları ve eklemeleri içeren belirli bir "
 "kaydedilmiş durumu"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:35
 msgid ""
 "**Branch:** a means of grouping a set of commits. Each branch has a unique "
 "history. This is primarily used for separating development and stable "
@@ -133,21 +133,21 @@ msgstr ""
 "benzersiz bir geçmişi vardır. Bu öncelikle geliştirme ve kararlı dalları "
 "ayırmak için kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:36
 msgid "**Push:** update the remote repository with your local changes"
 msgstr "**Push:**  uzak depoyu yerel değişikliklerinizle güncelleyin"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:37
 msgid "**Pull:** update your local repository with the remote changes"
 msgstr "**Pull:** Yerel deponuzu uzaktan değişikliklerle güncelleyin"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:38
 msgid "**Clone:** retrieve a local copy of a repository to modify"
 msgstr ""
 "**Clone (klonlama):** değiştirmek üzere bir deponun yerel bir kopyasını "
 "almak"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:39
 msgid ""
 "**Fork:** duplicate a pre-existing repository to modify, and to compare "
 "against the original"
@@ -155,7 +155,7 @@ msgstr ""
 "**Fork (çatallama):** değiştirmek ve orijinalle karşılaştırmak üzere mevcut "
 "bir depoyu çoğaltmak"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:40
 msgid ""
 "**Merge:** combine various changes from different branches/commits/forks "
 "into a single history"
@@ -163,11 +163,11 @@ msgstr ""
 "**Merge (birleştirme):** farklı dallardan/commit'lerden/fork'lardan gelen "
 "çeşitli değişiklikleri tek bir geçmişte birleştirmek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:43
 msgid "Repository"
 msgstr "Depo"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:45
 msgid ""
 "A Git repository is a data structure containing the structure, history, and "
 "files of a project."
@@ -175,18 +175,18 @@ msgstr ""
 "Git deposu, bir projenin yapısını, geçmişini ve dosyalarını içeren bir veri "
 "yapısıdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:47
 msgid "Git repositories usually consist of:"
 msgstr "Git depoları genellikle şunlardan oluşur:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:49
 msgid ""
 "A ``.git`` folder. This folder contains the various information about the "
 "repository."
 msgstr ""
 "Bir ``.git`` klasörü. Bu klasör arşivle ilgili çeşitli bilgileri içerir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:50
 msgid ""
 "A ``.gitignore`` file. This file contains the files or directories that you "
 "do *not* want included when you commit."
@@ -194,15 +194,15 @@ msgstr ""
 "Bir ``.gitignore`` dosyası. Bu dosya, kaydettiğinizde dahil edilmesini "
 "*istemediğiniz* dosyaları veya dizinleri içerir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:51
 msgid "Files and folders. This is the main content of the repository."
 msgstr "Dosyalar ve Klasörler. Bu, deponun ana içeriğidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:54
 msgid "Creating the repository"
 msgstr "Depoyu oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:56
 msgid ""
 "You can store the repository locally, or through a remote -- a remote being "
 "the cloud, or possibly another storage medium or server that hosts your "
@@ -215,7 +215,7 @@ msgstr ""
 "popüler ve ücretsiz bir barındırma hizmetidir. Birçok geliştirici onu "
 "kullanır ve bu eğitim de onu kullanacaktır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:58
 msgid ""
 "There are various providers that can host repositories. `Gitlab "
 "<https://about.gitlab.com>`__ and `Bitbucket <https://bitbucket.org/>`__ are"
@@ -225,11 +225,11 @@ msgstr ""
 "<https://about.gitlab.com>`__ ve `Bitbucket <https://bitbucket.org/>`__, "
 "Github'a alternatiflerden birkaçıdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:61
 msgid "Creating a GitHub Account"
 msgstr "GitHub Hesabı Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:63
 msgid ""
 "Go ahead and create a GitHub account by visiting the `website "
 "<https://github.com>`_ and following the on-screen prompts."
@@ -237,15 +237,15 @@ msgstr ""
 "`website <https://github.com>`_ ziyaret edip ekrandaki yönergeleri izleyerek"
 " bir GitHub hesabı oluşturun."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:65
 msgid "How to create a new GitHub account."
 msgstr "Yeni bir GitHub hesabı nasıl oluşturulur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:69
 msgid "Local Creation"
 msgstr "Yerel Yaratılış"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:71
 msgid ""
 "After creating and verifying your account, you'll want to visit the "
 "homepage. It'll look similar to the shown image."
@@ -253,44 +253,44 @@ msgstr ""
 "Hesabınızı oluşturup doğruladıktan sonra ana sayfayı ziyaret etmek "
 "isteyeceksiniz. Gösterilen resme benzer görünecek."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:73
 msgid "Showing the newly created account homepage."
 msgstr "Yeni oluşturulan hesabın ana sayfasının gösterimi."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:76
 msgid "Click the plus icon in the top right."
 msgstr "Sağ üstteki artı simgesini tıklayın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:78
 msgid "Location of the plus button."
 msgstr "Artı düğmesinin konumu."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:81
 msgid "Then click *\"New Repository\"*"
 msgstr "Sonra *\"Yeni Depo\"* tıklayın"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:83
 msgid "Creating a new menu after clicking the plus button."
 msgstr "Artı düğmesine tıkladıktan sonra yeni oluşturma menüsü."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:86
 msgid ""
 "Fill out the appropriate information, and then click *\"Create repository\"*"
 msgstr "Uygun bilgileri doldurun ve ardından *\"Depo oluştur\"* u tıklayın"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:88
 msgid "Showing the \"create repository\" button"
 msgstr "\"create repository\" düğmesinin gösterimi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:91
 msgid "You should see a screen similar to this"
 msgstr "Buna benzer bir ekran görmelisiniz"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:93
 msgid "The quick setup screen after creating a repository."
 msgstr "Bir depo oluşturduktan sonraki hızlı kurulum ekranı."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:96
 msgid ""
 "The keyboard shortcut :kbd:`Ctrl+~` can be used to open a terminal in Visual"
 " Studio Code for Windows."
@@ -298,7 +298,7 @@ msgstr ""
 "Windows için Visual Studio Code'da bir terminal açmak için :kbd:`Ctrl+~` "
 "klavye kısayolu kullanılabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:98
 msgid ""
 "Now you'll want to open a PowerShell window and navigate to your project "
 "directory. An excellent tutorial on PowerShell can be found `here "
@@ -312,31 +312,11 @@ msgstr ""
 "bulunabilir. Lütfen alternatif işletim sistemlerinde bir terminalin nasıl "
 "açılacağını öğrenmek için arama motorunuza danışın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:100
 msgid "An empty powershell window."
 msgstr "Boş bir powershell penceresi."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:103
-msgid ""
-"If a directory is empty, a file needs to be created in order for git to have"
-" something to track. In the below Empty Directory example, we created a file"
-" called ``README.md`` with the contents of ``# Example Repo``. For FRC\\ "
-"|reg| Robot projects, the below Existing Project commands should be run in "
-"the root of a project :ref:`created by the VS Code WPILib Project Creator "
-"<docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-"
-"python:Creating a New WPILib Project (Java/C++)>`. More details on the "
-"various commands can be found in the subsequent sections."
-msgstr ""
-"Bir dizin boşsa, git'in takip edeceği bir şey olması için bir dosya "
-"oluşturulması gerekir. Aşağıdaki Boş Dizin örneğinde, içeriği ``# Example "
-"Repo`` olan ``README.md`` adlı bir dosya oluşturduk. FRC\\ |reg| Robot "
-"projeleri için aşağıdaki Mevcut Proje komutları :ref:`created by the VS Code"
-" WPILib Project Creator <docs/zero-to-robot/step-4/creating-test-drivetrain-"
-"program-cpp-java-python:Creating a New WPILib Project (Java/C++)>` bir "
-"projenin kök dizininde çalıştırılmalıdır. Çeşitli komutlar hakkında daha "
-"fazla ayrıntı sonraki bölümlerde bulunabilir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:105
 msgid ""
 "Replace the filepath ``\"C:\\Users\\ExampleUser9007\\Documents\\Example "
 "Folder\"`` with the one you want to create the repo in, and replace the "
@@ -349,19 +329,19 @@ msgstr ""
 "oluşturduğunuz deponun URL'si "
 "ile``https://github.com/ExampleUser9007/ExampleRepo.git``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:0
 msgid "Empty Directory"
 msgstr "Boş Dizin"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:0
 msgid "Existing Project"
 msgstr "Mevcut Proje"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:143
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:143
 msgid "Commits"
 msgstr "Kaydetme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:145
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:145
 msgid ""
 "Repositories are primarily composed of commits. Commits are saved states or "
 "*versions* of code."
@@ -369,7 +349,7 @@ msgstr ""
 "Depolar, öncelikle kayıtlardan oluşur. İşlemler, kaydedilmiş durumlar veya "
 "kodun *sürümleridir*."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:147
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:147
 msgid ""
 "In the previous example, we created a file called README.md. Open that file "
 "in your favorite text editor and edit a few lines. After tinkering with the "
@@ -381,7 +361,7 @@ msgstr ""
 "düzelttikten sonra kaydedip kapatın. PowerShell'e gidin ve aşağıdaki "
 "komutları yazın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:157
 msgid ""
 "Writing good commit messages is a key part of a maintainable project. A "
 "guide on writing commit messages can be found `here <https://cbea.ms/git-"
@@ -391,11 +371,11 @@ msgstr ""
 "parçasıdır. Commit mesajı yazmaya ilişkin bir rehber `here "
 "<https://cbea.ms/git-commit/>`__ bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:160
 msgid "Git Pull"
 msgstr "Git Çekme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:162
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:162
 msgid ""
 "``git fetch`` can be used when the user does not wish to automatically merge"
 " into the current working branch"
@@ -403,7 +383,7 @@ msgstr ""
 "Kullanıcı otomatik olarak mevcut çalışma dalıyla birleşmek istemediğinde "
 "``git fetch`` kullanılabilir"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:164
 msgid ""
 "This command retrieves the history or commits from the remote repository. "
 "When the remote contains work you do not have, it will attempt to "
@@ -414,15 +394,15 @@ msgstr ""
 "olmayan çalışmalar içeriyorsa otomatik olarak birleştirmeye (merge) çalışır."
 " Bkz. :ref:`docs/software/basic-programming/git-getting-started:Merging`."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:166
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:166
 msgid "Run: ``git pull``"
 msgstr "Çalıştır: ``git pull``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:169
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:169
 msgid "Git Add"
 msgstr "Git Ekle"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:171
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:171
 msgid ""
 "This command \"stages\" the specified file(s) so that they will be included "
 "in the next commit."
@@ -430,7 +410,7 @@ msgstr ""
 "Bu komut, belirtilen dosyaları bir sonraki commit'e dahil edilecek şekilde "
 "\"hazırlar\" (stage)."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:173
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:173
 msgid ""
 "For a single file, run ``git add FILENAME.txt`` where FILENAME.txt is the "
 "name and extension of the file to add. To add every file/folder that isn't "
@@ -443,11 +423,11 @@ msgstr ""
 "çalıştırın. Deponun kökünde çalıştırıldığında bu komut, takip edilmeyen ve "
 "hariç tutulmayan her dosyayı hazırlar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:178
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:178
 msgid "Git Commit"
 msgstr "Git Kaydetme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:180
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:180
 msgid ""
 "This command creates the commit and stores it locally. This saves the state "
 "and adds it to the repository's history. The commit will consist of whatever"
@@ -461,27 +441,27 @@ msgstr ""
 "neden değiştirdiğinizi veya değişikliğin neyi başardığını açıklayan bir "
 "\"commit mesajı\" belirtmek zorunludur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:184
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:184
 msgid "Run: ``git commit -m \"type message here\"``"
 msgstr "Çalıştır: ``git commit -m \"type message here\"``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:187
 msgid "Git Push"
 msgstr "Git Push"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:189
 msgid "Upload (Push) your local changes to the remote (Cloud)"
 msgstr "Yerel değişikliklerinizi uzak bilgisayara (Bulut) yükleyin (itin)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:191
 msgid "Run: ``git push``"
 msgstr "Çalıştır: ``git push``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:194
 msgid "Branches"
 msgstr "Şubeler"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:196
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:196
 msgid ""
 "Branches in Git are similar to parallel worlds. They start off the same, and"
 " then they can \"branch\" out into different varying paths. Consider the Git"
@@ -491,11 +471,11 @@ msgstr ""
 "yollara \"dallanabilirler\". Git kontrol akışının şuna benzer göründüğünü "
 "düşünün."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:198
 msgid "A branch workflow state diagram."
 msgstr "Bir dal iş akışı durum diyagramı."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:201
 msgid ""
 "In the above example, main was branched (or duplicated) into the branch "
 "Feature 1 and someone checked out the branch, creating a local copy. Then, "
@@ -506,11 +486,11 @@ msgstr ""
 "birleştirme denen şeydir. Değişiklikleri bir daldan diğerine "
 "“birleştiriyorsunuz”. "
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:204
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:204
 msgid "Creating a Branch"
 msgstr "Şube Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:206
 msgid ""
 "Run: ``git branch branch-name`` where branch-name is the name of the branch "
 "to create. The new branch history will be created from the current active "
@@ -519,15 +499,15 @@ msgstr ""
 "Çalıştır: ``git branch branch-name`` burada şube adı, oluşturulacak dalın "
 "adıdır. Yeni şube geçmişi, mevcut aktif şubeden oluşturulacaktır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:209
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:209
 msgid "Entering a Branch"
 msgstr "Şube Girmek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:211
 msgid "Once a branch is created, you have to then enter the branch."
 msgstr "Bir şube oluşturulduktan sonra şubeye girmeniz gerekir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:213
 msgid ""
 "Run: ``git checkout branch-name`` where branch-name is the branch that was "
 "previously created."
@@ -535,11 +515,11 @@ msgstr ""
 "Çalıştır: ``git checkout branch-name`` burada şube adı, daha önce "
 "oluşturulan daldır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:216
 msgid "Merging"
 msgstr "Birleştirme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:218
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:218
 msgid ""
 "In scenarios where you want to copy one branches history into another, you "
 "can merge them. A merge is done by calling ``git merge branch-name`` with "
@@ -551,7 +531,7 @@ msgstr ""
 " adı olmak üzere ``git merge branch-name`` çağrılarak yapılır. Otomatik "
 "olarak o anda etkin olan dala birleştirilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:220
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:220
 msgid ""
 "It's common for a remote repository to contain work (history) that you do "
 "not have. Whenever you run ``git pull``, it will attempt to automatically "
@@ -562,11 +542,11 @@ msgstr ""
 " pull`` çalıştırdığınızda bu commit'leri otomatik olarak yerel kopyanıza "
 "birleştirmeye çalışır. Bu birleştirme aşağıdakine benzeyebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:222
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:222
 msgid "A merge workflow state diagram."
 msgstr "Bir birleştirme iş akışı durum diyagramı."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:225
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:225
 msgid ""
 "However, in the above example, what if File A was modified by both branch "
 "Feature1 and Feature2? This is called a **merge conflict**. A merge conflict"
@@ -581,11 +561,11 @@ msgstr ""
 "düzenlememiz gerekir. Bu yapıldıktan sonra değişikliklerinizi yeniden "
 "ekleyin, yeniden commit edin ve push edin."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:228
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:228
 msgid "Resets"
 msgstr "Sıfırlama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:230
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:230
 msgid ""
 "Sometimes history needs to be reset, or a commit needs to be undone. This "
 "can be done multiple ways."
@@ -593,11 +573,11 @@ msgstr ""
 "Bazen geçmişin sıfırlanması veya bir işlemenin geri alınması gerekir. Bu, "
 "birden çok şekilde yapılabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:233
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:233
 msgid "Reverting the Commit"
 msgstr "Kaydetmeyi Geri Döndürme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:235
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:235
 msgid ""
 "You cannot revert a merge, as git does not know which branch or origin it "
 "should choose."
@@ -605,7 +585,7 @@ msgstr ""
 "Git, hangi şubeyi veya menşei seçmesi gerektiğini bilmediği için bir "
 "birleştirmeyi geri alamazsınız."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:237
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:237
 msgid ""
 "To revert history leading up to a commit run ``git revert commit-id``. The "
 "commit IDs can be shown using the ``git log`` command."
@@ -613,11 +593,11 @@ msgstr ""
 "Geçmişi geri döndürmek için bir commit çalıştırmasına yol açan ``git revert "
 "commit-id``. Commit ID'leri ``git log`` komutu kullanılarak gösterilebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:240
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:240
 msgid "Resetting the Head"
 msgstr "Kafayı Sıfırlama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:242
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:242
 msgid ""
 "Forcibly resetting the head is a dangerous command. It permanently erases "
 "all history past the target. You have been warned!"
@@ -625,15 +605,15 @@ msgstr ""
 "Kafayı zorla sıfırlamak tehlikeli bir komuttur. Hedefin dışındaki tüm "
 "geçmişi kalıcı olarak siler. Uyarıldın!"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:244
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:244
 msgid "Run: ``git reset --hard commit-id``."
 msgstr "Çalıştır: ``git reset --hard commit-id``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:247
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:247
 msgid "Forks"
 msgstr "Çatallar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:249
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:249
 msgid ""
 "Forks can be treated similarly to branches. You can merge the upstream "
 "(original repository) into the origin (forked repository)."
@@ -641,11 +621,11 @@ msgstr ""
 "Çatallar dallara benzer şekilde tedavi edilebilir. Yukarı akışı (orijinal "
 "depo) orijinle (çatallı depo) birleştirebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:252
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:252
 msgid "Cloning an Existing Repo"
 msgstr "Bir Depoyu Klonlamak"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:254
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:254
 msgid ""
 "In the situation that a repository is already created and stored on a "
 "remote, you can clone it using"
@@ -653,7 +633,7 @@ msgstr ""
 "Bir deponun zaten bir uzaktan kumandada yaratılmış ve depolanmış olması "
 "durumunda, onu kullanarak klonlayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:260
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:260
 msgid ""
 "where ``myrepo.git`` is replaced with your git repo. If you follow this, you"
 " can skip to :ref:`commits <docs/software/basic-programming/git-getting-"
@@ -663,11 +643,11 @@ msgstr ""
 ":ref:`commits <docs/software/basic-programming/git-getting-started:Commits>`"
 " bölümüne atlayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:263
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:263
 msgid "Updating a Fork"
 msgstr "Çatal Güncelleme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:265
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:265
 msgid ""
 "Add the upstream: ``git remote add upstream "
 "https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git``"
@@ -675,26 +655,26 @@ msgstr ""
 "Yukarı akışı ekleyin: ``git remote add upstream "
 "https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:266
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:266
 msgid "Confirm it was added via: ``git remote -v``"
 msgstr "Eklendiğini onaylayın: ``git remote -v``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:267
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:267
 msgid "Pull changes from upstream: ``git fetch upstream``"
 msgstr "Yukarı akıştan değişiklikleri çekin: ``git fetch upstream``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:268
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:268
 msgid ""
 "Merge the changes into head: ``git merge upstream/upstream-branch-name``"
 msgstr ""
 "Değişiklikleri başlıkta birleştirin: ``git merge upstream/upstream-branch-"
 "name``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:271
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:271
 msgid "Gitignore"
 msgstr "Gitignore"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:273
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:273
 msgid ""
 "It is extremely important that teams **do not** modify the ``.gitignore`` "
 "file that is included with their robot project. This can lead to offline "
@@ -704,7 +684,7 @@ msgstr ""
 "**değiştirmemeleri** son derece önemlidir. Aksi halde çevrimdışı dağıtım "
 "(deploy) çalışmayabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:275
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:275
 msgid ""
 "A ``.gitignore`` file is commonly used as a list of files to not "
 "automatically commit with ``git add``. Any files or directory listed in this"
@@ -716,7 +696,7 @@ msgstr ""
 "dosya veya dizinler commit **edilmez**. Ayrıca `git status <https://git-"
 "scm.com/docs/git-status>`__ ile de görünmezler."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:277
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:277
 msgid ""
 "Additional Information can be found `here "
 "<https://www.atlassian.com/git/tutorials/saving-changes/gitignore>`__."
@@ -724,11 +704,11 @@ msgstr ""
 "Ek bilgi `here <https://www.atlassian.com/git/tutorials/saving-"
 "changes/gitignore>`__ bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:280
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:280
 msgid "Hiding a Folder"
 msgstr "Bir Klasörü Gizleme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:282
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:282
 msgid ""
 "Simply add a new line containing the folder to hide, with a forward slash at"
 " the end"
@@ -736,15 +716,15 @@ msgstr ""
 "Sonunda eğik çizgi ile gizlenecek klasörü içeren yeni bir satır eklemeniz "
 "yeterlidir"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:284
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:284
 msgid "EX: ``directory-to-exclude/``"
 msgstr "EX: ``directory-to-exclude/``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:287
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:287
 msgid "Hiding a File"
 msgstr "Bir Dosyayı Gizlemek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:289
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:289
 msgid ""
 "Add a new line with the name of the file to hide, including any prepending "
 "directory relative to the root of the repository."
@@ -752,19 +732,19 @@ msgstr ""
 "Deponun köküne göre ön bekleyen dizinler de dahil olmak üzere, gizlenecek "
 "dosyanın adını içeren yeni bir satır ekleyin."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:291
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:291
 msgid "EX: ``directory/file-to-hide.txt``"
 msgstr "EX: ``directory/file-to-hide.txt``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:293
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:293
 msgid "EX: ``file-to-hide2.txt``"
 msgstr "EX: ``file-to-hide2.txt``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:296
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:296
 msgid "Additional Information"
 msgstr "ek bilgi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:298
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:298
 msgid ""
 "A much more in-depth tutorial can be found at the official `git "
 "<https://git-scm.com/docs/gittutorial>`__ website."
@@ -772,7 +752,7 @@ msgstr ""
 "Resmi `git <https://git-scm.com/docs/gittutorial>`__ web sitesinde çok daha "
 "ayrıntılı bir eğitim bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:300
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/git-getting-started.rst:300
 msgid ""
 "A guide for correcting common mistakes can be found at the git `flight rules"
 " <https://github.com/k88hudson/git-flight-rules/blob/master/README.md>`__ "

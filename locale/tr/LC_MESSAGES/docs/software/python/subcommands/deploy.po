@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2024-01-08 16:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,19 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:2
 msgid "Deploy Python program to roboRIO"
 msgstr "Python Programını roboRIO'ya Yükleme"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:4
-msgid ""
-"Before deploying the code to your robot, you must start by :doc:`installing "
-"RobotPy on your computer </docs/zero-to-robot/step-2/python-setup>`"
-msgstr ""
-"Kodu robotunuza yüklemeden önce :doc:`installing RobotPy on your computer "
-"</docs/zero-to-robot/step-2/python-setup>` başlamanız gerekir"
-
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:6
 msgid ""
 "In particular, it is expected that you have run ``robotpy sync`` to download"
 " all of the roboRIO python dependencies."
@@ -41,35 +33,35 @@ msgstr ""
 "Özellikle tüm roboRIO python bağımlılıklarını indirmek için ``robotpy sync``"
 " çalıştırmış olmanız beklenir."
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
 msgid "Windows"
 msgstr "Windows"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
 msgid "macOS"
 msgstr "macOS"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
 msgid "Linux"
 msgstr "Linux"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:34
 msgid ""
 "When you execute the ``robotpy deploy`` subcommand, it will do the "
 "following:"
 msgstr "``robotpy deploy`` alt komutunu çalıştırdığınızda şunları yapar:"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:36
 msgid "Run ``pytest`` tests on your code (will exit if they fail)"
 msgstr ""
 "Kodunuz üzerinde ``pytest`` testlerini çalıştırır (başarısız olurlarsa "
 "çıkar)"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:37
 msgid "Install Python on the roboRIO (if not already present)"
 msgstr "roboRIO'ya Python kurar (zaten yoksa)"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:38
 msgid ""
 "Install python packages on the roboRIO as specified by your "
 "``pyproject.toml`` (if not already present)"
@@ -77,30 +69,18 @@ msgstr ""
 "``pyproject.toml`` dosyanızda belirtilen python paketlerini roboRIO'ya kurar"
 " (zaten yoksa)"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:39
 msgid "Copy the entire robot project directory to the roboRIO and execute it"
 msgstr "Tüm robot proje dizinini roboRIO'ya kopyalar ve çalıştırır"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:41
-msgid ""
-"Avoid powering off the robot while deploying robot code. Interrupting the "
-"deployment process can corrupt the Systemcore filesystem and prevent your "
-"code from working until the Systemcore is :doc:`re-imaged </docs/zero-to-"
-"robot/step-3/imaging-your-systemcore>`."
-msgstr ""
-"Robot kodunu yüklerken robotu kapatmaktan kaçının. Yükleme işlemini kesmek "
-"Systemcore dosya sistemini bozabilir ve Systemcore :doc:`re-imaged "
-"</docs/zero-to-robot/step-3/imaging-your-systemcore>` kadar kodunuzun "
-"çalışmasını engelleyebilir."
-
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:43
 msgid ""
 "When successful, you will see a ``SUCCESS: Deploy was successful!`` message."
 msgstr ""
 "Başarılı olduğunda bir ``SUCCESS: Deploy was successful!`` mesajı "
 "görürsünüz."
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:45
 msgid ""
 "You can watch your robot code's output (and see any problems) with "
 "netconsole by using the Driver Station Log Viewer or `pynetconsole "
@@ -113,15 +93,15 @@ msgstr ""
 "robot koduyla etkileşmek için netconsole'u ve normal WPILib araçlarını "
 "kullanabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:47
 msgid ":doc:`/docs/software/vscode-overview/viewing-console-output`"
 msgstr ":doc:`/docs/software/vscode-overview/viewing-console-output`"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:49
 msgid "**Immediate feedback via Netconsole**"
 msgstr "**Netconsole ile anında geri bildirim**"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:51
 msgid ""
 "When deploying the code to the roboRIO, you can have immediate feedback by "
 "adding the option :guilabel:`--nc`. This will cause the deploy command to "
@@ -131,7 +111,7 @@ msgstr ""
 "bildirim alabilirsiniz. Bu, bir netconsole dinleyicisi başlatarak deploy "
 "komutunun programınızın konsol çıktısını göstermesini sağlar."
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:79
 msgid ""
 "Viewing netconsole output requires the driver station software to be "
 "connected to your robot"
@@ -139,11 +119,11 @@ msgstr ""
 "Netconsole çıktısını görüntülemek için sürücü istasyonu yazılımının "
 "robotunuza bağlı olması gerekir"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:81
 msgid "**Skipping Tests**"
 msgstr "**Testleri Atlama**"
 
-#: ../../wpilib-docs/source/docs/software/python/subcommands/deploy.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:83
 msgid ""
 "In the event that the tests are failing but you want to upload the code "
 "anyway, you can skip them by adding the option :guilabel:`--skip-tests`."

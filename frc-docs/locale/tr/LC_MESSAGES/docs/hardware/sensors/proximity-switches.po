@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -10,9 +10,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,21 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:4
 msgid "Proximity Switches - Hardware"
 msgstr "Yakınlık-Proximity Anahtarları - Donanım"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:6
-msgid ""
-"This section covers proximity switch hardware.  For a guide to using "
-"proximity switches in software, see :ref:`docs/software/hardware-"
-"apis/sensors/digital-inputs-software:Digital Inputs - Software`."
-msgstr ""
-"Bu bölüm yakınlık anahtarı donanımını ele alır. Yakınlık anahtarlarını "
-"yazılımda kullanmaya ilişkin rehber için bkz. :ref:`docs/software/hardware-"
-"apis/sensors/digital-inputs-software:Digital Inputs - Software`."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:8
 msgid ""
 "One of the most common sensing tasks on a robot is detecting when an object "
 "(be it a mechanism, game piece, or field element) is within a certain "
@@ -48,25 +38,11 @@ msgstr ""
 "noktaya belirli bir mesafe içinde olup olmadığını algılamaktır. Bu tür bir "
 "algılama, \"yakınlık anahtarı\" ile gerçekleştirilir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:11
 msgid "Proximity switch operation"
 msgstr "Yakınlık anahtarı çalışması"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:13
-msgid ""
-"Proximity switches are switches - they operate a circuit between an \"open\""
-" state (in which there *is not* connectivity across the circuit) and a "
-"\"closed\" one (in which there *is*).  Thus, proximity switches generate a "
-"digital signal, and accordingly, they are almost always connected to the "
-"roboRIO's :doc:`digital input <digital-inputs-hardware>` ports."
-msgstr ""
-"Yakınlık anahtarları switch-anahtardır - \"açık\" durum (devre boyunca "
-"*bağlantının olmadığı *) ve \"kapalı\" bir (devrede *bağlantı olduğu*) nu "
-"belirtir. Bu nedenle, yakınlık anahtarları dijital bir sinyal üretir ve buna"
-" göre neredeyse her zaman roboRIO'ların:doc:`digital giriş <digital-inputs-"
-"hardware>` bağlantı noktalarına bağlanırlar."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:15
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:15
 msgid ""
 "Proximity switches can be either \"normally-open,\" in which activating the "
 "switch closes the circuit, or \"normally closed,\" in which activating the "
@@ -91,7 +67,7 @@ msgstr ""
 "zarar vermesini önlemek için kullanıldığından, bu durumda mekanizmanın zarar"
 " görme olasılığını azaltır. bir kablo arızası."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:17
 msgid ""
 "The digital inputs on the roboRIO have pull-up resistors that will make the "
 "input be high (1 value) when the switch is open, but when the switch closes "
@@ -101,44 +77,44 @@ msgstr ""
 "yapacak olan çekme dirençlerine sahiptir, ancak anahtar kapandığında, giriş "
 "artık toprağa bağlı olduğundan değer 0'a gider."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:20
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:20
 msgid "Types of Proximity Switches"
 msgstr "Yakınlık Anahtarı Türleri"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:22
 msgid "There are several types of proximity switches that are commonly used:"
 msgstr "Yaygın olarak kullanılan birkaç tür yakınlık anahtarı vardır:"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
 msgid "`Mechanical Proximity Switches (\"limit switches\")`_"
 msgstr "`Mekanik Yakınlık Anahtarları (\"limit anahtarları\")`_"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:25
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:25
 msgid "`Magnetic Proximity Switches`_"
 msgstr "`Manyetik Yakınlık Anahtarları`_"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:26
 msgid "`Inductive Proximity Switches`_"
 msgstr "`Endüktif Yakınlık Anahtarları`_"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:27
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:27
 msgid "`Photoelectric Proximity Switches`_"
 msgstr "`Fotoelektrik Yakınlık Anahtarları`_"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:28
 msgid "`Time-of-flight Proximity Switches`_"
 msgstr "`Uçuş Süresi Yakınlık Anahtarları`_"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:31
 msgid "Mechanical Proximity Switches (\"limit switches\")"
 msgstr "Mekanik Yakınlık Anahtarları (\"limit anahtarları\")"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:33
 msgid ""
 "A normally open limit switch connected to a channel of the roboRIO DIO."
 msgstr "roboRIO DIO'nun bir kanalına bağlı normalde açık bir limit anahtarı."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:36
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:36
 msgid ""
 "Mechanical proximity switches (more commonly known as \"limit switches\") "
 "are probably the most commonly used proximity switches, due to their "
@@ -154,7 +130,7 @@ msgstr ""
 "bir anahtardır. Anahtar, bir nesne anahtar koluna bastırıp anahtarı harekete"
 " geçirdiğinde etkinleşir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:38
 msgid ""
 "Limit switches vary in size, the geometry of the switch-arm, and in the "
 "amount of \"throw\" required to activate the switch.  While limit switches "
@@ -170,26 +146,16 @@ msgstr ""
 "herhangi bir fiziksel nesne tarafından tetiklenebildikleri için son derece "
 "fazla kullanım alanı bulurlar."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:40
-msgid ""
-"See this :ref:`article <docs/software/hardware-apis/sensors/limit-"
-"switch:Programming Limit Switches>` for writing the software for Limit "
-"Switches."
-msgstr ""
-"Limit Anahtarları için yazılım yazmak üzere bu :ref:`article "
-"<docs/software/hardware-apis/sensors/limit-switch:Programming Limit "
-"Switches>` bakın."
-
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:43
 msgid "Magnetic Proximity Switches"
 msgstr "Manyetik Yakınlık Anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:45
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:45
 msgid "A magnetic proximity switch hooked up to a DIO channel of the roboRIO."
 msgstr ""
 "roboRIO'nun bir DIO kanalına bağlanmış manyetik bir yakınlık anahtarı."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:48
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:48
 msgid ""
 "Magnetic proximity switches are activated when a magnet comes within a "
 "certain range of the sensor.  Accordingly, they are \"no-contact\" switches "
@@ -199,7 +165,7 @@ msgstr ""
 "yaklaştığında etkinleşir. Buna göre, \"temassız\" anahtarlardır - algılanan "
 "nesne ile temas gerektirmezler."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:50
 msgid ""
 "There are two major types of magnetic proximity switches - reed switches and"
 " hall-effect sensors.  In a reed switch, the magnetic field causes a pair of"
@@ -219,7 +185,7 @@ msgstr ""
 " from West Coast Products <https://wcproducts.com/products/wcp-sensors>`__ "
 "gösterilmiştir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:52
 msgid ""
 "Magnetic proximity switches may be either \"unipolar,\" \"bipolar,\" or "
 "\"omnipolar.\"  A unipolar switch activates and deactivates depending on the"
@@ -237,7 +203,7 @@ msgstr ""
 "kutbun yakınlığından devre dışı kalır. Omnipolar anahtarlar da her iki "
 "kutbun varlığında etkinleşir ve mıknatıs olmadığında devre dışı kalır."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
 msgid ""
 "While magnetic proximity switches are often more reliable than their "
 "mechanical counterparts, they require the user to mount a magnet on the "
@@ -249,15 +215,15 @@ msgstr ""
 "etmesini gerektirir - bu nedenle, çoğunlukla mekanizma konumunu algılamak "
 "için kullanılırlar."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:57
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:57
 msgid "Inductive Proximity Switches"
 msgstr "Endüktif Yakınlık Anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:59
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:59
 msgid "Example industrial inductive proximity switch."
 msgstr "Örnek endüstriyel endüktif yakınlık anahtarı."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:62
 msgid ""
 "Inductive proximity switches are activated when a conductor of any sort "
 "comes within a certain range of the sensor.  Like magnetic proximity "
@@ -267,7 +233,7 @@ msgstr ""
 " aralığına geldiğinde etkinleşir. Manyetik yakınlık anahtarları gibi, bunlar"
 " \"temassız\" anahtarlardır."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:64
 msgid ""
 "Inductive proximity switches are used for many of the same purposes as "
 "magnetic proximity switches.  Their more-general nature (activating in the "
@@ -279,15 +245,15 @@ msgstr ""
 "mıknatıs yerine herhangi bir iletkenin mevcudiyetinde aktif hale gelmeleri),"
 " uygulamanın doğasına bağlı olarak yardım veya engel teşgil edebilir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:67
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:67
 msgid "Photoelectric Proximity Switches"
 msgstr "Fotoelektrik-Photoelectric Yakınlık Anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:69
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:69
 msgid "Connecting a photoelectric proximity switch to a DIO port."
 msgstr "Fotoelektrik bir yakınlık anahtarını bir DIO portuna bağlama."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:72
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:72
 msgid ""
 "Photoelectric proximity switches are another type of no-contact proximity "
 "switch in widespread use in FRC.  Photoelectric proximity switches contain a"
@@ -305,7 +271,7 @@ msgstr ""
 " <https://www.electrodragon.com/product/infraredir-obstacle-avoidance-"
 "sensor-moduleadjust-distance/>`__'dür."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:74
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:74
 msgid ""
 "Since photoelectric proximity switches rely on measuring the amount of "
 "reflected light, they are often inconsistent in their triggering range "
@@ -323,7 +289,7 @@ msgstr ""
 "temassız anahtar türlerine göre daha çeşitli nesneleri algılayabildikleri "
 "için son derece çok yönlüdür."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:76
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:76
 msgid ""
 "Photoelectric sensors are also often used in a \"beam break\" configuration,"
 " in which the emitter is separate from the sensor.  These typically activate"
@@ -337,7 +303,7 @@ msgstr ""
 "Aşağıda `beam break sensor with an IR LED transmitter and IR receiver "
 "<https://www.adafruit.com/product/2167>`__ gösterilmiştir."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:78
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:78
 msgid ""
 "Connecting a beam break receiver and transmitter each to one DIO channel on "
 "the roboRIO."
@@ -345,15 +311,15 @@ msgstr ""
 "Bir ışın kesme alıcısını ve vericisini her biri roboRIO'daki bir DIO "
 "kanalına bağlama."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:82
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:82
 msgid "Time-of-flight Proximity Switches"
 msgstr "Uçuş Süresi -Time-of-flight Yakınlık Anahtarları"
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:84
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:84
 msgid "VL53L0X time of flight sensor hooked up to the I2C port."
 msgstr "I2C portuna bağlanmış VL53L0X uçuş süresi sensörü."
 
-#: ../../wpilib-docs/source/docs/hardware/sensors/proximity-switches.rst:87
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:87
 msgid ""
 "Time-of-flight Proximity Switches are newer to the market and are not "
 "commonly found in FRC. They use a concentrated light source, such as a small"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,25 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:4
 msgid "Accelerometers - Software"
 msgstr "İvmeölçerler ve Yazılım"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:6
-msgid ""
-"This section covers accelerometers in software.  For a hardware guide to "
-"accelerometers, see :ref:`docs/hardware/sensors/accelerometers-"
-"hardware:Accelerometers - Hardware`."
-msgstr ""
-"Bu bölüm yazılımdaki ivmeölçerleri kapsar. İvmeölçerlerle ilgili bir donanım"
-" kılavuzu için bkz. :ref:`docs/hardware/sensors/accelerometers-"
-"hardware:Accelerometers - Hardware`."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:8
 msgid "An accelerometer is a device that measures acceleration."
 msgstr "İvmeölçer, ivme ölçen bir cihazdır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:10
 msgid ""
 "Accelerometers generally come in two types: single-axis and 3-axis.  A "
 "single-axis accelerometer measures acceleration along one spatial dimension;"
@@ -51,7 +41,7 @@ msgstr ""
 "ivmeölçer, tek bir uzaysal boyut boyunca ivmeyi ölçer; 3 eksenli ivmeölçer, "
 "aynı anda üç uzamsal boyut boyunca ivmeyi ölçer."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:12
 msgid ""
 "WPILib supports single-axis accelerometers through the "
 "`AnalogAccelerometer`_ class."
@@ -59,7 +49,7 @@ msgstr ""
 "WPILib, `AnalogAccelerometer`_ sınıfı aracılığıyla tek eksenli ivmeölçerleri"
 " destekler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:14
 msgid ""
 "Three-axis accelerometers often require more complicated communications "
 "protocols (such as CAN or I2C) in order to send multi-dimensional data.  "
@@ -69,15 +59,15 @@ msgstr ""
 "karmaşık iletişim protokolleri (CAN veya I2C gibi) gerektirir. WPILib "
 "aşağıdaki 3 eksenli ivmeölçerleri yerel olarak destekler:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:16
 msgid "`ADXL345_I2C`_"
 msgstr "`ADXL345_I2C`_"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:20
 msgid "AnalogAccelerometer"
 msgstr "AnalogAccelerometer"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:34
 msgid ""
 "If users have a 3-axis analog accelerometer, they can use three instances of"
 " this class, one for each axis."
@@ -85,15 +75,15 @@ msgstr ""
 "Kullanıcıların 3 eksenli bir analog ivmeölçere sahipse, her eksen için bir "
 "tane olmak üzere bu sınıfın üç örneğini kullanabilmektedirler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:37
 msgid "ADXL345_I2C"
 msgstr "ADXL345_I2C"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:52
 msgid "BuiltInAccelerometer"
 msgstr "BuiltInAccelerometer"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:54
 msgid ""
 "Systemcore does not support the roboRIO's BuiltInAccelerometer class. Use "
 "the OnboardIMU class."
@@ -101,15 +91,15 @@ msgstr ""
 "Systemcore, roboRIO'nun BuiltInAccelerometer sınıfını desteklemez. "
 "OnboardIMU sınıfını kullanın."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:81
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:84
 msgid "Third-party accelerometers"
 msgstr "Üçüncü taraf ivmeölçerleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:86
 msgid ""
 "While WPILib provides native support for a number of accelerometers that are"
 " available in the kit of parts or through FIRST Choice, there are a few "
@@ -125,11 +115,11 @@ msgstr ""
 "üretici kütüphaneleri aracılığıyla kontrol edilir, ancak basit bir analog "
 "çıkışa sahiplerse `AnalogAccelerometer`_ sınıfıyla kullanılabilirler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:89
 msgid "Using accelerometers in code"
 msgstr "İvmeölçerin kodda kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:91
 msgid ""
 "Accelerometers, as their name suggests, measure acceleration.  Precise "
 "accelerometers can be used to determine position through double-integration "
@@ -144,7 +134,7 @@ msgstr ""
 "belirlemek için kullanılabilir. Ancak, FRC'de kullanım için mevcut olan "
 "ivmeölçerler, bu şekilde kullanılabilecek kalitenin çok altındadır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:93
 msgid ""
 "It is recommended to use accelerometers in FRC\\ |reg| for any application "
 "which needs a rough measurement of the current acceleration.  This can "
@@ -160,7 +150,7 @@ msgstr ""
 "engebeli bir zeminden ne zaman geçtiğini belirlemek için de "
 "kullanılabilirler (FIRST Stronghold'daki savunmaları aşmak gibi)."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:95
 msgid ""
 "For detecting collisions, it is often more robust to measure the jerk than "
 "the acceleration.  The jerk is the derivative (or rate of change) of "

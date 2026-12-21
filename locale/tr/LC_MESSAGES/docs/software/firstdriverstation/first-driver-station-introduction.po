@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:45+0000\n"
 "PO-Revision-Date: 2026-09-20 04:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:4
 msgid "FIRST Driver Station Introduction"
 msgstr "FIRST Driver Station'a Giriş"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:6
 msgid ""
 "This article describes the use and features of the FIRST\\ |reg| Driver "
 "Station."
@@ -34,23 +34,15 @@ msgstr ""
 "Bu makale FIRST\\ |reg| Driver Station'ın kullanımını ve özelliklerini "
 "anlatmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:8
-msgid ""
-"For information on installing the Driver Station software see "
-":doc:`/docs/zero-to-robot/step-2/first-driver-station-installation`."
-msgstr ""
-"Driver Station yazılımının kurulumu hakkında bilgi için bkz. "
-":doc:`/docs/zero-to-robot/step-2/first-driver-station-installation`."
-
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:9
 msgid "Starting the FIRST Driver Station"
 msgstr "FIRST Driver Station'ı Başlatma"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:11
 msgid "This is the FIRST Driver Station icon."
 msgstr "Bu, FIRST Driver Station simgesidir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:14
 msgid ""
 "The FIRST Driver Station can be launched by double-clicking the icon on the "
 "Desktop or by selecting Start->All Apps->FIRST Driver Station."
@@ -58,7 +50,7 @@ msgstr ""
 "FIRST Driver Station, Masaüstündeki simgeye çift tıklanarak veya Start->All "
 "Apps->FIRST Driver Station seçilerek başlatılabilir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:16
 msgid ""
 "At startup, the FIRST Driver Station will prompt to press Spacebar to test "
 "the E-Stop functionality. This is a safety feature to ensure that the E-Stop"
@@ -76,7 +68,7 @@ msgstr ""
 "<https://github.com/wpilibsuite/FirstDriverStation-Public/issues>`__ "
 "bildirin."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:18
 msgid ""
 "By default the FIRST Driver Station does not launch a dashboard, but it can "
 "be configured on the :ref:`docs/software/firstdriverstation/first-driver-"
@@ -87,11 +79,11 @@ msgstr ""
 "introduction:Settings Tab` üzerinden bir dashboard başlatacak şekilde "
 "yapılandırılabilir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:21
 msgid "Driver Station Key Shortcuts"
 msgstr "Driver Station Tuş Kısayolları"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:23
 msgid ""
 ":kbd:`Spacebar` - E-Stops the robot. This only will take effect if the robot"
 " is enabled."
@@ -99,7 +91,7 @@ msgstr ""
 ":kbd:`Spacebar` - Robotu acil durdurur (E-Stop). Yalnızca robot etkinse "
 "geçerli olur."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:24
 msgid ""
 ":kbd:`[` + :kbd:`]` + :kbd:`\\\\` - Enable the robot (the 3 keys above Enter"
 " on most keyboards). In match mode, this will start the match."
@@ -107,7 +99,7 @@ msgstr ""
 ":kbd:`[` + :kbd:`]` + :kbd:`\\\\` - Robotu etkinleştirir (çoğu klavyede "
 "Enter'ın üstündeki 3 tuş). Maç modunda bu, maçı başlatır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:25
 msgid ""
 ":kbd:`Enter` - Disable the Robot. If in match mode, will stop the match. "
 "Otherwise will just disable the robot."
@@ -115,11 +107,11 @@ msgstr ""
 ":kbd:`Enter` - Robotu devre dışı bırakır. Maç modundaysa maçı durdurur. Aksi"
 " hâlde yalnızca robotu devre dışı bırakır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:26
 msgid ":kbd:`Space` - Emergency Stop the robot."
 msgstr ":kbd:`Space` - Robotu acil durdurur (Emergency Stop)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:27
 msgid ""
 ":kbd:`Backspace` - A-Stops the robot. In match mode, this will disable the "
 "robot for the rest of autonomous. In auto mode, this will disable the robot."
@@ -128,7 +120,7 @@ msgstr ""
 "otonomun geri kalanı boyunca devre dışı bırakır. Otonom modda robotu devre "
 "dışı bırakır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:28
 msgid ""
 ":kbd:`Left_Control` - Will refresh the currently connected joystick lists. "
 "Newly connected joysticks are not enumerated unless the robot is disabled or"
@@ -145,12 +137,12 @@ msgstr ""
 "istemeyiz. Bu kısayol, DS'nin herhangi bir ekranında yeniden listelemeyi "
 "zorlamanızı sağlar. Gamepad ekranındaysanız listeleme her zaman yapılır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:29
 msgid ":kbd:`Esc` + :kbd:`I` - When held for 1 second, will reset an E-Stop."
 msgstr ""
 ":kbd:`Esc` + :kbd:`I` - 1 saniye basılı tutulduğunda E-Stop'u sıfırlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:31
 msgid ""
 "Space bar will E-Stop the robot regardless of if the Driver Station window "
 "has focus or not"
@@ -158,7 +150,7 @@ msgstr ""
 "Boşluk tuşu, Driver Station penceresi odakta olsun ya da olmasın robotu "
 "E-Stop yapar"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:33
 msgid ""
 "When connected to :term:`FMS` in a match, teams must press the Team Station "
 "E-Stop button to emergency stop their robot as the DS enable/disable and "
@@ -168,15 +160,15 @@ msgstr ""
 " E-Stop klavye kısayolları yok sayıldığından, takımlar robotlarını acil "
 "durdurmak için Takım İstasyonu E-Stop düğmesine basmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:36
 msgid "Setting Up the Driver Station"
 msgstr "Driver Station'ı Kurma"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:38
 msgid "The team number box on the settings (gear) tab."
 msgstr "Ayarlar (dişli) sekmesindeki takım numarası kutusu."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:41
 msgid ""
 "The DS should be set to your team number in order to connect to your robot. "
 "In order to do this click the Settings tab then enter your team number in "
@@ -187,7 +179,7 @@ msgstr ""
 " Settings sekmesine tıklayın ve takım numarası kutusuna takım numaranızı "
 "girin. Ayarın etkinleşmesi için Enter'a basın veya kutunun dışına tıklayın."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:43
 msgid ""
 "PCs will typically have the correct network settings for the DS to connect "
 "to the robot already, but if not, make sure your Network adapter is set to "
@@ -197,16 +189,16 @@ msgstr ""
 " zaten doğrudur; değilse ağ adaptörünüzün :term:`DHCP` olarak "
 "ayarlandığından emin olun."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:46
 msgid "Status Pane"
 msgstr "Status Bölmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:48
 msgid ""
 "This is the pane in the center of the Driver station that is always visible."
 msgstr "Bu, Driver Station'ın ortasında her zaman görünen paneldir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:51
 msgid ""
 "The Status Pane of the Driver Station is located in the center of the "
 "display and is always visible regardless of the tab selected. It displays a "
@@ -216,21 +208,21 @@ msgstr ""
 "sekmeden bağımsız olarak her zaman görülebilir. DS ve robotun durumu "
 "hakkında bir dizi kritik bilgi görüntüler:"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:53
 msgid "Status Indicators"
 msgstr "Durum Göstergeleri"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:55
 msgid "The \"FMS\" indicates whether or not the DS is communicating with the FMS"
 msgstr "\"FMS\" göstergesi, DS'nin FMS ile iletişim kurup kurmadığını gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:56
 msgid "The \"DS\" indicates whether the team number is set in the DS"
 msgstr ""
 "\"DS\" göstergesi, DS'de takım numarasının ayarlanıp ayarlanmadığını "
 "gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:57
 msgid ""
 "The \"Radio Ping\" indicates whether or not the DS is communicating with the"
 " robot radio."
@@ -238,7 +230,7 @@ msgstr ""
 "\"Radio Ping\" göstergesi, DS'nin robot telsiziyle iletişim kurup "
 "kurmadığını gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:58
 msgid ""
 "The \"Robot Ping\" indicates whether or not the DS is communicating with the"
 " robot"
@@ -246,7 +238,7 @@ msgstr ""
 "\"Robot Ping\" göstergesi, DS'nin robotla iletişim kurup kurmadığını "
 "gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:59
 msgid ""
 "The \"Connection Status (UDP/TCP)\" indicates whether the DS is currently "
 "communicatingwith the MRC Communications Task on the Systemcore (it is split"
@@ -256,7 +248,7 @@ msgstr ""
 "üzerindeki MRC Communications Task ile iletişim kurup kurmadığını gösterir "
 "(TCP ve UDP iletişimi için ikiye bölünmüştür)"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:60
 msgid ""
 "The \"Robot Code (Started/Running)\" indicator shows whether the team Robot "
 "Code is currently running (determined by whether or not the Driver Station "
@@ -266,7 +258,7 @@ msgstr ""
 "çalışıp çalışmadığını gösterir (robot kodundaki Driver Station görevinin akü"
 " voltajını güncelleyip güncellemediğine göre belirlenir)"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:61
 msgid ""
 "The \"Gamepad Connection Status\" indicator shows if at least one gamepad is"
 " plugged in and recognized by the DS"
@@ -274,7 +266,7 @@ msgstr ""
 "\"Gamepad Connection Status\" göstergesi, en az bir gamepad'in takılı olup "
 "DS tarafından tanınıp tanınmadığını gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:63
 msgid ""
 "Battery Voltage - If the DS is connected and communicating with the robot, "
 "this displays current battery voltage"
@@ -282,7 +274,7 @@ msgstr ""
 "Akü Voltajı - DS robota bağlı ve robotla iletişim hâlindeyse, mevcut akü "
 "voltajını gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:64
 msgid ""
 "Status String - The Status String provides an overall status message "
 "indicating the state of the robot. Some examples are \"No Robot "
@@ -295,15 +287,15 @@ msgstr ""
 "\"Emergency Stopped\" ve \"TeleOperated Enabled\". Systemcore'da voltaj "
 "düşmesi (brownout) tetiklendiğinde burada \"Voltage Brownout\" görüntülenir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:67
 msgid "Operation Tab"
 msgstr "Operation Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:69
 msgid "This is the first tab from the top on the left hand side."
 msgstr "Bu, sol taraftaki yukarıdan ilk sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:72
 msgid ""
 "The Control Tab is used to control the mode of the robot and provide "
 "additional key status indicators while the robot is running."
@@ -311,7 +303,7 @@ msgstr ""
 "Control (Kontrol) sekmesi, robotun modunu kontrol etmek ve robot çalışırken "
 "ek önemli durum göstergeleri sağlamak için kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:74
 msgid ""
 "OpMode (operational mode) - This section allows you to select an existing Op"
 " Mode to run during a specific match period."
@@ -319,11 +311,11 @@ msgstr ""
 "OpMode (çalışma modu) - Bu bölüm, belirli bir maç periyodunda çalıştırılacak"
 " mevcut bir Op Mode'u seçmenizi sağlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:75
 msgid "Robot Mode - This section controls the Robot Mode."
 msgstr "Robot Modu - Bu bölüm robot modunu kontrol eder."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:77
 msgid ""
 "Teleoperated Mode causes the robot to run the code in the Teleoperated "
 "portion of the match."
@@ -331,7 +323,7 @@ msgstr ""
 "Teleoperated (Teleop) modu, robotun maçın teleop bölümüne ait kodu "
 "çalıştırmasını sağlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:78
 msgid ""
 "Autonomous Mode causes the robot to run the code in the Autonomous portion "
 "of the match."
@@ -339,7 +331,7 @@ msgstr ""
 "Autonomous (Otonom) modu, robotun maçın otonom bölümüne ait kodu "
 "çalıştırmasını sağlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:79
 msgid ""
 "Utility Mode is an additional mode where code that doesn't run in a regular "
 "match can be tested."
@@ -347,7 +339,7 @@ msgstr ""
 "Utility modu, normal bir maçta çalışmayan kodun test edilebildiği ek bir "
 "moddur."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:80
 msgid ""
 "Match Mode (formerly called Practice Mode) causes the robot to cycle through"
 " the same transitions as an FRC match after the Enable button is pressed "
@@ -362,7 +354,7 @@ msgstr ""
 " A-Stop sonrasında teleop'un başlangıcı) belirtmek için arka planı turuncu "
 "yanıp söndürür."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:82
 msgid ""
 "Elapsed Time & Team Station - Indicates the amount of time the robot has "
 "been enabled, and when not connected to FMS, sets the team station to "
@@ -372,7 +364,7 @@ msgstr ""
 "gösterir ve FMS'e bağlı değilken robota iletilecek takım istasyonunu "
 "ayarlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:83
 msgid ""
 "Enable/Disable - These controls enable and disable the robot. See also "
 ":ref:`docs/software/firstdriverstation/first-driver-station-"
@@ -382,7 +374,7 @@ msgstr ""
 "Ayrıca bkz. :ref:`docs/software/firstdriverstation/first-driver-station-"
 "introduction:Driver Station Key Shortcuts`."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:85
 msgid ""
 "When connected to the Field Management System the team station control in "
 "Section 3 will be greyed out."
@@ -390,21 +382,21 @@ msgstr ""
 "Saha Yönetim Sistemine (Field Management System) bağlıyken 3. bölümdeki "
 "takım istasyonu kontrolü gri (devre dışı) görünür."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:88
 msgid "Gamepad Tab"
 msgstr "Gamepad Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:90
 msgid "This is the second tab from the top on the left hand side."
 msgstr "Bu, sol taraftaki yukarıdan ikinci sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:93
 msgid ""
 "The Gamepad Tab includes information about all of the Gamepads connected to "
 "the DS."
 msgstr "Gamepad sekmesi, DS'ye bağlı tüm gamepad'ler hakkında bilgi içerir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:95
 msgid ""
 "Connected Devices - Shows the list of connected Gamepads/devices, there is "
 "an option to lock a device to a specific slot. The DS will save the slot "
@@ -416,7 +408,7 @@ msgstr ""
 "sonraki bağlantılarda kullanır (gamepad **benzersiz şekilde "
 "tanımlanamıyorsa** bu güvenilir olmayabilir)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:96
 msgid ""
 "Gamepad Mapping - Built-in button mappings for common controllers using `SDL"
 " <https://www.libsdl.org/>`__."
@@ -424,17 +416,17 @@ msgstr ""
 "Gamepad Eşleme - `SDL <https://www.libsdl.org/>`__ kullanılarak yaygın "
 "kumandalar için yerleşik düğme eşlemeleri."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:99
 msgid "Re-Arranging and Locking Devices"
 msgstr "Cihazları Yeniden Düzenleme ve Kilitleme"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:101
 msgid "USB Order box where you can click and drag to rearrange the joysticks."
 msgstr ""
 "Joystickleri yeniden sıralamak için tıklayıp sürükleyebileceğiniz USB Sırası"
 " kutusu."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:104
 msgid ""
 "The Driver Station has the capability of \"locking\" a USB device into a "
 "specific slot. This is done automatically if the device is dragged to a new "
@@ -452,7 +444,7 @@ msgstr ""
 "kutusunun işareti kaldırılarak cihazların kilidi açılabilir (ve bağlı "
 "olmayan cihazlar kaldırılabilir)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:106
 msgid ""
 "If you have two or more of the same device, they should maintain their "
 "position as long as all devices remain plugged into the computer in the same"
@@ -472,22 +464,22 @@ msgstr ""
 "diğerlerinin konumu değişebilir; tüm cihazlar yeniden bağlandığında doğru "
 "kilitli yuvalarına dönmeleri gerekir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:109
 msgid "Settings Tab"
 msgstr "Settings Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:113
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:131
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:143
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:154
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:129
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:141
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:168
 msgid ""
 "This is the third tab from the top on the left hand side, indicated by a "
 "gear icon."
 msgstr ""
 "Bu, sol taraftaki yukarıdan üçüncü sekmedir ve dişli simgesiyle gösterilir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:114
 msgid ""
 "The Setup Tab contains a number of buttons teams can use to control the "
 "operation of the Driver Station:"
@@ -495,7 +487,7 @@ msgstr ""
 "Setup Sekmesi, ekiplerin Driver Station'ın çalışmasını kontrol etmek için "
 "kullanabileceği bir dizi düğme içerir:"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:116
 msgid ""
 ":guilabel:`Team Number` - Should contain your FRC Team Number. This controls"
 " the mDNS name that the DS expects the robot to be at."
@@ -503,7 +495,7 @@ msgstr ""
 ":guilabel:`Team Number` - FRC takım numaranızı içermelidir. Bu, DS'nin "
 "robotu bulmayı beklediği mDNS adını belirler."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:117
 msgid ""
 ":guilabel:`Window Mode` - Controls how the DS window is displayed, either "
 "Windowed (floating window) or Docked (attached to the screen edge)."
@@ -511,7 +503,7 @@ msgstr ""
 ":guilabel:`Window Mode` - DS penceresinin nasıl görüntüleneceğini belirler: "
 "Windowed (yüzen pencere) veya Docked (ekran kenarına sabit)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:118
 msgid ""
 ":guilabel:`Game Data` - This box can be used for at home testing of the Game"
 " Data API. Text entered into this box will appear in the Game Data API on "
@@ -523,7 +515,7 @@ msgstr ""
 "API'sinde görünür. FMS'e bağlıyken bu veri saha tarafından otomatik olarak "
 "doldurulur."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:119
 msgid ""
 ":guilabel:`Team Number Required` - When true, the DS requires a team number "
 "to be set before it will attempt to connect to the robot."
@@ -531,7 +523,7 @@ msgstr ""
 ":guilabel:`Team Number Required` - Etkinken DS, robota bağlanmayı denemeden "
 "önce bir takım numarası girilmesini zorunlu kılar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:120
 msgid ""
 ":guilabel:`Allow Joysticks in Auto` - When true, joystick input from the "
 "driver station is forwarded to the robot during the autonomous period."
@@ -539,7 +531,7 @@ msgstr ""
 ":guilabel:`Allow Joysticks in Auto` - Etkinken sürücü istasyonundan gelen "
 "joystick girdisi otonom periyot boyunca robota iletilir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:123
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:121
 msgid ""
 ":guilabel:`Enable Gamepad Slot Shortcuts` - When true, the DS allows the use"
 " of gamepad shortcuts to select gamepad slots. Holding Start + a Dpad "
@@ -551,23 +543,23 @@ msgstr ""
 "Dpad yönünü birkaç saniye basılı tutmak ilgili gamepad yuvasını seçer. Dpad "
 "yönleri şu yuvalara karşılık gelir:"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:125
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:123
 msgid "Up = Slot 0"
 msgstr "Yukarı = Yuva 0"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:124
 msgid "Right = Slot 1"
 msgstr "Sağ = Yuva 1"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:125
 msgid "Down = Slot 2"
 msgstr "Aşağı = Yuva 2"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:126
 msgid "Left = Slot 3"
 msgstr "Sol = Yuva 3"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:129
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:127
 msgid ""
 ":guilabel:`Use WiFi Static Address` - When true, the DS uses a static IP "
 "address for the WiFi interface when connecting to the robot, when unchecked,"
@@ -577,7 +569,7 @@ msgstr ""
 "arayüzü için statik bir IP adresi kullanır; işaretli değilken varsayılan ağ "
 "yapılandırmasını kullanır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:133
 msgid ""
 "Match Information - This section allows you to set the match information for"
 " the current match. When connected to FMS, this information will be "
@@ -586,17 +578,17 @@ msgstr ""
 "Maç Bilgileri - Bu bölüm, mevcut maçın bilgilerini ayarlamanızı sağlar. "
 "FMS'e bağlıyken bu bilgiler otomatik olarak doldurulur."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:135
 msgid ""
 ":guilabel:`Event Name` - The name of the event, e.g. \"FRC 2024 Week 1 "
 "Event\""
 msgstr ":guilabel:`Event Name` - Etkinliğin adı, ör. \"FRC 2024 Week 1 Event\""
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:138
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:136
 msgid ":guilabel:`Match Number` - The number of the match, e.g. \"1\", \"2\", \"3\","
 msgstr ":guilabel:`Match Number` - Maçın numarası, ör. \"1\", \"2\", \"3\","
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:139
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:137
 msgid ""
 ":guilabel:`Match Type` - The type of match, e.g. \"Practice\", "
 "\"Qualification\", \"Elimination\", or \"Test\" for at home testing."
@@ -604,13 +596,13 @@ msgstr ""
 ":guilabel:`Match Type` - Maçın türü, ör. \"Practice\", \"Qualification\", "
 "\"Elimination\" veya evde test için \"Test\"."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:141
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:139
 msgid ""
 ":guilabel:`Sound Volume` - The volume of the DS sounds, from 0 to 100%."
 msgstr ""
 ":guilabel:`Sound Volume` - DS seslerinin %0 ile %100 arasındaki ses düzeyi."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:144
 msgid ""
 ":guilabel:`Restart Robot Code` - This button attempts to restart the code "
 "running on the robot (but not restart the OS)."
@@ -618,7 +610,7 @@ msgstr ""
 ":guilabel:`Restart Robot Code` - Bu düğme robotta çalışan kodu yeniden "
 "başlatmayı dener (işletim sistemini yeniden başlatmaz)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:147
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:145
 msgid ""
 ":guilabel:`Stop Robot Code` - This button attempts to stop the code running "
 "on the robot (but not restart the OS)."
@@ -626,7 +618,7 @@ msgstr ""
 ":guilabel:`Stop Robot Code` - Bu düğme robotta çalışan kodu durdurmayı dener"
 " (işletim sistemini yeniden başlatmaz)."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:146
 msgid ""
 ":guilabel:`Reboot Robot` - This button attempts to perform a remote reboot "
 "of the Systemcore (after clicking through a confirmation dialog)."
@@ -634,17 +626,17 @@ msgstr ""
 ":guilabel:`Reboot Robot` - Bu düğme, bir onay penceresinden geçildikten "
 "sonra Systemcore'u uzaktan yeniden başlatmayı dener."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:149
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:147
 msgid ":guilabel:`Reset Times To FTC` - This button resets the times to FTC."
 msgstr ""
 ":guilabel:`Reset Times To FTC` - Bu düğme süreleri FTC değerlerine sıfırlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:148
 msgid ":guilabel:`Reset Times To FRC` - This button resets the times to FRC."
 msgstr ""
 ":guilabel:`Reset Times To FRC` - Bu düğme süreleri FRC değerlerine sıfırlar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:151
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:149
 msgid ""
 ":guilabel:`About FIRST Driver Station` - This button launches a window with "
 "information about the DS."
@@ -652,7 +644,7 @@ msgstr ""
 ":guilabel:`About FIRST Driver Station` - Bu düğme DS hakkında bilgi içeren "
 "bir pencere açar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:150
 msgid ""
 ":guilabel:`Keyboard Shortcuts` - This button launches a window with "
 "information about the DS keyboard shortcuts."
@@ -660,7 +652,7 @@ msgstr ""
 ":guilabel:`Keyboard Shortcuts` - Bu düğme DS klavye kısayolları hakkında "
 "bilgi içeren bir pencere açar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:155
 msgid ""
 ":guilabel:`Automatically Enable Teleop In Match Mode` - When true, match "
 "mode disables the robot at the end of autonomous for :guilabel:`Tele Delay` "
@@ -674,7 +666,7 @@ msgstr ""
 "dışıyken robot, otonomun sonunda enable düğmesine basılana kadar devre dışı "
 "kalır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:156
 msgid ""
 ":guilabel:`Disable Auto When Timer Ends` - When true, the robot will "
 "automatically disable at the end of autonomous. When false, the robot will "
@@ -684,11 +676,11 @@ msgstr ""
 "otomatik olarak devre dışı kalır. Devre dışıyken robot, otonomun sonunda "
 "enable düğmesine basılana kadar etkin kalır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:157
 msgid "Match Mode Timing - Set the duration of each match period."
 msgstr "Maç Modu Zamanlaması - Her maç periyodunun süresini ayarlayın."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:159
 msgid ""
 ":guilabel:`Start Delay` - The delay before the match starts after the enable"
 " button is  pressed."
@@ -696,11 +688,11 @@ msgstr ""
 ":guilabel:`Start Delay` - Enable düğmesine basıldıktan sonra maç başlamadan "
 "önceki bekleme süresi."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:162
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:160
 msgid ":guilabel:`Auto Time` - The duration of the autonomous period"
 msgstr ":guilabel:`Auto Time` - Otonom periyodun süresi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:161
 msgid ""
 ":guilabel:`Tele Delay` - The delay before the teleop period starts after the"
 " autonomous  period ends."
@@ -708,15 +700,15 @@ msgstr ""
 ":guilabel:`Tele Delay` - Otonom periyot bittikten sonra teleop periyodu "
 "başlamadan önceki bekleme süresi."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:162
 msgid ":guilabel:`Tele Time` - The duration of the teleop period"
 msgstr ":guilabel:`Tele Time` - Teleop periyodunun süresi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:166
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:164
 msgid ":guilabel:`Display Font Size` - The size of the font used in the DS"
 msgstr ":guilabel:`Display Font Size` - DS'de kullanılan yazı tipinin boyutu"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:167
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:165
 msgid ""
 ":guilabel:`Console Font Size` - The size of the font used in the DS console "
 "points."
@@ -724,14 +716,14 @@ msgstr ""
 ":guilabel:`Console Font Size` - DS konsolunda kullanılan yazı tipinin punto "
 "cinsinden boyutu."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:168
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:166
 msgid ""
 ":guilabel:`Alerts Font Size` - The size of the font used in the DS alerts"
 msgstr ""
 ":guilabel:`Alerts Font Size` - DS uyarılarında kullanılan yazı tipinin "
 "boyutu"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:173
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:171
 msgid ""
 ":guilabel:`Dashboard` - The dashboard application to launch alongside the "
 "DS, defaults to none."
@@ -739,7 +731,7 @@ msgstr ""
 ":guilabel:`Dashboard` - DS ile birlikte başlatılacak dashboard uygulaması; "
 "varsayılan olarak hiçbiri."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:172
 msgid ""
 ":guilabel:`Show Debug Graph` - When true, the debug graph is visible on the "
 "Graph tab, showing debug info like loop times."
@@ -747,7 +739,7 @@ msgstr ""
 ":guilabel:`Show Debug Graph` - Etkinken Graph sekmesinde döngü süreleri gibi"
 " hata ayıklama bilgilerini gösteren hata ayıklama grafiği görünür."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:175
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:173
 msgid ""
 ":guilabel:`Open Log Viewer In Browser` - Opens AdvantageScope Lite in a "
 "browser tab."
@@ -755,14 +747,14 @@ msgstr ""
 ":guilabel:`Open Log Viewer In Browser` - AdvantageScope Lite'ı bir tarayıcı "
 "sekmesinde açar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:174
 msgid ""
 ":guilabel:`Open Logs Folder` - Opens the folder where the DS logs are "
 "stored."
 msgstr ""
 ":guilabel:`Open Logs Folder` - DS günlüklerinin saklandığı klasörü açar."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:178
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:176
 msgid ""
 "Addtionally, a link to the Driver Station web server and the API key needed "
 "for interacting with the DS web server are displayed in this section."
@@ -770,19 +762,19 @@ msgstr ""
 "Ayrıca bu bölümde Driver Station web sunucusunun bağlantısı ve DS web "
 "sunucusuyla etkileşim için gereken API anahtarı da görüntülenir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:179
 msgid "Reporting Tab"
 msgstr "Raporlama Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:183
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:181
 msgid "This is the forth tab from the top on the left hand side."
 msgstr "Bu, sol taraftaki yukarıdan dördüncü sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:186
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:184
 msgid "Versions - Shows versions of Drive Station, WPI, and Systemcore"
 msgstr "Sürümler - Driver Station, WPI ve Systemcore sürümlerini gösterir"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:185
 msgid ""
 "Additional reporting information - Displays information about CAN devices "
 "and DS resources."
@@ -790,27 +782,27 @@ msgstr ""
 "Ek raporlama bilgileri - CAN cihazları ve DS kaynakları hakkında bilgi "
 "gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:188
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:186
 msgid ""
 ":guilabel:`Renew DHCP Lease` - Renews DHCP lease and gets a new IP address."
 msgstr ""
 ":guilabel:`Renew DHCP Lease` - DHCP kirasını yeniler ve yeni bir IP adresi "
 "alır."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:189
 msgid "Graph Tab"
 msgstr "Grafik Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:193
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:191
 msgid "This is the first tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan ilk sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:196
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:209
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:196
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:194
 msgid ""
 "Update screenshot to show graph tab in FIRST Driver Station in Alpha 7 or "
 "later"
@@ -818,7 +810,7 @@ msgstr ""
 "Ekran görüntüsünü Alpha 7 veya sonraki FIRST Driver Station'daki grafik "
 "sekmesini gösterecek şekilde güncelle"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:196
 msgid ""
 "The Graph tab plots and displays advanced indicators of robot status to help"
 " teams diagnose robot issues:"
@@ -826,31 +818,31 @@ msgstr ""
 "Graph sekmesi, takımların robot sorunlarını teşhis etmesine yardımcı olmak "
 "için robot durumuna ait gelişmiş göstergeleri çizer ve gösterir:"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:200
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:198
 msgid "The yellow line displays battery voltage."
 msgstr "Sarı çizgi akü voltajını gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:199
 msgid "The orange line displays lost packets."
 msgstr "Turuncu çizgi kaybolan paketleri gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:202
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:200
 msgid "The green line displays a graph of the ping."
 msgstr "Yeşil çizgi ping grafiğini gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:201
 msgid "The red line displays a graph of the CPU."
 msgstr "Kırmızı çizgi CPU grafiğini gösterir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:204
 msgid "Logs Tab"
 msgstr "Logs Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:208
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:206
 msgid "This is the second tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan ikinci sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:209
 msgid ""
 "Update screenshot to show logs tab in FIRST Driver Station in Alpha 7 or "
 "later"
@@ -858,7 +850,7 @@ msgstr ""
 "Ekran görüntüsünü Alpha 7 veya sonraki FIRST Driver Station'daki günlükler "
 "sekmesini gösterecek şekilde güncelle"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:211
 msgid ""
 "The Logs tab displays diagnostic messages from the DS, WPILib, User Code, "
 "and/or the Systemcore. See :doc:`/docs/software/vscode-overview/viewing-"
@@ -868,15 +860,15 @@ msgstr ""
 "tanılama mesajlarını gösterir. Robot konsolu hakkında daha fazla bilgi için "
 "bkz. :doc:`/docs/software/vscode-overview/viewing-console-output`."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:214
 msgid "Display and Alerts Tab"
 msgstr "Ekran ve Uyarılar Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:218
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:216
 msgid "This is the third tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan üçüncü sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:223
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:221
 msgid ""
 "On both the Display and Alert windows, you can press the pop-out button to "
 "open the window in a separate window."
@@ -884,19 +876,19 @@ msgstr ""
 "Hem Display hem de Alert pencerelerinde, pencereyi ayrı bir pencerede açmak "
 "için açılır pencere (pop-out) düğmesine basabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:225
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:223
 msgid "This is the alerts window popped out into a separate window."
 msgstr "Bu, ayrı bir pencerede açılmış uyarılar penceresidir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:227
 msgid "Camera Tab"
 msgstr "Kamera Sekmesi"
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:229
 msgid "This is the fourth tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan dördüncü sekmedir."
 
-#: ../../wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:234
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:232
 msgid ""
 "The Camera tab displays camera images from cameras connected to the robot. "
 "Select the camera and choose :guilabel:`View Camera` to view the camera "

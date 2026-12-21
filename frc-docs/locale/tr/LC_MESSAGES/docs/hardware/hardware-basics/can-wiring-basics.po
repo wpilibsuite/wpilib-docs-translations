@@ -1,19 +1,18 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
 # Alisa Kurun, 2022
-# Deniz Şentürk, 2025
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:46+0000\n"
 "PO-Revision-Date: 2021-02-15 16:21+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,30 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:2
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:2
 msgid "CAN Wiring Basics"
 msgstr "CAN Bağlantısının Temelleri"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:4
-msgid ""
-":term:`CAN` is a two wire network that is designed to facilitate "
-"communication between multiple devices on your robot. It is recommended that"
-" CAN on your robot follow a \"daisy-chain\" topology. This means that the "
-"CAN wiring should usually start at your roboRIO and go into and out of each "
-"device successively until finally ending at the :term:`PDP`."
-msgstr ""
-":term:`CAN` robotunuzdaki birçok cihaz arasında iletişimi kolaylaştırmak "
-"için tasarlanmış ikili bir kablo ağıdır. Robotunuzdaki CAN'in papatya dizimi"
-" şeklinde, seri halinde birbirine bağlı, bir ağ yapısına sahip olması "
-"önerilmektedir. Diğer bir deyişle, CAN bağlantısının genellikle "
-"roboRIO'nuzdan başlayıp, sırasıyla her bir cihanızıdan girip çıkarak son "
-"olarak \":term:`PDP`\"ye bağlanması gerekmektedir."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:9
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:9
 msgid "Standard Wiring"
 msgstr "Standart Bağlantı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:11
 msgid ""
 "CAN is generally wired with yellow and green wire with yellow acting as the "
 "CAN-High and green as the CAN-Low signals.  Many devices show this yellow "
@@ -56,19 +40,19 @@ msgstr ""
 "sinyalleri olacak şekilde bağlanır. Birçok cihaz, kabloların nasıl takılması"
 " gerektiğini belirtmek için bu sarı ve yeşil renk şemasını gösterir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:13
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:13
 msgid "CAN wiring from the roboRIO to the PCM."
 msgstr "roboRIO'dan PCM'e CAN Bağlantısı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:17
 msgid "CAN wiring from the PCM to the PDP."
 msgstr "PCM'den PDP'ye CAN bağlantısı"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:22
 msgid "Termination"
 msgstr "Sonlandırma"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/can-wiring-basics.rst:24
 msgid ""
 "It is recommended that the wiring starts at the roboRIO and ends at the PDP "
 "because the CAN network is required to be terminated by 120 :math:`\\Omega` "
