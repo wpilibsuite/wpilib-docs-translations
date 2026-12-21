@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:01+0000\n"
 "PO-Revision-Date: 2026-09-29 04:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -276,18 +276,6 @@ msgstr ""
 msgid "State Machine Missing Initial State"
 msgstr "Durum Makinesinde Başlangıç Durumu Eksik"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:132
-msgid ""
-"When defining :doc:`state-machines`, you must call `setInitialState() "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
-" before the state machine can be used as a command. Forgetting this call "
-"will result in a compile-time error."
-msgstr ""
-":doc:`state-machines` tanımlarken, durum makinesi bir komut olarak "
-"kullanılabilmeden önce `setInitialState() "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
-" çağırmanız gerekir. Bu çağrıyı unutmak derleme zamanı hatasına yol açar."
-
 #: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:136
 msgid ""
 "This state machine is missing an initial state, which will result in a "
@@ -309,18 +297,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:158
 msgid "State Machine Global Transitions"
 msgstr "Durum Makinesi Global Geçişleri"
-
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:160
-msgid ""
-"If you use `switchFromAny() "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__"
-" without arguments to define a global transition, it only applies to states "
-"that were added to the state machine **before** the `switchFromAny()` call."
-msgstr ""
-"Global bir geçiş tanımlamak için `switchFromAny() "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__'yı"
-" argümansız kullanırsanız, bu yalnızca `switchFromAny()` çağrısından "
-"**önce** durum makinesine eklenmiş durumlara uygulanır."
 
 #: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:175
 msgid ""

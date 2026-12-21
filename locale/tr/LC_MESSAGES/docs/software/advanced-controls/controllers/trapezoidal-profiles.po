@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,6 +26,10 @@ msgid "Trapezoidal Motion Profiles in WPILib"
 msgstr "WPILib'de Trapezoid Hareket Profilleri"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:4
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:55
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:111
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:149
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:176
 msgid "Todo"
 msgstr "Yapılacaklar"
 
@@ -85,21 +89,6 @@ msgstr ""
 "ile istenen hedef durumu arasında sorunsuz bir şekilde geçiş yapan bir *dizi"
 " ayar noktasına* komut vermek isteriz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:14
-msgid ""
-"To help users do this, WPILib provides a ``TrapezoidProfile`` class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfile>`)."
-msgstr ""
-"Kullanıcılara bu konuda yardımcı olmak için WPILib bir ``TrapezoidProfile`` "
-"sınıfı (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfile>`) sunar."
-
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:17
 msgid "Creating a TrapezoidProfile"
 msgstr "Trapezoidal Profil Oluşturma"
@@ -137,55 +126,15 @@ msgstr ""
 "hesaplamak için yöntemler sağlar. Bunlar, ``TrapezoidProfile`` için uygun "
 "hareket kısıtlamalarını hesaplamak için çok yararlı olabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:26
-msgid ""
-"In order to create a trapezoidal motion profile, we must first impose some "
-"constraints on the desired motion.  Namely, we must specify a maximum "
-"velocity and acceleration that the mechanism will be expected to achieve "
-"during the motion.  To do this, we create an instance of the "
-"``TrapezoidProfile.Constraints`` class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.Constraints.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1detail_1_1_trapezoid_profile_constraints.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfileConstraints>`):"
-msgstr ""
-"Yamuk (trapezoidal) bir hareket profili oluşturmak için önce istenen hareket"
-" üzerine bazı kısıtlar koymamız gerekir. Yani mekanizmanın hareket sırasında"
-" ulaşması beklenen maksimum hızı ve ivmeyi belirtmemiz gerekir. Bunun için "
-"``TrapezoidProfile.Constraints`` sınıfının (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.Constraints.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1detail_1_1_trapezoid_profile_constraints.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfileConstraints>`) bir "
-"örneğini oluştururuz:"
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:56
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:58
 msgid "Start and End States"
 msgstr "Başlangıç ve Bitiş Durumları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:58
-msgid ""
-"Next, we must specify the desired starting and ending states for our "
-"mechanisms using the ``TrapezoidProfile.State`` class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.State.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile_1_1_state.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfile.State>`).  Each state "
-"has a position and a velocity:"
-msgstr ""
-"Ardından, ``TrapezoidProfile.State`` sınıfını (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/trajectory/TrapezoidProfile.State.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_trapezoid_profile_1_1_state.html>`__,"
-" :external:py:class:`Python <wpimath.TrapezoidProfile.State>`) kullanarak "
-"mekanizmalarımız için istenen başlangıç ve bitiş durumlarını belirtmemiz "
-"gerekir. Her durumun bir konumu ve bir hızı vardır:"
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:85
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:77
 msgid "Putting It All Together"
 msgstr "Hepsini bir araya koymak"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:87
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:79
 msgid ""
 "C++ is often able to infer the type of the inner classes, and thus a simple "
 "initializer list (without the class name) can be sent as a parameter.  The "
@@ -195,7 +144,7 @@ msgstr ""
 "başlatıcı listesi (sınıf adı olmadan) parametre olarak gönderilebilir. Tam "
 "sınıf adları, netlik açısından aşağıdaki örnekte verilmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:89
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:81
 msgid ""
 "Now that we know how to create a set of constraints and the desired "
 "start/end states, we are ready to create our motion profile.  The "
@@ -205,15 +154,15 @@ msgstr ""
 "oluşturacağımızı bildiğimize göre hareket profilimizi oluşturmaya hazırız. "
 "``TrapezoidProfile`` yapıcısı 1 parametre alır: kısıtlar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:120
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:114
 msgid "Using a ``TrapezoidProfile``"
 msgstr "Bir ``TrapezoidProfile`` Kullanmak"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:123
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:117
 msgid "Sampling the Profile"
 msgstr "Profili Örnekleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:125
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:119
 msgid ""
 "Once we've created a ``TrapezoidProfile``, using it is very simple: to get "
 "the profile state at the given time after the profile has started, call the "
@@ -223,11 +172,11 @@ msgstr ""
 "başladıktan sonraki belirli bir zamandaki profil durumunu almak için "
 "``calculate()`` yöntemini hedef durum ve başlangıç durumuyla çağırın:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:156
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:152
 msgid "Using the State"
 msgstr "Profil Durumunun Kullanılması"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:158
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:154
 msgid ""
 "The ``calculate`` method returns a ``TrapezoidProfile.State`` class (the "
 "same one that was used to specify the initial/end states when calculating "
@@ -241,11 +190,11 @@ msgstr ""
 "ve hız değerlerini istediğiniz kontrolcüye (örneğin bir PIDController'a) "
 "aktarmanız yeterlidir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:181
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:179
 msgid "Complete Usage Example"
 msgstr "Tam Kullanım Örneği"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:183
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:181
 msgid ""
 "In this example, the initial state is re-computed every timestep. This is a "
 "somewhat different usage technique than is detailed above, but works "
@@ -257,22 +206,3 @@ msgstr ""
 "yukarıda anlatılandan biraz farklı bir kullanım tekniğidir, ancak aynı "
 "ilkelere göre çalışır - profil, sonraki döngü yinelemesinin ayar noktasını "
 "elde etmek için döngü periyoduna karşılık gelen bir zamanda örneklenir."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:185
-msgid ""
-"A more complete example of ``TrapezoidProfile`` usage is provided in the "
-"ElevatorTrapezoidProfile example project (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/elevatortrapezoidprofile>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/ElevatorTrapezoidProfile/cpp>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/ElevatorTrapezoidProfile>`__):"
-msgstr ""
-"``TrapezoidProfile`` kullanımının daha eksiksiz bir örneği "
-"ElevatorTrapezoidProfile örnek projesinde (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/elevatortrapezoidprofile>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/ElevatorTrapezoidProfile/cpp>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/ElevatorTrapezoidProfile>`__)"
-" verilmiştir:"

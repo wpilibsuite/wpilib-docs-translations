@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -51,28 +51,6 @@ msgstr ""
 " :ref:`docs/software/commandbased/commands-v2/pid-subsystems-commands:PID "
 "Control in Command-based`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:8
-msgid ""
-"WPILib supports PID control of mechanisms through the ``PIDController`` "
-"class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/controller/PIDController.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_p_i_d_controller.html>`__,"
-" :external:py:class:`Python <wpimath.PIDController>`).  This class handles "
-"the feedback loop calculation for the user, as well as offering methods for "
-"returning the error, setting tolerances, and checking if the control loop "
-"has reached its setpoint within the specified tolerances."
-msgstr ""
-"WPILib, mekanizmaların PID kontrolünü ``PIDController`` sınıfı (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.math/org/wpilib/math/controller/PIDController.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1math_1_1_p_i_d_controller.html>`__,"
-" :external:py:class:`Python <wpimath.PIDController>`) aracılığıyla "
-"destekler. Bu sınıf, geri besleme döngüsü hesaplamasını kullanıcı için "
-"yapar; ayrıca hatayı döndürme, toleransları ayarlama ve kontrol döngüsünün "
-"belirtilen toleranslar içinde ayar noktasına ulaşıp ulaşmadığını kontrol "
-"etme yöntemleri sunar."
-
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:11
 msgid "Using the PIDController Class"
 msgstr "PIDController Sınıfını Kullanma"
@@ -102,6 +80,13 @@ msgstr ""
 "istenen kazançlarla bir ``PIDController`` nesnesi oluşturmalıdır:"
 
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:41
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:75
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:91
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:255
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:43
 msgid ""
 "An optional fourth parameter can be provided to the constructor, specifying "
 "the period at which the controller will be run.  The ``PIDController`` "
@@ -113,11 +98,11 @@ msgstr ""
 " ana robot döngüsünden senkronize kullanım için tasarlanmıştır ve bu nedenle"
 " değeri varsayılan olarak 20ms'dir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:44
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:46
 msgid "Using the Feedback Loop Output"
 msgstr "Geri Besleme Döngüsü Çıkışını Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:46
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:48
 msgid ""
 "The ``PIDController`` assumes that the ``calculate()`` method is being "
 "called regularly at an interval consistent with the configured period.  "
@@ -127,7 +112,7 @@ msgstr ""
 "tutarlı bir aralıkta düzenli olarak çağrıldığını varsayar. Bunun "
 "yapılmaması, istenmeyen döngü davranışına neden olacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:48
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:50
 msgid ""
 "Using the constructed ``PIDController`` is simple: simply call the "
 "``calculate()`` method from the robot's main loop (e.g. the robot's "
@@ -137,11 +122,11 @@ msgstr ""
 "döngüsünden ``calculate()`` yöntemini çağırın (örneğin, robotun "
 "``autonomousPeriodic()`` yöntemi):"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:74
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:78
 msgid "Checking Errors"
 msgstr "Hataları Kontrol Etmek"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:76
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:80
 msgid ""
 "``getPositionError()`` and ``getVelocityError()`` are named assuming that "
 "the loop is controlling a position - for a loop that is controlling a "
@@ -152,7 +137,7 @@ msgstr ""
 "kontrol ettiği varsayılarak adlandırılır - bir hızı kontrol eden bir döngü "
 "için bunlar sırasıyla hız hatasını ve hızlanma hatasını döndürür."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:78
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:82
 msgid ""
 "The current error of the measured process variable is returned by the "
 "``getPositionError()`` function, while its derivative is returned by the "
@@ -162,11 +147,11 @@ msgstr ""
 "tarafından döndürülür, türevi ise ``getVelocityError()`` işlevi tarafından "
 "döndürülür:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:81
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:85
 msgid "Specifying and Checking Tolerances"
 msgstr "Toleransları Belirleme ve Kontrol Etme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:83
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:87
 msgid ""
 "If only a position tolerance is specified, the velocity tolerance defaults "
 "to infinity."
@@ -174,7 +159,7 @@ msgstr ""
 "Yalnızca bir konum toleransı belirtilirse, hız toleransı varsayılan olarak "
 "sonsuzdur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:85
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:89
 msgid ""
 "As above, \"position\" refers to the process variable measurement, and "
 "\"velocity\" to its derivative - thus, for a velocity loop, these are "
@@ -184,15 +169,11 @@ msgstr ""
 "türevini ifade eder - dolayısıyla, bir hız döngüsü için bunlar aslında "
 "sırasıyla hız ve ivmedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:87
-msgid "Todo"
-msgstr "Yapılacaklar"
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:87
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:91
 msgid "link to article on motion profiles"
 msgstr "hareket profilleri hakkındaki makaleye bağlantı"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:89
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:93
 msgid ""
 "Occasionally, it is useful to know if a controller has tracked the setpoint "
 "to within a given tolerance - for example, to determine if a command should "
@@ -205,7 +186,7 @@ msgstr ""
 "ederken) hareketin engellenip engellenmediğini belirlemek yada tekrar "
 "planlamak için."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:91
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:95
 msgid ""
 "To do this, we first must specify the tolerances with the ``setTolerance()``"
 " method; then, we can check it with the ``atSetpoint()`` method."
@@ -213,11 +194,11 @@ msgstr ""
 "Bunu yapmak için önce toleransları ``setTolerance()`` yöntemi ile "
 "belirlemeliyiz; daha sonra ``atSetpoint()`` metodu ile kontrol edebiliriz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:123
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:127
 msgid "Resetting the Controller"
 msgstr "Denetleyiciyi Sıfırlama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:125
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:129
 msgid ""
 "It is sometimes desirable to clear the internal state (most importantly, the"
 " integral accumulator) of a ``PIDController``, as it may be no longer valid "
@@ -230,11 +211,11 @@ msgstr ""
 "temizlemek istenebilir. . Bu, ``reset()`` yöntemi çağrılarak "
 "gerçekleştirilebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:128
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:132
 msgid "Setting a Max Integrator Value"
 msgstr "Max Integrator Değeri Ayarlama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:130
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:134
 msgid ""
 "Integrators introduce instability and hysteresis into feedback loop systems."
 "  It is strongly recommended that teams avoid using integral gain unless "
@@ -250,7 +231,7 @@ msgstr ""
 "<docs/software/advanced-controls/controllers/feedforward:Feedforward Control"
 " in WPILib>` kullanılarak daha iyi çözülebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:132
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:136
 msgid ""
 "A typical problem encountered when using integral feedback is excessive "
 "\"wind-up\" causing the system to wildly overshoot the setpoint.  This can "
@@ -263,7 +244,7 @@ msgstr ""
 "sınıfı, takımların bu sorunu aşmasına yardımcı olmak için bir integratör "
 "aralık sınırlayıcısı uygular."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:134
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:138
 msgid ""
 "By default, the total output contribution from the integral gain is limited "
 "to be between -1.0 and 1.0."
@@ -271,7 +252,7 @@ msgstr ""
 "Varsayılan olarak integral kazancının toplam çıkış katkısı -1,0 ile 1,0 "
 "arasında sınırlandırılmıştır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:136
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:140
 msgid ""
 "The range limits may be increased or decreased using the "
 "``setIntegratorRange()`` method."
@@ -279,11 +260,11 @@ msgstr ""
 "Aralık sınırları ``setIntegratorRange()`` yöntemi kullanılarak artırılabilir"
 " veya azaltılabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:162
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:166
 msgid "Disabling Integral Gain if the Error is Too High"
 msgstr "Hata Çok Büyükse İntegral Kazancını Devre Dışı Bırakma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:164
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:168
 msgid ""
 "Another way integral \"wind-up\" can be alleviated is by limiting the error "
 "range where integral gain is active. This can be achieved by setting "
@@ -297,11 +278,11 @@ msgstr ""
 "integral kazancı devre dışı kalır. Hata IZone'a eşit veya ondan küçük "
 "olduğunda integral kazancı etkinleşir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:166
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:170
 msgid "By default, ``IZone`` is disabled."
 msgstr "Varsayılan olarak ``IZone`` devre dışıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:168
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:172
 msgid ""
 "``IZone`` may be set using the ``setIZone()`` method. To disable it, set it "
 "to infinity."
@@ -309,11 +290,11 @@ msgstr ""
 "``IZone``, ``setIZone()`` yöntemiyle ayarlanabilir. Devre dışı bırakmak için"
 " sonsuza ayarlayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:200
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:204
 msgid "Setting Continuous Input"
 msgstr "Sürekli Girişi - Continuous Input Ayarlama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:202
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:206
 msgid ""
 "If your mechanism is not capable of fully continuous rotational motion (e.g."
 " a turret without a slip ring, whose wires twist as it rotates), *do not* "
@@ -325,7 +306,7 @@ msgstr ""
 "limitlerini geçmesini önlemek için ek bir güvenlik özelliği uygulamadıysanız"
 " sürekli girişi *etkinleştirmeyin* !"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:204
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:208
 msgid ""
 "Some process variables (such as the angle of a turret) are measured on a "
 "circular scale, rather than a linear one - that is, each \"end\" of the "
@@ -341,7 +322,7 @@ msgstr ""
 "ölçüldüğüne karşılık gelen iki olası değer vardır. Genellikle bu hatalardan "
 "küçük olanını kullanmak en iyisidir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:206
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:210
 msgid ""
 "To configure a ``PIDController`` to automatically do this, use the "
 "``enableContinuousInput()`` method:"
@@ -349,6 +330,6 @@ msgstr ""
 "Bunu otomatik olarak yapacak bir ``PIDController`` yapılandırmak için, "
 "``enableContinuousInput()`` yöntemini kullanın:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:229
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/pidcontroller.rst:230
 msgid "Clamping Controller Output"
 msgstr "Kontrol Çıkışını Bağlama"
