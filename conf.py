@@ -9,15 +9,9 @@ This conf.py does:
 """
 import os
 import runpy
-import sys
 
 BASEDIR = os.path.dirname(os.path.abspath(__file__))
 SOURCEDIR = os.path.join(BASEDIR, "wpilib-docs/wpilib-docs/source")
-
-# Let the WPILib docs configuration import its local extensions. Only needed
-# while the submodule predates the shared configuration (shared/), which finds
-# its paths from the configuration file's own location.
-sys.path.insert(0, SOURCEDIR)
 
 # Run the WPILib docs configuration as its own file, so paths it finds from
 # __file__ point into the submodule, then use its settings here

@@ -15,8 +15,8 @@ ORGANIZATION=wpilib
 cd `dirname $0`/..
 
 # Create POT Files
-uv run --project $DOCS_DIR sphinx-build -T -b gettext $DOCS_DIR/source locale/pot
-uv run --project $FRC_DOCS_DIR sphinx-build -T -b gettext $FRC_DOCS_DIR/source frc-docs/locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext $DOCS_DIR/source locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext $FRC_DOCS_DIR/source frc-docs/locale/pot
 
 # Pages in both sites are translated once, through the WPILib docs resources
 (cd locale/pot && find . -name '*.pot' -exec rm -f ../../frc-docs/locale/pot/{} \;)
