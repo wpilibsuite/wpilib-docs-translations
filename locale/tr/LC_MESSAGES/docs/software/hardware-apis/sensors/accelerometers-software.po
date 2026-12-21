@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -73,31 +73,11 @@ msgstr ""
 msgid "`ADXL345_I2C`_"
 msgstr "`ADXL345_I2C`_"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:17
-msgid "`BuiltInAccelerometer`_"
-msgstr "`BuiltInAccelerometer`_"
-
 #: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:20
 msgid "AnalogAccelerometer"
 msgstr "AnalogAccelerometer"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:22
-msgid ""
-"The :code:`AnalogAccelerometer` class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/accelerometer/AnalogAccelerometer.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_analog_accelerometer.html>`__)"
-" allows users to read values from a single-axis accelerometer that is "
-"connected to one of the roboRIO's analog inputs."
-msgstr ""
-":code:`AnalogAccelerometer` sınıfı (`Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/accelerometer/AnalogAccelerometer.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_analog_accelerometer.html>`__),"
-" kullanıcıların roboRIO'nun analog girişlerinden birine bağlı tek eksenli "
-"bir ivmeölçerden değer okumasını sağlar."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:50
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:34
 msgid ""
 "If users have a 3-axis analog accelerometer, they can use three instances of"
 " this class, one for each axis."
@@ -105,20 +85,11 @@ msgstr ""
 "Kullanıcıların 3 eksenli bir analog ivmeölçere sahipse, her eksen için bir "
 "tane olmak üzere bu sınıfın üç örneğini kullanabilmektedirler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:52
-msgid ""
-"There are getters for the acceleration along each cardinal direction (x, y, "
-"and z), as well as a setter for the range of accelerations the accelerometer"
-" will measure."
-msgstr ""
-"İvme için her bir ana yönde (x, y ve z) alıcıların bulunmasının yanı sıra "
-"ivmeölçerin ölçeceği ivme aralıkları için ayarlayıcılar da bulunmaktadır."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:69
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:37
 msgid "ADXL345_I2C"
 msgstr "ADXL345_I2C"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:71
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:39
 msgid ""
 "The :code:`ADXL345_I2C` class (`Java "
 "<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/hardware/accelerometer/ADXL345_I2C.html>`__,"
@@ -133,11 +104,11 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_a_d_x_l345___i2_c.html>`__),"
 " I2C iletişim veri yolu üzerinden ADXL345 ivmeölçeri için destek sağlar."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:90
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:52
 msgid "BuiltInAccelerometer"
 msgstr "BuiltInAccelerometer"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:92
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:54
 msgid ""
 "Systemcore does not support the roboRIO's BuiltInAccelerometer class. Use "
 "the OnboardIMU class."
@@ -145,19 +116,15 @@ msgstr ""
 "Systemcore, roboRIO'nun BuiltInAccelerometer sınıfını desteklemez. "
 "OnboardIMU sınıfını kullanın."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:94
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:81
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:94
-msgid "Add OnboardIMU"
-msgstr "OnboardIMU ekle"
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:97
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:84
 msgid "Third-party accelerometers"
 msgstr "Üçüncü taraf ivmeölçerleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:99
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:86
 msgid ""
 "While WPILib provides native support for a number of accelerometers that are"
 " available in the kit of parts or through FIRST Choice, there are a few "
@@ -173,11 +140,11 @@ msgstr ""
 "üretici kütüphaneleri aracılığıyla kontrol edilir, ancak basit bir analog "
 "çıkışa sahiplerse `AnalogAccelerometer`_ sınıfıyla kullanılabilirler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:102
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:89
 msgid "Using accelerometers in code"
 msgstr "İvmeölçerin kodda kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:104
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:91
 msgid ""
 "Accelerometers, as their name suggests, measure acceleration.  Precise "
 "accelerometers can be used to determine position through double-integration "
@@ -192,7 +159,7 @@ msgstr ""
 "belirlemek için kullanılabilir. Ancak, FRC'de kullanım için mevcut olan "
 "ivmeölçerler, bu şekilde kullanılabilecek kalitenin çok altındadır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:106
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:93
 msgid ""
 "It is recommended to use accelerometers in FRC\\ |reg| for any application "
 "which needs a rough measurement of the current acceleration.  This can "
@@ -208,7 +175,7 @@ msgstr ""
 "engebeli bir zeminden ne zaman geçtiğini belirlemek için de "
 "kullanılabilirler (FIRST Stronghold'daki savunmaları aşmak gibi)."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:108
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:95
 msgid ""
 "For detecting collisions, it is often more robust to measure the jerk than "
 "the acceleration.  The jerk is the derivative (or rate of change) of "
@@ -224,7 +191,7 @@ msgstr ""
 "Jerk, ardışık ivme ölçümlerinin farkı alınıp aralarındaki süreye bölünerek "
 "kolayca belirlenebilir:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:149
+#: ../../wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:107
 msgid ""
 "Most accelerometers legal for FRC use are quite noisy, and it is often a "
 "good idea to combine them with the :code:`LinearFilter` class (`Java "

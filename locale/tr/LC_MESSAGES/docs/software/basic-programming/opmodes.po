@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -143,18 +143,6 @@ msgstr ""
 "``robotPeriodic()``: etkinlik durumundan veya seçilen opmode'dan bağımsız "
 "olarak her döngü yinelemesinde çağrılır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:57
-msgid ""
-"``disabledInit()`` / ``disabledPeriodic()`` / ``disabledExit()``: called "
-"when entering, during, and exiting the disabled state. The robot is disabled"
-" whenever the DS has not enabled it or communication is lost; while "
-"disabled, actuators (motors, solenoids, etc.) cannot be commanded."
-msgstr ""
-"``disabledInit()`` / ``disabledPeriodic()`` / ``disabledExit()``: devre dışı"
-" duruma girerken, bu durumdayken ve çıkarken çağrılır. DS robotu "
-"etkinleştirmediğinde veya iletişim kesildiğinde robot devre dışıdır; devre "
-"dışıyken eyleyicilere (motorlar, solenoidler vb.) komut verilemez."
-
 #: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:58
 msgid ""
 "``nonePeriodic()``: called periodically when no opmode is selected "
@@ -162,14 +150,6 @@ msgid ""
 msgstr ""
 "``nonePeriodic()``: hiçbir opmode seçili değilken (DS bağlı değilken dahil) "
 "periyodik olarak çağrılır"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:59
-msgid ""
-"``simulationInit()`` / ``simulationPeriodic()``: called during construction "
-"and every loop if simulation is running"
-msgstr ""
-"``simulationInit()`` / ``simulationPeriodic()``: simülasyon çalışıyorsa "
-"oluşturma sırasında ve her döngüde çağrılır"
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:62
 msgid "Creating OpModes"
@@ -348,20 +328,6 @@ msgstr ""
 "çağrılacağını garanti eder; bu yüzden buraya konan her türlü başlatma "
 "mantığının çalışacağı garantidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:162
-msgid ""
-"Both ``OpMode`` and ``OpModeRobot`` have ``disabledPeriodic()`` methods that"
-" can be overridden. The ``OpModeRobot#disabledPeriodic()`` method is called "
-"when the robot is disabled no matter which OpMode is selected, and the "
-"``OpMode#disabledPeriodic()`` method is called when the robot is selected "
-"and that specific opmode is selected."
-msgstr ""
-"Hem ``OpMode`` hem de ``OpModeRobot``'ta geçersiz kılınabilen "
-"``disabledPeriodic()`` yöntemleri vardır. ``OpModeRobot#disabledPeriodic()``"
-" yöntemi robot devre dışıyken hangi OpMode seçili olursa olsun çağrılır; "
-"``OpMode#disabledPeriodic()`` yöntemi ise robot seçiliyken ve o belirli "
-"opmode seçiliyken çağrılır."
-
 #: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:164
 msgid ""
 "**When the robot transitions from disabled to enabled**, ``start()`` is "
@@ -527,20 +493,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:286
 msgid "Migration from TimedRobot"
 msgstr "TimedRobot'tan Geçiş"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:288
-msgid ""
-"To switch to the OpMode framework from TimedRobot, replace per-mode methods "
-"in ``Robot`` (``autonomousInit``, ``teleopPeriodic``, ``utilityInit``, "
-"``utilityPeriodic`` etc.) with separate ``@Autonomous``, ``@Teleop``, and "
-"``@Utility`` opmode classes. Multiple opmodes of the same type replace "
-"``SendableChooser``."
-msgstr ""
-"TimedRobot'tan OpMode çerçevesine geçmek için ``Robot``'taki mod başına "
-"yöntemleri (``autonomousInit``, ``teleopPeriodic``, ``utilityInit``, "
-"``utilityPeriodic`` vb.) ayrı ``@Autonomous``, ``@Teleop`` ve ``@Utility`` "
-"opmode sınıflarıyla değiştirin. Aynı türden birden fazla opmode "
-"``SendableChooser``'ın yerini alır."
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:290
 msgid "``TimedRobot`` remains fully supported. Migration is not required."

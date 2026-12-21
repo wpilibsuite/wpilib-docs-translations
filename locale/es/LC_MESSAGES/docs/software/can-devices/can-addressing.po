@@ -3,16 +3,465 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Pierre Cote <persini24@outlook.com>, 2020
+# Román Hernandez sosa, 2023
+# Isabella Rodriguez, 2025
+# Diana Ramos <dianaracasas@gmail.com>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:02+0000\n"
+"Last-Translator: Diana Ramos <dianaracasas@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:11
+msgid "Addressing"
+msgstr "Direccionamiento"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:17
+msgid "Device Type"
+msgstr "Tipo de dispositivo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:19
+msgid ""
+"This is a 5-bit value describing the type of device being addressed. A table"
+" of currently assigned device types can be found below. If you wish to have "
+"a new device type assigned from the ``Reserved`` pool, please submit a "
+"request to FIRST."
+msgstr ""
+"Este es un valor de 5 bits que describe el tipo de dispositivo al que se "
+"dirige. Una tabla de los tipos de dispositivos asignados actualmente se "
+"puede encontrar a continuación. Si desea que se asigne un nuevo tipo de "
+"dispositivo del grupo ``Reservado``, envíe una solicitud a FIRST."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:25
+msgid "Device Types"
+msgstr "Tipos de dispositivo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:27
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:159
+msgid "Broadcast Messages"
+msgstr "Mensajes de difusión"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:27
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:56
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:105
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:126
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:169
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:216
+msgid "0"
+msgstr "0"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:28
+msgid "Robot Controller"
+msgstr "Controlador del robot"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:28
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:57
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:106
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:127
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:170
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:217
+msgid "1"
+msgstr "1"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:29
+msgid "Motor Controller"
+msgstr "Controlador del motor"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:29
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:58
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:107
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:128
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:218
+msgid "2"
+msgstr "2"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:30
+msgid "Relay Controller"
+msgstr "Controlador de relé"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:30
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:59
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:108
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:129
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+msgid "3"
+msgstr "3"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:31
+msgid "Gyro Sensor"
+msgstr "Sensor giroscópico"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:31
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:60
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:109
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:130
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:216
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:217
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:218
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:220
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:221
+msgid "4"
+msgstr "4"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:32
+msgid "Accelerometer"
+msgstr "Acelerómetro"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:32
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:61
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:110
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:131
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:222
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:223
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:224
+msgid "5"
+msgstr "5"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:33
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:62
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:111
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:132
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:225
+msgid "6"
+msgstr "6"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:34
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:63
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:112
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:133
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:224
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:226
+msgid "7"
+msgstr "7"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:35
+msgid "Power Distribution Module"
+msgstr "Módulo de distribución de energía"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:35
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:64
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:113
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:134
+msgid "8"
+msgstr "8"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:36
+msgid "Pneumatics Controller"
+msgstr "Controlador Neumático"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:36
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:65
+msgid "9"
+msgstr "9"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:37
+msgid "Miscellaneous"
+msgstr "Miscellaneous"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:37
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:66
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:135
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:171
+msgid "10"
+msgstr "10"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:38
+msgid "IO Breakout"
+msgstr "IO Breakout"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:38
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:67
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:136
+msgid "11"
+msgstr "11"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:39
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:68
+msgid "12"
+msgstr "12"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:41
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:79
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:215
+msgid "Reserved"
+msgstr "Reservado"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:42
+msgid "Firmware Update"
+msgstr "Actualización de firmware"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:42
+msgid "31"
+msgstr "31"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:46
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:54
+msgid "Manufacturer"
+msgstr "Fabricante"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:48
+msgid ""
+"This is an 8-bit value indicating the manufacturer of the CAN device. "
+"Currently assigned values can be found in the table below. If you wish to "
+"have a manufacturer ID assigned from the ``Reserved``\\ pool, please submit "
+"a request to FIRST."
+msgstr ""
+"Este es un valor de 8 bits que indica el fabricante del dispositivo CAN. Los"
+" valores asignados actualmente se pueden encontrar en la tabla a "
+"continuación. Si desea que se asigne un ID de fabricante del grupo "
+"``Reservado``, envíe una solicitud a FIRST."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:56
+msgid "Broadcast"
+msgstr "Emisión"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:57
+msgid "NI"
+msgstr "NI"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:60
+msgid "CTR Electronics"
+msgstr "CTR Electronics"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:61
+msgid "REV Robotics"
+msgstr "REV Robotics"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:62
+msgid "Grapple"
+msgstr "Grapple"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:63
+msgid "MindSensors"
+msgstr "MindSensors"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:64
+msgid "Team Use"
+msgstr "Uso del equipo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:65
+msgid "Kauai Labs"
+msgstr "Kauai Labs"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:66
+msgid "Copperforge"
+msgstr "Copperforge"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:67
+msgid "Playing With Fusion"
+msgstr "Playing With Fusion"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:68
+msgid "Studica"
+msgstr "Studica"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:83
+msgid "API/Message Identifier"
+msgstr "API / Identificador de mensaje"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:92
+msgid ""
+"The Message identifier is further broken down into 2 sub-fields: the 6-bit "
+"API Class and the 4-bit API Index."
+msgstr ""
+"El identificador del mensaje se divide en 2 subcampos: la clase API de 6 "
+"bits y el índice API de 4 bits."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:96
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:103
+msgid "API Class"
+msgstr "Clase API"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:105
+msgid "Voltage Control Mode"
+msgstr "Modo de control de voltaje"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:106
+msgid "Speed Control Mode"
+msgstr "Modo de control de velocidad"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:107
+msgid "Voltage Compensation Mode"
+msgstr "Modo de compensación de voltaje"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:108
+msgid "Position Control Mode"
+msgstr "Modo de control de posición"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:109
+msgid "Current Control Mode"
+msgstr "Modo de control actual"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:110
+msgid "Status"
+msgstr "Estado"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:111
+msgid "Periodic Status"
+msgstr "Estado periódico"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:112
+msgid "Configuration"
+msgstr "Configuración"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:113
+msgid "Ack"
+msgstr "Ack"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:117
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:124
+msgid "API Index"
+msgstr "Índice API"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:126
+msgid "Enable Control"
+msgstr "Control Enable "
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:127
+msgid "Disable Control"
+msgstr "Control Disable "
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:128
+msgid "Set Setpoint"
+msgstr "Establecer punto de ajuste"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:129
+msgid "P Constant"
+msgstr "Constante P"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:130
+msgid "I Constant"
+msgstr "Constante I"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:131
+msgid "D Constant"
+msgstr "Constante D"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:132
+msgid "Set Reference"
+msgstr "Establecer referencia"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:133
+msgid "Trusted Enable"
+msgstr "Trusted Enable"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:134
+msgid "Trusted Set No Ack"
+msgstr "Confianza sin reconocimiento"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:135
+msgid "Trusted Set Setpoint No Ack"
+msgstr "Punto de ajuste de confianza sin reconocimiento"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:136
+msgid "Set Setpoint No Ack"
+msgstr "Establecer punto de ajuste sin reconocimiento"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:140
+msgid "Device Number"
+msgstr "Número del dispositivo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:151
+msgid "Protected Frames"
+msgstr "Marcos Protegidos"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:161
+msgid ""
+"Broadcast messages are messages sent to all nodes by setting the device type"
+" and manufacturer fields to 0. The API Class for broadcast messages is 0. "
+"The currently defined broadcast messages are shown in the table below:"
+msgstr ""
+"Los mensajes de difusión son mensajes enviados a todos los nodos "
+"estableciendo el tipo de dispositivo y los campos del fabricante en 0. La "
+"clase de API para mensajes de difusión es 0. Los mensajes de difusión "
+"definidos actualmente se muestran en la tabla a continuación:"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:167
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:213
+msgid "Description"
+msgstr "Descripción"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:169
+msgid "Disable"
+msgstr "Inhabilitar"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:170
+msgid "System Reset"
+msgstr "Reinicio de sistema"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:171
+msgid "System Resume"
+msgstr "Reanudar sistema"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:192
+msgid "A valid, issued CAN Device Type (per Table 1 - CAN Device Types)"
+msgstr ""
+"Un tipo de dispositivo CAN emitido válido (según la Tabla 1 - Tipos de "
+"dispositivo CAN)"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:193
+msgid "A valid, issued Manufacturer ID (per Table 2 - CAN Manufacturer Codes)"
+msgstr ""
+"Una ID de fabricante válida y emitida (según la Tabla 2 - Códigos de "
+"fabricante de CAN)"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:194
+msgid ""
+"API Class(es) and Index(s) assigned and documented by the device "
+"manufacturer"
+msgstr ""
+"Clase(s) e índice(s) API asignados y documentados por el fabricante del "
+"dispositivo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:195
+msgid ""
+"A user selectable device number if multiple units of the device type are "
+"intended to co-exist on the same network."
+msgstr ""
+"Un número de dispositivo seleccionable por el usuario si se pretende que "
+"varias unidades del tipo de dispositivo coexistan en la misma red."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:197
+msgid ""
+"Support the minimum Broadcast message requirements as detailed in the "
+"Broadcast Messages section."
+msgstr ""
+"Admite los requisitos mínimos de mensajes de transmisión como se detalla en "
+"la sección Mensajes de transmisión."
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:216
+msgid "Red alliance"
+msgstr "Alianza roja"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:217
+msgid "Enabled"
+msgstr "Habilitado"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:218
+msgid "Autonomous mode"
+msgstr "Modo autónomo"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+msgid "Test mode"
+msgstr "Modo de prueba"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:220
+msgid "System watchdog"
+msgstr "System watchdog"
+
+#: ../../wpilib-docs/source/docs/software/can-devices/can-addressing.rst:221
+msgid "Tournament type"
+msgstr "Tipo de torneo"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -59,16 +59,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:15
 msgid "Adding Utility mode code to your robot code"
 msgstr "Robot Kodunuza Utility Modu Kodu Ekleme"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:17
-msgid ""
-"When in utility mode, the ``utilityInit`` method is run once, and the "
-"``utilityPeriodic`` method is run once per tick, in addition to "
-"``robotPeriodic``, similar to teleop and autonomous control modes."
-msgstr ""
-"Utility modundayken, teleop ve otonom kontrol modlarına benzer şekilde "
-"``robotPeriodic``'e ek olarak ``utilityInit`` yöntemi bir kez, "
-"``utilityPeriodic`` yöntemi ise her tick'te bir kez çalıştırılır."
 
 #: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:19
 msgid ""

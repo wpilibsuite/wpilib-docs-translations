@@ -6,17 +6,17 @@
 # Translators:
 # Lal Serdaroğlu, 2023
 # Mayra Şengel, 2023
-# Deniz Şentürk, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Deniz Şentürk, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2023-10-29 04:08+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Deniz Şentürk, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -444,7 +444,7 @@ msgstr ""
 msgid "Defining the variables for our sample robot"
 msgstr "Örnek robotumuz için değişkenleri tanımlama"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:464
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
 msgid ""
 "The sample robot in our examples will have an Xbox Controller (or other "
 "Gamepad) on USB port 0 for arcade drive and two motors on PWM ports 0 and 1 "
@@ -459,15 +459,15 @@ msgstr ""
 "``Timer`` (timer) türünde nesneler oluşturuyoruz. Kodun bu bölümü üç şey "
 "yapar:"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:468
 msgid "Defines the variables as members of our Robot class."
 msgstr "Değişkenleri Robot sınıfımızın üyeleri olarak tanımlar."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:467
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:469
 msgid "Initializes the variables."
 msgstr "Değişkenleri başlatır."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:469
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:471
 msgid ""
 "The variable initializations for C++ are in the ``private`` section at the "
 "bottom of the program. This means they are private to the class (``Robot``)."
@@ -476,11 +476,11 @@ msgstr ""
 "bölümündedir. Bu, değişkenlerin sınıfa (``Robot``) özel olduğu anlamına "
 "gelir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:472
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:474
 msgid "Robot Initialization"
 msgstr "Robot Başlatma"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:500
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:502
 msgid ""
 "The ``Robot`` constructor for our sample program inverts the right side of "
 "the drivetrain. Depending on your drive setup, you might need to invert the "
@@ -490,20 +490,11 @@ msgstr ""
 "çevirir. Sürüş düzeninize bağlı olarak bunun yerine sol tarafı ters "
 "çevirmeniz gerekebilir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:503
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:505
 msgid "Simple Autonomous Example"
 msgstr "Basit Otonom Örneği"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:522
-msgid ""
-"The ``AutonomousInit`` method is run once each time the robot transitions to"
-" autonomous from another mode. In this program, we restart the ``Timer`` in "
-"this method."
-msgstr ""
-"``AutonomousInit`` metodu, robot başka bir moddan otonoma her geçtiğinde bir"
-" kez çalışır. Bu programda ``Timer``'ı bu metotta yeniden başlatıyoruz."
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:524
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:526
 msgid ""
 "``AutonomousPeriodic`` is run once every period while the robot is in "
 "autonomous mode. In the ``TimedRobot`` class the period is a fixed time, "
@@ -519,43 +510,15 @@ msgstr ""
 "sınıfının ``ArcadeDrive`` yöntemini kullanarak yarı hızda ilerler. 2 "
 "saniyeden fazla bir süre geçtiyse, kod robotun sürüşünü durdurur."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:527
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:529
 msgid "Joystick Control for Teleoperation"
 msgstr "Teleoperasyon için Joystick Kontrolü"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:546
-msgid ""
-"Like in Autonomous, the Teleop mode has a ``TeleopInit`` and "
-"``TeleopPeriodic`` function. In this example we don't have anything to do in"
-" ``TeleopInit``, it is provided for illustration purposes only. In "
-"``TeleopPeriodic``, the code uses the ``ArcadeDrive`` method to map the "
-"Y-axis of the left thumbstick of the ``Gamepad`` to forward/back motion of "
-"the drive motors and the X-axis to turning motion."
-msgstr ""
-"Otonomda olduğu gibi Teleop modunda da bir ``TeleopInit`` ve "
-"``TeleopPeriodic`` fonksiyonu bulunur. Bu örnekte ``TeleopInit`` içinde "
-"yapacak bir şeyimiz yok; yalnızca açıklama amacıyla verilmiştir. "
-"``TeleopPeriodic`` içinde kod, ``Gamepad``'in sol başparmak çubuğunun Y "
-"eksenini sürüş motorlarının ileri/geri hareketine, X eksenini ise dönüş "
-"hareketine eşlemek için ``ArcadeDrive`` metodunu kullanır."
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:549
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:551
 msgid "Utility Mode"
 msgstr "Utility Modu"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:568
-msgid ""
-"Utility Mode is used for testing robot functionality or running other code "
-"that shouldn't be run in a match. Similar to ``TeleopInit``, the "
-"``UtilityInit`` and ``UtilityPeriodic`` methods are provided here for "
-"illustrative purposes only."
-msgstr ""
-"Utility Modu, robotun işlevselliğini test etmek veya bir maçta "
-"çalıştırılmaması gereken başka kodları çalıştırmak için kullanılır. "
-"``TeleopInit``'e benzer şekilde ``UtilityInit`` ve ``UtilityPeriodic`` "
-"metotları burada yalnızca açıklama amacıyla verilmiştir."
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:571
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:573
 msgid "Deploying the Project to a Robot"
 msgstr "Projeyi Robota Yükleme (Deploy)"
 
@@ -563,7 +526,7 @@ msgstr "Projeyi Robota Yükleme (Deploy)"
 msgid "Java/C++"
 msgstr "Java/C++"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:577
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:579
 msgid ""
 "In Visual Studio Code, click the WPILib logo in the top right to launch the "
 "WPILib Command Palette. Select :guilabel:`Deploy Robot Code` to deploy the "
@@ -573,7 +536,7 @@ msgstr ""
 "logosuna tıklayın. Kodu robota yüklemek için :guilabel:`Deploy Robot Code` "
 "seçeneğini seçin."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:579
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:581
 msgid ""
 "The run button in VS Code's debug view is not used to run robot code. "
 "Instead, use the :guilabel:`Deploy Robot Code` command as described above. "
@@ -588,7 +551,7 @@ msgstr ""
 "ayıklamak için kullanılır; bu, Systemcore üzerinde çalışan robot kodu için "
 "geçerli değildir."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:581
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:583
 msgid ""
 "For more detailed instructions, see :ref:`Deploy Java/C++ code "
 "<docs/software/vscode-overview/deploying-robot-code:Building and Deploying "
@@ -598,12 +561,12 @@ msgstr ""
 "<docs/software/vscode-overview/deploying-robot-code:Building and Deploying "
 "Robot Code>` sayfasına bakın."
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:585
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:587
 msgid ""
 "In the terminal, run the following command to deploy the code to the robot:"
 msgstr "Kodu robota yüklemek için terminalde aşağıdaki komutu çalıştırın:"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:613
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:615
 msgid ""
 "For more detailed instructions, see :doc:`Deploy Python code "
 "</docs/software/python/subcommands/deploy>`."

@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Deniz Şentürk, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2026-09-29 04:03+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Deniz Şentürk, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -92,18 +93,6 @@ msgstr ""
 "**Varsayılan Komutlar**: Bir kapsamda bir mekanizmanın varsayılan komutunu "
 "ayarlamak yalnızca o kapsam boyunca uygulanır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:15
-msgid ""
-"When the library needs to create a scope, it chooses the narrowest one "
-"available: code running inside a command gets the command scope, code "
-"running inside an OpMode, but not inside a command, gets the OpMode scope, "
-"and code running outside a command and with no OpMode selected"
-msgstr ""
-"Kütüphanenin bir kapsam oluşturması gerektiğinde mevcut en dar kapsamı "
-"seçer: bir komutun içinde çalışan kod komut kapsamını, bir komutun içinde "
-"değil ama bir OpMode içinde çalışan kod OpMode kapsamını, bir komutun "
-"dışında ve hiçbir OpMode seçili değilken çalışan kod ise"
-
 #: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:17
 msgid "The framework has three hierarchical scopes, from narrowest to widest:"
 msgstr "Çerçevede en dardan en genişe doğru üç hiyerarşik kapsam vardır:"
@@ -170,11 +159,11 @@ msgstr ""
 "bağlama oluşturabilir. Nişan alma komutu tamamlandığında veya iptal "
 "edildiğinde bağlama ortadan kalkar ve başlattığı her komut iptal edilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:42
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:44
 msgid "The OpMode Scope"
 msgstr "OpMode Kapsamı"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:44
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:46
 msgid ""
 "The OpMode scope is tied to the current robot mode (e.g., Autonomous, "
 "Teleop, Utility). Resources created while an OpMode is active are scoped to "
@@ -184,7 +173,7 @@ msgstr ""
 "bağlıdır. Bir OpMode etkinken oluşturulan kaynaklar o modun kapsamına "
 "alınır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:46
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:48
 msgid ""
 "When the robot transitions to a different mode, all commands and bindings "
 "scoped to the previous OpMode are automatically canceled and removed. This "
@@ -195,7 +184,7 @@ msgstr ""
 " ve bağlamalar otomatik olarak iptal edilip kaldırılır. Bu, örneğin bir "
 "otonom komutunun teleop'ta çalışmaya devam etmesini önler."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:48
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:50
 msgid ""
 "OpMode scope is where mode-specific setup belongs. Autonomous path commands,"
 " autonomous-only safety bindings, and autonomous default commands can be "
@@ -206,11 +195,11 @@ msgstr ""
 "teleop'ta elle temizlik gerektirmeden bir otonom OpMode'unda "
 "oluşturulabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:70
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:57
 msgid "The Global Scope"
 msgstr "Global Kapsam"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:72
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:59
 msgid ""
 "The global scope is the widest scope and is active for the entire duration "
 "of the robot program."
@@ -218,7 +207,7 @@ msgstr ""
 "Global kapsam en geniş kapsamdır ve robot programının tüm süresi boyunca "
 "etkindir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:76
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:63
 msgid ""
 "The global scope is used only when code is running outside of a command and "
 "when the robot program hasn't received an OpMode selection from the "
@@ -237,7 +226,7 @@ msgstr ""
 "kod, robotun sürücü istasyonuna ne zaman bağlandığına ve orada ne zaman bir "
 "OpMode seçildiğine bağlı olarak global veya OpMode kapsamında olabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:78
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/scopes.rst:65
 msgid ""
 "Global resources are never automatically cleaned up by the scheduler. Use "
 "the global scope for things that should always be available, such as default"

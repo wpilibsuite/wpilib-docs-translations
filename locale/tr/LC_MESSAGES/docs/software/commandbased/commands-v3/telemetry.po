@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Deniz Şentürk, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Deniz Şentürk, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2026-09-29 04:03+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Deniz Şentürk, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -253,11 +253,11 @@ msgstr ""
 "Çevredeki olaylar ve komut gereksinimleri genellikle hangi durumun "
 "yaşandığını söyler."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:72
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:74
 msgid "Data Logging"
 msgstr "Veri Kaydı"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:74
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:76
 msgid ""
 "While printing to the console is useful for quick debugging, it is not "
 "recommended for persistent storage or deep analysis. For these cases, you "
@@ -269,11 +269,11 @@ msgstr ""
 "robottaki bir ``.wpilog`` dosyasına kaydetmek için standart WPILib veri "
 "kaydı API'lerini kullanmalısınız."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:77
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:79
 msgid "Logging Scheduler Events"
 msgstr "Zamanlayıcı Olaylarını Kaydetme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:79
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:81
 msgid ""
 "You can log individual scheduler events to a data log using a "
 "``StringLogEntry``. This is particularly useful for tracking the exact "
@@ -293,11 +293,11 @@ msgstr ""
 msgid "Manual Data Logging"
 msgstr "Elle Veri Kaydı"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:104
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:108
 msgid "Logging Scheduler State"
 msgstr "Zamanlayıcı Durumunu Kaydetme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:106
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:110
 msgid ""
 "Because the ``Scheduler`` class implements ``ProtobufSerializable``, you can"
 " log the entire state of the scheduler, including running commands and their"
@@ -315,7 +315,7 @@ msgstr ""
 "desteklediğinden, zamanlayıcı nesnesini ``Robot`` sınıfındaki bir alanda "
 "saklamak otomatik kayıt elde etmenin kolay bir yoludur."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:108
+#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/telemetry.rst:112
 msgid ""
 "Because the scheduler state changes every loop cycle, you should append the "
 "current state to the log or call ``Epilogue.update`` in  ``robotPeriodic`` "

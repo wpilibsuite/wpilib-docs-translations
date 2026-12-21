@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2023-10-29 04:08+0000\n"
 "Last-Translator: 中本慧思, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/wpilib/teams/109324/ja/)\n"
@@ -229,32 +229,23 @@ msgstr "REV"
 msgid "Defining the variables for our sample robot"
 msgstr "サンプルロボット用の変数の定義"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:468
 msgid "Defines the variables as members of our Robot class."
 msgstr "Robotクラスのメンバとして、変数を定義します。"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:467
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:469
 msgid "Initializes the variables."
 msgstr "変数を初期化します。"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:472
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:474
 msgid "Robot Initialization"
 msgstr "ロボットの初期化"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:503
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:505
 msgid "Simple Autonomous Example"
 msgstr "シンプルなAutonomousの例"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:522
-msgid ""
-"The ``AutonomousInit`` method is run once each time the robot transitions to"
-" autonomous from another mode. In this program, we restart the ``Timer`` in "
-"this method."
-msgstr ""
-"``AutonomousInit`` メソッドは別のモードからAutonomousモードに変化した瞬間に実行されます。このプログラムでは、 "
-"``Timer`` をリスタートしています。"
-
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:524
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:526
 msgid ""
 "``AutonomousPeriodic`` is run once every period while the robot is in "
 "autonomous mode. In the ``TimedRobot`` class the period is a fixed time, "
@@ -268,10 +259,10 @@ msgstr ""
 "``DifferentialDrive`` クラスの ``ArcadeDrive`` "
 "メソッドを用いて半分のスピードで前進します。2秒経過したら、ロボットの動きを止めます。"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:527
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:529
 msgid "Joystick Control for Teleoperation"
 msgstr "Teleopでのジョイスティック操作"
 
-#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:571
+#: ../../wpilib-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:573
 msgid "Deploying the Project to a Robot"
 msgstr "ロボットへのデプロイ"

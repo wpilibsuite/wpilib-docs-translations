@@ -6,15 +6,16 @@
 # Translators:
 # Rodrigo Acosta <raar7366@gmail.com>, 2020
 # Diana Ramos <dianaracasas@gmail.com>, 2020
+# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-20 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Diana Ramos <dianaracasas@gmail.com>, 2020\n"
+"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -80,17 +81,6 @@ msgstr ""
 msgid "Constructing a ProfiledPIDController"
 msgstr "Construyendo un ProfiledPIDController"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:21
-msgid ""
-"C++ is often able to infer the type of the inner classes, and thus a simple "
-"initializer list (without the class name) can be sent as a parameter.  The "
-"full class name is included in the example below for clarity."
-msgstr ""
-"C++ a menudo puede inferir el tipo de las clases internas y, por lo tanto, "
-"se puede enviar una lista de inicializadores simple (sin el nombre de la "
-"clase) como parámetro. El nombre completo de la clase se incluye en el "
-"siguiente ejemplo para mayor claridad."
-
 #: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:23
 msgid ""
 "Creating a ``ProfiledPIDController`` is nearly identical to :ref:`creating a"
@@ -110,11 +100,11 @@ msgstr ""
 "automáticamente a las instancias ``TrapezoidProfile`` generadas "
 "internamente:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:60
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:52
 msgid "Goal vs Setpoint"
 msgstr "Objetivo vs punto de ajuste"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:62
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:54
 msgid ""
 "A major difference between a standard ``PIDController`` and a "
 "``ProfiledPIDController`` is that the actual *setpoint* of the control loop "
@@ -131,7 +121,7 @@ msgstr ""
 "estado actual y el objetivo. Entonces, mientras que la llamada del lado del "
 "usuario parece casi idéntica:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:87
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:81
 msgid ""
 "The specified ``goal`` value (which can be either a position value or a "
 "``TrapezoidProfile.State``, if nonzero velocity is desired) is *not* "
@@ -143,15 +133,15 @@ msgstr ""
 " es necesariamente el *actual* del bucle, sino que es el *eventual* punto de"
 " ajuste una vez que finaliza el perfil generado."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:90
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:84
 msgid "Getting/Using the Setpoint"
 msgstr "Obtención / uso del punto de ajuste"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:94
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:88
 msgid "The returned setpoint might then be used as in the following example:"
 msgstr ""
 "El punto de ajuste devuelto podría usarse como en el siguiente ejemplo:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:125
+#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/profiled-pidcontroller.rst:119
 msgid "Complete Usage Example"
 msgstr "Ejemplo de uso completo"
