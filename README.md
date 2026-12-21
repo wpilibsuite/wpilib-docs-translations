@@ -17,11 +17,11 @@ Clone this repo using the following command:
 
 Translated documents can be built by running
 
-- ``uv run --project wpilib-docs/wpilib-docs sphinx-build -D language=LANG -b html . _build/html``
+- ``uv run --project wpilib-docs sphinx-build -D language=LANG -b html . _build/html``
 
 Translated FRC docs can be built by running
 
-- ``uv run --project wpilib-docs/frc-docs sphinx-build -D language=LANG -b html frc-docs _build/frc-html``
+- ``uv run --project wpilib-docs sphinx-build -D language=LANG -b html frc-docs _build/frc-html``
 
 where ``LANG`` is the locale code of your language. You can view a list of supported locales, by checking the ``locale`` directory.
 
@@ -58,8 +58,8 @@ Install the Transifex CLI following the [installation instructions](https://deve
 The first step is to generate all translatable files from Sphinx. This can be done with the ``gettext`` builder. Type the below command to generate translatable POT files.
 
 ```
-uv run --project wpilib-docs/wpilib-docs sphinx-build -T -b gettext wpilib-docs/wpilib-docs/source locale/pot
-uv run --project wpilib-docs/frc-docs sphinx-build -T -b gettext wpilib-docs/frc-docs/source frc-docs/locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext wpilib-docs/wpilib-docs/source locale/pot
+uv run --project wpilib-docs sphinx-build -T -b gettext wpilib-docs/frc-docs/source frc-docs/locale/pot
 (cd locale/pot && find . -name '*.pot' -exec rm -f ../../frc-docs/locale/pot/{} \;)
 ```
 
