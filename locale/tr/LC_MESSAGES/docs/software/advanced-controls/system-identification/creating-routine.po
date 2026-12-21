@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -194,11 +194,11 @@ msgstr ""
 "uygulama, sızıntıyı önlemek için rutini ve geri çağırmaları alt sistemin "
 "içinde oluşturmaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:57
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:50
 msgid "Mechanism Callbacks"
 msgstr "Mekanizma Geri Çağırmaları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:59
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:52
 msgid ""
 "The ``Mechanism`` callbacks are essentially just plumbing between the "
 "routine and your motors and sensors."
@@ -206,7 +206,7 @@ msgstr ""
 "``Mechanism`` geri çağırmaları esasen rutin ile motorlarınız ve "
 "sensörleriniz arasındaki bağlantı tesisatıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:61
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:54
 msgid ""
 "The ``drive`` callback exists so that you can pass the requested voltage "
 "directly to your motor controller(s)."
@@ -214,7 +214,7 @@ msgstr ""
 "``drive`` geri çağırması, istenen gerilimi doğrudan motor "
 "sürücünüze/sürücülerinize aktarabilmeniz için vardır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:63
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:56
 msgid ""
 "The ``log`` callback reads sensors so that the routine can log the voltage, "
 "position, and velocity at each timestep."
@@ -222,25 +222,11 @@ msgstr ""
 "``log`` geri çağırması, rutinin her zaman adımında gerilimi, konumu ve hızı "
 "kaydedebilmesi için sensörleri okur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:65
-msgid ""
-"See the SysIdRoutine (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/sysidroutine>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/SysIdRoutine>`__)"
-" example project for example callbacks."
-msgstr ""
-"Örnek geri çağırmalar için SysIdRoutine (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/sysidroutine>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/SysIdRoutine>`__)"
-" örnek projesine bakın."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:68
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:61
 msgid "Test Factories"
 msgstr "Test Fabrikaları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:70
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:63
 msgid ""
 "To be able to run the tests, SysIdRoutine exposes test \"factories\", or "
 "functions that each return a command that will execute a given test."
@@ -248,7 +234,7 @@ msgstr ""
 "Testleri çalıştırabilmek için SysIdRoutine test \"fabrikalarını\", yani her "
 "biri belirli bir testi yürütecek bir komut döndüren fonksiyonları sunar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:94
+#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:75
 msgid ""
 "Either bind the factory methods to either controller buttons or create an "
 "autonomous routine with them. It is recommended to bind them to buttons that"

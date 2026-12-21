@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"POT-Creation-Date: 2026-12-21 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -64,30 +64,6 @@ msgstr ""
 msgid "OpModeRobot"
 msgstr "OpModeRobot"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:14
-msgid ""
-"Documentation: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/OpModeRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_op_mode_robot_base.html>`__"
-msgstr ""
-"Dokümantasyon: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/OpModeRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_op_mode_robot_base.html>`__"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:18
-msgid ""
-"Source: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/OpModeRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/include/wpi/framework/OpModeRobot.hpp>`__"
-msgstr ""
-"Kaynak: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/OpModeRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/include/wpi/framework/OpModeRobot.hpp>`__"
-
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:22
 msgid ""
 "``OpModeRobot`` is the recommended base class for most users.  It structures"
@@ -121,30 +97,6 @@ msgstr ""
 msgid "TimedRobot"
 msgstr "TimedRobot"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:41
-msgid ""
-"Documentation: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/TimedRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_timed_robot.html>`__"
-msgstr ""
-"Dokümantasyon: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/TimedRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_timed_robot.html>`__"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:45
-msgid ""
-"Source: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/TimedRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/TimedRobot.cpp>`__"
-msgstr ""
-"Kaynak: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/TimedRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/TimedRobot.cpp>`__"
-
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:51
 msgid ""
 "A `TimedRobot Skeleton` template is available that removes some informative "
@@ -164,46 +116,9 @@ msgstr ""
 "Periyodik yöntemler varsayılan olarak her 20 ms'de bir çağrılır. Bu, istenen"
 " yeni güncelleme oranıyla üst sınıf kurucusunu çağırarak değiştirilebilir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:67
-msgid ""
-"Changing your robot rate can cause some unintended behavior (loop overruns)."
-" Teams can also use `Notifiers "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/system/Notifier.html>`__"
-" to schedule methods at a custom rate."
-msgstr ""
-"Robot hızınızı değiştirmek bazı istenmeyen davranışlara (döngü aşımları) "
-"neden olabilir. Takımlar yöntemleri özel bir hızda zamanlamak için "
-"`Notifiers "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/system/Notifier.html>`__"
-" da kullanabilir."
-
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:84
 msgid "Timeslice Robot"
 msgstr "Timeslice Robot"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:86
-msgid ""
-"Documentation: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/TimesliceRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_timeslice_robot.html#details>`__"
-msgstr ""
-"Dokümantasyon: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/TimesliceRobot.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_timeslice_robot.html#details>`__"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:90
-msgid ""
-"Source: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/TimesliceRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/TimesliceRobot.cpp>`__"
-msgstr ""
-"Kaynak: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/TimesliceRobot.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/TimesliceRobot.cpp>`__"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:94
 msgid ""
@@ -227,30 +142,6 @@ msgstr ""
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:100
 msgid "RobotBase"
 msgstr "RobotBase"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:102
-msgid ""
-"Documentation: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/RobotBase.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_robot_base.html>`__"
-msgstr ""
-"Dokümantasyon: `Java "
-"<https://github.wpilib.org/allwpilib/docs/beta/java/wpilib.core/org/wpilib/framework/RobotBase.html>`__"
-" - `C++ "
-"<https://github.wpilib.org/allwpilib/docs/beta/cpp/classwpi_1_1_robot_base.html>`__"
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:106
-msgid ""
-"Source: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/RobotBase.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/RobotBase.cpp>`__"
-msgstr ""
-"Kaynak: `Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibj/src/main/java/org/wpilib/framework/RobotBase.java>`__"
-" - `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibc/src/main/native/cpp/framework/RobotBase.cpp>`__"
 
 #: ../../wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:110
 msgid ""
