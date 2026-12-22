@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,19 +22,19 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:4
 msgid "Combining Feedforward and PID Control"
 msgstr "Feedforward - ileribesleme  ve PID Kontrolünü Birleştirme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:6
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:6
 msgid "link to conceptual article when available"
 msgstr "mevcut olduğunda kavramsal makaleye bağlantı"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:8
 msgid ""
 "This article covers the in-code implementation of combined feedforward/PID "
 "control with WPILib's provided library classes.  Documentation describing "
@@ -44,7 +44,7 @@ msgstr ""
 "feedforward/PID kontrolünün kod içi uygulamasını kapsar. İlgili kavramları "
 "daha ayrıntılı olarak açıklayan dokümantasyon yakında çıkacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:10
 msgid ""
 "Feedforward and feedback controllers can each be used in isolation, but are "
 "most effective when combined together.  Thankfully, combining these two "
@@ -56,11 +56,11 @@ msgstr ""
 "iki kontrol yöntemini birleştirmek *son derece* basittir - basitçe "
 "çıktılarını bir araya getirir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:13
 msgid "Using Feedforward with a PIDController"
 msgstr "Feedforward'ı bir PIDController ile kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:15
 msgid ""
 "Users may add any feedforward they like to the output of the controller "
 "before sending it to their motors:"
@@ -68,7 +68,7 @@ msgstr ""
 "Kullanıcılar, motorlarına göndermeden önce kontrolcünün çıkışına istedikleri"
 " herhangi bir feedforward ekleyebilir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:37
 msgid ""
 "Moreover, feedforward is a separate feature entirely from feedback, and thus"
 " has no reason to be handled in the same controller object, as this violates"
@@ -85,11 +85,31 @@ msgstr ""
 ":ref:`docs/software/advanced-controls/controllers/feedforward:Feedforward "
 "Control in WPILib`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:40
 msgid "Using Feedforward Components with PID"
 msgstr "PID ile Feedforward Bileşenlerini Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:42
+msgid ""
+"Since feedforward voltages are physically meaningful, it is best to use the "
+"``setVoltage()`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/motor/MotorController.html#setVoltage(double)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_motor_controller.html#a48ce22a1b262d8f4ddf36f6c48f14feb>`__,"
+" :external:py:meth:`Python <wpilib.MotorController.set_voltage>`) method "
+"when applying them to motors to compensate for \"voltage sag\" from the "
+"battery."
+msgstr ""
+"Feedforward gerilimleri fiziksel olarak anlamlı olduğundan, aküden "
+"kaynaklanan \"gerilim düşümünü\" telafi etmek için bunları motorlara "
+"uygularken ``setVoltage()`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/motor/MotorController.html#setVoltage(double)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_motor_controller.html#a48ce22a1b262d8f4ddf36f6c48f14feb>`__,"
+" :external:py:meth:`Python <wpilib.MotorController.set_voltage>`) yöntemini "
+"kullanmak en iyisidir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:44
 msgid ""
 "What might a more complete example of combined feedforward/PID control look "
 "like?  Consider the :ref:`drive example <docs/software/advanced-"
@@ -103,6 +123,6 @@ msgstr ""
 "dikkate alınız. Geri bildirim kontrolünü dahil etmek için bunu kolayca "
 "değiştirebiliriz ( ``SimpleMotorFeedforward`` bileşeni ile)"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/combining-feedforward-feedback.rst:85
 msgid "Other mechanism types can be handled similarly."
 msgstr "Diğer mekanizma türleri de benzer şekilde ele alınabilir."

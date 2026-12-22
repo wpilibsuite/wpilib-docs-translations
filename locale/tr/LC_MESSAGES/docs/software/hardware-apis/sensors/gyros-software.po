@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,38 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:4
 msgid "Gyroscopes - Software"
 msgstr "Jiroskoplar - Yazılım"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:6
+msgid "This section covers gyros in software."
+msgstr "Bu bölüm jiroskopların yazılımda kullanımını ele alır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:8
+msgid ""
+"A gyroscope, or \"gyro,\" is an angular rate sensor typically used in "
+"robotics to measure and/or stabilize robot headings.  WPILib natively "
+"provides support for the :term:`IMU` built-in to the Systemcore."
+msgstr ""
+"Bir jiroskop veya \"gyro\", genellikle robotikte robot yönelimini ölçmek "
+"ve/veya sabitlemek için kullanılan bir açısal hız sensörüdür. WPILib, "
+"Systemcore'da yerleşik olarak bulunan :term:`IMU` için doğal destek sağlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:10
+msgid ""
+"Gyros measure rate rather than position. Position is inferred by integrating"
+" (adding up) the rate signal to get the total change in angle.  Thus, gyro "
+"angle measurements are always relative to some arbitrary zero angle "
+"(determined by the angle of the gyro when either the robot was turned on or "
+"a zeroing method was called), and are also subject to accumulated errors "
+"(called \"drift\") that increase in magnitude the longer the gyro is used.  "
+"The amount of drift varies with the type of gyro."
+msgstr ""
+"Jiroskoplar konumu değil hızı ölçer. Konum, açıdaki toplam değişimi elde "
+"etmek üzere hız sinyalinin integrali alınarak (toplanarak) hesaplanır. Bu "
+"nedenle jiroskop açı ölçümleri her zaman keyfi bir sıfır açıya göredir "
+"(robot açıldığında veya bir sıfırlama metodu çağrıldığında jiroskopun "
+"açısıyla belirlenir) ve jiroskop ne kadar uzun kullanılırsa büyüklüğü o "
+"kadar artan birikmiş hatalara (\"drift\" denir) tabidir. Drift miktarı "
+"jiroskopun türüne göre değişir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:12
 msgid ""
@@ -39,11 +71,53 @@ msgid ""
 "It is crucial that the robot remain stationary while calibrating a gyro."
 msgstr "Bir jiroskopu kalibre ederken robotun sabit kalması çok önemlidir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:17
+msgid "OnboardIMU"
+msgstr "OnboardIMU"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:19
+msgid ""
+"Systemcore has an onboard :term:`IMU` that is used through the "
+":code:`OnboardIMU` class.  The mounting orientation of the IMU is specified "
+"when the object is created."
+msgstr ""
+"Systemcore'da, :code:`OnboardIMU` sınıfı aracılığıyla kullanılan yerleşik "
+"bir :term:`IMU` bulunur. IMU'nun montaj yönü nesne oluşturulurken "
+"belirtilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:21
+msgid ""
+"The OnboardIMU constructor takes a Mount Orientation. ``FLAT`` means the "
+"Systemcore is mounted parallel to the ground. ``PORTRAIT`` means the "
+"narrower end of the Systemcore is pointed to the ground. ``LANDSCAPE`` means"
+" the longer end of the Systemcore is pointed to the ground."
+msgstr ""
+"OnboardIMU yapıcısı bir montaj yönü (Mount Orientation) alır. ``FLAT``, "
+"Systemcore'un zemine paralel monte edildiği anlamına gelir. ``PORTRAIT``, "
+"Systemcore'un dar ucunun zemine baktığı anlamına gelir. ``LANDSCAPE``, "
+"Systemcore'un uzun ucunun zemine baktığı anlamına gelir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:23
+msgid ""
+"The following examples create an :code:`OnboardIMU` object and read its "
+"current angles:"
+msgstr ""
+"Aşağıdaki örnekler bir :code:`OnboardIMU` nesnesi oluşturur ve mevcut "
+"açılarını okur:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:44
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:155
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:259
 msgid "Todo"
 msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:44
+msgid ""
+"Replace the inline Python example above with a remote literal include once "
+"an OnboardIMU snippet is available in mostrobotpy."
+msgstr ""
+"mostrobotpy'de bir OnboardIMU kod parçası hazır olduğunda yukarıdaki satır "
+"içi Python örneğini bir uzak literal include ile değiştirin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:47
 msgid "ADIS16448"
@@ -95,6 +169,18 @@ msgstr ""
 msgid "Pigeon 2"
 msgstr "Pigeon 2"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:95
+msgid ""
+"The Pigeon 2 uses the :code:`Pigeon2` class and connects over CAN.  The "
+"`Pigeon 2 User's Guide <https://ctre.download/files/user-"
+"manual/Pigeon2%20User's%20Guide.pdf>`__ contains full details on using the "
+"Pigeon."
+msgstr ""
+"Pigeon 2, :code:`Pigeon2` sınıfını kullanır ve CAN üzerinden bağlanır. "
+"`Pigeon 2 Kullanım Kılavuzu <https://ctre.download/files/user-"
+"manual/Pigeon2%20User's%20Guide.pdf>`__, Pigeon'ın kullanımına dair tüm "
+"ayrıntıları içerir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:116
 msgid "Using gyros in code"
 msgstr "Using gyros in code"
@@ -128,6 +214,10 @@ msgstr ""
 "Shuffleboard, bir jiroskoptan gelen yönelim verilerini pusula biçiminde "
 "gösteren bir widget içerir. Bu, robota olan görüş hatları engellendiğinde "
 "robotun yönelimini görmek için yararlı olabilir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:155
+msgid "update when snippets are available that use telemetry"
+msgstr "telemetri kullanan kod parçaları hazır olduğunda güncellenecek"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:158
 msgid "Stabilizing heading while driving"
@@ -182,6 +272,10 @@ msgstr ""
 "dönüş hızı sıfır olması gerektiğinden, döngünün ayar noktası örtük olarak "
 "sıfırdır; bu da bu yöntemi çok basit hâle getirir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:259
+msgid "Update when snippets are available"
+msgstr "Kod parçaları hazır olduğunda güncellenecek"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:261
 msgid ""
 "More-advanced implementations can use a more-complicated control loop.  When"
@@ -191,6 +285,27 @@ msgstr ""
 "Daha gelişmiş uygulamalar daha karmaşık bir kontrol döngüsü kullanabilir. "
 "Yönelim sabitleme için döngü dönüş hızı üzerinde kapatıldığında PI döngüleri"
 " özellikle etkilidir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:264
+msgid "Example: Heading stabilization with the WPILib Gyro example"
+msgstr "Örnek: WPILib Gyro örneğiyle yönelim sabitleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:266
+msgid ""
+"The WPILib Gyro example drives with a joystick while a proportional control "
+"loop holds the robot at a fixed heading.  The heading error from the "
+":code:`OnboardIMU` is used as the arcade-drive turning command, so pushing "
+"the joystick forward makes the robot drive straight.  This example uses a "
+"heading setpoint of 0 degrees; if the robot does not start at that heading, "
+"set the setpoint to the starting heading or reset the IMU yaw before "
+"driving."
+msgstr ""
+"WPILib Gyro örneği, bir orantısal kontrol döngüsü robotu sabit bir yönelimde"
+" tutarken joystick ile sürüş yapar. :code:`OnboardIMU`'dan gelen yönelim "
+"hatası arcade sürüşün dönüş komutu olarak kullanılır; böylece joystick'i "
+"ileri ittiğinizde robot düz gider. Bu örnek 0 derecelik bir yönelim hedef "
+"değeri kullanır; robot bu yönelimde başlamıyorsa, sürmeden önce hedef değeri"
+" başlangıç yönelimine ayarlayın veya IMU yaw değerini sıfırlayın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:282
 msgid ""

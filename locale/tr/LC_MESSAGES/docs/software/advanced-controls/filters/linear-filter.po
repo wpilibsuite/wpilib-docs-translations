@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:2
 msgid "Linear Filters"
 msgstr "Doğrusal Filtreler"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:4
 msgid ""
 "The first (and most commonly-employed) sort of filter that WPILib supports "
 "is a *linear filter* - or, more specifically, a linear time-invariant (LTI) "
@@ -37,7 +37,7 @@ msgstr ""
 "bir filtre* veya daha spesifik olarak, doğrusal zamanla değişmeyen-linear "
 "time-invariant (LTI) filtredir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:6
 msgid ""
 "An LTI filter is, put simply, a weighted moving average - the value of the "
 "output stream at any given time is a localized, weighted average of the "
@@ -54,7 +54,7 @@ msgstr ""
 "indirgenebilir. Bu işlemin matematiksel adı :term:`konvolüsyondur "
 "<convolution>`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:8
 msgid ""
 "There are two broad \"sorts\" of impulse responses: infinite impulse "
 "responses (IIR), and finite impulse responses (FIR)."
@@ -62,7 +62,7 @@ msgstr ""
 "impuls yanıtlarının iki geniş \"sorts-türü\" vardır: sonsuz dürtü yanıtları "
 "(IIR) ve sonlu dürtü yanıtları (FIR)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:10
 msgid ""
 "Infinite impulse responses have infinite \"support\" - that is, they are "
 "nonzero over an infinitely-large region.  This means, broadly, that they "
@@ -81,7 +81,7 @@ msgstr ""
 "ilişkileri ile ifade edilebildikleri için hesaplanması çok kolay olma "
 "eğilimindedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:12
 msgid ""
 "Finite impulse responses have finite \"support\" - that is, they are nonzero"
 " on a bounded region.  The \"archetypical\" FIR filter is a flat moving "
@@ -95,11 +95,27 @@ msgstr ""
 "ayarlamaktır. FIR filtreleri, IIR filtrelerinden daha çok istenen "
 "özelliklere sahip olma eğilimindedir, ancak hesaplamaları daha maliyetlidir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:14
+msgid ""
+"Linear filters are supported in WPILib through the ``LinearFilter`` class "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/LinearFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_linear_filter.html>`__,"
+" :external:py:class:`Python <wpimath.LinearFilter>`)."
+msgstr ""
+"Doğrusal filtreler WPILib'de ``LinearFilter`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/LinearFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_linear_filter.html>`__,"
+" :external:py:class:`Python <wpimath.LinearFilter>`) aracılığıyla "
+"desteklenir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:17
 msgid "Creating a LinearFilter"
 msgstr "LinearFilter - Doğrusal Filtre Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:19
 msgid ""
 "The C++ ``LinearFilter`` class is templated on the data type used for the "
 "input."
@@ -107,7 +123,7 @@ msgstr ""
 "C ++ ``LinearFilter`` sınıfı, girdi için kullanılan veri türüne göre "
 "şablonlanır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:21
 msgid ""
 "Because filters have \"memory\", each input stream requires its own filter "
 "object.  Do *not* attempt to use the same filter object for multiple input "
@@ -117,7 +133,7 @@ msgstr ""
 "gerektirir. Birden çok giriş akışı için aynı filtre nesnesini kullanmaya * "
 "çalışmayın *."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:23
 msgid ""
 "While it is possible to directly instantiate ``LinearFilter`` class to build"
 " a custom filter, it is far more convenient (and common) to use one of the "
@@ -127,19 +143,19 @@ msgstr ""
 "somutlaştırmak mümkün olsa da, bunun yerine sağlanan fabrika yöntemlerinden "
 "birini kullanmak çok daha uygundur (ve yaygındır):"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:26
 msgid "singlePoleIIR"
 msgstr "singlePoleIIR - tek Kutuplu IIR"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:28
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:67
 msgid ""
 "A graph with two peaks with the input closely following the target signal."
 msgstr ""
 "Girişin hedef sinyali yakından takip ettiği iki tepe noktası olan bir "
 "grafik."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:31
 msgid ""
 "The ``singlePoleIIR()`` factory method creates a single-pole infinite "
 "impulse response filter which performs :term:`exponential smoothing`. This "
@@ -152,7 +168,7 @@ msgstr ""
 "geçiren filtredir; hesaplama açısından son derece basittir ve çoğu durumda "
 "işe yarar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:60
 msgid ""
 "The \"time constant\" parameter determines the \"characteristic timescale\" "
 "of the filter's impulse response; the filter will cancel out any signal "
@@ -170,8 +186,8 @@ msgstr ""
 "zaman ölçeğidir. Bu zaman ölçeğinin tersinin 2 pi ile çarpımı, filtrenin "
 "\"kesim frekansıdır\" (cutoff frequency)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:62
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:135
 msgid ""
 "The \"period\" parameter is the period at which the filter's ``calculate()``"
 " method will be called.  For the vast majority of implementations, this will"
@@ -181,11 +197,11 @@ msgstr ""
 "çağrılacağı dönemdir. Uygulamaların büyük çoğunluğu için bu, 0,02 saniyelik "
 "standart ana robot döngüsü süresi olacaktır. -"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:65
 msgid "movingAverage"
 msgstr "movingAverage - hareketliOrtalama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:70
 msgid ""
 "The ``movingAverage`` factory method creates a simple flat moving average "
 "filter.  This is the simplest possible low-pass FIR filter, and is useful in"
@@ -198,7 +214,7 @@ msgstr ""
 "biraz daha maliyetlidir, ancak genellikle biraz daha hoş bir şekilde "
 "davranır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:96
 msgid ""
 "The \"taps\" parameter is the number of samples that will be included in the"
 " flat moving average.  This behaves similarly to the \"time constant\" above"
@@ -210,11 +226,11 @@ msgstr ""
 "benzer şekilde davranır - etkin zaman sabiti, dokunma sayısı çarpı "
 "``calculate()`` çağrısının yapıldığı sürenin sayısıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:99
 msgid "highPass"
 msgstr "highPass-yüksekGeçiş"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:101
 msgid ""
 "A graph with two peaks except the highpass only shows the rate of change "
 "centered around 0."
@@ -222,7 +238,7 @@ msgstr ""
 "İki tepe noktalı bir grafik; yüksek geçiren filtre yalnızca 0 etrafında "
 "merkezlenmiş değişim hızını gösterir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:104
 msgid ""
 "The ``highPass`` factory method creates a simple first-order infinite "
 "impulse response high-pass filter.  This is the \"counterpart\" to the "
@@ -232,7 +248,7 @@ msgstr ""
 "tepkisi yüksek geçiren filtre oluşturur. Bu, \"singlePoleIIR\" nin "
 "\"karşılığıdır\"."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:133
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:133
 msgid ""
 "The \"time constant\" parameter determines the \"characteristic timescale\" "
 "of the filter's impulse response; the filter will cancel out any signal "
@@ -250,11 +266,11 @@ msgstr ""
 "zaman ölçeğidir. Bu zaman ölçeğinin tersinin 2 pi ile çarpımı, filtrenin "
 "\"kesim frekansıdır\" (cutoff frequency)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:138
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:138
 msgid "Using a LinearFilter"
 msgstr "LinearFilter kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:140
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:140
 msgid ""
 "In order for the created filter to obey the specified timescale parameter, "
 "its ``calculate()`` function *must* be called regularly at the specified "
@@ -268,7 +284,7 @@ msgstr ""
 "olacaksa, filtre yeniden kullanılmadan önce ``reset()`` yöntemi "
 "çağrılmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:142
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/linear-filter.rst:142
 msgid ""
 "Once your filter has been created, using it is easy - simply call the "
 "``calculate()`` method with the most recent input to obtain the filtered "

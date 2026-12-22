@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,10 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:4
 msgid "Accelerometers - Software"
 msgstr "İvmeölçerler ve Yazılım"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:6
+msgid "This section covers accelerometers in software."
+msgstr "Bu bölüm ivmeölçerlerin yazılımda kullanımını ele alır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:8
 msgid "An accelerometer is a device that measures acceleration."
@@ -63,9 +67,29 @@ msgstr ""
 msgid "`ADXL345_I2C`_"
 msgstr "`ADXL345_I2C`_"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:17
+msgid "`OnboardIMU`_"
+msgstr "`OnboardIMU`_"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:20
 msgid "AnalogAccelerometer"
 msgstr "AnalogAccelerometer"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:22
+msgid ""
+"The :code:`AnalogAccelerometer` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/accelerometer/AnalogAccelerometer.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_analog_accelerometer.html>`__)"
+" allows users to read values from a single-axis accelerometer that is "
+"connected to one of the Systemcore's Smart I/O ports."
+msgstr ""
+":code:`AnalogAccelerometer` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/accelerometer/AnalogAccelerometer.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_analog_accelerometer.html>`__),"
+" kullanıcıların Systemcore'un Smart I/O portlarından birine bağlı tek "
+"eksenli bir ivmeölçerden değer okumasını sağlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:34
 msgid ""
@@ -79,6 +103,21 @@ msgstr ""
 msgid "ADXL345_I2C"
 msgstr "ADXL345_I2C"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:39
+msgid ""
+"The :code:`ADXL345_I2C` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/accelerometer/ADXL345_I2C.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_a_d_x_l345___i2_c.html>`__)"
+" provides support for the ADXL345 accelerometer over the I2C communications "
+"bus."
+msgstr ""
+":code:`ADXL345_I2C` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/accelerometer/ADXL345_I2C.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_a_d_x_l345___i2_c.html>`__),"
+" I2C iletişim veri yolu üzerinden ADXL345 ivmeölçeri için destek sağlar."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:52
 msgid "BuiltInAccelerometer"
 msgstr "BuiltInAccelerometer"
@@ -91,9 +130,33 @@ msgstr ""
 "Systemcore, roboRIO'nun BuiltInAccelerometer sınıfını desteklemez. "
 "OnboardIMU sınıfını kullanın."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:57
+msgid "OnboardIMU"
+msgstr "OnboardIMU"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:59
+msgid ""
+"Systemcore's onboard :term:`IMU` also provides accelerometer readings "
+"through the :code:`OnboardIMU` class.  The mounting orientation of the IMU "
+"is specified when the object is created; see :doc:`gyros-software` for "
+"details.  The acceleration along each axis can be read directly:"
+msgstr ""
+"Systemcore'un yerleşik :term:`IMU`'su, :code:`OnboardIMU` sınıfı "
+"aracılığıyla ivmeölçer okumaları da sağlar. IMU'nun montaj yönü nesne "
+"oluşturulurken belirtilir; ayrıntılar için :doc:`gyros-software` sayfasına "
+"bakın. Her eksen boyunca ivme doğrudan okunabilir:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:81
 msgid "Todo"
 msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:81
+msgid ""
+"Replace the inline Python example above with a remote literal include once "
+"an OnboardIMU snippet is available in mostrobotpy."
+msgstr ""
+"mostrobotpy'de bir OnboardIMU kod parçası hazır olduğunda yukarıdaki satır "
+"içi Python örneğini bir uzak literal include ile değiştirin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:84
 msgid "Third-party accelerometers"
@@ -165,3 +228,19 @@ msgstr ""
 "çarpışmadan kaynaklanan ani itki, jerk'te keskin bir sıçramaya neden olur. "
 "Jerk, ardışık ivme ölçümlerinin farkı alınıp aralarındaki süreye bölünerek "
 "kolayca belirlenebilir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/accelerometers-software.rst:107
+msgid ""
+"Most accelerometers legal for FRC use are quite noisy, and it is often a "
+"good idea to combine them with the :code:`LinearFilter` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/LinearFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_linear_filter.html>`__)"
+" to reduce the noise:"
+msgstr ""
+"FRC'de kullanımı yasal olan çoğu ivmeölçer oldukça gürültülüdür ve gürültüyü"
+" azaltmak için bunları :code:`LinearFilter` sınıfıyla (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/LinearFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_linear_filter.html>`__)"
+" birleştirmek çoğu zaman iyi bir fikirdir:"

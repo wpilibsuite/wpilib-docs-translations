@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2025-01-17 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -154,6 +154,18 @@ msgstr ""
 msgid "Before you begin using the software:"
 msgstr "Yazılımı kullanmaya başlamadan önce:"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:45
+msgid ""
+"`Disabling Network Adapters "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__"
+msgstr ""
+"`Ağ Bağdaştırıcılarını Devre Dışı Bırakma "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:46
 msgid ""
 "Plug directly from your computer into the wireless bridge ethernet port "
@@ -266,11 +278,29 @@ msgstr ""
 msgid "Robot Control and Status (UDP ``1110``, ``1115``, ``1150``)"
 msgstr "Robot Kontrolü ve Durumu (UDP ``1110``, ``1115``, ``1150``)"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:77
+msgid ""
+"Robot TCP & `NetworkTables "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"NetworkTables>`__ (TCP ``1735``, ``1740``)"
+msgstr ""
+"Robot TCP ve `NetworkTables "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"NetworkTables>`__ (TCP ``1735``, ``1740``)"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:78
 msgid "Bulk (All other traffic). (disabled if BW limit is disabled)"
 msgstr ""
 "Toplu (Diğer tüm trafik). (BW sınırı devre dışı bırakılırsa devre dışı "
 "bırakılır)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:80
+msgid ""
+"`DHCP <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-DHCP>`__ server enabled. Serves out:"
+msgstr ""
+"`DHCP <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-DHCP>`__ sunucusu etkin. Dağıttığı adresler:"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:82
 msgid "``10.TE.AM.11`` - ``10.TE.AM.111`` on the wired side"
@@ -512,6 +542,23 @@ msgstr ""
 "İstendiğinde, radyo gücünü bağlayın. Yazılım radyoyu algılamalı, aygıt "
 "yazılımını yüklemeli ve tamamlandığında sizi uyarmalıdır."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:163
+msgid ""
+"If you see an error about NPF name, try disabling all adapters other than "
+"the one being used to program the radio. If only one adapter is found, the "
+"tool should attempt to use that one. See the steps in `Disabling Network "
+"Adapters <https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__ for more info."
+msgstr ""
+"NPF adıyla ilgili bir hata görürseniz, radyoyu programlamak için kullanılan "
+"bağdaştırıcı dışındaki tüm bağdaştırıcıları devre dışı bırakmayı deneyin. "
+"Yalnızca bir bağdaştırıcı bulunursa araç onu kullanmaya çalışmalıdır. Daha "
+"fazla bilgi için `Ağ Bağdaştırıcılarını Devre Dışı Bırakma "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__ bölümündeki adımlara bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:165
 msgid ""
 "Teams may also see this error with Operating Systems configured for "
@@ -706,6 +753,18 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:231
 msgid "Troubleshooting"
 msgstr "Sorun Giderme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:233
+msgid ""
+"`Disabling Network Adapters "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__."
+msgstr ""
+"`Ağ Bağdaştırıcılarını Devre Dışı Bırakma "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/systemcore-network-troubleshooting.html#disabling-network-"
+"adapters>`__."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/openmesh.rst:234
 msgid ""

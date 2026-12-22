@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:2
 msgid "NetworkTables Instances"
 msgstr "NetworkTables Örnekleri"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:4
 msgid ""
 "The NetworkTables implementation supports simultaneous operation of multiple"
 " \"instances.\" Each instance has a completely independent set of topics, "
@@ -45,7 +45,7 @@ msgstr ""
 " bir programda hem istemci hem de sunucu örnekleri çalıştırmasına olanak "
 "tanır."
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:6
 msgid ""
 "For most general usage, you should use the \"default\" instance, as all "
 "current dashboard programs can only connect to a single NetworkTables server"
@@ -61,7 +61,7 @@ msgstr ""
 "iletişim için kullanılır. SmartDashboard ve LiveWindow sınıflarının "
 "kullandığı budur."
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:8
 msgid ""
 "However, if you wanted to do unit testing of your robot program's "
 "NetworkTables communications, you could set up your unit tests such that "
@@ -73,7 +73,29 @@ msgstr ""
 "program içinde) oluşturacak ve onu ana robot kodunun çalıştırdığı sunucu "
 "örneğine bağlayacak şekilde kurabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:10
+msgid ""
+"The ``NetworkTableInstance`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
+" :external:py:class:`Python <ntcore.NetworkTableInstance>`) class provides "
+"the API abstraction for instances. The number of instances that can be "
+"simultaneously created is limited to 16 (including the default instance), so"
+" when using multiple instances in cases such as unit testing code, it's "
+"important to destroy instances that are no longer needed."
+msgstr ""
+"``NetworkTableInstance`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
+" :external:py:class:`Python <ntcore.NetworkTableInstance>`) sınıfı, örnekler"
+" için API soyutlamasını sağlar. Aynı anda oluşturulabilecek örnek sayısı 16 "
+"ile sınırlıdır (varsayılan örnek dahil); bu yüzden birim testi kodu gibi "
+"durumlarda birden fazla örnek kullanırken artık gerekmeyen örnekleri yok "
+"etmek önemlidir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:12
 msgid ""
 "Destroying a NetworkTableInstance frees all resources related to the "
 "instance. All classes or handles that reference the instance (e.g. Topics, "
@@ -91,22 +113,22 @@ msgstr ""
 "\"artakalan\" bir tanıtıcının yeni oluşturulmuş bir örnekteki beklenmedik "
 "bir kaynağa başvurması mümkündür."
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
 msgid "C++ (Handle-based)"
 msgstr "C++ (Handle tabanlı)"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
 msgid "C"
 msgstr "C"
 
-#: ../../wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/multiple-instances.rst:0
 msgid "Python"
 msgstr "Python"

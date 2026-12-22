@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:2
 msgid "A Technical Discussion on C++ Commands"
 msgstr "C++ Komutları Hakkında Teknik Bir Tartışma"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:3
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:3
 msgid ""
 "This article assumes that you have a fair understanding of advanced C++ "
 "concepts, including templates, smart pointers, inheritance, rvalue "
@@ -42,7 +42,7 @@ msgstr ""
 "ileri düzey C++ kavramlarını iyi bildiğinizi varsayar. Robot kodunuzda komut"
 " tabanlı çatıyı kullanmak için bu makaledeki bilgileri anlamanız gerekmez."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:5
 msgid ""
 "This article will help you understand the reasoning behind some of the "
 "decisions made in the 2020 command-based framework (such as the use of "
@@ -56,7 +56,7 @@ msgstr ""
 "kodunuzdaki komut temelli çerçeveyi kullanmak için bu yazıdaki bilgileri "
 "anlamanız şart değildir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:7
 msgid ""
 "The model was further changed in 2023, as described :ref:`below "
 "<docs/software/commandbased/commands-v2/cpp-command-discussion:2023 "
@@ -65,11 +65,11 @@ msgstr ""
 "Model, :ref:`below <docs/software/commandbased/commands-v2/cpp-command-"
 "discussion:2023 Updates>` anlatıldığı gibi 2023'te yeniden değiştirildi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:10
 msgid "Ownership Model"
 msgstr "Sahiplik Modeli"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:11
 msgid ""
 "The old command-based framework employed the use of raw pointers, meaning "
 "that users had to use ``new`` (resulting in manual heap allocations) in "
@@ -84,13 +84,13 @@ msgstr ""
 "net bir gösterge olmadığından, belleği serbest bırakmaktan kimin sorumlu "
 "olduğu belli değildi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:13
 msgid ""
 "Several examples in the old command-based framework involved code like this:"
 msgstr ""
 "Eski komut tabanlı framework'teki birkaç örnek şu şekilde kod içeriyordu:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:26
 msgid ""
 "In the command-group above, the component commands of the command group were"
 " being heap allocated and passed into ``AddSequential`` all in the same "
@@ -109,7 +109,7 @@ msgstr ""
 "bellek sızıntılarına yol açıyordu (yani bellek heap'te ayrılıyor ama hiçbir "
 "zaman serbest bırakılmıyordu)."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:28
 msgid ""
 "This glaring problem was one of the reasons for the rewrite of the "
 "framework. A comprehensive ownership model was introduced with this rewrite,"
@@ -121,11 +121,27 @@ msgstr ""
 "çıktıklarında belleği otomatik olarak serbest bırakan akıllı işaretçilerin "
 "kullanımı getirildi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:30
+msgid ""
+"Default commands are owned by the command scheduler whereas component "
+"commands of command compositions are owned by the command composition. Other"
+" commands are owned by whatever the user decides they should be owned by "
+"(e.g. a subsystem instance or a ``Robot`` instance). This means that the "
+"ownership of the memory allocated by any commands or command compositions is"
+" clearly defined."
+msgstr ""
+"Varsayılan komutlar komut zamanlayıcısına aittir; komut kompozisyonlarının "
+"bileşen komutları ise komut kompozisyonuna aittir. Diğer komutlar, kullanıcı"
+" hangi nesneye ait olmalarına karar verdiyse ona aittir (örn. bir alt sistem"
+" örneği veya bir ``Robot`` örneği). Bu, herhangi bir komut veya komut "
+"kompozisyonu tarafından ayrılan belleğin sahipliğinin açıkça tanımlandığı "
+"anlamına gelir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:33
 msgid "``std::unique_ptr`` vs. ``std::shared_ptr``"
 msgstr "``std::unique_ptr`` vs. ``std::shared_ptr``"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:34
 msgid ""
 "Using ``std::unique_ptr`` allows us to clearly determine who owns the "
 "object. Because an ``std::unique_ptr`` cannot be copied, there will never be"
@@ -145,7 +161,7 @@ msgstr ""
 " anlamına gelir. Bunu daha iyi anlamak için bazı örnek kodları adım adım "
 "inceleyelim:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:54
 msgid ""
 "With ``std::shared_ptr``, there is no clear ownership model because there "
 "can be multiple instances of a ``std::shared_ptr`` that point to the same "
@@ -162,11 +178,11 @@ msgstr ""
 "alamaz ve belleği boşaltamaz çünkü kullanıcı hala kapsamı içinde bir yerdeki"
 " bellek bloğuna işaret eden örnek ``std::shared_ptr`` ye sahip olabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:57
 msgid "Use of CRTP"
 msgstr "CRTP kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:58
 msgid ""
 "You may have noticed that in order to create a new command, you must extend "
 "``CommandHelper``, providing the base class (usually ``wpi::cmd::Command``) "
@@ -178,11 +194,11 @@ msgstr ""
 "``CommandHelper``'ı genişletmeniz gerektiğini fark etmiş olabilirsiniz. "
 "Bunun gerekçesine bir göz atalım:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:61
 msgid "Command Decorators"
 msgstr "Komut Dekoratörleri"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:62
 msgid ""
 "The new command-based framework includes a feature known as \"command "
 "decorators\", which allows the user to do something like this:"
@@ -190,7 +206,7 @@ msgstr ""
 "Yeni komut tabanlı çerçeve, \"komut dekoratörleri\" olarak bilinen ve "
 "kullanıcının şuna benzer bir şey yapmasını sağlayan bir özellik içerir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:69
 msgid ""
 "When ``task`` is scheduled, it will first execute ``MyCommand()`` and once "
 "that command has finished executing, it will print the message to the "
@@ -201,7 +217,7 @@ msgstr ""
 "yürütülmesi bittiğinde de mesajı konsola yazdırır. Bu, dahili olarak sıralı "
 "bir komut grubu kullanılarak gerçekleştirilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:71
 msgid ""
 "Recall from the previous section that in order to construct a sequential "
 "command group, we need a vector of unique pointers to each command. Creating"
@@ -211,7 +227,7 @@ msgstr ""
 "benzersiz bir işaretçi vektörüne ihtiyacımız olduğunu hatırlayın. Yazdırma "
 "işlevi için benzersiz bir işaretçi oluşturmak oldukça basittir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:78
 msgid ""
 "Here ``temp`` is storing the vector of commands that we need to pass into "
 "the ``SequentialCommandGroup`` constructor. But before we add that "
@@ -223,7 +239,7 @@ msgstr ""
 "``SequentialCommandGroup``'a ``MyCommand()`` eklememiz gerekiyor. Bunu nasıl"
 " yaparız?"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:84
 msgid ""
 "You might think it would be this straightforward, but that is not the case. "
 "Because this decorator code is in the ``Command`` class, ``*this`` refers to"
@@ -241,11 +257,11 @@ msgstr ""
 "ardından referansını çözebilirdik, ancak derleme zamanında hangi alt sınıfa "
 "dönüştüreceğimiz hakkında hiçbir bilgimiz yoktur."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:87
 msgid "Solutions to the Problem"
 msgstr "Sorunun Çözümleri"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:89
 msgid ""
 "Our initial solution to this was to create a virtual method in ``Command`` "
 "called ``TransferOwnership()`` that every subclass of ``Command`` had to "
@@ -255,7 +271,7 @@ msgstr ""
 "``Command`` in her alt sınıfının geçersiz kılmak zorunda olduğu sanal bir "
 "yöntem oluşturmaktı. Böyle bir geçersiz kılma şuna benzerdi:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:97
 msgid ""
 "Because the code would be in the derived subclass, ``*this`` would actually "
 "point to the desired subclass instance and the user has the type info of the"
@@ -265,7 +281,7 @@ msgstr ""
 "örneğini işaret eder ve kullanıcı, benzersiz işaretçiyi yapmak için "
 "türetilmiş sınıfın tür bilgisine sahiptir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:99
 msgid ""
 "After a few days of deliberation, a CRTP method was proposed. Here, an "
 "intermediary derived class of ``Command`` called ``CommandHelper`` would "
@@ -279,7 +295,7 @@ msgstr ""
 "orijinal temel sınıf ve istenen türetilmiş alt sınıf. Bunu anlamak için "
 "``CommandHelper``'ın temel bir uygulamasına göz atalım:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:118
 msgid ""
 "Thus, making your custom commands extend ``CommandHelper`` instead of "
 "``Command`` will automatically implement this boilerplate for you and this "
@@ -291,16 +307,16 @@ msgstr ""
 "otomatik olarak uygular; takımlardan oldukça alışılmadık görünebilecek bu "
 "yöntemi kullanmalarını istememizin nedeni budur."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:120
 msgid "Going back to our ``AndThen()`` example, we can now do the following:"
 msgstr ""
 "``AndThen()`` örneğimize geri dönersek, şimdi aşağıdakileri yapabiliriz:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:130
 msgid "Lack of Advanced Decorators"
 msgstr "Gelişmiş Dekoratörlerin Eksikliği"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:131
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:131
 msgid ""
 "Most of the C++ decorators take in ``std::function<void()>`` instead of "
 "actual commands themselves. The idea of taking in actual commands in "
@@ -312,11 +328,11 @@ msgstr ""
 "``BeforeStarting()`` vb. gibi gerçek komutları alma fikri düşünüldü, ancak "
 "daha sonra çeşitli nedenlerle terk edildi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:134
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:134
 msgid "Templating Decorators"
 msgstr "Dekoratörleri Şablonlama"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:135
 msgid ""
 "Because we need to know the types of the commands that we are adding to a "
 "command group at compile-time, we will need to use templates (variadic for "
@@ -328,7 +344,7 @@ msgstr ""
 "kullanmamız gerekecek. Ancak, bu büyük bir uğraş gibi görünmeyebilir. Komut "
 "grupları için yapıcılar bunu yine de yapar:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:156
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:156
 msgid ""
 "This is a secondary constructor for ``SequentialCommandGroup`` in addition "
 "to the vector constructor that we described above."
@@ -336,7 +352,7 @@ msgstr ""
 "Bu, yukarıda tanımladığımız vektör yapıcısına ek olarak "
 "``SequentialCommandGroup`` için ikincil bir yapıcıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:158
 msgid ""
 "However, when we make a templated function, its definition must be declared "
 "inline. This means that we will need to instantiate the "
@@ -352,13 +368,13 @@ msgstr ""
 "``SequentialCommandGroup.h``'yi eklersek döngüsel bir bağımlılık oluşur. "
 "Peki şimdi bunu nasıl yapıyoruz?"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:160
 msgid "We use a forward declaration at the top of ``Command.h``:"
 msgstr ""
 "``Command.h`` dosyasının başında ileri bildirim (forward declaration) "
 "kullanıyoruz:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:167
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:167
 msgid ""
 "And then we include ``SequentialCommandGroup.h`` in ``Command.cpp``. If "
 "these decorator functions were templated however, we cannot write "
@@ -368,11 +384,11 @@ msgstr ""
 "ederiz. Ancak bu dekoratör fonksiyonları şablonlu olsaydı tanımları ``.cpp``"
 " dosyalarına yazamazdık ve bu da döngüsel bir bağımlılığa yol açardı."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:170
 msgid "Java vs C++ Syntax"
 msgstr "Java ve C++ Sözdizimi"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:171
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:171
 msgid ""
 "These decorators usually save more verbosity in Java (because Java requires "
 "raw ``new`` calls) than in C++, so in general, it does not make much of a "
@@ -384,11 +400,11 @@ msgstr ""
 "C++'ta komut grubunu kullanıcı kodunda elle oluşturmanız sözdizimi açısından"
 " pek fark yaratmaz."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:174
 msgid "2023 Updates"
 msgstr "2023 Yılı Güncellemeleri"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:176
 msgid ""
 "After a few years in the new command-based framework, the recommended way to"
 " create commands increasingly shifted towards inline commands, decorators, "
@@ -402,7 +418,7 @@ msgstr ""
 "birlikte, 2020'de tanıtılan ve yukarıda açıklanan C++ komut modelinin yeni "
 "önerilere göre kullanıldığında bazı sorunlu noktaları olduğu ortaya çıktı."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:178
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:178
 msgid ""
 "A significant root cause of most pain points was commands being passed by "
 "value in a non-polymorphic way. This made object slicing mistakes rather "
@@ -421,7 +437,7 @@ msgstr ""
 "tabanı boyunca yayılırdı. Nesneyi (Java'da yapıldığı gibi) bir ``Command`` "
 "olarak aktarmak ise nesne dilimlemeye yol açardı."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:180
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:180
 msgid ""
 "Additionally, various decorators weren't supported in C++ due to reasons "
 "described :ref:`above <docs/software/commandbased/commands-v2/cpp-command-"
@@ -438,11 +454,11 @@ msgstr ""
 "Dekoratörlerin yoğun kullanımı önerilmeye başlanınca bu daha büyük bir sorun"
 " hâline geldi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:183
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:183
 msgid "``CommandPtr``"
 msgstr "``CommandPtr``"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:185
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:185
 msgid ""
 "Let's recall the mention of ``std::unique_ptr`` far above: a value type with"
 " only move semantics. This is the ownership model we want!"
@@ -451,7 +467,7 @@ msgstr ""
 "taşıma semantiğine sahip bir değer türü. İstediğimiz sahiplik modeli tam da "
 "budur!"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:187
 msgid ""
 "However, plainly using ``std::unique_ptr<Command>`` had some drawbacks. "
 "Primarily, implementing decorators would be impossible: ``unique_ptr`` is "
@@ -465,7 +481,7 @@ msgstr ""
 "tanımlayamayız; ``Command`` üzerinde tanımlanan hiçbir metot da kendisine "
 "sahip olan ``unique_ptr``'ye erişemez."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:189
 msgid ""
 "The solution is ``CommandPtr``: a move-only value class wrapping "
 "``unique_ptr``, that we can define methods on."
@@ -473,7 +489,7 @@ msgstr ""
 "Çözüm ``CommandPtr``'dır: ``unique_ptr``'yi saran, üzerinde metot "
 "tanımlayabildiğimiz, yalnızca taşınabilen (move-only) bir değer sınıfı."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:191
 msgid ""
 "Commands should be passed around as ``CommandPtr``, using ``std::move``. All"
 " decorators, including those not supported in C++ before, are defined on "
@@ -489,7 +505,7 @@ msgstr ""
 "fazla :doc:`komut kompozisyonuna <command-compositions>` eklemek gibi "
 "hatalardan kaçınmayı çok kolaylaştırır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:193
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:193
 msgid ""
 "In addition to decorators, ``CommandPtr`` instances also define utility "
 "methods such as ``Schedule()``, ``IsScheduled()``. ``CommandPtr`` instances "
@@ -506,11 +522,11 @@ msgstr ""
 "tetikleyici bağlamaları gibi) sahip olunan komuta ait ham işaretçi ``get()``"
 " ile alınabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:195
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:195
 msgid "There are multiple ways to get a ``CommandPtr`` instance:"
 msgstr "``CommandPtr`` örneği edinmenin birkaç farklı yolu vardır:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:197
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:197
 msgid ""
 "``CommandPtr``-returning factories are present in the ``wpi::cmd::cmd`` "
 "namespace in the ``Commands.h`` header for almost all command types. For "
@@ -523,7 +539,7 @@ msgstr ""
 "``CommandPtr`` örneği için değişken sayıda argümanlı şablon (variadic "
 "template) aşırı yüklemesi vardır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:199
 msgid ""
 "All decorators, including those defined on ``Command``, return "
 "``CommandPtr``. This has allowed defining almost all decorators on "
@@ -534,7 +550,7 @@ msgstr ""
 "tanımlanmasını mümkün kılmıştır; böylece bir dekoratör zinciri bir "
 "``Command``'dan başlayabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:201
 msgid ""
 "A ``ToPtr()`` method has been added to the CRTP, akin to "
 "``TransferOwnership``. This is useful especially for user-defined command "
@@ -544,7 +560,7 @@ msgstr ""
 "Bu metod özellikle kullanıcı tarafından tanımlanmış komut sınıflarının yanı "
 "sıra fabrikası olmayan diğer komut sınıfları için faydalıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:203
 msgid ""
 "For instance, consider the following from the `HatchbotInlined example "
 "project "
@@ -554,7 +570,7 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/blob/v2023.2.1/wpilibcExamples/src/main/cpp/examples/HatchbotInlined/>`__"
 " alınan aşağıdaki kodu ele alın:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:210
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:210
 msgid ""
 "To avoid breakage, command compositions still use ``unique_ptr<Command>``, "
 "so ``CommandPtr`` instances can be destructured into a "

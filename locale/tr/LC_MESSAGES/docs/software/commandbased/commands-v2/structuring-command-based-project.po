@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:2
 msgid "Structuring a Command-Based Robot Project"
 msgstr "Komut Tabanlı Bir Robot Projesini Yapılandırma"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:4
 msgid ""
 "While users are free to use the command-based libraries however they like "
 "(and advanced users are encouraged to do so), new users may want some "
@@ -38,11 +38,28 @@ msgstr ""
 "kullanıcılar temel bir komut tabanlı robot projesinin nasıl "
 "yapılandırılacağı konusunda biraz rehberlik isteyebilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:6
+msgid ""
+"A standard template for a command-based robot project is included in the "
+"WPILib examples repository (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2>`__)."
+" This section will walk users through the structure of this template."
+msgstr ""
+"Komut tabanlı bir robot projesi için standart bir şablon WPILib örnekler "
+"deposunda (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2>`__)"
+" bulunmaktadır. Bu bölüm kullanıcılara bu şablonun yapısını adım adım "
+"anlatacaktır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:8
 msgid "The root package/directory generally will contain four classes:"
 msgstr "Kök paket/dizin genellikle dört sınıf içerir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:10
 msgid ""
 "``Main``, which is the main robot application (Java only). New users *should"
 " not* touch this class. ``Robot``, which is responsible for the main control"
@@ -58,7 +75,7 @@ msgstr ""
 "burada yapılır. ``Constants``: robot genelinde kullanılacak, her yerden "
 "erişilebilen sabitleri barındırır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:12
 msgid ""
 "The root directory will also contain two sub-packages/sub-directories: "
 "``Subsystems`` contains all user-defined subsystem classes. ``Commands`` "
@@ -68,11 +85,11 @@ msgstr ""
 "kullanıcı tanımlı alt sistem sınıflarını, ``Commands`` ise tüm kullanıcı "
 "tanımlı komut sınıflarını içerir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:15
 msgid "Robot"
 msgstr "Robot"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:17
 msgid ""
 "As ``Robot`` (`Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Robot.java>`__,"
@@ -98,11 +115,11 @@ msgstr ""
 "tabanlı bir projenin ``Robot`` sınıfı büyük ölçüde boş olmalıdır. Ancak "
 "dahil edilmesi gereken birkaç önemli şey vardır"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:29
 msgid ""
 "In Java, an instance of ``RobotContainer`` should be constructed during the "
 "``Robot`` constructor - this is important, as most of the declarative robot "
@@ -112,7 +129,7 @@ msgstr ""
 "oluşturulmalıdır - bu önemlidir, çünkü bildirimsel robot kurulumunun çoğu "
 "``RobotContainer`` yapıcısından çağrılacaktır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:31
 msgid ""
 "In C++, this is not needed as RobotContainer is a value member and will be "
 "constructed during the construction of ``Robot``."
@@ -120,11 +137,11 @@ msgstr ""
 "C++'da buna gerek yoktur, çünkü RobotContainer bir değer üyesidir ve "
 "``Robot`` oluşturulurken oluşturulur."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
 msgid "C++ (Source)"
 msgstr "C++ (Kaynak)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:51
 msgid ""
 "The inclusion of the ``CommandScheduler.getInstance().run()`` call in the "
 "``robotPeriodic()`` method is essential; without this call, the scheduler "
@@ -140,7 +157,25 @@ msgstr ""
 "frekansta çağrılır. Yeni kullanıcıların bu yöntemi kodlarının başka bir "
 "yerinden çağırmaları önerilmez."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:71
+msgid ""
+"The ``autonomousStart()`` method schedules an autonomous command returned by"
+" the ``RobotContainer`` instance. The logic for selecting which autonomous "
+"command to run can be handled inside of ``RobotContainer``."
+msgstr ""
+"``autonomousStart()`` yöntemi, ``RobotContainer`` örneğinin döndürdüğü "
+"otonom komutu zamanlar. Hangi otonom komutun çalıştırılacağını seçme mantığı"
+" ``RobotContainer`` içinde ele alınabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:91
+msgid ""
+"The ``teleopStart()`` method cancels any still-running autonomous commands. "
+"This is generally good practice."
+msgstr ""
+"``teleopStart()`` yöntemi hâlâ çalışan otonom komutları iptal eder. Bu "
+"genellikle iyi bir uygulamadır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:93
 msgid ""
 "Advanced users are free to add additional code to the various init and "
 "periodic methods as they see fit; however, it should be noted that including"
@@ -154,11 +189,11 @@ msgstr ""
 "paradigmanın bildirimsel tasarım felsefesine aykırı olduğu ve kafa "
 "karıştırıcı/düzensiz kodla sonuçlanabileceği unutulmamalıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:96
 msgid "RobotContainer"
 msgstr "RobotContainer"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:98
 msgid ""
 "This class (`Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/RobotContainer.java>`__,"
@@ -184,11 +219,11 @@ msgstr ""
 "komutu çalıştıracağınızı belirtirsiniz. Bu sınıfın yeni kullanıcıların "
 "açıklama isteyebileceği birkaç yönü vardır:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
 msgid "C++ (Header)"
 msgstr "C++ (Header)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:118
 msgid ""
 "Notice that subsystems are declared as private fields in ``RobotContainer``."
 " This is in stark contrast to the previous incarnation of the command-based "
@@ -218,7 +253,7 @@ msgstr ""
 "çağrılar yapmasını kolaylaştırdığı için kaynak yönetimi sisteminin işini "
 "yapmasını da engeller."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:138
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:138
 msgid ""
 "Since subsystems are declared as private members, they must be explicitly "
 "passed to commands (a pattern called \"dependency injection\") in order for "
@@ -231,7 +266,7 @@ msgstr ""
 "kalıp). Burada bu, kendisine bir ``ExampleSubsystem`` işaretçisi aktarılan "
 "``ExampleCommand`` ile yapılır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:158
 msgid ""
 "As mentioned before, the ``RobotContainer()`` constructor is where most of "
 "the declarative setup for the robot should take place, including button "
@@ -247,7 +282,7 @@ msgstr ""
 " yordamlara (ör. varsayılan olarak bulunan ``configureBindings()`` yöntemi) "
 "taşımaları önerilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:178
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:178
 msgid ""
 "Finally, the ``getAutonomousCommand()`` method provides a convenient way for"
 " users to send their selected autonomous command to the main ``Robot`` class"
@@ -258,11 +293,11 @@ msgstr ""
 "zamanlayabilmek için ona erişmesi gerekir) göndermeleri için kullanışlı bir "
 "yol sağlar."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:181
 msgid "Constants"
 msgstr "Sabitler"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:183
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:183
 msgid ""
 "The ``Constants`` class (`Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Constants.java>`__,"
@@ -286,7 +321,7 @@ msgstr ""
 " sabitleri alt sistemlere veya robot modlarına karşılık gelen ayrı iç "
 "sınıflara ayırmaları önerilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:185
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:185
 msgid ""
 "In Java, all constants should be declared ``public static final`` so that "
 "they are globally accessible and cannot be changed.  In C++, all constants "
@@ -296,7 +331,7 @@ msgstr ""
 "için ``public static final`` olarak bildirilmelidir. C++'ta tüm sabitler "
 "``constexpr`` olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:187
 msgid ""
 "For more illustrative examples of what a ``constants`` class should look "
 "like in practice, see those of the various command-based example projects:"
@@ -304,7 +339,7 @@ msgstr ""
 "Bir ``constants`` sınıfının pratikte nasıl görünmesi gerektiğine dair daha "
 "açıklayıcı örnekler için çeşitli komut tabanlı örnek projelere bakın:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:189
 msgid ""
 "Hatchbot (`Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbottraditional/Constants.java>`__,"
@@ -316,7 +351,7 @@ msgstr ""
 " `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/HatchbotTraditional/include/Constants.hpp>`__)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:190
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:190
 msgid ""
 "RapidReactCommandBot (`Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot/Constants.java>`__,"
@@ -328,7 +363,7 @@ msgstr ""
 " `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/wpilibcExamples/src/main/cpp/examples/RapidReactCommandBot/include/Constants.hpp>`__)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:192
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:192
 msgid ""
 "In Java, it is recommended that the constants be used from other classes by "
 "statically importing the necessary inner class. An ``import static`` "
@@ -343,18 +378,18 @@ msgstr ""
 " böylece tüm ``static`` sabitlere, o sınıfta tanımlanmışlar gibi doğrudan "
 "başvurulabilir. C++'ta aynı etki ``using namespace`` ile elde edilebilir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:207
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:207
 msgid "Subsystems"
 msgstr "Alt Sistemler (Subsystems)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:209
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:209
 msgid "User-defined subsystems should go in this package/directory."
 msgstr "Kullanıcı tanımlı alt sistemler bu paket/dizine konmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:212
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:212
 msgid "Commands"
 msgstr "Komutlar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:214
 msgid "User-defined commands should go in this package/directory."
 msgstr "Kullanıcı tanımlı komutlar bu paket/dizine konmalıdır."

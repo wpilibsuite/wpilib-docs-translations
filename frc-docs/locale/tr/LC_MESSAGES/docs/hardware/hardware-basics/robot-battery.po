@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2021-04-01 04:08+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -27,6 +27,23 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:4
 msgid "Robot Battery Basics"
 msgstr " Robot Aküsüne Dair Temel Bilgiler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:6
+msgid ""
+"The power supply for an FRC\\ |reg| robot is a single 12V 18Ah SLA (Sealed "
+"Lead Acid) non-spillable battery, capable of briefly supplying over 180A and"
+" arcing over 500A when fully charged. The Robot Battery assembly includes "
+"the `COTS <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-COTS>`__ battery, lead cables with contacts, and Anderson"
+" SB connector. Teams are encouraged to have multiple Robot Batteries."
+msgstr ""
+"FRC\\ |reg| robotunun güç kaynağı; bir adet kısa süreliğine 180A üzeri akım "
+"sağlayabilen ve tamamıyla şarj edildiğinde 500A üzerinde ark oluşturabilen, "
+"sızıntı yapmayan 12V 18Ah SLA (Mühürlü Kurşun Asit) aküdür. Robot Aküsü; "
+"`COTS <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-COTS>`__ aküsü, kontaktlı kurşun kablolar ve Anderson SB "
+"konektörü içermektedir. Takımların birden fazla Robot Aküsüne sahip olması "
+"teşvik edilmektedir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:9
 msgid "COTS Battery"
@@ -453,6 +470,18 @@ msgstr ""
 "Robota akü takılı ve Driver Station dizüstü bilgisayarına bağlıyken, akü "
 "voltajı NI Driver Station yazılımında görüntülenir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:111
+msgid ""
+"After you finish a driving session, you can `review the battery voltage in "
+"the Log Viewer. "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__"
+msgstr ""
+"Bir sürüş oturumunu bitirdikten sonra `review the battery voltage in the Log"
+" Viewer. "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:113
 msgid "Hand-held **Voltmeter** or **Multimeter**"
 msgstr "Taşınabilir **Voltmetre** veya **Multimetre**"
@@ -666,6 +695,20 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:163
 msgid "Battery Best Practices"
 msgstr "En İyi Akü Uygulamaları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:165
+msgid ""
+"Only use a charged battery for competition matches. If you are in a "
+"situation where you have run out of charged batteries, please ask a veteran "
+"team for help! Nobody wants to see a robot dead on the field (`brownout "
+"<https://docs.wpilib.org/en/stable/docs/software/systemcore-info/roborio-"
+"brownouts.html>`__) due to a bad or uncharged battery."
+msgstr ""
+"Yarışma maçlarında yalnızca şarjlı bir akü kullanın. Şarjlı aküleriniz "
+"biterse lütfen deneyimli bir takımdan yardım isteyin! Kimse kötü veya "
+"şarjsız bir akü nedeniyle sahada ölü bir robot (`brownout "
+"<https://docs.wpilib.org/en/stable/docs/software/systemcore-info/roborio-"
+"brownouts.html>`__) görmek istemez."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/robot-battery.rst:167
 msgid ""

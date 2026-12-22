@@ -8,17 +8,17 @@
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Tuna Özer, 2022
 # Mayra Şengel, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -87,6 +87,16 @@ msgstr ""
 "REV Kontrol Sistemi Bileşenleri dahil olmak üzere kontrol sisteminin yaygın "
 "tüm bileşenlerinin yerleşim düzeni"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:32
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:43
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:32
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:43
+msgid "Update with Systemcore diagram when available."
+msgstr "Systemcore diyagramı hazır olduğunda güncellenecek."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "CTRE"
 msgstr "CTRE"
@@ -104,10 +114,52 @@ msgstr ""
 msgid "Limelight Systemcore"
 msgstr "Limelight Systemcore"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:52
+msgid ""
+"The `Limelight Systemcore "
+"<https://docs.wpilib.org/en/stable/docs/software/systemcore-info/systemcore-"
+"introduction.html>`__ is the main robot controller used for FRC. The "
+"Systemcore serves as the \"brain\" for the robot running team-generated code"
+" that commands all of the other hardware."
+msgstr ""
+"`Limelight Systemcore "
+"<https://docs.wpilib.org/en/stable/docs/software/systemcore-info/systemcore-"
+"introduction.html>`__, FRC için kullanılan ana robot kontrolcüsüdür. "
+"Systemcore, diğer tüm donanımlara komut veren takım tarafından üretilmiş "
+"kodu çalıştıran robotun \"beyni\" olarak hizmet eder."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:55
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:57
 msgid "CTRE Power Distribution Panel"
 msgstr "CTRE Power Distribution Panel - Güç Dağıtım Paneli"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:61
+msgid ""
+"The `CTRE Power Distribution Panel "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/power-"
+"distribution-module.html>`__ (PDP) is designed to distribute power from a "
+"12VDC battery to various robot components through auto-resetting circuit "
+"breakers and a small number of special function fused connections. The PDP "
+"provides 8 output pairs rated for 40A continuous current and 8 pairs rated "
+"for 30A continuous current. The PDP provides dedicated 12V connectors for "
+"the Systemcore, as well as connectors for the Voltage Regulator Module and "
+"Pneumatics Control Module. It also includes a CAN interface for logging "
+"current, temperature, and battery voltage. For more detailed information, "
+"see the `PDP User Manual <https://ctre.download/files/user-"
+"manual/PDP%20User's%20Guide.pdf>`__."
+msgstr ""
+"`CTRE Power Distribution Panel "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/power-"
+"distribution-module.html>`__ (PDP), 12VDC bir aküden gelen gücü otomatik "
+"sıfırlanan devre kesiciler ve az sayıda özel işlevli sigortalı bağlantı "
+"aracılığıyla çeşitli robot bileşenlerine dağıtmak için tasarlanmıştır. PDP, "
+"40A sürekli akım için derecelendirilmiş 8 çıkış çifti ve 30A sürekli akım "
+"için derecelendirilmiş 8 çift sağlar. PDP, Systemcore için özel 12V "
+"konektörlerin yanı sıra Voltage Regulator Module ve Pneumatics Control "
+"Module için konektörler sağlar. Ayrıca akımı, sıcaklığı ve akü gerilimini "
+"kaydetmek için bir CAN arayüzü içerir. Daha ayrıntılı bilgi için `PDP User "
+"Manual <https://ctre.download/files/user-"
+"manual/PDP%20User's%20Guide.pdf>`__'na bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:64
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:66
@@ -127,6 +179,17 @@ msgstr ""
 "çeşitli robot bileşenlerine dağıtmak için tasarlanmıştır. PDP 2.0, 24 adet "
 "40A kanala sahiptir ve ATO sigortalarını barındırabilir. PDP 2.0 verimliliği"
 " en üst düzeye çıkarmak için tasarlanmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:72
+msgid ""
+"The PDP 2.0 does not have built-in current logging and current logs will not"
+" be available in the `Log Viewer "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__"
+msgstr ""
+"PDP 2.0'da yerleşik akım kaydı yoktur ve akım kayıtları `Log Viewer "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__'da mevcut olmayacaktır"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:75
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:77
@@ -172,6 +235,17 @@ msgstr ""
 "40A porta sahiptir. Aletsiz kollu konektörleri ve temiz kablolama için 22,5 "
 "derece açılı çıkışlarıyla AMPD robot kablolamasını basitleştirmek için "
 "tasarlanmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:92
+msgid ""
+"The AMPD does not have built-in current logging and current logs will not be"
+" available in the `Log Viewer "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__"
+msgstr ""
+"AMPD'de yerleşik akım kaydı yoktur ve akım kayıtları `Log Viewer "
+"<https://docs.wpilib.org/en/stable/docs/software/firstdriverstation/first-"
+"driver-station-log-viewer.html>`__'da mevcut olmayacaktır"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:95
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:97
@@ -381,6 +455,27 @@ msgstr ""
 msgid "CTRE Pneumatics Control Module"
 msgstr " CTRE Pnömatik Kontrol Modülü - CTRE Pneumatics Control Module"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:189
+msgid ""
+"The `CTRE Pneumatics Control Module "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/pneumatics-"
+"control-module.html>`__ (PCM) contains all of the inputs and outputs "
+"required to operate 12V or 24V pneumatic solenoids and the onboard "
+"compressor. The PCM contains an input for the pressure sensor and will "
+"control the compressor automatically when the robot is enabled and a "
+"solenoid has been created in the code. For more information see the `PCM "
+"User Manual <https://ctre.download/files/user-"
+"manual/PCM%20User's%20Guide.pdf>`__."
+msgstr ""
+"`CTRE Pneumatics Control Module "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/pneumatics-"
+"control-module.html>`__ (PCM), 12V veya 24V pnömatik solenoidleri ve "
+"yerleşik kompresörü çalıştırmak için gereken tüm giriş ve çıkışları içerir. "
+"PCM, basınç sensörü için bir giriş içerir ve robot etkinken ve kodda bir "
+"solenoid oluşturulmuşken kompresörü otomatik olarak kontrol eder. Daha fazla"
+" bilgi için `PCM User Manual <https://ctre.download/files/user-"
+"manual/PCM%20User's%20Guide.pdf>`__'na bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:192
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:194
 msgid "REV Pneumatic Hub"
@@ -422,6 +517,37 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:203
 msgid "Motor Controllers"
 msgstr "Motor Sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:205
+msgid ""
+"There are a variety of different `motor controllers "
+"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/index.html>`__ which work with the FRC Control System and are approved "
+"for use. These devices are used to provide variable voltage control of the "
+"brushed and brushless DC motors used in FRC. They are listed here in order "
+"of `usage <https://community.firstinspires.org/control-system-beta-testing-"
+"and-usage-reporting>`__ placement is estimated for devices where data is "
+"unavailable."
+msgstr ""
+"FRC Kontrol Sistemi ile çalışan ve kullanımı onaylanmış çeşitli `motor "
+"sürücüleri <https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/index.html>`__ vardır. Bu cihazlar, FRC'de kullanılan fırçalı ve "
+"fırçasız DC motorların değişken gerilimle kontrol edilmesini sağlar. Burada "
+"`kullanım <https://community.firstinspires.org/control-system-beta-testing-"
+"and-usage-reporting>`__ sırasına göre listelenmişlerdir; verisi olmayan "
+"cihazların sırası tahminidir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:207
+msgid ""
+"3rd Party CAN control is not supported from WPILib. See this section on "
+"`Third-Party CAN Devices "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/third-party-"
+"devices.html>`__ for more information."
+msgstr ""
+"Üçüncü taraf CAN kontrolü WPILib tarafından desteklenmez. Daha fazla bilgi "
+"için `Third-Party CAN Devices "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/third-party-"
+"devices.html>`__ bölümüne bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:210
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:212
@@ -498,6 +624,29 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:239
 msgid "Talon SRX"
 msgstr "Talon SRX"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:243
+msgid ""
+"The `Talon SRX Motor Controller <https://store.ctr-electronics.com/talon-"
+"srx/>`__ is a \"smart motor controller\" from Cross The Road Electronics/VEX"
+" Robotics. The Talon SRX can be controlled over the CAN bus or `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__ interface. When using the CAN bus control, this device can take "
+"inputs from limit switches and potentiometers, encoders, or similar sensors "
+"in order to perform advanced control. For more information see the `Talon "
+"SRX User's Guide <https://ctre.download/files/user-"
+"manual/Talon%20SRX%20User's%20Guide.pdf>`__."
+msgstr ""
+"`Talon SRX Motor Sürücüsü <https://store.ctr-electronics.com/talon-srx/>`__ "
+"Cross The Road Electronics/VEX Robotics tarafından geliştirilmiş \"akıllı "
+"bir motor sürücüsü\"dür. Talon SRX CAN veri yolu veya `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__ arayüzü aracılığıyla kontrol edilebilmektedir. CAN veriyolu kontrol "
+"şekli kullanılırken cihaz gelişmiş kontrol gerçekleştirmek için limit "
+"anahtarları ve potansiyometreler, enkoderler veya benzer sensörlerden girdi "
+"almaktadır. Daha fazla bilgi için bkz. `Talon SRX Kullanıcı Kılavuzu "
+"<https://ctre.download/files/user-"
+"manual/Talon%20SRX%20User's%20Guide.pdf>`__."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:246
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:248
@@ -610,6 +759,24 @@ msgstr ""
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Sürücüsü"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:293
+msgid ""
+"The `Venom Motor Controller "
+"<https://www.playingwithfusion.com/productview.php?pdid=99>`__ from Playing "
+"With Fusion is integrated into a motor based on the original `CIM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"CIM>`__.  Speed, current, temperature, and position are all measured "
+"onboard, enabling advanced control modes without complicated sensing and "
+"wiring schemes."
+msgstr ""
+"Playing With Fusion tarafından geliştirilen `Venom Motor Sürücüsü "
+"<https://www.playingwithfusion.com/productview.php?pdid=99>`__, orijinal "
+"`CIM <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-CIM>`__ tabanlı bir motorla bütünleşiktir. Hız, akım, "
+"sıcaklık ve konum ölçümlerinin tamamı cihaz üzerinde yapılır; bu sayede "
+"karmaşık algılama ve kablolama düzenleri gerekmeden gelişmiş kontrol modları"
+" kullanılabilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:297
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:299
 msgid "Thrifty Nova Motor Controller"
@@ -704,6 +871,26 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:344
 msgid "Microsoft Lifecam HD3000"
 msgstr "Microsoft Lifecam HD3000"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:348
+msgid ""
+"The Microsoft Lifecam HD3000 is a USB webcam that can be plugged directly "
+"into the Systemcore. The camera is capable of capturing up to 1280x720 video"
+" at 30 FPS. For more information about the camera, see the `Microsoft "
+"product page <https://www.microsoft.com/en/accessories/business/lifecam-"
+"hd-3000-for-business>`__. For more information about using the camera with "
+"the Systemcore, see the `Vision Processing "
+"<https://docs.wpilib.org/en/stable/docs/software/vision-"
+"processing/index.html>`__ section of this documentation."
+msgstr ""
+"Microsoft Lifecam HD3000, doğrudan Systemcore'a takılabilen bir USB web "
+"kamerasıdır. Kamera 30 FPS'te 1280x720'ye kadar video yakalayabilir. Kamera "
+"hakkında daha fazla bilgi için `Microsoft product page "
+"<https://www.microsoft.com/en/accessories/business/lifecam-hd-3000-for-"
+"business>`__'na bakın. Kamerayı Systemcore ile kullanma hakkında daha fazla "
+"bilgi için bu dokümantasyonun `Vision Processing "
+"<https://docs.wpilib.org/en/stable/docs/software/vision-"
+"processing/index.html>`__ bölümüne bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:351
 msgid "Image Credits"

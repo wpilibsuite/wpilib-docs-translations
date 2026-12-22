@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,15 +21,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:2
 msgid "OpMode Framework"
 msgstr "OpMode Çerçevesi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:5
 msgid "What is an OpMode?"
 msgstr "OpMode Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:7
 msgid ""
 "An opmode is an operator-selectable program that defines what the robot does"
 " during a particular mode of operation (autonomous, teleoperated, or "
@@ -39,11 +39,11 @@ msgstr ""
 "utility) sırasında ne yapacağını tanımlayan, operatör tarafından seçilebilen"
 " bir programdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:9
 msgid "Common use cases include:"
 msgstr "Yaygın kullanım senaryoları şunlardır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:11
 msgid ""
 "Multiple autonomous routines: follow different paths or perform different "
 "actions depending on match strategy"
@@ -51,7 +51,7 @@ msgstr ""
 "Birden fazla otonom rutini: maç stratejisine bağlı olarak farklı yolları "
 "izlemek veya farklı eylemler gerçekleştirmek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:12
 msgid ""
 "Multiple teleoperated behaviors: switch between drive styles (e.g. tank vs. "
 "arcade), different button mappings, or restricted controls for robot "
@@ -61,7 +61,7 @@ msgstr ""
 "arasında geçiş yapmak, farklı düğme eşlemeleri veya robot gösterimleri ya da"
 " misafir sürücüler için kısıtlı kontroller"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:13
 msgid ""
 "Testing and diagnostics: test the whole robot, an individual subsystem, a "
 "motor, or a sensor without modifying match code"
@@ -69,7 +69,7 @@ msgstr ""
 "Test ve tanılama: maç kodunu değiştirmeden tüm robotu, tek bir alt sistemi, "
 "bir motoru veya bir sensörü test etmek"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:15
 msgid ""
 "You can select an autonomous, teleop, or utility opmode directly on the DS, "
 "or use match mode to select both an autonomous and teleop opmode with match "
@@ -79,39 +79,55 @@ msgstr ""
 "maç zamanlamasıyla hem bir otonom hem de bir teleop opmode'u seçmek için maç"
 " modunu kullanabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:17
 msgid ""
 "Here's an example of what opmode selection looks like on the Driver Station:"
 msgstr "Driver Station'da opmode seçiminin nasıl göründüğüne dair bir örnek:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:19
 msgid "OpMode selection drop-downs in the Driver Station."
 msgstr "Driver Station'daki OpMode seçimi açılır menüleri."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:23
 msgid "The Robot Class"
 msgstr "Robot Sınıfı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:25
+msgid ""
+"In an opmode project the ``Robot`` class extends ``OpModeRobot`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/OpModeRobot.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_op_mode_robot_base.html>`__)."
+" Hardware objects, subsystems, and any state shared across all opmodes are "
+"declared as members here."
+msgstr ""
+"Bir opmode projesinde ``Robot`` sınıfı ``OpModeRobot``'tan (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/OpModeRobot.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_op_mode_robot_base.html>`__)"
+" türer. Donanım nesneleri, alt sistemler ve tüm opmode'lar arasında "
+"paylaşılan her türlü durum burada üye olarak bildirilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "C++ (Header)"
 msgstr "C++ (Header)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "C++ (Source)"
 msgstr "C++ (Kaynak)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:53
 msgid ""
 "The following methods in ``OpModeRobot`` run no matter the selected opmode:"
 msgstr ""
 "``OpModeRobot``'taki aşağıdaki yöntemler seçilen opmode'dan bağımsız olarak "
 "çalışır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:55
 msgid ""
 "``driverStationConnected()``: called once when the Driver Station first "
 "connects"
@@ -119,7 +135,7 @@ msgstr ""
 "``driverStationConnected()``: Driver Station ilk bağlandığında bir kez "
 "çağrılır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:56
 msgid ""
 "``robotPeriodic()``: called every loop iteration regardless of enabled state"
 " or selected opmode"
@@ -127,7 +143,19 @@ msgstr ""
 "``robotPeriodic()``: etkinlik durumundan veya seçilen opmode'dan bağımsız "
 "olarak her döngü yinelemesinde çağrılır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:57
+msgid ""
+"``disabledStart()`` / ``disabledPeriodic()`` / ``disabledEnd()``: called "
+"when entering, during, and exiting the disabled state. The robot is disabled"
+" whenever the DS has not enabled it or communication is lost; while "
+"disabled, actuators (motors, solenoids, etc.) cannot be commanded."
+msgstr ""
+"``disabledStart()`` / ``disabledPeriodic()`` / ``disabledEnd()``: devre dışı"
+" duruma girerken, bu durumdayken ve çıkarken çağrılır. DS robotu "
+"etkinleştirmediğinde veya iletişim kesildiğinde robot devre dışıdır; devre "
+"dışıyken eyleyicilere (motorlar, solenoidler vb.) komut verilemez."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:58
 msgid ""
 "``nonePeriodic()``: called periodically when no opmode is selected "
 "(including when the DS is disconnected)"
@@ -135,11 +163,33 @@ msgstr ""
 "``nonePeriodic()``: hiçbir opmode seçili değilken (DS bağlı değilken dahil) "
 "periyodik olarak çağrılır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:59
+msgid ""
+"``simulationStart()`` / ``simulationPeriodic()``: called once during robot "
+"initialization in simulation and every loop if simulation is running"
+msgstr ""
+"``simulationStart()`` / ``simulationPeriodic()``: simülasyon çalışıyorsa, "
+"simülasyonda robot başlatılırken bir kez ve her döngüde çağrılır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:62
 msgid "Creating OpModes"
 msgstr "OpMode Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:64
+msgid ""
+"Individual opmodes extend ``PeriodicOpMode`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/opmode/PeriodicOpMode.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_periodic_op_mode.html>`__)"
+" and implement whichever lifecycle methods they need."
+msgstr ""
+"Tek tek opmode'lar ``PeriodicOpMode``'dan (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/opmode/PeriodicOpMode.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_periodic_op_mode.html>`__)"
+" türer ve ihtiyaç duydukları yaşam döngüsü yöntemlerini uygular."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:71
 msgid ""
 "In Java, opmodes are registered by annotating the class with "
 "``@Autonomous``, ``@Teleop``, or ``@Utility``. ``OpModeRobot`` automatically"
@@ -150,92 +200,92 @@ msgstr ""
 " açıklaması eklenerek kaydedilir. ``OpModeRobot`` başlangıçta proje paketini"
 " otomatik olarak tarar ve listeyi Driver Station'a yayınlar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyTeleop.java"
 msgstr "MyTeleop.java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyAuto.java"
 msgstr "MyAuto.java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:89
 msgid "All annotation attributes are optional:"
 msgstr "Tüm ek açıklama öznitelikleri isteğe bağlıdır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:94
 msgid "Attribute"
 msgstr "Öznitelik"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:95
 msgid "Description"
 msgstr "Açıklama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:96
 msgid "Default"
 msgstr "Varsayılan"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:97
 msgid "``name``"
 msgstr "``name``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:98
 msgid "Name shown in the DS drop-down"
 msgstr "DS açılır menüsünde gösterilen ad"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:99
 msgid "Class simple name"
 msgstr "Sınıfın basit adı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:100
 msgid "``group``"
 msgstr "``group``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:101
 msgid "Group label for organizing the drop-down"
 msgstr "Açılır menüyü düzenlemek için grup etiketi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:102
 msgid "(ungrouped)"
 msgstr "(gruplanmamış)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:103
 msgid "``description``"
 msgstr "``description``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:104
 msgid "Extended description"
 msgstr "Genişletilmiş açıklama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:105
 msgid "(none)"
 msgstr "(yok)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:106
 msgid "``textColor``"
 msgstr "``textColor``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:107
 msgid "Text color in the DS (CSS color string)"
 msgstr "DS'deki metin rengi (CSS renk dizesi)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:108
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:111
 msgid "(default)"
 msgstr "(varsayılan)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:109
 msgid "``backgroundColor``"
 msgstr "``backgroundColor``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:110
 msgid "Background color in the DS (CSS color string)"
 msgstr "DS'deki arka plan rengi (CSS renk dizesi)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:116
 msgid ""
 "C++ has no annotation support. Opmodes are registered explicitly in the "
 "``Robot`` constructor using ``AddOpMode<T>(mode, name, group, "
@@ -245,31 +295,31 @@ msgstr ""
 "``AddOpMode<T>(mode, name, group, description)`` kullanılarak açıkça "
 "kaydedilir ve ardından tek bir ``PublishOpModes()`` çağrısı yapılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "Robot.cpp"
 msgstr "Robot.cpp"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyTeleop.hpp"
 msgstr "MyTeleop.hpp"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyTeleop.cpp"
 msgstr "MyTeleop.cpp"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyAuto.hpp"
 msgstr "MyAuto.hpp"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:0
 msgid "MyAuto.cpp"
 msgstr "MyAuto.cpp"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:156
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:156
 msgid "OpMode Lifecycle"
 msgstr "OpMode Yaşam Döngüsü"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:158
 msgid ""
 "**When the operator selects an opmode on the Driver Station**, a new "
 "instance of the opmode class is constructed. There is no separate "
@@ -280,7 +330,7 @@ msgstr ""
 "bir örneği oluşturulur. Ayrı bir başlatma fonksiyonu yoktur; gerekli tüm "
 "durum ve donanım kurulumu doğrudan yapıcıda yapılabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:160
 msgid ""
 "**While an opmode is selected but the robot is disabled**, "
 "``disabledPeriodic()`` is called periodically at ``OpModeRobot#getPeriod()``"
@@ -298,7 +348,21 @@ msgstr ""
 "çağrılacağını garanti eder; bu yüzden buraya konan her türlü başlatma "
 "mantığının çalışacağı garantidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:162
+msgid ""
+"Both ``OpMode`` and ``OpModeRobot`` have ``disabledPeriodic()`` methods that"
+" can be overridden. The ``OpModeRobot#disabledPeriodic()`` method is called "
+"when the robot is disabled no matter which OpMode is selected, and the "
+"``OpMode#disabledPeriodic()`` method is called when the robot is disabled "
+"and that specific opmode is selected."
+msgstr ""
+"Hem ``OpMode`` hem de ``OpModeRobot``'ta geçersiz kılınabilen "
+"``disabledPeriodic()`` yöntemleri vardır. ``OpModeRobot#disabledPeriodic()``"
+" yöntemi robot devre dışıyken hangi OpMode seçili olursa olsun çağrılır; "
+"``OpMode#disabledPeriodic()`` yöntemi ise robot devre dışıyken ve o belirli "
+"opmode seçiliyken çağrılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:164
 msgid ""
 "**When the robot transitions from disabled to enabled**, ``start()`` is "
 "called exactly once. Use it to start timers, reset accumulators, or prepare "
@@ -312,7 +376,7 @@ msgstr ""
 "kullanın. ``start()`` hızlıca dönmeli ve engelleyici işlem içermemelidir; "
 "süregelen işler ``periodic()``'e aittir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:166
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:166
 msgid ""
 "**While the robot is enabled**, ``periodic()`` is called repeatedly at "
 "``OpModeRobot#getPeriod()`` (default 20 ms / 50 Hz). This is where most "
@@ -326,7 +390,7 @@ msgstr ""
 "komut vermek. ``addPeriodic()`` ile kaydedilen ek geri çağırmalar kendi "
 "yapılandırılmış hızlarında çalışır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:168
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:168
 msgid ""
 "**When the robot disables**, ``end()`` is called first. Use it to stop "
 "motors, retract mechanisms, or send any final state updates. Then "
@@ -341,7 +405,7 @@ msgstr ""
 "bırakmak için ``close()``'u kullanın. Bu noktadan sonra nesne asla yeniden "
 "kullanılmaz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:170
 msgid ""
 "Selecting a different opmode while the robot is enabled automatically "
 "disables the robot first, so ``end()`` is always called before the switch."
@@ -349,7 +413,7 @@ msgstr ""
 "Robot etkinken farklı bir opmode seçmek önce robotu otomatik olarak devre "
 "dışı bırakır; bu yüzden geçişten önce ``end()`` her zaman çağrılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:172
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:172
 msgid ""
 "**If a different opmode is selected while the robot is already disabled**, "
 "only ``close()`` is called, as the opmode was never started."
@@ -357,7 +421,7 @@ msgstr ""
 "**Robot zaten devre dışıyken farklı bir opmode seçilirse**, opmode hiç "
 "başlatılmadığından yalnızca ``close()`` çağrılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:174
 msgid ""
 "Immediately after the old opmode is destroyed, a fresh instance is "
 "constructed based on the current DS selection. If the same opmode is still "
@@ -376,11 +440,11 @@ msgstr ""
 "oluşturulur; otonom tamamlandıktan sonra seçilen teleop opmode'u "
 "oluşturulur. Aynı anda yalnızca bir opmode nesnesi canlıdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:177
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:177
 msgid "Accessing Robot Hardware"
 msgstr "Robot Donanımına Erişme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:179
 msgid ""
 "Opmodes receive the ``Robot`` instance through their constructor. Declare a "
 "field to store it and assign it in the constructor so all methods can use "
@@ -389,11 +453,11 @@ msgstr ""
 "Opmode'lar ``Robot`` örneğini yapıcıları aracılığıyla alır. Tüm yöntemlerin "
 "kullanabilmesi için onu saklayacak bir alan bildirin ve yapıcıda atayın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:230
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:230
 msgid "Multiple OpModes and DS Selection"
 msgstr "Birden Fazla OpMode ve DS Seçimi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:232
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:232
 msgid ""
 "Any number of classes can be annotated with the same type. All of them "
 "appear in the Driver Station's drop-down for that mode, organized "
@@ -407,7 +471,7 @@ msgstr ""
 "bir utility opmode'u FMS'e bağlıyken çalışabilmesi için geçici olarak teleop"
 " olarak da etiketlenebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:248
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:248
 msgid ""
 "The operator selects the desired OpMode in the DS before enabling. In match "
 "mode (selected manually in the DS, or when connected to the FMS), the "
@@ -419,11 +483,11 @@ msgstr ""
 "otonom hem de bir teleop OpMode'u seçer; DS aralarında otomatik olarak geçiş"
 " yapar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:251
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:251
 msgid "Custom Periodic Callbacks"
 msgstr "Özel Periyodik Geri Çağırmalar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:253
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:253
 msgid ""
 "``PeriodicOpMode`` has an additional method, ``addPeriodic()``, for running "
 "callbacks at rates other than the main loop period. This is useful when a "
@@ -441,7 +505,7 @@ msgstr ""
 "onun ``periodic()`` ile tam aynı anda çalışmasını önler ve ``periodic()`` "
 "çalıştığında en güncel sensör verilerinin mevcut olmasını sağlar:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:281
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:281
 msgid ""
 "Callbacks are registered immediately at opmode construction and run even "
 "while the robot is disabled."
@@ -449,7 +513,7 @@ msgstr ""
 "Geri çağırmalar opmode oluşturulurken hemen kaydedilir ve robot devre "
 "dışıyken bile çalışır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:283
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:283
 msgid ""
 "Callbacks run regardless of enabled state. Any actuator commands inside a "
 "callback must be guarded with an ``isEnabled()`` check, or they will send "
@@ -460,11 +524,25 @@ msgstr ""
 "korunmalıdır; aksi hâlde robot devre dışıyken başarısız olacak komutlar "
 "gönderirler."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:286
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:286
 msgid "Migration from TimedRobot"
 msgstr "TimedRobot'tan Geçiş"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/opmodes.rst:290
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:288
+msgid ""
+"To switch to the OpMode framework from TimedRobot, replace per-mode methods "
+"in ``Robot`` (``autonomousStart``, ``teleopPeriodic``, ``utilityStart``, "
+"``utilityPeriodic`` etc.) with separate ``@Autonomous``, ``@Teleop``, and "
+"``@Utility`` opmode classes. Multiple opmodes of the same type replace "
+"``SendableChooser``."
+msgstr ""
+"TimedRobot'tan OpMode çerçevesine geçmek için ``Robot``'taki mod başına "
+"yöntemleri (``autonomousStart``, ``teleopPeriodic``, ``utilityStart``, "
+"``utilityPeriodic`` vb.) ayrı ``@Autonomous``, ``@Teleop`` ve ``@Utility`` "
+"opmode sınıflarıyla değiştirin. Aynı türden birden fazla opmode "
+"``SendableChooser``'ın yerini alır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/opmodes.rst:290
 msgid "``TimedRobot`` remains fully supported. Migration is not required."
 msgstr ""
 "``TimedRobot`` tam olarak desteklenmeye devam etmektedir. Geçiş zorunlu "

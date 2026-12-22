@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,14 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:4
 msgid "Serial Buses"
 msgstr "Seri Veri Yolları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:6
+msgid ""
+"In addition to the digital and analog inputs, the roboRIO also offers "
+"several methods of serial communication with peripheral devices."
+msgstr ""
+"roboRIO, dijital ve analog girişlere ek olarak çevre birimleriyle çeşitli "
+"seri iletişim yöntemleri de sunar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:8
 msgid ""
@@ -71,6 +79,21 @@ msgstr "roboRIO üzerindeki I2C portu."
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:26
 msgid "I2C roboRIO port pin specifications."
 msgstr "I2C roboRIO portu pin özellikleri."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:29
+msgid ""
+"To communicate to peripheral devices over `I2C "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-I2C>`__, each pin should be wired to its corresponding "
+"pin on the device.  I2C allows users to wire a \"chain\" of slave devices to"
+" a single port, so long as those devices have separate IDs set."
+msgstr ""
+"Çevre birimleriyle `I2C "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-I2C>`__ üzerinden iletişim kurmak için her pin, cihaz "
+"üzerindeki karşılık gelen pine bağlanmalıdır. I2C, cihazların ayrı ID'leri "
+"ayarlandığı sürece kullanıcıların tek bir porta bir \"zincir\" halinde "
+"birden fazla slave cihaz bağlamasına olanak tanır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:32
 msgid "USB Client"
@@ -170,3 +193,15 @@ msgstr ""
 "system-hardware:CTRE Power Distribution Panel>` ve :ref:`REV Power "
 "Distribution Hub (PDH) <docs/controls-overviews/control-system-hardware:REV "
 "Power Distribution Hub>` içine yerleşik güç izleme sensörleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:62
+msgid ""
+"More information about using devices connected to the CAN bus can be found "
+"in the article about `using can devices "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/using-can-"
+"devices.html>`__."
+msgstr ""
+"CAN veriyoluna bağlı cihazları kullanma hakkında daha fazla bilgi şu "
+"makalede bulunabilir `CAN cihazların kullanımı "
+"<https://docs.wpilib.org/en/stable/docs/software/can-devices/using-can-"
+"devices.html>`__."

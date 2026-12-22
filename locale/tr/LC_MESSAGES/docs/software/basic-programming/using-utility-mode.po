@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:2
 msgid "Using Utility Mode"
 msgstr "Utility Modunu Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:4
 msgid ""
 "Utility mode is designed to enable programmers to have a place to put code "
 "to verify that all systems on the robot are functioning. In each of the "
@@ -36,15 +36,15 @@ msgstr ""
 "programı şablonlarının her birinde robota test kodu eklemek için bir yer "
 "vardır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:7
 msgid "Enabling Utility Mode"
 msgstr "Utility Modunu Etkinleştirme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:9
 msgid "Selecting the \"Util\" button on the Driver Station and then \"Enable\"."
 msgstr "Driver Station'da \"Util\" düğmesini, ardından \"Enable\"ı seçmek."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:12
 msgid ""
 "Utility mode on the robot can be enabled from the Driver Station just like "
 "autonomous or teleop. To enable utility mode in the Driver Station, select "
@@ -56,11 +56,21 @@ msgstr ""
 ":guilabel:`Util` düğmesini seçin ve robotu etkinleştirin. Utility modu kodu "
 "ardından çalışacaktır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:15
 msgid "Adding Utility mode code to your robot code"
 msgstr "Robot Kodunuza Utility Modu Kodu Ekleme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:17
+msgid ""
+"When in utility mode, the ``utilityStart`` method is run once, and the "
+"``utilityPeriodic`` method is run once per tick, in addition to "
+"``robotPeriodic``, similar to teleop and autonomous control modes."
+msgstr ""
+"Utility modundayken, teleop ve otonom kontrol modlarına benzer şekilde "
+"``robotPeriodic``'e ek olarak ``utilityStart`` yöntemi bir kez, "
+"``utilityPeriodic`` yöntemi ise her tick'te bir kez çalıştırılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/using-utility-mode.rst:19
 msgid ""
 "Adding utility mode software can be as painless as calling your already "
 "written Teleop methods from Utility. Or you can write special code to try "

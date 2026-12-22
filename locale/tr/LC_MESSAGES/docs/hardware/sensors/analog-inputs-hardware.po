@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -69,6 +69,16 @@ msgstr ""
 "analog girişler aslında 12 bitlik dijital bir sinyal olarak ölçülür - ancak "
 "bu oldukça yüksek bir çözünürlüktür [1]_."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:12
+msgid ""
+"Analog inputs are typically used with sensors that produce continuously "
+"varying measurements. Potentiometers are a good example, as they can "
+"communicate by outputting a voltage proportional to their measurements."
+msgstr ""
+"Analog girişler genellikle sürekli değişen ölçümler üreten sensörlerle "
+"kullanılır. Potansiyometreler iyi bir örnektir, çünkü ölçümleriyle orantılı "
+"bir gerilim çıkışı vererek iletişim kurabilirler."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:15
 msgid "Connecting to Systemcore analog input ports"
 msgstr "Systemcore Analog Giriş Portlarına Bağlanma"
@@ -119,6 +129,14 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:27
 msgid "Connecting a sensor to a single analog input port"
 msgstr "Bir sensörü tek bir analog giriş bağlantı noktasına bağlama"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:29
+msgid ""
+"Some sensors (such as potentiometers) may have interchangeable power and "
+"ground connections."
+msgstr ""
+"Bazı sensörler (örneğin potansiyometreler) değiştirilebilir güç ve toprak "
+"bağlantılarına sahip olabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:31
 msgid ""

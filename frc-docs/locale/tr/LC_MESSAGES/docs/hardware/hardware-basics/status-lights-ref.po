@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -30,6 +30,22 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
 msgid "Status Light Quick Reference"
 msgstr "Durum Işığı için Hızlı Referans"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:6
+msgid ""
+"Many of the components of the FRC\\ |reg| Control System have indicator "
+"lights that can be used to quickly diagnose problems with your robot. This "
+"guide shows each of the hardware components and describes the meaning of the"
+" indicators. Photos and information from various sources, including Ken and "
+"Jay Schenke's CSABuddy (Systemcore status light info), LimeLight, and Cross "
+"the Road Electronics."
+msgstr ""
+"FRC\\ |reg| Kontrol Sistemi'nin birçok bileşeninde, robotunuzla ilgili "
+"sorunları hızlıca teşhis etmek için kullanılabilecek gösterge ışıkları "
+"bulunur. Bu kılavuz, her bir donanım bileşenini gösterir ve göstergelerin "
+"anlamını açıklar. Fotoğraf ve bilgiler, Ken ve Jay Schenke'nin CSABuddy'si "
+"(Systemcore durum ışığı bilgileri), LimeLight ve Cross the Road Electronics "
+"dahil çeşitli kaynaklardan alınmıştır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:8
 msgid ""
@@ -80,13 +96,65 @@ msgstr "Robot On - Açık ve Enabled - Etkin"
 msgid "Off"
 msgstr "Off - Kapalı"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
+msgid "Robot Off, or Systemcore/RSL not wired properly"
+msgstr "Robot kapalı veya Systemcore/RSL doğru bağlanmamış"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:26
+msgid "Systemcore"
+msgstr "Systemcore"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:28
+msgid "Systemcore status lights highlighted."
+msgstr "Systemcore durum ışıkları vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
+msgid "**PWR**"
+msgstr "**PWR**"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
+msgid "Solid Green     | Power is good"
+msgstr "Sabit Yeşil     | Güç normal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+msgid "Off             | No power/reverse polarity"
+msgstr "Kapalı          | Güç yok/ters kutup"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
 msgid "**Mode**"
 msgstr "**Mode**"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+msgid "Mode LED is same as RSL, `see RSL info <#robot-signal-light-rsl>`_"
+msgstr ""
+"Mode LED'i RSL ile aynıdır, `RSL bilgilerine bakın <#robot-signal-light-"
+"rsl>`_"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
 msgid "**Status**"
 msgstr "**Status**"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+msgid ""
+"Solid Red       | Uncleared hardware fault, brownout protection enabled"
+msgstr ""
+"Sabit Kırmızı   | Temizlenmemiş donanım hatası, brownout koruması etkin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+msgid "Blinking Red    | Display hardware fault (slow)          |"
+msgstr "Yanıp Sönen Kırmızı | Donanım hatasını gösterir (yavaş)          |"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:44
+msgid ""
+"Blinking Red    | CAN bus fault (fast)          | Check CAN bus health "
+"display for unavailable and/or down buses"
+msgstr ""
+"Yanıp Sönen Kırmızı | CAN bus hatası (hızlı)          | Kullanılamayan "
+"ve/veya devre dışı hatlar için CAN bus sağlık ekranını kontrol edin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
+msgid "Off             | No faults"
+msgstr "Kapalı          | Hata yok"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
 msgid "Vivid-Hosting VH-109 Radio"
@@ -274,6 +342,16 @@ msgstr ""
 "Bir PDP LED'i birden fazla renk gösteriyorsa, aşağıdaki PDP LED özel durum "
 "tablosuna bakın. PDP hatalarının çözümü hakkında daha fazla bilgi için PDP "
 "Kullanıcı Kılavuzuna bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:107
+msgid ""
+"Note that the No `CAN <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-CAN>`__ Comm fault will occur if the PDP cannot "
+"communicate with the roboRIO via CAN Bus."
+msgstr ""
+"PDP, CAN bus üzerinden roboRIO ile iletişim kuramazsa No `CAN "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"CAN>`__ Comm hatasının ortaya çıkacağını unutmayın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:110
 msgid "PDP Special States"
@@ -1089,6 +1167,19 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
 msgid "Status LEDs"
 msgstr "Durum LED'leri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
+msgid ""
+"Each channel has a corresponding status LED that will indicate the sensed "
+"state of the connected `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__ signal. The table below describes each state's corresponding LED "
+"pattern."
+msgstr ""
+"Her kanalın, bağlı `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__ sinyalinin algılanan durumunu gösteren bir durum LED'i vardır. "
+"Aşağıdaki tablo, her durumun karşılık gelen LED desenini açıklar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:480
 msgid "State"

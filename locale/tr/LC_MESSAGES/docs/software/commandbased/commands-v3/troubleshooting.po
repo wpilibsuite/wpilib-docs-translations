@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-09-29 04:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,19 +21,19 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:2
 msgid "Troubleshooting Commands"
 msgstr "Komut Sorunlarını Giderme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:5
 msgid "Common Errors"
 msgstr "Yaygın Hatalar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:8
 msgid "Greedy Loops (Compile-time)"
 msgstr "Açgözlü Döngüler (Derleme Zamanı)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:10
 msgid ""
 "If you write a ``while`` loop in a command that is missing a "
 "``coroutine.yield()`` call, the WPILib compiler plugin will issue an error. "
@@ -46,7 +46,7 @@ msgstr ""
 "etmeyen bir döngünün robot programının geri kalanını aç bırakması, diğer "
 "komutların çalışmasını ve sensör verilerinin güncellenmesini engellemesidir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:12
 msgid ""
 "The fix is not to avoid loops; loops are expected in commands v3. The fix is"
 " to make sure every loop invokes a yielding method. ``yield()``, ``wait()``,"
@@ -58,14 +58,14 @@ msgstr ""
 "olmaktır. ``yield()``, ``wait()``, ``waitUntil()``, ``await()`` ve "
 "``park()`` kontrolü zamanlayıcıya geri verir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:14
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:57
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:134
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:162
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:134
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:162
 msgid "**Example of an error:**"
 msgstr "**Hata örneği:**"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:16
 msgid ""
 "The ``while``-loop in this command will be flagged by the compiler check "
 "because there a ``Coroutine`` parameter is in scope but no yielding method "
@@ -77,7 +77,7 @@ msgstr ""
 "denetimi tarafından işaretlenir. Bu, ``while`` deyimini gösteren **\"Missing"
 " call to `coroutine.yield()`\"** hata mesajıyla sonuçlanır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:28
 msgid ""
 "**How to fix it:** Add a call to ``coroutine.yield()`` (or another yielding "
 "method like ``wait()`` or ``waitUntil()``) inside the loop."
@@ -85,11 +85,11 @@ msgstr ""
 "**Nasıl düzeltilir:** Döngünün içine bir ``coroutine.yield()`` çağrısı (veya"
 " ``wait()`` ya da ``waitUntil()`` gibi başka bir yield eden yöntem) ekleyin."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:42
 msgid "Resource Conflicts"
 msgstr "Kaynak Çakışmaları"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:44
 msgid ""
 "If two commands require the same mechanism, the command with the higher "
 "priority will win. If they have the same priority, the newly scheduled "
@@ -98,7 +98,7 @@ msgstr ""
 "İki komut aynı mekanizmayı gerektirirse daha yüksek öncelikli komut kazanır."
 " Öncelikleri aynıysa yeni zamanlanan komut mevcut olanı kesintiye uğratır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:46
 msgid ""
 "If you see a command being unexpectedly canceled, check if another command "
 "that requires the same mechanism is being scheduled at the same time. You "
@@ -111,7 +111,7 @@ msgstr ""
 "mekanizmaları gerektirdiklerini görmek için zamanlayıcının :doc:`telemetry` "
 "özelliğini kullanabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:48
 msgid ""
 "This is usually not a scheduler bug. It is the requirements system doing its"
 " job. Look for an ``Interrupted`` event in the scheduler event log; the "
@@ -127,7 +127,7 @@ msgstr ""
 "edin. Varsayılan komutlar, beklenen davranışı engellememeleri için normalde "
 "olağan komutlardan daha düşük öncelikli olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:50
 msgid ""
 "If a command directly manipulates another mechanism's private hardware "
 "instead of scheduling one of that mechanism's commands, the scheduler cannot"
@@ -139,11 +139,11 @@ msgstr ""
 "göremez. Çakışmaların görünür olması için eyleyici alanlarını private tutun "
 "ve komut döndüren fabrika yöntemlerini açığa çıkarın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:53
 msgid "Incomplete Builder Chains"
 msgstr "Eksik Oluşturucu Zincirleri"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:55
 msgid ""
 "The command builder uses a staged approach to ensure that all required "
 "attributes (requirements, logic, and name) are provided. If you forget one "
@@ -155,7 +155,7 @@ msgstr ""
 "birini unutursanız, ortaya çıkan nesne bir ``Command`` olmayacağı için "
 "derleme zamanı hatası alırsınız."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:64
 msgid ""
 "**How to fix it:** Ensure you call ``.named(\"...\")`` at the end of your "
 "builder chain to produce a ``Command`` object."
@@ -163,7 +163,7 @@ msgstr ""
 "**Nasıl düzeltilir:** Bir ``Command`` nesnesi üretmek için oluşturucu "
 "zincirinizin sonunda ``.named(\"...\")`` çağırdığınızdan emin olun."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:71
 msgid ""
 "The staged builder is intentionally strict. A command without a name is hard"
 " to debug, and a command without declared requirements can bypass the "
@@ -177,11 +177,11 @@ msgstr ""
 "eklenecek veya değişken türleri değiştirilecek bir yer olarak değil, komut "
 "tanımının eksik olduğunun bir işareti olarak görün."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:74
 msgid "Command Does Not Restart"
 msgstr "Komut Yeniden Başlamıyor"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:76
 msgid ""
 "Scheduling the same ``Command`` instance while it is already scheduled or "
 "running has no effect. The scheduler will *not* rewind the coroutine, rerun "
@@ -192,7 +192,7 @@ msgstr ""
 "hiçbir etkisi yoktur. Zamanlayıcı coroutine'i geri *sarmaz*, komutu baştan "
 "yeniden çalıştırmaz veya aynı komut örneğinin yeni bir kopyasını oluşturmaz."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:85
 msgid ""
 "**How to fix it:** If you need a fresh run later, call the mechanism factory"
 " method again to create a new command instance, or wait until the existing "
@@ -207,11 +207,11 @@ msgstr ""
 "yeniden başlaması gerekiyorsa ``retryWhileTrue`` veya ``retryWhileFalse``'u "
 "bilinçli olarak kullanın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:88
 msgid "Trigger Binding Goes Away"
 msgstr "Tetikleyici Bağlaması Kayboluyor"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:90
 msgid ""
 "Trigger bindings are scoped to the place where they were created. A binding "
 "created inside a command is removed when that command exits. A binding "
@@ -221,7 +221,7 @@ msgstr ""
 " içinde oluşturulan bağlama, o komut çıktığında kaldırılır. Bir OpMode "
 "içinde oluşturulan bağlama, o OpMode sona erdiğinde kaldırılır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:92
 msgid ""
 "This is usually exactly what you want, but it can be surprising if a binding"
 " is created inside a short-lived command:"
@@ -229,13 +229,13 @@ msgstr ""
 "Bu genellikle tam olarak istediğiniz şeydir, ancak bağlama kısa ömürlü bir "
 "komutun içinde oluşturulursa şaşırtıcı olabilir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:102
 msgid ""
 "The command above finishes immediately, so the binding is cleaned up "
 "immediately."
 msgstr "Yukarıdaki komut hemen bittiği için bağlama da hemen temizlenir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:104
 msgid ""
 "**How to fix it:** create long-lived controls in global or OpMode setup, or "
 "keep the command alive with ``coroutine.park()`` or another yielding wait if"
@@ -246,11 +246,11 @@ msgstr ""
 "amaçlanıyorsa komutu ``coroutine.park()`` veya başka bir yield eden bekleme "
 "ile canlı tutun."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:107
 msgid "Trigger Not Updating In Commands"
 msgstr "Tetikleyici Komutlarda Güncellenmiyor"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:109
 msgid ""
 "Triggers are updated once per scheduler cycle and use a cached value for the"
 " entire cycle. If a command changes the state of something that is used in a"
@@ -262,7 +262,7 @@ msgstr ""
 "kullanılan bir şeyin durumunu değiştirirse, o tetikleyicinin durumu sonraki "
 "zamanlayıcı çevrimine kadar güncellenmez."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:127
 msgid ""
 "**How to fix it:** Use a normal ``BooleanSupplier`` instead of a "
 "``Trigger``, or have the trigger use sensor-based feedback instead of "
@@ -272,11 +272,23 @@ msgstr ""
 "kullanın ya da tetikleyicinin değiştirilebilir duruma başvurmak yerine "
 "sensör tabanlı geri bildirim kullanmasını sağlayın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:130
 msgid "State Machine Missing Initial State"
 msgstr "Durum Makinesinde Başlangıç Durumu Eksik"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:136
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:132
+msgid ""
+"When defining :doc:`state-machines`, you must call `setInitialState() "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
+" before the state machine can be used as a command. Forgetting this call "
+"will result in a compile-time error."
+msgstr ""
+":doc:`state-machines` tanımlarken, durum makinesi bir komut olarak "
+"kullanılabilmeden önce `setInitialState() "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command3/org/wpilib/command3/StateMachine.html#setInitialState(org.wpilib.command3.StateMachine.State)>`__"
+" çağırmanız gerekir. Bu çağrıyı unutmak derleme zamanı hatasına yol açar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:136
 msgid ""
 "This state machine is missing an initial state, which will result in a "
 "compile-time error **\"Partially-initialized object `sm` is missing a call "
@@ -286,7 +298,7 @@ msgstr ""
 "initialized object `sm` is missing a call to initializer method "
 "`setInitialState()`\"** derleme zamanı hatasına yol açar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:146
 msgid ""
 "**How to fix it:** Call ``setInitialState()`` with the state you want the "
 "machine to start in."
@@ -294,11 +306,23 @@ msgstr ""
 "**Nasıl düzeltilir:** Makinenin başlamasını istediğiniz durumla "
 "``setInitialState()``'i çağırın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:158
 msgid "State Machine Global Transitions"
 msgstr "Durum Makinesi Global Geçişleri"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:175
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:160
+msgid ""
+"If you use `switchFromAny() "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__"
+" without arguments to define a global transition, it only applies to states "
+"that were added to the state machine **before** the `switchFromAny()` call."
+msgstr ""
+"Global bir geçiş tanımlamak için `switchFromAny() "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command3/org/wpilib/command3/StateMachine.html#switchFromAny(org.wpilib.command3.StateMachine.State...)>`__'yı"
+" argümansız kullanırsanız, bu yalnızca `switchFromAny()` çağrısından "
+"**önce** durum makinesine eklenmiş durumlara uygulanır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:175
 msgid ""
 "**How to fix it:** Define your global transitions **after** all states have "
 "been added to the state machine."
@@ -306,11 +330,11 @@ msgstr ""
 "**Nasıl düzeltilir:** Global geçişlerinizi tüm durumlar durum makinesine "
 "eklendikten **sonra** tanımlayın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:187
 msgid "State Machine Transition Never Fires"
 msgstr "Durum Makinesi Geçişi Hiç Tetiklenmiyor"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:189
 msgid ""
 "Transitions created with ``when(condition)`` are checked while the current "
 "state's command is running. If the state command is a one-shot command that "
@@ -322,7 +346,7 @@ msgstr ""
 "seferlik bir komutsa, geçişin kontrol edilebileceği bir döngü çevrimi "
 "olmayabilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:191
 msgid ""
 "**How to fix it:** For one-shot states, use ``whenComplete()`` or "
 "``whenCompleteAnd(condition)``. Use ``when(condition)`` for states whose "
@@ -332,11 +356,11 @@ msgstr ""
 "``whenCompleteAnd(condition)`` kullanın. Komutları etkinken yield eden "
 "durumlar için ``when(condition)`` kullanın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:194
 msgid "Coroutine Used Outside a Command"
 msgstr "Coroutine'in Komut Dışında Kullanılması"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:196
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:196
 msgid ""
 "The ``Coroutine`` object passed to command logic is only valid while that "
 "command is mounted and running. Storing it in a field and calling it later, "
@@ -353,7 +377,7 @@ msgstr ""
 "Consider using `childCoroutine`\"** (kullanılıyorsa) derleme zamanı hatasına"
 " yol açar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:198
 msgid ""
 "**How to fix it:** Keep coroutine calls inside the command body. If another "
 "part of the robot program needs to start behavior, expose a command factory "
@@ -365,11 +389,11 @@ msgstr ""
 "bir komut fabrika yöntemi açığa çıkarın ve döndürülen komutu bir tetikleyici"
 " aracılığıyla veya başka bir komuttan zamanlayın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:201
 msgid "Using the Wrong Coroutines"
 msgstr "Yanlış Coroutine'lerin Kullanılması"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:203
 msgid ""
 "If nested inline commands are used, each command can only use its own "
 "coroutine. Using the wrong coroutine will result in a compiler error."
@@ -378,7 +402,7 @@ msgstr ""
 "coroutine'ini kullanabilir. Yanlış coroutine'i kullanmak derleyici hatasına "
 "yol açar."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:205
 msgid ""
 "In this example, an inner command accidentally uses a coroutine from its "
 "parent command instead of its own. The compiler will report an error "
@@ -389,7 +413,7 @@ msgstr ""
 "coroutine'ini kullanır. Derleyici **\"Coroutine `coroutine1` may not be in "
 "scope. Consider using `coroutine2`\"** hatasını bildirir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:218
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v3/troubleshooting.rst:218
 msgid ""
 "**How to fix it:** Use the correct coroutine object as reported by the "
 "compiler message, but also consider renaming the coroutine parameters to "

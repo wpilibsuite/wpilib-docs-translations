@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,20 +22,20 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:2
 msgid "Creating an Identification Routine"
 msgstr "Tanılama Rutini Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:5
 msgid "Types of Tests"
 msgstr "Test Türleri"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:7
 msgid ""
 "A standard motor identification routine consists of two types of tests:"
 msgstr "Standart bir motor tanılama rutini iki tür testten oluşur:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:9
 msgid ""
 "**Quasistatic:** In this test, the mechanism is gradually sped-up such that "
 "the voltage corresponding to acceleration is negligible (hence, \"as if "
@@ -45,7 +45,7 @@ msgstr ""
 "edilebilir olacak şekilde kademeli bir şekilde hızlandırılır (dolayısıyla, "
 "\"statik gibi\")."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:10
 msgid ""
 "**Dynamic:** In this test, a constant 'step voltage' is given to the "
 "mechanism, so that the behavior while accelerating can be determined."
@@ -53,7 +53,7 @@ msgstr ""
 "**Dynamic:** Bu testte mekanizmaya sabit bir 'step voltage' verilir, böylece"
 " hızlanma sırasındaki davranış belirlenebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:12
 msgid ""
 "Each test type is run both forwards and backwards, for four tests in total. "
 "The tests can be run in any order, but running a \"backwards\" test directly"
@@ -78,11 +78,11 @@ msgstr ""
 "limitler dahil, çalıştığını zaten bildikleri mekanizma kodunu kullanmalarını"
 " sağlar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:15
 msgid "User Code Setup"
 msgstr "Kullanıcı Kod Kurulumu"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:17
 msgid ""
 "Some familiarity with your language's units library is recommended and "
 "knowing how to use Consumers is required. This page assumes you are using "
@@ -92,7 +92,7 @@ msgstr ""
 "önerilir; Consumer'ların nasıl kullanıldığını bilmeniz ise gereklidir. Bu "
 "sayfa Commands çatısını kullandığınızı varsayar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:19
 msgid ""
 "To assist in creating SysId-compatible identification routines, WPILib "
 "provides the ``SysIdRoutine`` class. Users should create a ``SysIdRoutine`` "
@@ -107,11 +107,11 @@ msgstr ""
 "kaydedeceğini tanımlayan bir ``Mechanism`` nesnesi alan bir ``SysIdRoutine``"
 " nesnesi oluşturmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:22
 msgid "Routine Config"
 msgstr "Rutin Yapılandırması"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:24
 msgid ""
 "The ``Config`` object takes in a voltage ramp rate for use in Quasistatic "
 "tests, a steady state step voltage for use in Dynamic tests, a time to use "
@@ -128,7 +128,7 @@ msgstr ""
 " Rampa hızını varsayılan olarak saniyede 1 volta ve adım gerilimini 7 volta "
 "ayarlamak için yapıcı boş bırakılabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:26
 msgid ""
 "Not all 3rd party loggers will interact with SysIdRoutine directly. CTRE "
 "users who do not wish to use SysIdRoutine directly for logging should use "
@@ -149,7 +149,7 @@ msgstr ""
 "çağırması ``null`` olarak ayarlanmalıdır. Kayıt dosyası elde edildikten "
 "sonra SysId ile diğer herhangi bir dosya gibi kullanılabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:28
 msgid ""
 "The timeout and state callback are optional and defaulted to 10 seconds and "
 "null (which will log the data to a normal WPILog file) respectively."
@@ -158,11 +158,11 @@ msgstr ""
 "sırasıyla 10 saniye ve null'dur (bu da verileri normal bir WPILog dosyasına "
 "kaydeder)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:31
 msgid "Declaring the Mechanism"
 msgstr "Mekanizmayı Bildirme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:33
 msgid ""
 "The ``Mechanism`` object takes a voltage consumer, a log consumer, the "
 "subsystem being characterized, and the name of the mechanism (to record in "
@@ -182,7 +182,7 @@ msgstr ""
 " bağlıdır ve varsayılan olarak getName() tarafından döndürülen dize "
 "kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:35
 msgid ""
 "The callbacks can either be created in-place via Lambda expressions or can "
 "be their own standalone functions and be passed in via method references. "
@@ -194,11 +194,11 @@ msgstr ""
 "uygulama, sızıntıyı önlemek için rutini ve geri çağırmaları alt sistemin "
 "içinde oluşturmaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:50
 msgid "Mechanism Callbacks"
 msgstr "Mekanizma Geri Çağırmaları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:52
 msgid ""
 "The ``Mechanism`` callbacks are essentially just plumbing between the "
 "routine and your motors and sensors."
@@ -206,7 +206,7 @@ msgstr ""
 "``Mechanism`` geri çağırmaları esasen rutin ile motorlarınız ve "
 "sensörleriniz arasındaki bağlantı tesisatıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:54
 msgid ""
 "The ``drive`` callback exists so that you can pass the requested voltage "
 "directly to your motor controller(s)."
@@ -214,7 +214,7 @@ msgstr ""
 "``drive`` geri çağırması, istenen gerilimi doğrudan motor "
 "sürücünüze/sürücülerinize aktarabilmeniz için vardır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:56
 msgid ""
 "The ``log`` callback reads sensors so that the routine can log the voltage, "
 "position, and velocity at each timestep."
@@ -222,11 +222,25 @@ msgstr ""
 "``log`` geri çağırması, rutinin her zaman adımında gerilimi, konumu ve hızı "
 "kaydedebilmesi için sensörleri okur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:58
+msgid ""
+"See the SysIdRoutine (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/sysidroutine>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SysIdRoutine>`__)"
+" example project for example callbacks."
+msgstr ""
+"Örnek geri çağırmalar için SysIdRoutine (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/sysidroutine>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SysIdRoutine>`__)"
+" örnek projesine bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:61
 msgid "Test Factories"
 msgstr "Test Fabrikaları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:63
 msgid ""
 "To be able to run the tests, SysIdRoutine exposes test \"factories\", or "
 "functions that each return a command that will execute a given test."
@@ -234,7 +248,7 @@ msgstr ""
 "Testleri çalıştırabilmek için SysIdRoutine test \"fabrikalarını\", yani her "
 "biri belirli bir testi yürütecek bir komut döndüren fonksiyonları sunar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:75
 msgid ""
 "Either bind the factory methods to either controller buttons or create an "
 "autonomous routine with them. It is recommended to bind them to buttons that"

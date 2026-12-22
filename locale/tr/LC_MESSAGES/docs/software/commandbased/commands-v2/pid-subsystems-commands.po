@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:4
 msgid "PID Control in Command-based"
 msgstr "Komut Tabanlı Yapıda PID Kontrolü"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:6
 msgid ""
 "For a description of the WPILib PID control features used by these command-"
 "based wrappers, see :ref:`docs/software/advanced-"
@@ -35,19 +35,45 @@ msgstr ""
 "özelliklerinin açıklaması için :ref:`docs/software/advanced-"
 "controls/controllers/pidcontroller:PID Control in WPILib` bölümüne bakın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:8
+msgid ""
+"One of the most common control algorithms used in FRC\\ |reg| and FTC\\ "
+"|reg| is the :term:`PID` controller. WPILib offers its own "
+":ref:`PIDController <docs/software/advanced-"
+"controls/controllers/pidcontroller:PID Control in WPILib>` class to help "
+"teams implement this functionality on their robots. The following example is"
+" from the RapidReactCommandBot example project (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/RapidReactCommandBot>`__)"
+" and shows how PIDControllers can be used within the command-based "
+"framework:"
+msgstr ""
+"FRC\\ |reg| ve FTC\\ |reg|'de en yaygın kullanılan kontrol algoritmalarından"
+" biri :term:`PID` denetleyicisidir. WPILib, takımların bu işlevi "
+"robotlarında uygulamasına yardımcı olmak için kendi :ref:`PIDController "
+"<docs/software/advanced-controls/controllers/pidcontroller:PID Control in "
+"WPILib>` sınıfını sunar. Aşağıdaki örnek RapidReactCommandBot örnek "
+"projesinden (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/RapidReactCommandBot>`__)"
+" alınmıştır ve PIDController'ların komut tabanlı çerçevede nasıl "
+"kullanılabileceğini gösterir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:0
 msgid "C++ (Source)"
 msgstr "C++ (Kaynak)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/pid-subsystems-commands.rst:36
 msgid ""
 "A ``PIDController`` is declared inside the ``Shooter`` subsystem. It is used"
 " by ``ShootCommand`` alongside a feedforward to spin the shooter flywheel to"

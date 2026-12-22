@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-08-20 04:12+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,15 +23,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:4
 msgid "What is WPILib?"
 msgstr "WPILib Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:6
 msgid "The logo for the WPI Robotics Library."
 msgstr "WPI Robotik Kütüphanesi logosu."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:11
 msgid ""
 "The WPI Robotics Library (`WPILib <https://wpilib.org>`__) is the standard "
 ":term:`software library` provided for teams to write code for their FRC\\ "
@@ -47,15 +47,15 @@ msgstr ""
 "istasyonu gibi) arayüz oluşturmak için bir dizi yararlı sınıf ve alt "
 "programın yanı sıra çeşitli başka yardımcı fonksiyonlar içerir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:13
 msgid "The Worcester Polytechnic Institute (WPI) logo."
 msgstr "Worcester Politeknik Enstitüsü (WPI) logosu."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:19
 msgid "Supported languages"
 msgstr "Desteklenen Diller"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:21
 msgid ""
 "There are three officially-supported text-based languages for WPILib: Java, "
 "C++, and Python. A considerable effort is made to maintain feature-parity "
@@ -75,7 +75,7 @@ msgstr ""
 "endüstride hem de eğitimde yaygın kullanımları nedeniyle resmi olarak "
 "desteklenen diller olarak seçilmiştir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:23
 msgid ""
 "In general, C++ offers better high-end performance, at the cost of increased"
 " user effort (memory must be handled manually, and the C++ compiler does not"
@@ -94,11 +94,11 @@ msgstr ""
 "olmak için programlarını test etmeye dikkat etmelidir. Yeni/deneyimsiz "
 "kullanıcıların Java veya Python kullanmaları teşvik edilir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:26
 msgid "Source code and documentation"
 msgstr "Kaynak kodu ve belgeleme"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:28
 msgid ""
 "Detailed API documentation can be found on the official documentation pages "
 "for each language:"
@@ -106,7 +106,19 @@ msgstr ""
 "Ayrıntılı API dokümantasyonu her dil için resmi dokümantasyon sayfalarında "
 "bulunabilir:"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:30
+msgid ""
+"`Java documentation <https://github.wpilib.org/allwpilib/docs/2027/java/>`__"
+msgstr ""
+"`Java documentation <https://github.wpilib.org/allwpilib/docs/2027/java/>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:32
+msgid ""
+"`C++ documentation <https://github.wpilib.org/allwpilib/docs/2027/cpp/>`__"
+msgstr ""
+"`C++ documentation <https://github.wpilib.org/allwpilib/docs/2027/cpp/>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:34
 msgid ""
 "`Python documentation "
 "<https://robotpy.readthedocs.io/projects/robotpy/en/stable/>`__"
@@ -114,7 +126,7 @@ msgstr ""
 "`Python belgelemesi "
 "<https://robotpy.readthedocs.io/projects/robotpy/en/stable/>`__"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:36
 msgid ""
 "WPILib is an open-source library - the majority of the library source code "
 "is in the `allwpilib <https://github.com/wpilibsuite/allwpilib>`__ mono-"
@@ -130,11 +142,11 @@ msgstr ""
 "`wpilibsuite <https://github.com/wpilibsuite>`__ organizasyonu altındaki "
 "diğer depolarda bulunur."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:39
 msgid "Development Timeline"
 msgstr "Geliştirme Zaman Çizelgesi"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:41
 msgid ""
 "WPILib development happens on branches for individual years, as opposed to "
 "one main branch. Development and support for both FRC and FTC happen during "
@@ -148,7 +160,7 @@ msgstr ""
 "arasında birbiriyle örtüşür; bu yüzden aşağıdaki zaman çizelgesi, "
 "anlaşılmalarını kolaylaştırmak için bu örtüşen dönemleri görselleştirir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:43
 msgid ""
 "A timeline showing the different periods of WPILib's development for the "
 "next 4 years and how the different periods overlap between different, "
@@ -164,7 +176,7 @@ msgstr ""
 "Güncellemeler/FTC Betası ve FTC Kickoff'tan bir sonraki Champs'e FTC "
 "Desteği."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:46
 msgid ""
 "For year N, WPILib will create a branch during year N - 1, and actively do "
 "development on it until around October of year N - 1, when it enters the "
@@ -184,11 +196,11 @@ msgstr ""
 "Championship'i sona erene kadar aktif destek alır ve ardından dal artık "
 "desteklenmez."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:49
 msgid "Platform Support"
 msgstr "Platform Desteği"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:51
 msgid ""
 "As a broad rule, WPILib only supports OSes that the OS developer still "
 "supports. In general, OS requirements are driven by OS developer support and"
@@ -216,11 +228,11 @@ msgstr ""
 "benimsemeyi seçebiliriz ve desteği olmayan derleyicilere sahip eski işletim "
 "sistemleri artık WPILib'i derleyemez."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:54
 msgid "Windows Support"
 msgstr "Windows Desteği"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:56
 msgid ""
 "Only 64-bit Windows 11 versions still in support by Microsoft will be "
 "supported."
@@ -228,11 +240,11 @@ msgstr ""
 "Yalnızca Microsoft tarafından hâlâ desteklenen 64 bit Windows 11 sürümleri "
 "desteklenecektir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:59
 msgid "macOS Support"
 msgstr "macOS Desteği"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:61
 msgid ""
 "Apple generally keeps the last three macOS versions in support, and releases"
 " a new version annually, so WPILib also only supports the last three macOS "
@@ -241,11 +253,11 @@ msgstr ""
 "Apple genellikle son üç macOS sürümünü destekler ve her yıl yeni bir sürüm "
 "yayınlar; bu yüzden WPILib de yalnızca son üç macOS sürümünü destekler."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:64
 msgid "Linux Support"
 msgstr "Linux Desteği"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:66
 msgid ""
 "For Linux, we follow the `Debian release cycle "
 "<https://wiki.debian.org/DebianReleases#Release_statistics>`__. Debian "
@@ -261,94 +273,94 @@ msgstr ""
 "aynı zamanda Ubuntu LTS sürümleriyle de uyumludur; bu yüzden belirli bir "
 "zamanda yalnızca son Ubuntu LTS desteklenir."
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:69
 msgid "Minimum required OS versions"
 msgstr "Gereken minimum işletim sistemi sürümleri"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "OS"
 msgstr "İşletim Sistemi"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "2027"
 msgstr "2027"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "2028"
 msgstr "2028"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "2029"
 msgstr "2029"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "2030"
 msgstr "2030"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:72
 msgid "2031"
 msgstr "2031"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:74
 msgid "Windows"
 msgstr "Windows"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:74
 msgid "11"
 msgstr "11"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:76
 msgid "Debian"
 msgstr "Debian"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:76
 msgid "Trixie"
 msgstr "Trixie"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:76
 msgid "Forky"
 msgstr "Forky"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:76
 msgid "Duke"
 msgstr "Duke"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:78
 msgid "Ubuntu"
 msgstr "Ubuntu"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:78
 msgid "26.04"
 msgstr "26.04"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:78
 msgid "28.04"
 msgstr "28.04"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:78
 msgid "30.04"
 msgstr "30.04"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "macOS"
 msgstr "macOS"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "15"
 msgstr "15"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "26 (Last Intel release)"
 msgstr "26 (Son Intel sürümü)"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "27"
 msgstr "27"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "28"
 msgstr "28"
 
-#: ../../wpilib-docs/source/docs/software/what-is-wpilib.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/what-is-wpilib.rst:80
 msgid "29"
 msgstr "29"

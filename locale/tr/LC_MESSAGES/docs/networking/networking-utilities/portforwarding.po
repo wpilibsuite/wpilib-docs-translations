@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:2
 msgid "Port Forwarding"
 msgstr "Port Yönlendirme"
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:4
 msgid ""
 "This class provides an easy way to forward local ports to another host/port."
 " This is useful to provide a way to access Ethernet-connected devices from a"
@@ -41,11 +41,33 @@ msgstr ""
 "noktası ileticisi olarak işlev görür; bu, SSH gibi bağlantıları "
 "iletebileceğiniz anlamına gelir."
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:7
 msgid "Forwarding a Remote Port"
 msgstr "Uzak Bağlantı Noktası İletme"
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:9
+msgid ""
+"Often teams may wish to connect directly to the roboRIO for controlling "
+"their robot. The PortForwarding class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.net/org/wpilib/net/PortForwarder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1net_1_1_port_forwarder.html>`__)"
+" can be used to forward the Raspberry Pi connection for usage during these "
+"times. The PortForwarding class establishes a bridge between the remote and "
+"the client. To forward a port in Java, simply do ``PortForwarder.add(int "
+"port, String remoteName, int remotePort)``."
+msgstr ""
+"Takımlar çoğu zaman robotlarını kontrol etmek için doğrudan roboRIO'ya "
+"bağlanmak isteyebilir. Bu zamanlarda Raspberry Pi bağlantısını kullanım için"
+" yönlendirmek amacıyla PortForwarding sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.net/org/wpilib/net/PortForwarder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1net_1_1_port_forwarder.html>`__)"
+" kullanılabilir. PortForwarding sınıfı uzak taraf ile istemci arasında bir "
+"köprü kurar. Java'da bir portu yönlendirmek için ``PortForwarder.add(int "
+"port, String remoteName, int remotePort)`` yapmanız yeterlidir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:32
 msgid ""
 "You **can not** use a port less than 1024 as your local forwarded port. It "
 "is also important to note that you **can not** use full URLs "
@@ -56,11 +78,11 @@ msgstr ""
 "kullanamazsınız**  (``http://wpilibpi.local``) ve yalnızca IP Adreslerini "
 "veya DNS adlarını kullanmanız gerektiğine de dikkat etmek önemlidir."
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:35
 msgid "Removing a Forwarded Port"
 msgstr "Yönlendirilen Bağlantı Noktasını kaldırma"
 
-#: ../../wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-utilities/portforwarding.rst:37
 msgid ""
 "To stop forwarding on a specified port, simply call ``remove(int port)`` "
 "with port being the port number. If you call ``remove()`` on a port that is "

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,18 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:4
 msgid "Proximity Switches - Hardware"
 msgstr "Yakınlık-Proximity Anahtarları - Donanım"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:6
+msgid ""
+"This section covers proximity switch hardware.  For a guide to using "
+"proximity switches in software, see `Digital Inputs - Software "
+"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/digital-inputs-software.html>`__."
+msgstr ""
+"Bu bölüm yakınlık anahtarı donanımını ele alır. Yakınlık anahtarlarını "
+"yazılımda kullanmaya yönelik kılavuz için `Digital Inputs - Software "
+"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/digital-inputs-software.html>`__ sayfasına bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:8
 msgid ""
@@ -41,6 +53,20 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:11
 msgid "Proximity switch operation"
 msgstr "Yakınlık anahtarı çalışması"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:13
+msgid ""
+"Proximity switches are switches - they operate a circuit between an \"open\""
+" state (in which there *is not* connectivity across the circuit) and a "
+"\"closed\" one (in which there *is*).  Thus, proximity switches generate a "
+"digital signal, and accordingly, they are almost always connected to the "
+"roboRIO's digital input ports."
+msgstr ""
+"Yakınlık anahtarları birer anahtardır; bir devreyi \"açık\" durum (devre "
+"boyunca bağlantının *olmadığı*) ile \"kapalı\" durum (bağlantının *olduğu*) "
+"arasında çalıştırırlar. Bu nedenle yakınlık anahtarları dijital bir sinyal "
+"üretir ve buna uygun olarak neredeyse her zaman roboRIO'nun dijital giriş "
+"portlarına bağlanır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:15
 msgid ""
@@ -145,6 +171,16 @@ msgstr ""
 "daha az güvenilirdir. Bununla birlikte, anahtar kolunu hareket ettirebilen "
 "herhangi bir fiziksel nesne tarafından tetiklenebildikleri için son derece "
 "fazla kullanım alanı bulurlar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:40
+msgid ""
+"See this `article <https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/limit-switch.html>`__ for writing the software for Limit "
+"Switches."
+msgstr ""
+"Limit Anahtarları için yazılım yazmak üzere bu `article "
+"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/limit-switch.html>`__ bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:43
 msgid "Magnetic Proximity Switches"

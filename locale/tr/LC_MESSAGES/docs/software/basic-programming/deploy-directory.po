@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2025-05-04 16:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:2
 msgid "Robot Project Deploy Directory"
 msgstr "Robot Projesi Deploy Dizini"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:4
 msgid ""
 "The deploy directory is a part of a WPILib project, used to store files that"
 " are transferred to the roboRIO during the deployment process. This "
@@ -39,11 +39,11 @@ msgstr ""
 "yapılandırma dosyaları, betikler veya diğer varlıklar gibi ek kaynakları "
 "dahil etmesini sağlar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:7
 msgid "Location of the Deploy Directory"
 msgstr "Deploy Dizininin Konumu"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:9
 msgid ""
 "In a standard GradleRIO project, the deploy directory is located under the "
 "``src/main`` folder. Any files placed in this directory will automatically "
@@ -53,11 +53,11 @@ msgstr ""
 "altında bulunur. Bu dizine konan tüm dosyalar, kod yüklendiğinde otomatik "
 "olarak Systemcore'a kopyalanır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:12
 msgid "How the Deploy Directory Works"
 msgstr "Deploy Dizini Nasıl Çalışır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:14
 msgid ""
 "When you run the ``deploy`` task, GradleRIO packages the contents of the "
 "deploy directory and transfers them to the roboRIO. By default, these files "
@@ -69,17 +69,17 @@ msgstr ""
 "``/home/systemcore/deploy`` dizinine yerleştirilir. Bu, robot kodunuzun "
 "çalışma zamanında bu dosyalara erişebilmesini sağlar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:17
 msgid "Example Use Cases"
 msgstr "Örnek Kullanım Senaryoları"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:19
 msgid ""
 "Here are some common examples of how teams use the ``deploy`` directory:"
 msgstr ""
 "Takımların ``deploy`` dizinini nasıl kullandığına dair bazı yaygın örnekler:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:21
 msgid ""
 "**Configuration Files** Teams may include configuration files (e.g., JSON, "
 "YAML, or XML) that define robot-specific settings, such as PID constants, "
@@ -93,7 +93,7 @@ msgstr ""
 "class <robot-preferences>`, yapılandırmayı Systemcore'da saklamak için başka"
 " bir yöntem sunar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:24
 msgid ""
 "**Path Planning Files** For teams using path planning libraries, trajectory "
 "files such as those from :doc:`Choreo "
@@ -106,15 +106,35 @@ msgstr ""
 "<https://pathplanner.dev>`__ gibi araçlardan gelen yörünge dosyaları deploy "
 "dizininde saklanabilir ve robot kodu tarafından yüklenebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:28
 msgid "Accessing Deploy Files in Code"
 msgstr "Kodda Deploy Dosyalarına Erişme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:30
+msgid ""
+"To access files from the deploy directory in your robot code, use the "
+"``Filesystem`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/Filesystem.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/_filesystem_8hpp.html>`__)."
+" The ``getDeployDirectory`` method returns the path to the deploy directory."
+" This ensures that your code can locate the files regardless of whether the "
+"code is running on the Systemcore or in simulation on your computer."
+msgstr ""
+"Robot kodunuzda deploy dizinindeki dosyalara erişmek için ``Filesystem`` "
+"sınıfını (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/Filesystem.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/_filesystem_8hpp.html>`__)"
+" kullanın. ``getDeployDirectory`` yöntemi deploy dizininin yolunu döndürür. "
+"Bu, kodunuz Systemcore'da veya bilgisayarınızda simülasyonda çalışıyor "
+"olsun, dosyaları bulabilmesini sağlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:33
 msgid "Deleting Unused Deploy Files"
 msgstr "Kullanılmayan Deploy Dosyalarını Silme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:35
 msgid ""
 "By default the deploy directory in your project is transferred to the "
 "Systemcore when code is deployed.  It is initiated by this section of the "
@@ -123,7 +143,7 @@ msgstr ""
 "Varsayılan olarak projenizdeki deploy dizini, kod yüklendiğinde Systemcore'a"
 " aktarılır. Bu, ``build.gradle`` dosyasının şu bölümüyle başlatılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:42
 msgid ""
 "This will overwrite any duplicate files found in the "
 "``/home/systemcore/deploy`` directory on the RIO and copy over any "
@@ -143,7 +163,7 @@ msgstr ""
 "Systemcore'da hâlâ var olan dosyalar yüzünden karışmasını önlemeye yardımcı "
 "olur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/deploy-directory.rst:44
 msgid ""
 "If you want to manage the Systemcore files directly, the :doc:`SFTP "
 "documentation </docs/software/systemcore-info/systemcore-sftp>` provides one"

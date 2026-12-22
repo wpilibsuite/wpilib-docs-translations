@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-10-04 04:20+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:2
 msgid "Physics Simulation with WPILib"
 msgstr "WPILib ile Fizik Simülasyonu"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:4
 msgid ""
 "Because :ref:`state-space notation <docs/software/advanced-controls/state-"
 "space/state-space-intro:What is State-Space Notation?>` allows us to "
@@ -44,11 +44,11 @@ msgstr ""
 "kullanıcı kodunu değiştirmeden robot mekanizmalarının hareketini simüle "
 "etmektir. Bu tür simülatörlerin temel akışı şöyledir:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:6
 msgid "In normal user code:"
 msgstr "Normal kullanıcı kodunda:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:8
 msgid ""
 "PID or similar control algorithms generate voltage commands from encoder (or"
 " other sensor) readings"
@@ -56,15 +56,15 @@ msgstr ""
 "PID veya benzer kontrol algoritmaları, enkoder (veya diğer sensör) "
 "okumalarından voltaj komutları üretir"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:9
 msgid "Motor outputs are set"
 msgstr "Motor çıkışları ayarlandı"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:11
 msgid "In simulation periodic code:"
 msgstr "Simülasyon periyodik kodunda:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:13
 msgid ""
 "The simulation's :term:`state` is updated using :term:`inputs <input>`, "
 "usually voltages from motors set from a PID loop"
@@ -73,7 +73,7 @@ msgstr ""
 "döngüsünden ayarlanmış motorlardan gelen voltajlar kullanılarak güncellenir."
 " "
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:14
 msgid ""
 "Simulated encoder (or other sensor) readings are set for user code to use in"
 " the next timestep"
@@ -81,44 +81,44 @@ msgstr ""
 "Simüle edilmiş enkoder (veya diğer sensör) okumaları, sonraki zaman adımında"
 " kullanıcı kodunun kullanılması için ayarlanır"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:17
 msgid "WPILib's Simulation Classes"
 msgstr "WPILib'in Simülasyon Sınıfları"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:19
 msgid "The following physics simulation classes are available in WPILib:"
 msgstr "WPILib'de aşağıdaki fizik simülasyon sınıfları mevcuttur:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:21
 msgid "LinearSystemSim, for modeling systems with linear dynamics"
 msgstr "Doğrusal dinamikli sistemleri modellemek için LinearSystemSim, "
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:22
 msgid "FlywheelSim"
 msgstr "FlywheelSim - Volan Sim"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:23
 msgid "DifferentialDrivetrainSim"
 msgstr "DiferansiyelDrivetrainSim"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:24
 msgid "ElevatorSim, which models gravity in the direction of elevator motion"
 msgstr "Asansör hareketi yönünde yerçekimi modellemesi yapan ElevatorSim"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:25
 msgid ""
 "SingleJointedArmSim, which models gravity proportional to the arm angle"
 msgstr ""
 "Kol açısıyla orantılı bir şekilde yerçekimi modellemesi yapan "
 "SingleJointedArmSim"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:26
 msgid ""
 "BatterySim, which simply estimates battery voltage sag based on drawn "
 "currents"
 msgstr "Akü voltajı düşüşünü çekilen akımlara göre tahmin eden BatterySim"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:28
 msgid ""
 "All simulation classes (with the exception of the differential drive "
 "simulator) inherit from the :code:`LinearSystemSim` class. By default, the "
@@ -134,7 +134,7 @@ msgstr ""
 ":code:`UpdateX(x, u, dt)` gibi methorları, yerçekimi modelleme, özel  ve "
 "doğrusal olmayan dinamikler sağlamak için yöntemini geçersiz kılar."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:30
 msgid ""
 "Swerve support for simulation is in the works, but we cannot provide an ETA."
 " For updates on progress, please follow this `pull request "
@@ -145,11 +145,24 @@ msgstr ""
 "istemini <https://github.com/wpilibsuite/allwpilib/pull/3374>`__ takip "
 "ediniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:33
 msgid "Usage in User Code"
 msgstr "Kullanıcı Kodunda Kullanım"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:35
+msgid ""
+"The following is available from the WPILib :code:`elevatorsimulation` `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorsimulation>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ElevatorSimulation/cpp>`__."
+msgstr ""
+"Aşağıdakiler WPILib :code:`elevatorsimulation` `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorsimulation>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ElevatorSimulation/cpp>`__"
+" örneğinden alınmıştır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:37
 msgid ""
 "In addition to standard objects such as motors and encoders, we instantiate "
 "our elevator simulator using known constants such as carriage mass and "
@@ -161,7 +174,7 @@ msgstr ""
 "aracılığıyla somutlamaktayız. Bunların yanı sıra :code:`Encoder`'ımızın "
 "okuma mesafesi ve hızını belirleyen :code:`EncoderSim` somutlamaktayız."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:39
 msgid ""
 "In the following example, we simulate an elevator given the mass of the "
 "moving carriage (in kilograms), the radius of the drum driving the elevator "
@@ -177,7 +190,7 @@ msgstr ""
 "tahminimize eklenecek bir miktar rastgele gürültü verilerek bir asansörü "
 "simüle ediyoruz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:41
 msgid ""
 "The elevator and arm simulators will prevent the simulated position from "
 "exceeding given minimum or maximum heights or angles. If you wish to "
@@ -189,15 +202,15 @@ msgstr ""
 "harekete sahip bir mekanizmayı simüle etmek istiyorsanız, "
 ":code:`LinearSystemSim`  daha iyi bir seçenek olabilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:0
 msgid "C++"
 msgstr "C ++"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:61
 msgid ""
 "Next, :code:`teleopPeriodic`/:code:`TeleopPeriodic` (Java/C++) uses a simple"
 " PID control loop to drive our elevator to a setpoint 30 inches off the "
@@ -207,7 +220,7 @@ msgstr ""
 "asansörümüzü yerden 30 inç yükseklikte bir ayar noktasına götürmek için "
 "basit bir PID kontrol döngüsü kullanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:91
 msgid ""
 "Next, :code:`simulationPeriodic`/:code:`SimulationPeriodic` (Java/C++) uses "
 "the voltage applied to the motor to update the simulated position of the "
@@ -222,7 +235,7 @@ msgstr ""
 "simülasyon kodumuzun gerçek bir robot üzerinde çalıştırılmayacağı anlamına "
 "gelir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:93
 msgid ""
 "Classes inheriting from the Commands v2 ``Subsystem`` class can override the"
 " inherited ``simulationPeriodic()`` method. Other classes will need their "
@@ -233,7 +246,7 @@ msgstr ""
 "simülasyon güncelleme yöntemlerinin ``Robot``'un "
 "``simulationPeriodic``'inden çağrılması gerekir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/physics-sim.rst:95
 msgid ""
 "Finally, the simulated encoder's distance reading is set using the simulated"
 " elevator's position, and the robot's battery voltage is set using the "

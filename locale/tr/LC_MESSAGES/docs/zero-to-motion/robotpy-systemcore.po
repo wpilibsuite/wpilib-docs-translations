@@ -5,19 +5,150 @@
 # 
 # Translators:
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
-# Doruk Doğular, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 16:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-12-21 04:47+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:2
+msgid "Download RobotPy for Systemcore"
+msgstr "Systemcore için RobotPy'yi İndirme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:4
+msgid ""
+"After installing the ``robotpy`` project on your computer, there are a "
+"variety of commands available that can be run from the command line via the "
+"``robotpy`` module."
+msgstr ""
+"``robotpy`` projesini bilgisayarınıza kurduktan sonra, ``robotpy`` modülü "
+"aracılığıyla komut satırından çalıştırılabilecek çeşitli komutlar "
+"kullanılabilir hâle gelir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:6
+msgid ""
+":doc:`Documentation for RobotPy subcommands "
+"</docs/software/python/subcommands/index>`"
+msgstr ""
+":doc:`RobotPy alt komutları dokümantasyonu "
+"</docs/software/python/subcommands/index>`"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:8
+msgid ""
+"If you already have a RobotPy robot project, you can use that to download "
+"the pieces needed to run on the Systemcore. If you don't have a project, "
+"running this command in an empty directory will initialize a new robot "
+"project:"
+msgstr ""
+"Hâlihazırda bir RobotPy robot projeniz varsa, Systemcore'da çalıştırmak için"
+" gereken parçaları indirmek için onu kullanabilirsiniz. Projeniz yoksa bu "
+"komutu boş bir dizinde çalıştırmak yeni bir robot projesi başlatır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:0
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:0
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:0
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:36
+msgid ""
+"This will create a ``robot.py`` and ``pyproject.toml`` file. The "
+"``robot.py`` file contains a skeleton structure to help you get started "
+"writing your robot code. The ``pyproject.toml`` file should be customized "
+"and details the requirements needed to run your robot code, among other "
+"things."
+msgstr ""
+"Bu, bir ``robot.py`` ve bir ``pyproject.toml`` dosyası oluşturur. "
+"``robot.py`` dosyası, robot kodunuzu yazmaya başlamanıza yardımcı olacak bir"
+" iskelet yapı içerir. ``pyproject.toml`` dosyası özelleştirilmelidir; bu "
+"dosya diğer şeylerin yanı sıra robot kodunuzu çalıştırmak için gereken "
+"gereksinimleri ayrıntılı olarak belirtir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:38
+msgid ""
+"The ``robotpy deploy`` command requires that you have written working robot "
+"code. The generated ``robot.py`` is just a starting point - you cannot "
+"deploy to the Systemcore until you have implemented your robot-specific "
+"code. See the :doc:`RobotPy Programming Guide </docs/software/python/index>`"
+" for information on writing robot code."
+msgstr ""
+"``robotpy deploy`` komutu, çalışan bir robot kodu yazmış olmanızı "
+"gerektirir. Oluşturulan ``robot.py`` yalnızca bir başlangıç noktasıdır - "
+"robotunuza özel kodu yazana kadar Systemcore'a dağıtım (deploy) "
+"yapamazsınız. Robot kodu yazma hakkında bilgi için :doc:`RobotPy Programlama"
+" Kılavuzu </docs/software/python/index>` sayfasına bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:40
+msgid ""
+"The default ``pyproject.toml`` created for you only contains the version of "
+"RobotPy installed on your computer. If you want to enable vendor packages or"
+" install other python packages from PyPI, see our :doc:`pyproject.toml "
+"documentation </docs/software/python/pyproject_toml>`"
+msgstr ""
+"Sizin için oluşturulan varsayılan ``pyproject.toml`` yalnızca "
+"bilgisayarınızda kurulu olan RobotPy sürümünü içerir. Üretici paketlerini "
+"etkinleştirmek veya PyPI'den başka python paketleri kurmak istiyorsanız "
+":doc:`pyproject.toml dokümantasyonumuza "
+"</docs/software/python/pyproject_toml>` bakın"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:42
+msgid "Next run the ``robotpy sync`` subcommand, which will:"
+msgstr "Ardından ``robotpy sync`` alt komutunu çalıştırın; bu komut:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:44
+msgid ""
+"Download Python compiled for Systemcore, if it is not already installed"
+msgstr "Systemcore için derlenmiş Python'u (henüz kurulu değilse) indirir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:45
+msgid ""
+"Download Systemcore compatible python packages as specified by your "
+"``pyproject.toml``"
+msgstr ""
+"``pyproject.toml`` dosyanızda belirtilen Systemcore uyumlu python "
+"paketlerini indirir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:46
+msgid ""
+"Install the packages specified by your ``pyproject.toml`` into your local "
+"environment"
+msgstr ""
+"``pyproject.toml`` dosyanızda belirtilen paketleri yerel ortamınıza kurar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:48
+msgid ""
+"If you aren't using a virtualenv and don't have administrative privileges, "
+"the ``robotpy sync`` command accepts a ``--user`` argument to install to the"
+" user-specific site-packages directory."
+msgstr ""
+"Bir virtualenv kullanmıyorsanız ve yönetici yetkiniz yoksa, ``robotpy sync``"
+" komutu kullanıcıya özel site-packages dizinine kurmak için ``--user`` "
+"argümanını kabul eder."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/robotpy-systemcore.rst:76
+msgid ""
+"When you deploy your code to the Systemcore, :doc:`the deploy subcommand "
+"</docs/software/python/subcommands/deploy>` will automatically install "
+"Python (if needed) and your robot project requirements on the Systemcore as "
+"part of the deploy process."
+msgstr ""
+"Kodunuzu Systemcore'a dağıttığınızda (deploy), :doc:`deploy alt komutu "
+"</docs/software/python/subcommands/deploy>` dağıtım sürecinin bir parçası "
+"olarak Systemcore'a Python'u (gerekirse) ve robot projenizin "
+"gereksinimlerini otomatik olarak kurar."

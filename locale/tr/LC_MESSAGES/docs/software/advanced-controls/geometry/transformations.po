@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-06-26 02:40+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,15 +21,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:2
 msgid "Transformations"
 msgstr "Dönüşümler"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:5
 msgid "Translation2d"
 msgstr "Translation2d"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:7
 msgid ""
 "Operations on a ``Translation2d`` perform operations to the vector "
 "represented by the ``Translation2d``."
@@ -37,7 +37,7 @@ msgstr ""
 "Bir ``Translation2d`` üzerindeki işlemler, ``Translation2d`` ile temsil "
 "edilen vektör üzerinde işlemler gerçekleştirir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:9
 msgid ""
 "Addition: Addition between two ``Translation2d`` a and b can be performed "
 "using ``plus`` in Java, or the ``+`` operator in C++/Python. Addition adds "
@@ -47,7 +47,7 @@ msgstr ""
 " C++/Python'da ``+`` operatörü kullanılarak yapılabilir. Toplama iki vektörü"
 " toplar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:10
 msgid ""
 "Subtraction: Subtraction between two ``Translation2d`` can be performed "
 "using ``minus`` in Java, or the binary ``-`` operator in C++/Python. "
@@ -57,7 +57,7 @@ msgstr ""
 "C++/Python'da ikili ``-`` operatörü kullanılarak yapılabilir. Çıkarma iki "
 "vektörü birbirinden çıkarır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:11
 msgid ""
 "Multiplication: Multiplication of a ``Translation2d`` and a scalar can be "
 "performed using ``times`` in Java, or the ``*`` operator in C++/Python. This"
@@ -67,7 +67,7 @@ msgstr ""
 "veya C++/Python'da ``*`` operatörü kullanılarak yapılabilir. Bu, vektörü "
 "skalerle çarpar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:12
 msgid ""
 "Division: Division of a ``Translation2d`` and a scalar can be performed "
 "using ``div`` in Java, or the ``/`` operator in C++/Python. This divides the"
@@ -77,7 +77,7 @@ msgstr ""
 "C++/Python'da ``/`` operatörü kullanılarak yapılabilir. Bu, vektörü skalere "
 "böler."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:13
 msgid ""
 "Rotation: Rotation of a ``Translation2d`` by a counter-clockwise rotation "
 ":math:`\\theta` about the origin can be performed by using ``rotateBy``. "
@@ -91,7 +91,7 @@ msgstr ""
 ":math:`\\begin{bmatrix} cos\\theta & -sin\\theta \\\\ sin\\theta & "
 "cos\\theta \\end{bmatrix}`"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:14
 msgid ""
 "Additionally, you can rotate a ``Translation2d`` by 180 degrees by using "
 "``unaryMinus`` in Java, or the unary ``-`` operator in C++/Python."
@@ -99,11 +99,11 @@ msgstr ""
 "Ayrıca bir ``Translation2d``'yi Java'da ``unaryMinus`` veya C++/Python'da "
 "tekli ``-`` operatörü kullanarak 180 derece döndürebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:17
 msgid "Rotation2d"
 msgstr "Rotation2d"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:19
 msgid ""
 "Transformations for ``Rotation2d`` are just arithmetic operations on the "
 "angle measure represented by the ``Rotation2d``."
@@ -111,7 +111,7 @@ msgstr ""
 "``Rotation2d`` için dönüşümler, ``Rotation2d`` ile temsil edilen açı "
 "ölçüsündeki aritmetik işlemlerdir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:21
 msgid ""
 "``plus`` (Java) or ``+`` (C++/Python): Adds the rotation component of "
 "``other`` to this ``Rotation2d``'s rotation component"
@@ -119,7 +119,7 @@ msgstr ""
 "``plus`` (Java) veya ``+`` (C++/Python): ``other``'ın dönüş bileşenini bu "
 "``Rotation2d``'nin dönüş bileşenine ekler"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:22
 msgid ""
 "``minus`` (Java) or binary ``-`` (C++/Python): Subtracts the rotation "
 "component of ``other`` from this ``Rotation2d``'s rotation component"
@@ -127,7 +127,7 @@ msgstr ""
 "``minus`` (Java) veya ikili ``-`` (C++/Python): ``other``'ın dönüş "
 "bileşenini bu ``Rotation2d``'nin dönüş bileşeninden çıkarır"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:23
 msgid ""
 "``unaryMinus`` (Java) or unary ``-`` (C++/Python): Multiplies the rotation "
 "component by a scalar of -1."
@@ -135,7 +135,7 @@ msgstr ""
 "``unaryMinus`` (Java) veya tekli ``-`` (C++/Python): Dönüş bileşenini -1 "
 "skaleriyle çarpar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:24
 msgid ""
 "``times`` (Java) or ``*`` (C++/Python) : Multiplies the rotation component "
 "by a scalar."
@@ -143,11 +143,39 @@ msgstr ""
 "``times`` (Java) veya ``*`` (C++/Python) : Dönüş bileşenini bir skalerle "
 "çarpar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:27
 msgid "Transform2d and Twist2d"
 msgstr "Transform2d ve Twist2d"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:29
+msgid ""
+"WPILib provides 2 classes, ``Transform2d`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/geometry/Transform2d.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_transform2d.html>`__,"
+" :external:py:class:`Python <wpimath.Transform2d>`), which represents a "
+"transformation to a pose, and ``Twist2d`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/geometry/Twist2d.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/structwpi_1_1math_1_1_twist2d.html>`__,"
+" :external:py:class:`Python <wpimath.Twist2d>`) which represents a movement "
+"along an arc. ``Transform2d`` and ``Twist2d`` all have x, y and "
+":math:`\\theta` components."
+msgstr ""
+"WPILib 2 sınıf sunar: bir poza uygulanan dönüşümü temsil eden "
+"``Transform2d`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/geometry/Transform2d.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_transform2d.html>`__,"
+" :external:py:class:`Python <wpimath.Transform2d>`) ve bir yay boyunca "
+"hareketi temsil eden ``Twist2d`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/geometry/Twist2d.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/structwpi_1_1math_1_1_twist2d.html>`__,"
+" :external:py:class:`Python <wpimath.Twist2d>`). ``Transform2d`` ve "
+"``Twist2d``'nin hepsinde x, y ve :math:`\\theta` bileşenleri vardır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:31
 msgid ""
 "``Transform2d`` represents a **relative** transformation. It has a "
 "translation and a rotation component. Transforming a ``Pose2d`` by a "
@@ -169,7 +197,7 @@ msgstr ""
 "\\end{bmatrix}\\begin{bmatrix}x_t \\\\ y_t \\\\ \\theta_t \\end{bmatrix}` "
 "döndürür"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:33
 msgid ""
 "``Twist2d`` represents a change in distance along an arc. Usually, this "
 "class is used to represent the movement of a drivetrain, where the x "
@@ -189,7 +217,7 @@ msgstr ""
 "<https://file.tavsys.net/control/controls-engineering-in-frc.pdf>`__ "
 "bulunabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:35
 msgid ""
 "For nonholonomic drivetrains, the y component of a ``Twist2d`` should always"
 " be 0."
@@ -197,7 +225,7 @@ msgstr ""
 "Holonomik olmayan drivetrain için, bir ``Twist2d`` nin y bileşeni her zaman "
 "0 olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/geometry/transformations.rst:37
 msgid ""
 "Both classes can be used to estimate robot location. Twist2d is used in "
 "WPILib's :term:`odometry` classes to update the robot's :term:`pose` based "

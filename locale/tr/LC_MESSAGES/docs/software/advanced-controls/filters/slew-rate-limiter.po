@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:4
 msgid "Slew Rate Limiter"
 msgstr "Dönme Hızı Sınırlayıcı"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:6
 msgid ""
 "A common use for filters in FRC\\ |reg| & FTC\\ |reg| is to soften the "
 "behavior of control inputs (for example, the joystick inputs from your "
@@ -47,7 +47,7 @@ msgstr ""
 "sınırlayıcı) ile yapılır - sinyalin maksimum değişim hızını sınırlayan bir "
 "filtre."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:8
 msgid ""
 "A slew rate limiter can be thought of as a sort of primitive motion profile."
 "  In fact, the slew rate limiter is the first-order equivalent of the "
@@ -73,11 +73,27 @@ msgstr ""
 "giriş akışları için uygun bir trapezoidal profil kullanmak genellikle daha "
 "iyidir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:10
+msgid ""
+"Slew rate limiting is supported in WPILib through the ``SlewRateLimiter`` "
+"class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/SlewRateLimiter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_slew_rate_limiter.html>`__,"
+" :external:py:class:`Python <wpimath.SlewRateLimiter>`)."
+msgstr ""
+"Değişim hızı sınırlama WPILib'de ``SlewRateLimiter`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/SlewRateLimiter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_slew_rate_limiter.html>`__,"
+" :external:py:class:`Python <wpimath.SlewRateLimiter>`) aracılığıyla "
+"desteklenir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:13
 msgid "Creating a SlewRateLimiter"
 msgstr "Bir SlewRate Limiter oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:15
 msgid ""
 "The C++ ``SlewRateLimiter`` class is templated on the unit type of the "
 "input.  For more information on C++ units, see :ref:`docs/software/basic-"
@@ -87,7 +103,7 @@ msgstr ""
 "birimleri hakkında daha fazla bilgi için bkz. :ref:`docs/software/basic-"
 "programming/cpp-units:The C++ Units Library`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:17
 msgid ""
 "Because filters have \"memory\", each input stream requires its own filter "
 "object.  Do *not* attempt to use the same filter object for multiple input "
@@ -97,15 +113,15 @@ msgstr ""
 "gerektirir. Birden çok giriş akışı için aynı filtre nesnesini kullanmaya "
 "çalışmayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:19
 msgid "Creating a SlewRateLimiter is simple:"
 msgstr "Bir SlewRateLimiter oluşturmak basittir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:43
 msgid "Using a SlewRateLimiter"
 msgstr "Bir SlewRateLimiter' ı kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:45
 msgid ""
 "Once your filter has been created, using it is easy - simply call the "
 "``calculate()`` method with the most recent input to obtain the filtered "
@@ -115,11 +131,11 @@ msgstr ""
 "elde etmek için en son girdiyle ``calculate()`` yöntemini çağırmanız "
 "yeterlidir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:68
 msgid "Using a SlewRateLimiter with DifferentialDrive"
 msgstr "DifferentialDrive ile SlewRateLimiter Kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:70
 msgid ""
 "The C++ example below templates the filter on ``units::scalar`` for use with"
 " doubles, since joystick values are typically dimensionless."
@@ -127,7 +143,7 @@ msgstr ""
 "Aşağıdaki C++ örneği, joystick değerleri genellikle boyutsuz olduğundan, "
 "filtreyi double'larla kullanmak için ``units::scalar`` üzerinde şablonlar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:72
 msgid ""
 "A typical use of a SlewRateLimiter is to limit the acceleration of a robot's"
 " drive.  This can be especially handy for robots that are very top-heavy, or"

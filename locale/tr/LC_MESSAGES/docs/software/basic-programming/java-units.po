@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2023-11-03 16:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:2
 msgid "The Java Units Library"
 msgstr "Java Birimler Kütüphanesi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:4
 msgid ""
 "New for 2027: Mutable measures have been removed as Systemcore has "
 "significantly more memory and is able to run better garbage collection "
@@ -36,7 +36,7 @@ msgstr ""
 " toplama algoritmaları çalıştırabildiği için değiştirilebilir ölçüler "
 "(mutable measures) kaldırılmıştır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:6
 msgid ""
 "The units library is a tool that helps programmers avoid mistakes related to"
 " units of measurement. It does this by keeping track of the units of "
@@ -50,7 +50,7 @@ msgstr ""
 "cinsinden bir mesafeyi metre cinsinden bir mesafeyle toplamak gibi yanlış "
 "sonuçlara yol açabilecek hataları önlemeye yardımcı olabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:8
 msgid ""
 "An added benefit is readability and maintainability, which also reduces "
 "bugs. By making the units of measurement explicit in your code, it becomes "
@@ -64,41 +64,41 @@ msgstr ""
 "tespit edip düzeltmek daha kolay olduğundan bu, kodunuzu daha sürdürülebilir"
 " kılmaya da yardımcı olabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:10
 msgid "The units library has a number of features:"
 msgstr "Units kütüphanesinin birçok özelliği vardır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:12
 msgid "A set of predefined units, such as meters, degrees, and seconds."
 msgstr "Metre, derece ve saniye gibi önceden tanımlanmış birimler kümesi."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:13
 msgid "The ability to convert between different units."
 msgstr "Farklı birimler arasında dönüştürme yapabilme."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:14
 msgid ""
 "Support for performing arithmetic and comparisons on quantities with units."
 msgstr ""
 "Birimli büyüklükler üzerinde aritmetik işlemler ve karşılaştırmalar yapma "
 "desteği."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:15
 msgid ""
 "Support for displaying quantities with units in a human-readable format."
 msgstr ""
 "Birimli büyüklükleri insanlar tarafından okunabilir bir biçimde gösterme "
 "desteği."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:18
 msgid "Terminology"
 msgstr "Terminoloji"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:19
 msgid "Dimension"
 msgstr "Boyut"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:20
 msgid ""
 "Dimensions represent the nature of a physical quantity, such as length, "
 "time, or mass. They are independent of any specific unit system. For "
@@ -110,11 +110,11 @@ msgstr ""
 "metre, milimetre veya inç cinsinden ifade edilsin, metrenin boyutu "
 "uzunluktur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:22
 msgid "Unit"
 msgstr "Birim"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:23
 msgid ""
 "Units are specific realizations of dimensions. They are the way of "
 "expressing physical quantities. Each dimension has a base unit, such as the "
@@ -126,11 +126,11 @@ msgstr ""
 "için kilogram gibi bir temel birimi vardır. Türetilmiş birimler, hız için "
 "saniyede metre gibi temel birimlerin birleştirilmesiyle oluşturulur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:25
 msgid "Measure"
 msgstr "Ölçü"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:26
 msgid ""
 "Measures are the specific magnitude of physical quantities, expressed in a "
 "particular unit. For example, 5 meters is a measure of distance."
@@ -138,7 +138,7 @@ msgstr ""
 "Ölçüler, belirli bir birimle ifade edilen fiziksel büyüklüklerin belirli "
 "büyüklük değerleridir. Örneğin 5 metre bir mesafe ölçüsüdür."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:28
 msgid ""
 "These concepts are used within the Units Library. For example, the "
 "**measure** *10 seconds* has a magnitude of 10, the **dimension** is time, "
@@ -147,11 +147,11 @@ msgstr ""
 "Bu kavramlar Units Kütüphanesi içinde kullanılır. Örneğin *10 saniye* "
 "**ölçüsünün** büyüklüğü 10, **boyutu** zaman ve **birimi** saniyedir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:31
 msgid "Using the Units Library"
 msgstr "Birimler Kütüphanesini Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:33
 msgid ""
 "The Java units library is available in the ``edu.wpi.first.units`` package. "
 "The most relevant classes are:"
@@ -159,7 +159,53 @@ msgstr ""
 "Java units kütüphanesi ``edu.wpi.first.units`` paketinde bulunur. En ilgili "
 "sınıflar şunlardır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:35
+msgid ""
+"The various classes for predefined dimensions, such as `DistanceUnit "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/DistanceUnit.html>`__"
+" and `TimeUnit "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/TimeUnit.html>`__"
+msgstr ""
+"`DistanceUnit "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/DistanceUnit.html>`__"
+" ve `TimeUnit "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/TimeUnit.html>`__"
+" gibi önceden tanımlanmış boyutlar için çeşitli sınıflar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:36
+msgid ""
+"`Units "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Units.html>`__,"
+" which contains a set of predefined units. Take a look at the `Units javadoc"
+" "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Units.html>`__"
+" to browse the available units and their types."
+msgstr ""
+"Önceden tanımlanmış birimler kümesini içeren `Units "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Units.html>`__."
+" Mevcut birimlere ve türlerine göz atmak için `Units javadoc "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Units.html>`__'a"
+" bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:37
+msgid ""
+"`Measure "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Measure.html>`__,"
+" which is used to tag a value with a unit, and the dimension-specific "
+"implementations like `Distance "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/measure/Distance.html>`__"
+" and `Time "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/measure/Time.html>`__"
+msgstr ""
+"Bir değeri bir birimle etiketlemek için kullanılan `Measure "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/Measure.html>`__"
+" ve `Distance "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/measure/Distance.html>`__"
+" ile `Time "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/measure/Time.html>`__"
+" gibi boyuta özgü uygulamaları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:39
 msgid ""
 "It is recommended to static import ``edu.wpi.first.units.Units.*`` to get "
 "full access to all the predefined units."
@@ -167,11 +213,11 @@ msgstr ""
 "Önceden tanımlanmış tüm birimlere tam erişim için "
 "``edu.wpi.first.units.Units.*``'ı statik olarak içe aktarmanız önerilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:42
 msgid "Creating Measures"
 msgstr "Ölçü Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:44
 msgid ""
 "Every dimension has a measurement class with the corresponding name - for "
 "example, a ``Distance`` measures distance, ``Time`` measures time, and "
@@ -186,11 +232,11 @@ msgstr ""
 "üzerinde ``Unit.of`` yöntemini çağırın. Örneğin 6 inçlik bir mesafeyi temsil"
 " eden bir ``Distance`` nesnesi oluşturmak için şunu yazarsınız:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:50
 msgid "Other measures can also be created using their ``Unit.of`` method:"
 msgstr "Diğer ölçüler de ``Unit.of`` yöntemleriyle oluşturulabilir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:60
 msgid ""
 "Composite units with ``PerUnit`` and ``MultUnit`` have special requirements,"
 " and the ``of`` method is not recommended to be used with them"
@@ -198,11 +244,11 @@ msgstr ""
 "``PerUnit`` ve ``MultUnit`` ile oluşturulan bileşik birimlerin özel "
 "gereksinimleri vardır ve ``of`` yönteminin bunlarla kullanılması önerilmez"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:63
 msgid "Using Composite Unit Types"
 msgstr "Bileşik Birim Türlerini Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:65
 msgid ""
 "Due to requirements of inheritance in Java's type system, ``PerUnit`` and "
 "``MultUnit`` cannot return a normal ``Per`` or ``Mult`` object from their "
@@ -220,11 +266,11 @@ msgstr ""
 "MultUnit<...>>`` döndürmeleri gerekir. Bilinen ``Per`` ve ``Mult`` "
 "nesneleriyle çalışabilmek için yeni ``ofNative`` yöntemleri sağlanmıştır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:84
 msgid "Performing Calculations"
 msgstr "Hesaplama Yapma"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:86
 msgid ""
 "The ``Measure`` class also supports arithmetic operations, such as addition,"
 " subtraction, multiplication, and division. These are done by calling "
@@ -239,7 +285,7 @@ msgstr ""
 "her zaman emin olur ve yeni bir ``Measure`` nesnesi döndürür. Örneğin farklı"
 " birimlere sahip olsalar bile iki ``Distance`` nesnesini toplayabilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:94
 msgid ""
 "In this code, the units library will automatically convert the measures to "
 "the same unit before adding the two distances. The resulting "
@@ -250,7 +296,7 @@ msgstr ""
 "olarak aynı birime dönüştürür. Ortaya çıkan ``totalDistance`` nesnesi, "
 "değeri 0,508 metre veya 20 inç olan yeni bir ``Distance`` nesnesi olur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:96
 msgid ""
 "Mathematical operations are type safe. It is impossible to add a distance to"
 " a time, or subtract an angle from a voltage. However, multiplication and "
@@ -265,7 +311,7 @@ msgstr ""
 "yapar; bir mesafeyi zamana bölmek bir ``LinearVelocity`` ölçümüyle "
 "sonuçlanır, bunu zamanla çarpmak ise bir ``Distance`` döndürür."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:98
 msgid ""
 "This example combines the wheel diameter and gear ratio to calculate the "
 "distance per rotation of the wheel:"
@@ -273,7 +319,7 @@ msgstr ""
 "Bu örnek, tekerleğin dönüş başına mesafesini hesaplamak için tekerlek çapını"
 " ve dişli oranını birleştirir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:106
 msgid ""
 "By default, arithmetic operations create new ``Measure`` instances for their"
 " results. See :ref:`Java Garbage Collection<docs/software/basic-"
@@ -285,11 +331,11 @@ msgstr ""
 "tartışma için :ref:`Java Garbage Collection<docs/software/basic-"
 "programming/java-gc:Java Garbage Collection>` bölümüne bakın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:109
 msgid "Converting Units"
 msgstr "Birimleri Dönüştürme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:111
 msgid ""
 "Unit conversions can be done by calling ``Measure.in(Unit)``. The Java type "
 "system will prevent units from being converted between incompatible types, "
@@ -306,11 +352,11 @@ msgstr ""
 "kalmıştır! Birim dönüşümlerini yalnızca units kütüphanesini desteklemeyen "
 "API'lerle etkileşirken kullanmanız şiddetle önerilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:127
 msgid "Usage Example"
 msgstr "Kullanım Örneği"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:129
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:129
 msgid ""
 "Pulling all of the concepts together, we can create an example that "
 "calculates the end effector position of an arm mechanism:"
@@ -318,11 +364,11 @@ msgstr ""
 "Tüm kavramları bir araya getirerek bir kol mekanizmasının uç efektör "
 "konumunu hesaplayan bir örnek oluşturabiliriz:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:138
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:138
 msgid "Human-readable Formatting"
 msgstr "İnsan Tarafından Okunabilir Biçimlendirme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:140
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:140
 msgid ""
 "The ``Measure`` class has methods that can be used to get a human-readable "
 "representation of the measure. This feature is useful to display a measure "
@@ -332,7 +378,7 @@ msgstr ""
 " etmek için kullanılabilecek yöntemlere sahiptir. Bu özellik bir ölçüyü bir "
 "dashboard'da veya kayıtlarda göstermek için yararlıdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:142
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:142
 msgid ""
 "``toString()`` and ``toShortString()`` return a string representation of the"
 " measure in a shorthand form. The symbol of the backing unit is used, rather"
@@ -343,7 +389,7 @@ msgstr ""
 "gösterimini döndürür. Alttaki birimin tam adı yerine sembolü kullanılır ve "
 "büyüklük bilimsel gösterimle ifade edilir. Örneğin 1.234e+04 V/m"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:143
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:143
 msgid ""
 "``toLongString()`` returns a string representation of the measure in a "
 "longhand form. The name of the backing unit is used, rather than its symbol,"
@@ -354,17 +400,17 @@ msgstr ""
 "Alttaki birimin sembolü yerine adı kullanılır ve büyüklük bilimsel "
 "gösterimle değil tam bir dizeyle ifade edilir. Örneğin 1234 Volt per Meter"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:146
 msgid "Defining New Units"
 msgstr "Yeni Birimler Tanımlama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:148
 msgid ""
 "There are four ways to define a new unit that isn't already present in the "
 "library:"
 msgstr "Kütüphanede bulunmayan yeni bir birim tanımlamanın dört yolu vardır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:150
 msgid ""
 "Using the ``Unit.per`` or ``Unit.mult`` methods to create a composite of two"
 " other units;"
@@ -372,11 +418,11 @@ msgstr ""
 "İki başka birimin bileşimini oluşturmak için ``Unit.per`` veya ``Unit.mult``"
 " yöntemlerini kullanmak;"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:151
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:151
 msgid "Using the ``Milli``, ``Micro``, and ``Kilo`` helper methods;"
 msgstr "``Milli``, ``Micro`` ve ``Kilo`` yardımcı yöntemlerini kullanmak;"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:152
 msgid ""
 "Using the ``derive`` method and customizing how the new unit relates to the "
 "base unit; and"
@@ -384,11 +430,11 @@ msgstr ""
 "``derive`` yöntemini kullanıp yeni birimin temel birimle ilişkisini "
 "özelleştirmek ve"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:153
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:153
 msgid "Subclassing ``Unit`` to define a new dimension."
 msgstr "Yeni bir boyut tanımlamak için ``Unit``'ten alt sınıf türetmek."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:155
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:155
 msgid ""
 "New units can be defined as combinations of existing units using the "
 "``Unit.mult`` and ``Unit.per`` methods."
@@ -396,7 +442,7 @@ msgstr ""
 "Yeni birimler ``Unit.mult`` ve ``Unit.per`` yöntemleri kullanılarak mevcut "
 "birimlerin birleşimleri olarak tanımlanabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:163
 msgid ""
 "Using ``mult`` and ``per`` will store the resulting unit. Every call will "
 "return the same object to avoid unnecessary allocations and garbage "
@@ -406,7 +452,7 @@ msgstr ""
 "ayırmalarından ve çöp toplayıcı yükünden kaçınmak için her çağrı aynı "
 "nesneyi döndürür."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:174
 msgid ""
 "Calling ``Unit.per(Time)`` will return a ``Velocity`` unit, which is "
 "different from and incompatible with a ``Per`` unit!"
@@ -414,7 +460,7 @@ msgstr ""
 "``Unit.per(Time)`` çağırmak, bir ``Per`` biriminden farklı ve onunla uyumsuz"
 " bir ``Velocity`` birimi döndürür!"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/java-units.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:176
 msgid ""
 "New dimensions can also be created by subclassing ``Unit`` and implementing "
 "the two constructors. Dimension-specific measurement types are recommended, "

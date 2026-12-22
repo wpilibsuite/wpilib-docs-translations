@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,15 +23,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:2
 msgid "Pneumatics Control Module"
 msgstr "Pnömatik Kontrol Modülü"
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:4
 msgid "The Pneumatics Control Module (PCM)"
 msgstr "Pnömatik Kontrol Modülü (PCM)"
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:8
 msgid ""
 "The Pneumatics Control Module (:term:`PCM`) is a :term:`CAN`-based device "
 "that provides complete control over the compressor and up to 8 solenoids per"
@@ -43,7 +43,44 @@ msgstr ""
 "cihazdır. PCM, kullanımını basitleştiren bir dizi sınıf aracılığıyla "
 "WPILib'e entegre edilmiştir."
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:10
+msgid ""
+"The closed loop control of the Compressor and Pressure switch is handled by "
+"the :code:`Compressor` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/Compressor.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_compressor.html>`__,"
+" :external:py:class:`Python <wpilib.Compressor>`), and the Solenoids are "
+"handled by the :code:`Solenoid` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/Solenoid.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_solenoid.html>`__,"
+" :external:py:class:`Python <wpilib.Solenoid>`) and :code:`DoubleSolenoid` "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/DoubleSolenoid.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_double_solenoid.html>`__,"
+" :external:py:class:`Python <wpilib.DoubleSolenoid>`) classes."
+msgstr ""
+"Kompresörün ve Basınç anahtarının kapalı döngü kontrolü :code:`Compressor` "
+"sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/Compressor.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_compressor.html>`__,"
+" :external:py:class:`Python <wpilib.Compressor>`) tarafından, Solenoidler "
+"ise :code:`Solenoid` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/Solenoid.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_solenoid.html>`__,"
+" :external:py:class:`Python <wpilib.Solenoid>`) ve :code:`DoubleSolenoid` "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/pneumatic/DoubleSolenoid.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_double_solenoid.html>`__,"
+" :external:py:class:`Python <wpilib.DoubleSolenoid>`) sınıfları tarafından "
+"yönetilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:12
 msgid ""
 "An additional PCM module can be used where the module's corresponding "
 "solenoids are differentiated by the module number in the constructors of the"
@@ -53,7 +90,7 @@ msgstr ""
 "solenoidler Solenoid ve Compressor sınıflarının yapıcılarındaki modül "
 "numarasıyla ayırt edilir."
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:14
 msgid ""
 "For more information on controlling the compressor, see :ref:`Operating a "
 "Compressor for Pneumatics <docs/software/hardware-"
@@ -63,7 +100,7 @@ msgstr ""
 " Kompresör Kullanımı <docs/software/hardware-"
 "apis/pneumatics/pressure:Generating and Storing Pressure>`."
 
-#: ../../wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/pneumatics-control-module.rst:16
 msgid ""
 "For more information on controlling solenoids, see :ref:`Operating Pneumatic"
 " Cylinders <docs/software/hardware-apis/pneumatics/solenoids:Operating "

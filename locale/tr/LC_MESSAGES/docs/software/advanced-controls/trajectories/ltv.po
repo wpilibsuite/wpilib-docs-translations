@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2025-01-24 04:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,20 +21,40 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:2
 msgid "LTV Unicycle Controller"
 msgstr "LTV Unicycle Kontrolcüsü"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:4
+msgid ""
+"The LTV Unicycle Controller (`C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_l_t_v_unicycle_controller.html>`__,"
+" `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/controller/LTVUnicycleController.html>`__,"
+" :external:py:class:`Python <wpimath.LTVUnicycleController>`) is a "
+"trajectory tracker that is built in to WPILib. This tracker can be used to "
+"accurately track trajectories with correction for minor disturbances for "
+"differential drivetrains."
+msgstr ""
+"LTV Unicycle Kontrolcüsü (`C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_l_t_v_unicycle_controller.html>`__,"
+" `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/controller/LTVUnicycleController.html>`__,"
+" :external:py:class:`Python <wpimath.LTVUnicycleController>`), WPILib'e "
+"yerleşik bir yörünge izleyicidir. Bu izleyici, diferansiyel drivetrain'lerde"
+" küçük bozucu etkileri düzelterek yörüngeleri doğru şekilde izlemek için "
+"kullanılabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:6
 msgid "LTV has replaced RAMSETE, because it has more intuitive tuning."
 msgstr ""
 "LTV, daha sezgisel ayarlamaya sahip olduğu için RAMSETE'nin yerini almıştır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:9
 msgid "Constructing the LTV Unicycle Controller Object"
 msgstr "LTV Unicycle Kontrolcüsü Nesnesini Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:11
 msgid ""
 "The LTV Unicycle controller should be initialized with four parameters. "
 "`qelems` is a vector of the maximum desired error tolerance in the X and Y "
@@ -56,7 +76,7 @@ msgstr ""
 "Space control LQR Tuning <docs/software/advanced-controls/state-space/state-"
 "space-intro:LQR: tuning>` bölümüne bakın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:13
 msgid ""
 "The code example below initializes the LTV Unicycle Controller with `qelems`"
 " of 0.0625 m in X, 0.125 m in Y, and 2 radians in heading; `relems` of 1 m/s"
@@ -67,7 +87,7 @@ msgstr ""
 "ve yönelimde 2 radyanlık `qelems`; 1 m/s doğrusal hız ve 2 rad/s açısal "
 "hızlık `relems`; 20 ms'lik `dt` ve 9 m/s'lik `maxVelocity` ile başlatır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:15
 msgid ""
 "The maximum desired error of the heading is much larger than X and Y to "
 "ensure that the heading controller doesn't overpower the Y controller."
@@ -75,11 +95,11 @@ msgstr ""
 "Yönelimdeki istenen maksimum hata, yönelim kontrolcüsünün Y kontrolcüsünü "
 "bastırmamasını sağlamak için X ve Y'den çok daha büyüktür."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:34
 msgid "Getting Velocity Commands"
 msgstr "Hız Komutlarını Alma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:35
 msgid ""
 "The LTV Unicycle controller returns linear and angular velocity commands "
 "which, if followed, will make the robot accurately reach a goal state "
@@ -90,7 +110,7 @@ msgstr ""
 "doğrusal hız ve istenen açısal hızdan oluşan bir hedef duruma doğru şekilde "
 "ulaşmasını sağlayacak doğrusal ve açısal hız komutları döndürür."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:37
 msgid ""
 "The \"reference pose\" represents the position that the robot should be at a"
 " particular timestep when tracking the trajectory. It does NOT represent the"
@@ -100,7 +120,7 @@ msgstr ""
 "bulunması gereken konumu temsil eder. Hedef olan yörüngenin son uç noktasını"
 " temsil ETMEZ."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:39
 msgid ""
 "The controller can be updated using the ``Calculate`` (C++) / ``calculate`` "
 "(Java/Python) method. The first overload of this method accepts the current "
@@ -116,7 +136,7 @@ msgstr ""
 "doğrusal hızı ve açısal hızı bir ``Trajectory.State`` nesnesi olarak kabul "
 "eder. Bu aşırı yükleme, WPILib yörünge API'sini kullananlar için idealdir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:61
 msgid ""
 "These calculations should be performed at every loop iteration, with an "
 "updated robot position and reference."
@@ -124,11 +144,11 @@ msgstr ""
 "Bu hesaplamalar her döngü yinelemesinde, güncel robot konumu ve referansla "
 "yapılmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:64
 msgid "Using the Velocity Commands"
 msgstr "Hız Komutlarını Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:65
 msgid ""
 "The velocity commands are of type ``ChassisSpeeds``, which contains a ``vx``"
 " (linear velocity in the forward direction), a ``vy`` (linear velocity in "
@@ -139,7 +159,7 @@ msgstr ""
 "yöndeki doğrusal hız) ve bir ``omega`` (robot şasisinin merkezi etrafındaki "
 "açısal hız) içeren ``ChassisSpeeds`` türündedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:67
 msgid ""
 "The returned adjusted speeds can be converted to usable speeds using the "
 "kinematics classes for your drivetrain type. For example, the adjusted "
@@ -150,3 +170,24 @@ msgstr ""
 "kullanılarak kullanılabilir hızlara dönüştürülebilir. Örneğin, ayarlanmış "
 "hızlar, bir ``DifferentialDriveKinematics`` nesnesi kullanılarak bir "
 "diferansiyel sürücü için sol ve sağ hızlara dönüştürülebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:94
+msgid ""
+"These new left and right velocities are still speeds and not voltages, so "
+"two PID Controllers, one for each side, should be used to track them. You "
+"can use either the WPILib PIDController (`C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_p_i_d_controller.html>`__,"
+" `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/controller/PIDController.html>`__,"
+" :external:py:class:`Python <wpimath.PIDController>`) or the Velocity PID "
+"feature on smart motor controllers such as the TalonSRX and the SPARK MAX."
+msgstr ""
+"Bu yeni sol ve sağ hızlar hâlâ gerilim değil hızdır; bu yüzden bunları "
+"izlemek için her taraf için bir tane olmak üzere iki PID Kontrolcüsü "
+"kullanılmalıdır. WPILib PIDController'ı (`C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_p_i_d_controller.html>`__,"
+" `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/controller/PIDController.html>`__,"
+" :external:py:class:`Python <wpimath.PIDController>`) veya TalonSRX ve SPARK"
+" MAX gibi akıllı motor sürücülerindeki Velocity PID özelliğini "
+"kullanabilirsiniz."

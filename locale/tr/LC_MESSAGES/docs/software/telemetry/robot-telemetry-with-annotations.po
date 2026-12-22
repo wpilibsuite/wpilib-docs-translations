@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2024-08-14 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:2
 msgid "New for 2025: Robot Telemetry with Annotations (Java Only)"
 msgstr "2025'te Yeni: Ek Açıklamalarla Robot Telemetrisi (Yalnızca Java)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:4
 msgid ""
 "At its most basic, telemetry with annotations can be accomplished with only "
 "a few lines of code:"
@@ -34,7 +34,7 @@ msgstr ""
 "En temel hâliyle ek açıklamalarla telemetri yalnızca birkaç satır kodla "
 "yapılabilir:"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:6
 msgid ""
 "Add the ``@Logged`` annotation to your main robot class and to the classes "
 "it references, like subsystems"
@@ -42,11 +42,11 @@ msgstr ""
 "Ana robot sınıfınıza ve alt sistemler gibi başvurduğu sınıflara ``@Logged`` "
 "ek açıklamasını ekleyin"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:7
 msgid "Bind the logger to the robot in the constructor to start logging"
 msgstr "Kayda başlamak için yapıcıda logger'ı robota bağlayın"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:9
 msgid ""
 "This is enough to start logging data to NetworkTables for display and "
 "capture on a desktop application like a dashboard or AdvantageScope. "
@@ -59,7 +59,7 @@ msgstr ""
 "yakalayıp roboRIO'da bir log dosyasına kaydetmek için veri log yöneticisini "
 "başlatabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:39
 msgid ""
 "The ``@Logged`` annotation, when placed on a class, tells the Java compiler "
 "to run WPILib's code generator to write custom logging code that will log "
@@ -89,7 +89,7 @@ msgstr ""
 "sınıfının nasıl yapılandırıldığından bağımsız olarak açıkça kayıt dışı "
 "bırakır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:41
 msgid ""
 "Annotation logging will detect all public and private fields and all public "
 "methods in an annotated class, as long as those fields and methods return a "
@@ -105,18 +105,18 @@ msgstr ""
 "Statik alanlar ve yöntemler kaydedilemez; public olmayan yöntemler veya "
 "argüman kabul eden yöntemler de kaydedilemez."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:43
 msgid "Currently, annotation logging supports the following data types:"
 msgstr "Ek açıklamalı kayıt şu anda aşağıdaki veri türlerini destekler:"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:45
 msgid ""
 "Any type (class, interface, or enum) tagged with the ``@Logged`` annotation"
 msgstr ""
 "``@Logged`` ek açıklamasıyla işaretlenmiş herhangi bir tür (sınıf, arayüz "
 "veya enum)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:46
 msgid ""
 "Any type (class, interface, or enum) with a custom logger defined with a "
 "``@CustomLoggerFor`` annotation (intended to be used for logging of third-"
@@ -126,7 +126,7 @@ msgstr ""
 "herhangi bir tür (sınıf, arayüz veya enum) (üçüncü taraf sınıfların kaydı "
 "için tasarlanmıştır)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:47
 msgid ""
 "All primitive types (``byte``, ``char``, ``short``, ``int``, ``long``, "
 "``float``, ``double``, and ``boolean``) (note: this excludes wrapper types "
@@ -136,11 +136,11 @@ msgstr ""
 "``float``, ``double`` ve ``boolean``) (not: bu, ``Byte``, ``Integer`` ve "
 "``Boolean`` gibi sarmalayıcı türleri hariç tutar)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:48
 msgid "Strings"
 msgstr "String'ler"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:49
 msgid ""
 "Any type that inherits from ``StructSerializable``, such as WPILib math "
 "types or custom user-defined types"
@@ -148,7 +148,7 @@ msgstr ""
 "WPILib matematik türleri veya kullanıcı tanımlı özel türler gibi "
 "``StructSerializable``'dan türeyen herhangi bir tür"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:50
 msgid ""
 "Any ``edu.wpi.first.units.Measure`` (logged as a double in terms of the base"
 " unit)"
@@ -156,7 +156,7 @@ msgstr ""
 "Herhangi bir ``edu.wpi.first.units.Measure`` (temel birim cinsinden bir "
 "double olarak kaydedilir)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:51
 msgid ""
 "``byte[]``, ``int[]``, ``long[]``, ``float[]``, ``double[]``, and "
 "``boolean[]`` primitive arrays"
@@ -164,11 +164,11 @@ msgstr ""
 "``byte[]``, ``int[]``, ``long[]``, ``float[]``, ``double[]`` ve "
 "``boolean[]`` ilkel dizileri"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:52
 msgid "``String[]`` arrays"
 msgstr "``String[]`` dizileri"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:53
 msgid ""
 "Arrays of anything that inherits from ``StructSerializable``, such as "
 "``Rotation2d[]`` or ``SwerveModuleState[]``"
@@ -176,7 +176,7 @@ msgstr ""
 "``Rotation2d[]`` veya ``SwerveModuleState[]`` gibi "
 "``StructSerializable``'dan türeyen herhangi bir şeyin dizileri"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:54
 msgid ""
 "Java collections, like ``List`` and ``Set``, of ``String`` or "
 "``StructSerializable`` objects, such as ``Set<String>`` or "
@@ -186,7 +186,7 @@ msgstr ""
 "``StructSerializable`` nesnelerinden oluşan ``List`` ve ``Set`` gibi Java "
 "koleksiyonları"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:55
 msgid ""
 "Any ``Sendable`` object, like a ``DigitalInput`` (note: commands and "
 "subsystems are excluded and will not be logged using their sendable "
@@ -199,7 +199,7 @@ msgstr ""
 "kaydedilmez) * ``Mechanism2D`` nesneleri, ``Sendable`` arayüzünü ek "
 "açıklamalı kayıtla uyumlu bir şekilde uygulamadıkları için kaydedilmez."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:57
 msgid ""
 "Any ``BooleanSupplier``, ``IntSupplier``, ``LongSupplier``, or "
 "``DoubleSupplier`` (note: this includes command triggers!)"
@@ -207,11 +207,11 @@ msgstr ""
 "Herhangi bir ``BooleanSupplier``, ``IntSupplier``, ``LongSupplier`` veya "
 "``DoubleSupplier`` (not: bu, komut tetikleyicilerini de içerir!)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:61
 msgid "Customizing your logging setup"
 msgstr "Kayıt kurulumunuzu özelleştirme"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:63
 msgid ""
 "The default logging behavior is to log *every* non-static field (public or "
 "private) and public method in a class annotated with ``@Logged``, where the "
@@ -227,7 +227,7 @@ msgstr ""
 "girdisi altında, ``public double getSomeValue()`` olarak bildirilmiş bir "
 "yöntem ise ``\"getSomeValue\"`` girdisi altında görünür."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:65
 msgid ""
 "If you desire to only log certain fields or methods within a class, you can "
 "remove the ``@Logged`` annotation from the class itself and place it on "
@@ -239,7 +239,7 @@ msgstr ""
 " içindeki tek tek alanlara/yöntemlere koyabilirsiniz. Bu, her değeri "
 "kaydetmek yerine sınıf içinde kayda katılmayı tek tek seçmenizi sağlar."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:67
 msgid ""
 "The names of log entries can be changed using the ``name`` configuration "
 "option on fields and methods (on a class-level annotation, it changes the "
@@ -257,24 +257,24 @@ msgstr ""
 "double m_someValue`` alanı, kullanılacak varsayılan ``\"m_someValue\"`` "
 "yerine log'larda ``\"Motor Temperature\"`` olarak görünür."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:69
 msgid "``@Logged`` Configurations"
 msgstr "``@Logged`` Yapılandırmaları"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:72
 msgid "Attribute"
 msgstr "Öznitelik"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:73
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:212
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:212
 msgid "Description"
 msgstr "Açıklama"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:74
 msgid "Name"
 msgstr "İsim"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:75
 msgid ""
 "Sets a specific name to use for the annotated element. If placed on a class,"
 " this controls the name of the generated logger class for avoiding name "
@@ -284,11 +284,11 @@ msgstr ""
 "sınıfa konursa, ad çakışmalarını önlemek için üretilen logger sınıfının "
 "adını kontrol eder."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:76
 msgid "Importance"
 msgstr "Önem"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:77
 msgid ""
 "Sets the specific importance level for the annotated element, which can be "
 "used by the runtime ``minimumImportance`` configuration to control what data"
@@ -302,38 +302,38 @@ msgstr ""
 "konursa, içerdiği tüm öğeler için öğe bazında geçersiz kılınabilen "
 "*varsayılan* önem düzeyini belirler. Varsayılan ``DEBUG``'dır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:78
 msgid "Logging Period"
 msgstr "Kayıt Periyodu"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:79
 msgid "Sets the amount of time between logging calls."
 msgstr "Kayıt çağrıları arasındaki süreyi belirler."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:80
 msgid "Logging Period Offset"
 msgstr "Kayıt Periyodu Ofseti"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:81
 msgid ""
 "Sets the offset of logging calls relative to the robot periodic functions."
 msgstr ""
 "Kayıt çağrılarının robot periyodik fonksiyonlarına göre ofsetini belirler."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
 msgid "Original code without logging"
 msgstr "Kayıtsız orijinal kod"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
 msgid "Code with logging (minimal)"
 msgstr "Kayıtlı kod (minimal)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:144
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:192
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:144
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:192
 msgid "Data will be logged as:"
 msgstr "Veriler şu şekilde kaydedilecektir:"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:146
 msgid ""
 "``` /Robot/arm/atLowStop /Robot/arm/atHighStop /Robot/arm/lastPosition "
 "/Robot/arm/getPosition /Robot/arm/getSpeed ```"
@@ -341,11 +341,11 @@ msgstr ""
 "``` /Robot/arm/atLowStop /Robot/arm/atHighStop /Robot/arm/lastPosition "
 "/Robot/arm/getPosition /Robot/arm/getSpeed ```"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
 msgid "Code with logging (configured)"
 msgstr "Kayıtlı kod (yapılandırılmış)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:194
 msgid ""
 "``` /Robot/Arm/At Low Stop /Robot/Arm/atHighStop /Robot/Arm/Position "
 "/Robot/Arm/getSpeed ```"
@@ -353,11 +353,11 @@ msgstr ""
 "``` /Robot/Arm/At Low Stop /Robot/Arm/atHighStop /Robot/Arm/Position "
 "/Robot/Arm/getSpeed ```"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:202
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:202
 msgid "The Epilogue Class"
 msgstr "Epilogue Sınıfı"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:204
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:204
 msgid ""
 "``Epilogue`` is a special class that is created by the code generator. Its "
 "responsibility is to keep track of all the custom logger files and serve as "
@@ -367,7 +367,7 @@ msgstr ""
 "tüm özel logger dosyalarını takip etmek ve otomatik veri kaydını "
 "yapılandırmak ve başlatmak için ana giriş noktası olarak hizmet etmektir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:206
 msgid ""
 "If your main robot class inherits from ``TimedRobot``, the generated "
 "``Epilogue`` class will have an additional ``bind()`` method that can be "
@@ -386,27 +386,27 @@ msgstr ""
 "olarak bunun, kaydedilen verilerin kontrol döngülerinin üzerinde çalıştığı "
 "verilerle biraz senkronsuz olabileceği anlamına geldiğini unutmayın."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:208
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:208
 msgid "Logging Configurations"
 msgstr "Kayıt Yapılandırmaları"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:211
 msgid "Configuration"
 msgstr "Yapılandırma"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:213
 msgid "Default Value"
 msgstr "Varsayılan Değer"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:214
 msgid "Data Logger"
 msgstr "Veri Kaydedici"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:215
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:215
 msgid "The data logging implementation to use to save logged data."
 msgstr "Kaydedilen verileri saklamak için kullanılacak veri kayıt uygulaması."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:216
 msgid ""
 "NetworkTables-based logging, which the DataLogManager can read and save to a"
 " file on disk"
@@ -414,11 +414,11 @@ msgstr ""
 "DataLogManager'ın okuyup diskteki bir dosyaya kaydedebildiği NetworkTables "
 "tabanlı kayıt"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:217
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:217
 msgid "Root Data Entry"
 msgstr "Kök Veri Girdisi"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:218
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:218
 msgid ""
 "The root entry that logged data will appear under. Used for both "
 "NetworkTables-based and DataLog-based logging. Can be set to any string."
@@ -427,15 +427,15 @@ msgstr ""
 " hem de DataLog tabanlı kayıt için kullanılır. Herhangi bir dizeye "
 "ayarlanabilir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:219
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:219
 msgid "``\"Robot\"``"
 msgstr "``\"Robot\"``"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:220
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:220
 msgid "Minimum Importance Level"
 msgstr "Minimum Önem Düzeyi"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:221
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:221
 msgid ""
 "The minimum importance level of data for it to be logged. Any logged data "
 "marked with a lower priority will be excluded from telemetry."
@@ -443,15 +443,15 @@ msgstr ""
 "Verilerin kaydedilmesi için minimum önem düzeyi. Daha düşük öncelikle "
 "işaretlenmiş kaydedilen veriler telemetriden hariç tutulur."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:222
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:222
 msgid "``DEBUG`` (logs everything)"
 msgstr "``DEBUG`` (her şeyi kaydeder)"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:223
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:223
 msgid "Error handler"
 msgstr "Hata işleyici"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:224
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:224
 msgid ""
 "Catches and responds to errors encountered while logging data. Error "
 "handlers are used to prevent any errors encountered during logging from "
@@ -461,15 +461,15 @@ msgstr ""
 "işleyiciler, kayıt sırasında karşılaşılan hataların tüm robot programını "
 "çökertmesini önlemek için kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:225
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:225
 msgid "Errors are caught and printed to the console"
 msgstr "Hatalar yakalanır ve konsola yazdırılır"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:259
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:259
 msgid "Logging Third-Party Data"
 msgstr "Üçüncü Taraf Verilerini Kaydetme"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:261
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:261
 msgid ""
 "A large part of the Java ecosystem is its access to third-party libraries "
 "that provide extra functionality, such as vendor libraries for interacting "
@@ -487,7 +487,25 @@ msgstr ""
 "açıklamalarının üreteceği şeydir; üçüncü taraf koda ek açıklama yapılamadığı"
 " için özel bir tane yazarsınız."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:265
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:263
+msgid ""
+"Custom loggers can be declared in any package, and only need to have the "
+"``@CustomLoggerFor`` annotation present to be able to be detected and used. "
+"They must extend from ``ClassSpecificLogger`` (`Javadoc "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.epilogue/org/wpilib/epilogue/logging/ClassSpecificLogger.html>`__)"
+" and must have a public no-argument constructor - failing to declare one "
+"will result in a compilation error - and must pass the type they log to the "
+"superclass constructor."
+msgstr ""
+"Özel logger'lar herhangi bir pakette bildirilebilir ve algılanıp "
+"kullanılabilmeleri için yalnızca ``@CustomLoggerFor`` ek açıklamasına sahip "
+"olmaları gerekir. ``ClassSpecificLogger``'dan (`Javadoc "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.epilogue/org/wpilib/epilogue/logging/ClassSpecificLogger.html>`__)"
+" türemeleri, public ve argümansız bir yapıcıya sahip olmaları - "
+"bildirilmemesi derleme hatasına yol açar - ve kaydettikleri türü üst sınıf "
+"yapıcısına vermeleri gerekir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:265
 msgid ""
 "Only one custom logger may be defined for a single type. Custom loggers will"
 " only be detected and used if they are defined in the robot project; custom "
@@ -497,11 +515,11 @@ msgstr ""
 "yalnızca robot projesinde tanımlanmışlarsa algılanır ve kullanılır; üçüncü "
 "taraf kütüphanelerde tanımlanan özel logger'lar algılanamaz."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:297
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:297
 msgid "Caveats and Limitations"
 msgstr "Uyarılar ve Sınırlamalar"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:299
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:299
 msgid ""
 "Because the logging code generation runs at compile time, information only "
 "available at runtime cannot be used. If a field is declared to be of some "
@@ -522,7 +540,7 @@ msgstr ""
 "kaydedilmesini istediğiniz verileri okumaya yönelik yöntemler sağlamayı "
 "düşünün."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:301
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:301
 msgid ""
 "Null values are unrepresentable in log data and therefore cannot be logged. "
 "If a logged field is set to ``null`` or is uninitialized, or if a logged "
@@ -534,7 +552,7 @@ msgstr ""
 "kaydedilen bir yöntem ``null`` döndürürse, kayıt kodu yapılandırılan hata "
 "işleyici tarafından ele alınacak bir ``NullPointerException`` fırlatır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:303
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:303
 msgid ""
 "Data logging increases CPU load on the roboRIO and can lead to loop "
 "overruns. The CPU load is not caused by the logging itself, but from calling"
@@ -554,7 +572,7 @@ msgstr ""
 "yere yeniden sorgulayan yöntemleri kaydetmek yerine önbelleğe alınan "
 "verileri kaydedecek şekilde yeniden yapılandırmayı düşünün."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:305
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:305
 msgid ""
 "Time spent on logging in each loop will be logged to ``/Epilogue/Stats/Last "
 "Run`` in NetworkTables and can be analyzed in a tool like AdvantageScope."

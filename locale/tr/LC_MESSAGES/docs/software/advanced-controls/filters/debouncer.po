@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2021-10-27 04:11+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:2
 msgid "Debouncer"
 msgstr "Zıplama Önleyici"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:4
 msgid ""
 "A debouncer is a filter used to eliminate unwanted quick on/off cycles "
 "(termed \"bounces,\" originally from the physical vibrations of a switch as "
@@ -40,15 +40,33 @@ msgstr ""
 "döngüler genellikle sensörün kaydetmeye çalıştığı asıl olaydan değil, "
 "gürültü veya yansımalar gibi bir sensör hatalarından kaynaklanmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:6
+msgid ""
+"Debouncing is implemented in WPILib by the ``Debouncer`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/Debouncer.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp//classwpi_1_1math_1_1_debouncer.html>`__,"
+" :external:py:class:`Python <wpimath.Debouncer>`), which filters a boolean "
+"stream so that the output only changes if the input sustains a change for "
+"some nominal time period."
+msgstr ""
+"Debounce (sıçrama giderme), WPILib'de ``Debouncer`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/Debouncer.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp//classwpi_1_1math_1_1_debouncer.html>`__,"
+" :external:py:class:`Python <wpimath.Debouncer>`) tarafından uygulanır; bu "
+"sınıf bir boolean akışını, giriş belirli bir nominal süre boyunca "
+"değişikliğini sürdürmedikçe çıkışın değişmeyeceği şekilde filtreler."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:9
 msgid "Modes"
 msgstr "Modlar"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:11
 msgid "The WPILib ``Debouncer`` can be configured in three different modes:"
 msgstr "WPILib ``Debouncer`` üç farklı modda yapılandırılabilmektedir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:13
 msgid ""
 "Rising (default): Debounces rising edges (transitions from `false` to "
 "`true`) only."
@@ -56,17 +74,17 @@ msgstr ""
 "Yükselen (varsayılan): Yalnızca yükselen kenarlarda (`false` değerinden "
 "`true` değerine geçişlerde) debounce uygular."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:14
 msgid ""
 "Falling: Debounces falling edges (transitions from `true` to `false`) only."
 msgstr ""
 "Düşen: Yalnızca düşen kenarlarda (`true` değerinden `false` değerine "
 "geçişlerde) debounce uygular."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:15
 msgid "Both: Debounces all transitions."
 msgstr "Her ikisi: Tüm geçişlerde debounce uygular."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/debouncer.rst:18
 msgid "Usage"
 msgstr "Kullanım"

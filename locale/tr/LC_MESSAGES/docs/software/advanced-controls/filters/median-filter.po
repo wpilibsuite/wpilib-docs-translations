@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,18 +24,18 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:2
 msgid "Median Filter"
 msgstr "Median  Filtresi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:4
 msgid ""
 "A graph with two peaks with the input closely following the target signal."
 msgstr ""
 "Girişin hedef sinyali yakından takip ettiği iki tepe noktası olan bir "
 "grafik."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:7
 msgid ""
 "A `statistically robust` alternative to the :ref:`moving-average filter "
 "<docs/software/advanced-controls/filters/linear-filter:movingAverage>` is "
@@ -50,7 +50,7 @@ msgstr ""
 "alırken, medyan filtresi (adından da anlaşılacağı gibi) bunun yerine medyanı"
 " alır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:9
 msgid ""
 "The median filter is most-useful for removing occasional outliers from an "
 "input stream.  This makes it particularly well-suited to filtering inputs "
@@ -64,11 +64,27 @@ msgstr ""
 "getirir. Hareketli bir ortalamanın aksine; median filtresi, ne kadar aşırı "
 "olursa olsun, az sayıdaki aykırı değerlerden tamamen etkilenmeyecektir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:11
+msgid ""
+"The median filter is supported in WPILib through the ``MedianFilter`` class "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/MedianFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_median_filter.html>`__,"
+" :external:py:class:`Python <wpimath.MedianFilter>`)."
+msgstr ""
+"Medyan filtresi WPILib'de ``MedianFilter`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.math/org/wpilib/math/filter/MedianFilter.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1math_1_1_median_filter.html>`__,"
+" :external:py:class:`Python <wpimath.MedianFilter>`) aracılığıyla "
+"desteklenir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:14
 msgid "Creating a MedianFilter"
 msgstr "MedianFilter Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:16
 msgid ""
 "The C++ ``MedianFilter`` class is templated on the data type used for the "
 "input."
@@ -76,7 +92,7 @@ msgstr ""
 "C++ ``MedianFilter`` sınıfı, girdi için kullanılan veri türüne göre "
 "şablonlanır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:18
 msgid ""
 "Because filters have \"memory\", each input stream requires its own filter "
 "object.  Do *not* attempt to use the same filter object for multiple input "
@@ -86,15 +102,15 @@ msgstr ""
 "gerektirir. Birden çok giriş akışı için aynı filtre nesnesini kullanmaya "
 "*çalışmayın*."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:20
 msgid "Creating a ``MedianFilter`` is simple:"
 msgstr "Bir ``MedianFilter`` oluşturmak basittir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:44
 msgid "Using a MedianFilter"
 msgstr "MedianFilter kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/median-filter.rst:46
 msgid ""
 "Once your filter has been created, using it is easy - simply call the "
 "``calculate()`` method with the most recent input to obtain the filtered "

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-10-04 04:16+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,11 +25,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:4
 msgid "State-Space Controller Walkthrough"
 msgstr "State-Space Kontrolör Rehberi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:6
 msgid ""
 "Before following this tutorial, readers are recommended to have read an "
 ":ref:`docs/software/advanced-controls/state-space/state-space-"
@@ -39,7 +39,7 @@ msgstr ""
 "controls/state-space/state-space-intro:Introduction to state-space control`,"
 " durum-uzay kontrolüne girişi okumuş olmaları önerilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:8
 msgid ""
 "The goal of this tutorial is to provide \"end-to-end\" instructions on "
 "implementing a state-space controller for a flywheel.  By following this "
@@ -49,7 +49,7 @@ msgstr ""
 " ilişkin \"uçtan uca\" talimatlar sağlamaktır. Bu rehberi takip ederek "
 "okuyucular aşağıdaki kazanımları edinecektir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:10
 msgid ""
 "Create an accurate state-space model of a flywheel using :term:`system "
 "identification` or :term:`CAD` software."
@@ -57,7 +57,7 @@ msgstr ""
 ":term:`Sistem tanılama <system identification>` veya :term:`CAD` yazılımı "
 "kullanarak bir volanın isabetli durum-uzay modelini oluşturmak."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:11
 msgid ""
 "Implement a Kalman Filter to filter encoder velocity measurements without "
 "lag."
@@ -65,7 +65,7 @@ msgstr ""
 "Enkoder hızı ölçümlerini gecikmesiz filtrelemek için Kalman Filtresi "
 "uygulamak"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:12
 msgid ""
 "Implement a :ref:`LQR <docs/software/advanced-controls/state-space/state-"
 "space-intro:The Linear-Quadratic Regulator>` feedback controller which, when"
@@ -78,7 +78,7 @@ msgstr ""
 ":term:`reference` \"referans\" a sürmek için voltaj :term:`inputs <input>`  "
 "oluşturur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:14
 msgid ""
 "This tutorial is intended to be approachable for teams without a great deal "
 "of programming expertise.  While the WPILib library offers significant "
@@ -94,11 +94,41 @@ msgstr ""
 "durum-uzay sistemleri için yeniden kullanılabilecek temel bir yapı "
 "sağlamalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:16
+msgid ""
+"The full example is available in the state-space flywheel (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheel/Robot.java>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheel/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheel/robot.py>`__)"
+" and state-space flywheel system identification (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheelsysid/Robot.java>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheelSysId/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheelSysId/robot.py>`__)"
+" example projects."
+msgstr ""
+"Tam örnek, durum uzayı volan (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheel/Robot.java>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheel/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheel/robot.py>`__)"
+" ve durum uzayı volan sistem tanılama (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheelsysid/Robot.java>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheelSysId/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheelSysId/robot.py>`__)"
+" örnek projelerinde mevcuttur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:19
 msgid "Why Use State-Space Control?"
 msgstr "Neden State-Space Control-Durum Uzayı Kontrolü Kullanmalısınız?"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:21
 msgid ""
 "Because state-space control focuses on creating an accurate model of our "
 "system, we can accurately predict how our :term:`model` will respond to "
@@ -117,11 +147,11 @@ msgstr ""
 "sensör okumalarını en iyi şekilde filtrelemek için Kalman Filtreleri gibi "
 "gecikmesiz filtreler oluşturmamıza da olanak tanır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:24
 msgid "Modeling Our Flywheel"
 msgstr "Flywheel-Volanımızın Modellenmesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:26
 msgid ""
 ":ref:`Recall <docs/software/advanced-controls/state-space/state-space-"
 "intro:What is State-Space Notation?>` that continuous state-space systems "
@@ -131,7 +161,7 @@ msgstr ""
 "space-intro:What is State-Space Notation?>` gibi, sürekli durum-uzay "
 "sistemleri aşağıdaki denklem sistemiyle modellenir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:28
 msgid ""
 "\\dot{\\mathbf{x}} &= \\mathbf{A}\\mathbf{x} + \\mathbf{B}\\mathbf{u} \\\\\n"
 "\\mathbf{y} &= \\mathbf{C}\\mathbf{x} + \\mathbf{D}\\mathbf{u}\n"
@@ -141,7 +171,7 @@ msgstr ""
 "\\mathbf{y} &= \\mathbf{C}\\mathbf{x} + \\mathbf{D}\\mathbf{u}\n"
 "\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:32
 msgid ""
 "Where :term:`x-dot` is the rate of change of the :term:`system`'s "
 ":term:`state`, :math:`\\mathbf{x}` is the system's current state, "
@@ -153,7 +183,7 @@ msgstr ""
 ":math:`\\mathbf{u}`, sisteme verilen :term:`girdiyi <input>` ve "
 ":math:`\\mathbf{y}`, sistemin :term:`çıktısını <output>` ifade eder."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:34
 msgid ""
 "Let's use this system of equations to model our flywheel in two different "
 "ways. We'll first model it using :term:`system identification` using the "
@@ -165,7 +195,7 @@ msgstr ""
 "tanılama <system identification>` ile, sonraysa motor ve volanın "
 ":term:`eylemsizlik momentini <moment of inertia>` kullanarak modelleyeceğiz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:36
 msgid ""
 "The first step of building up our state-space system is picking our system's"
 " states. We can pick anything we want as a state -- we could pick completely"
@@ -189,7 +219,7 @@ msgstr ""
 "Doğrusal Karesel Düzenleyici <docs/software/advanced-controls/state-"
 "space/state-space-intro:The Linear-Quadratic Regulator>`, çünkü optimaldir)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:38
 msgid ""
 "For our flywheel, we care only about one state: its velocity. While we could"
 " choose to also model its acceleration, the inclusion of this state isn't "
@@ -199,7 +229,7 @@ msgstr ""
 "modellemeyi seçebilsek de bu durumun dahil edilmesi sistemimiz için gerekli "
 "değildir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:40
 msgid ""
 "Next, we identify the :term:`inputs <input>` to our system. Inputs can be "
 "thought of as things we can put \"into\" our system to change its state. In "
@@ -215,7 +245,7 @@ msgstr ""
 " olarak (motor görev döngüsü gibi bir şey yerine) voltajı seçerek, akü yükü "
 "arttıkça akü voltajındaki düşüşü telafi edebiliriz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:42
 msgid ""
 "A continuous-time state-space system writes :term:`x-dot`, or the "
 "instantaneous rate of change of the system's :term:`system`\\'s state, as "
@@ -229,7 +259,7 @@ msgstr ""
 "Durumumuz açısal hız olduğundan :math:`\\mathbf{\\dot{x}}` volanın açısal "
 "ivmesi olacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:44
 msgid ""
 "Next, we will model our flywheel as a continuous-time state-space system. "
 "WPILib's ``LinearSystem`` will convert this to discrete-time internally. "
@@ -244,11 +274,11 @@ msgstr ""
 "controls/state-space/state-space-intro:What is State-Space Notation?>` "
 "gözden geçirin."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:47
 msgid "Modeling with System Identification"
 msgstr "Sistem Tanımlama ile Modelleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:49
 msgid ""
 "To rewrite this in state-space notation using :term:`system identification`,"
 " we recall from the flywheel :ref:`state-space notation example "
@@ -262,7 +292,7 @@ msgstr ""
 "örneğini <docs/software/advanced-controls/state-space/state-space-"
 "intro:State-space Notation Example: Flywheel from Kv and Ka>` hatırlıyoruz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:51
 msgid ""
 "V = kV \\cdot \\mathbf{v} + kA \\cdot \\mathbf{a}\\\\\n"
 "\\mathbf{a} = \\mathbf{\\dot{v}} = \\begin{bmatrix}\\frac{-kV}{kA}\\end{bmatrix} v + \\begin{bmatrix}\\frac{1}{kA}\\end{bmatrix} V\n"
@@ -272,7 +302,7 @@ msgstr ""
 "\\mathbf{a} = \\mathbf{\\dot{v}} = \\begin{bmatrix}\\frac{-kV}{kA}\\end{bmatrix} v + \\begin{bmatrix}\\frac{1}{kA}\\end{bmatrix} V\n"
 "\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:55
 msgid ""
 "Where :math:`\\mathbf{v}` is flywheel velocity, :math:`\\mathbf{a}` and "
 ":math:`\\mathbf{\\dot{v}}` are flywheel acceleration, and :math:`V` is "
@@ -284,7 +314,7 @@ msgstr ""
 "durum vektörü için :math:`\\mathbf{x}` ve girdi vektörü için "
 ":math:`\\mathbf{u}` standart gösterimiyle yeniden yazarsak şunu buluruz:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:57
 msgid ""
 "\\mathbf{\\dot{x}} = \\begin{bmatrix}\\frac{-kV}{kA} \\end{bmatrix} \\mathbf{x} + \\begin{bmatrix}\\frac{1}{kA} \\end{bmatrix} \\mathbf{u}\n"
 "\n"
@@ -292,7 +322,7 @@ msgstr ""
 "\\mathbf{\\dot{x}} = \\begin{bmatrix}\\frac{-kV}{kA} \\end{bmatrix} \\mathbf{x} + \\begin{bmatrix}\\frac{1}{kA} \\end{bmatrix} \\mathbf{u}\n"
 "\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:60
 msgid ""
 "The second part of state-space notation relates the system's current "
 ":term:`state` and :term:`inputs <input>` to the :term:`output`. In the case "
@@ -314,7 +344,7 @@ msgstr ""
 "\\begin{bmatrix}0 \\end{bmatrix}` olur. Bunu sürekli zaman durum uzayı "
 "gösteriminde yazmak aşağıdakileri verir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:62
 msgid ""
 "\\mathbf{\\dot{x}} &= \\begin{bmatrix}\\frac{-kV}{kA} \\end{bmatrix} \\mathbf{x} + \\begin{bmatrix}\\frac{1}{kA} \\end{bmatrix} \\mathbf{u} \\\\\n"
 "\\mathbf{y} &= \\begin{bmatrix}1\\end{bmatrix} \\mathbf{x} + \\begin{bmatrix}0\\end{bmatrix} \\mathbf{u}\n"
@@ -324,7 +354,7 @@ msgstr ""
 "\\mathbf{y} &= \\begin{bmatrix}1\\end{bmatrix} \\mathbf{x} + \\begin{bmatrix}0\\end{bmatrix} \\mathbf{u}\n"
 "\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:66
 msgid ""
 "The ``LinearSystem`` class contains methods for easily creating state-space "
 "systems identified using :term:`system identification`. This example shows a"
@@ -335,23 +365,23 @@ msgstr ""
 "örnek, kV değeri 0,023 ve kA değeri 0,001 olan bir volan modelini "
 "göstermektedir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
 msgid "C++"
 msgstr "C ++"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:0
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:105
 msgid "Modeling Using Flywheel Moment of Inertia and Gearing"
 msgstr "Volan Atalet Momenti ve Dişli Kullanarak Modelleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:107
 msgid ""
 "A flywheel can also be modeled without access to a physical robot, using "
 "information about the motors, gearing, and flywheel's :term:`moment of "
@@ -365,7 +395,32 @@ msgstr ""
 "`FRC'de Kontrol Mühendisliği <https://file.tavsys.net/control/controls-"
 "engineering-in-frc.pdf>`__ Bölüm 12.3'de ele alınmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:109
+msgid ""
+"The ``LinearSystem`` class contains methods to easily create a model of a "
+"flywheel from the flywheel's motors, gearing and :term:`moment of inertia`. "
+"The moment of inertia can be calculated using :term:`CAD` software or using "
+"physics. The examples used here are detailed in the flywheel example project"
+" (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheel>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheel/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheel/robot.py>`__)."
+msgstr ""
+"``LinearSystem`` sınıfı, volanın motorlarından, dişli oranından ve "
+":term:`eylemsizlik momentinden <moment of inertia>` kolayca bir volan modeli"
+" oluşturmaya yarayan yöntemler içerir. Eylemsizlik momenti :term:`CAD` "
+"yazılımı kullanılarak veya fizik yoluyla hesaplanabilir. Burada kullanılan "
+"örnekler volan örnek projesinde (`Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheel>`__/`C++"
+" "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/StateSpaceFlywheel/cpp/Robot.cpp>`__/`Python"
+" "
+"<https://github.com/robotpy/examples/blob/main/StateSpaceFlywheel/robot.py>`__)"
+" ayrıntılı olarak verilmiştir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:111
 msgid ""
 "For WPILib's state-space classes, gearing is written as output over input --"
 " that is, if the flywheel spins slower than the motors, this number should "
@@ -375,7 +430,7 @@ msgstr ""
 "yazılır - yani, volan motorlardan daha yavaş dönüyorsa, bu sayı birden büyük"
 " olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:113
 msgid ""
 "The C++ LinearSystem class uses :ref:`the C++ Units Library "
 "<docs/software/basic-programming/cpp-units:The C++ Units Library>` to "
@@ -385,11 +440,11 @@ msgstr ""
 "ileri sürmek için :ref:`the C++ Units Library <docs/software/basic-"
 "programming/cpp-units:The C++ Units Library>`  kullanır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:152
 msgid "Kalman Filters: Observing Flywheel State"
 msgstr "Kalman Filtreleri: Volan Durumunu Gözlemleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:154
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:154
 msgid ""
 "Kalman filters are used to filter our velocity measurements using our state-"
 "space model to generate a state estimate :math:`\\mathbf{\\hat{x}}`. As our "
@@ -412,7 +467,7 @@ msgstr ""
 "yeni ölçümleri daha fazla tercih etmesine neden olurken, daha büyük ölçüm "
 "standart sapmaları bunun tersini yapacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:156
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:156
 msgid ""
 "In the case of a flywheel we start with a state standard deviation of 3 "
 "rad/s and a measurement standard deviation of 0.01 rad/s. These values are "
@@ -432,12 +487,12 @@ msgstr ""
 "ölçümleri, girdileri, referansları ve çıktıları grafiklemek, Kalman "
 "filtrelerini ayarlamak için harika bir görsel yoldur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:158
 msgid "The effect of a Kalman, median, and IIR filters on some flywheel data."
 msgstr ""
 "Kalman, medyan ve IIR filtrelerinin bazı volan verilerine olan etkisi."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:161
 msgid ""
 "The above graph shows two differently tuned Kalman filters, as well as a "
 ":ref:`single-pole IIR filter <docs/software/advanced-"
@@ -459,7 +514,7 @@ msgstr ""
 "bunlar genel olarak, harici rahatsızlıklara hızlı tepki verirken gürültüyü "
 "reddedecek kadar modele güvenecek şekilde ayarlanmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:163
 msgid ""
 "Because the feedback controller computes error using the :term:`x-hat` "
 "estimated by the Kalman filter, the controller will react to disturbances "
@@ -477,7 +532,7 @@ msgstr ""
 "bir filtre üretmiştir; sağ üstteki çizim ise hız düşüşlerinden neredeyse hiç"
 " etkilenmeyen bir filtreyi göstermektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:196
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:196
 msgid ""
 "Because Kalman filters use our state-space model in the "
 ":ref:`docs/software/advanced-controls/state-space/state-space-"
@@ -497,21 +552,21 @@ msgstr ""
 "momenti ve diğer sabitler), model kaydedilen verilerle yakından eşleşene "
 "kadar ayarlanabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:198
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:198
 msgid "do we need to elaborate on this^ more?"
 msgstr "Bunda^ daha fazla ayrıntıya ihtiyacımız var mı?"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:201
 msgid "Linear-Quadratic Regulators and Plant Inversion Feedforward"
 msgstr ""
 "Doğrusal-Kuadratik Düzenleyiciler ve Plant Inversion Feedforward-İleri "
 "Besleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:203
 msgid ""
 ":ref:`docs/software/advanced-controls/state-space/state-space-intro:The "
 "Linear-Quadratic Regulator` finds a feedback controller to drive our "
@@ -538,7 +593,7 @@ msgstr ""
 "<docs/software/advanced-controls/state-space/state-space-intro:LQR: example "
 "application>`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:205
 msgid ""
 "Much like ``SimpleMotorFeedforward`` can be used to generate feedforward "
 "voltage inputs given kS, kV, and kA constants, the Plant Inversion "
@@ -556,11 +611,11 @@ msgstr ""
 "``LinearSystemLoop`` sınıfının ürettiği gerilim komutları, feedforward ve "
 "geri besleme girişlerinin toplamıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:239
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:239
 msgid "Bringing it All Together: LinearSystemLoop"
 msgstr "Hepsini Bir Araya Getirin : LinearSystemLoop"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:241
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:241
 msgid ""
 "LinearSystemLoop combines our system, controller, and observer that we "
 "created earlier. The constructor shown will also instantiate a "
@@ -570,7 +625,7 @@ msgstr ""
 "gözlemcimizi birleştirir. Gösterilen kurucu ayrıca bir "
 "``PlantInversionFeedforward`` başlatacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:274
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:274
 msgid ""
 "Once we have our ``LinearSystemLoop``, the only thing left to do is actually"
 " run it. To do that, we'll periodically update our Kalman filter with our "
@@ -587,11 +642,11 @@ msgstr ""
 "sonraki zaman adımına ``predict`` ile ilerletir ve ``getU`` ile üretilen "
 "girdileri uygularız."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:308
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:308
 msgid "Angle Wrap with LQR"
 msgstr "LQR ile Açı Sarılması"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:310
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/state-space/state-space-flywheel-walkthrough.rst:310
 msgid ""
 "Mechanisms with a continuous angle can have that angle wrapped by calling "
 "the code below instead of ``lqr.Calculate(x, r)``."

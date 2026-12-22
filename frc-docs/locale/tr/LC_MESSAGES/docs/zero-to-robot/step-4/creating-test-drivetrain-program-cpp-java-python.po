@@ -6,17 +6,17 @@
 # Translators:
 # Lal Serdaroğlu, 2023
 # Mayra Şengel, 2023
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2023-10-29 04:08+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -52,6 +52,36 @@ msgstr ":ref:`create_java_cpp_project`"
 msgid ":ref:`create_python_project`"
 msgstr ":ref:`create_python_project`"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:9
+msgid ""
+"This guide includes code examples that involve vendor hardware for the "
+"convenience of the user. In this document, `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__ refers to the motor controller included in the KOP. The CTRE tab "
+"references the Talon FX motor controller (Falcon 500 motor), but usage is "
+"similar for TalonSRX and VictorSPX. The REV tab references the CAN SPARK MAX"
+" controlling a brushless motor, but it's similar for brushed motor. There is"
+" an assumption that the user has already installed the required `vendordeps "
+"<https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-"
+"libraries.html>`__ and configured the device(s) (update firmware, assign CAN"
+" IDs, etc.) according to the manufacturer documentation (`CTRE "
+"<https://docs.ctr-electronics.com/>`__ / `REV "
+"<https://docs.revrobotics.com/brushless/spark-max/gs>`__)."
+msgstr ""
+"Bu kılavuz, kullanıcıya kolaylık sağlamak amacıyla üretici donanımlarını "
+"içeren kod örnekleri barındırır. Bu dokümanda `PWM "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PWM>`__, KOP'ta bulunan motor sürücüsünü ifade eder. CTRE sekmesi Talon FX "
+"motor sürücüsünü (Falcon 500 motor) ele alır, ancak TalonSRX ve VictorSPX "
+"için kullanım benzerdir. REV sekmesi fırçasız bir motoru kontrol eden CAN "
+"SPARK MAX'i ele alır, ancak fırçalı motor için de benzerdir. Kullanıcının "
+"gerekli `vendordeps <https://docs.wpilib.org/en/stable/docs/software/vscode-"
+"overview/3rd-party-libraries.html>`__ kütüphanelerini zaten kurduğu ve "
+"cihaz(lar)ı üretici dokümantasyonuna göre yapılandırdığı (donanım yazılımını"
+" güncelleme, CAN ID atama vb.) varsayılmaktadır (`CTRE <https://docs.ctr-"
+"electronics.com/>`__ / `REV <https://docs.revrobotics.com/brushless/spark-"
+"max/gs>`__)."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:14
 msgid "Creating a New WPILib Project (Java/C++)"
 msgstr "Yeni Bir WPILib Projesi Oluşturma (Java/C++)"
@@ -75,6 +105,19 @@ msgstr "Bu, \"WPILib New Project Creator\" penceresini açacaktır"
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:23
 msgid "The project type selector of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın proje türü seçicisi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:26
+msgid ""
+"The **Project Type** chooses between an empty template project, or a `WPILib"
+" example project <https://docs.wpilib.org/en/stable/docs/software/examples-"
+"tutorials/wpilib-examples.html>`__. For this example, select "
+":guilabel:`Example` and then choose :guilabel:`Next`."
+msgstr ""
+"**Project Type** (Proje Türü), boş bir şablon proje ile bir `WPILib örnek "
+"projesi <https://docs.wpilib.org/en/stable/docs/software/examples-"
+"tutorials/wpilib-examples.html>`__ arasında seçim yapar. Bu örnek için "
+":guilabel:`Example` seçeneğini seçin ve ardından :guilabel:`Next` düğmesine "
+"tıklayın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:28
 msgid "This will bring up the language and base selection window."
@@ -146,6 +189,26 @@ msgid ""
 msgstr ""
 "**Team Number**: Proje içindeki paket adlarında ve kod yüklenirken robotu "
 "bulmak için kullanılacak takım numarası."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:47
+msgid ""
+"**Enable Desktop Support**: Enables unit test and simulation support (see "
+"`Introduction to Robot Simulation "
+"<https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-"
+"simulation/introduction.html>`__). While WPILib supports this, third party "
+"software libraries may not. If libraries do not support desktop, then your "
+"code may not compile or may crash. It should be left unchecked unless unit "
+"testing or simulation is needed and all libraries support it. For this "
+"example, do not check this box."
+msgstr ""
+"**Enable Desktop Support** (Masaüstü Desteğini Etkinleştir): Birim testi ve "
+"simülasyon desteğini etkinleştirir (bkz. `Introduction to Robot Simulation "
+"<https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-"
+"simulation/introduction.html>`__). WPILib bunu desteklese de üçüncü taraf "
+"yazılım kütüphaneleri desteklemeyebilir. Kütüphaneler masaüstünü "
+"desteklemiyorsa kodunuz derlenmeyebilir veya çökebilir. Birim testi veya "
+"simülasyon gerekmedikçe ve tüm kütüphaneler bunu desteklemedikçe "
+"işaretlenmemelidir. Bu örnek için bu kutuyu işaretlemeyin."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:49
 msgid ""
@@ -292,6 +355,12 @@ msgstr ""
 msgid "The ``robot.py`` file is where you will put your Robot class."
 msgstr "``robot.py`` dosyası, Robot sınıfınızı yazacağınız yerdir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:126
+msgid "Zero to Motion in WPILib Docs covers preparing RobotPy for Systemcore."
+msgstr ""
+"WPILib Docs'taki Zero to Motion bölümü, RobotPy'nin Systemcore için "
+"hazırlanmasını anlatır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:130
 msgid "Basic Drivetrain example"
 msgstr "Temel Drivetrain örneği"
@@ -381,6 +450,15 @@ msgstr ""
 msgid "Defining the variables for our sample robot"
 msgstr "Örnek robotumuz için değişkenleri tanımlama"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:466
+msgid "Update python RLI above so it doesn't use robotInit"
+msgstr ""
+"Yukarıdaki python RLI'sini robotInit kullanmayacak şekilde güncelleyin"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:468
 msgid ""
 "The sample robot in our examples will have an Xbox Controller (or other "
@@ -431,6 +509,15 @@ msgstr ""
 msgid "Simple Autonomous Example"
 msgstr "Basit Otonom Örneği"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:526
+msgid ""
+"The ``AutonomousStart`` method is run once each time the robot transitions "
+"to autonomous from another mode. In this program, we restart the ``Timer`` "
+"in this method."
+msgstr ""
+"``AutonomousStart`` metodu, robot başka bir moddan otonoma her geçtiğinde "
+"bir kez çalışır. Bu programda ``Timer``'ı bu metotta yeniden başlatıyoruz."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:528
 msgid ""
 "``AutonomousPeriodic`` is run once every period while the robot is in "
@@ -451,9 +538,37 @@ msgstr ""
 msgid "Joystick Control for Teleoperation"
 msgstr "Teleoperasyon için Joystick Kontrolü"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:550
+msgid ""
+"Like in Autonomous, the Teleop mode has a ``TeleopStart`` and "
+"``TeleopPeriodic`` function. In this example we don't have anything to do in"
+" ``TeleopStart``, it is provided for illustration purposes only. In "
+"``TeleopPeriodic``, the code uses the ``ArcadeDrive`` method to map the "
+"Y-axis of the left thumbstick of the ``Gamepad`` to forward/back motion of "
+"the drive motors and the X-axis to turning motion."
+msgstr ""
+"Otonomda olduğu gibi Teleop modunda da bir ``TeleopStart`` ve "
+"``TeleopPeriodic`` fonksiyonu bulunur. Bu örnekte ``TeleopStart`` içinde "
+"yapacak bir şeyimiz yok; yalnızca açıklama amacıyla verilmiştir. "
+"``TeleopPeriodic`` içinde kod, ``Gamepad``'in sol başparmak çubuğunun Y "
+"eksenini sürüş motorlarının ileri/geri hareketine, X eksenini ise dönüş "
+"hareketine eşlemek için ``ArcadeDrive`` metodunu kullanır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:553
 msgid "Utility Mode"
 msgstr "Utility Modu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:572
+msgid ""
+"Utility Mode is used for testing robot functionality or running other code "
+"that shouldn't be run in a match. Similar to ``TeleopStart``, the "
+"``UtilityStart`` and ``UtilityPeriodic`` methods are provided here for "
+"illustrative purposes only."
+msgstr ""
+"Utility Modu, robotun işlevselliğini test etmek veya bir maçta "
+"çalıştırılmaması gereken başka kodları çalıştırmak için kullanılır. "
+"``TeleopStart``'a benzer şekilde ``UtilityStart`` ve ``UtilityPeriodic`` "
+"metotları burada yalnızca açıklama amacıyla verilmiştir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:575
 msgid "Deploying the Project to a Robot"
@@ -488,7 +603,26 @@ msgstr ""
 "ayıklamak için kullanılır; bu, Systemcore üzerinde çalışan robot kodu için "
 "geçerli değildir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:585
+msgid ""
+"For more detailed instructions, see `Deploy Java/C++ code "
+"<https://docs.wpilib.org/en/stable/docs/software/vscode-overview/deploying-"
+"robot-code.html>`__."
+msgstr ""
+"Daha ayrıntılı talimatlar için `Java/C++ kodunu yükleme "
+"<https://docs.wpilib.org/en/stable/docs/software/vscode-overview/deploying-"
+"robot-code.html>`__ sayfasına bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:589
 msgid ""
 "In the terminal, run the following command to deploy the code to the robot:"
 msgstr "Kodu robota yüklemek için terminalde aşağıdaki komutu çalıştırın:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:617
+msgid ""
+"For more detailed instructions, see `Deploy Python code "
+"<https://docs.wpilib.org/en/stable/docs/software/python/subcommands/deploy.html>`__."
+msgstr ""
+"Daha ayrıntılı talimatlar için `Python kodunu yükleme "
+"<https://docs.wpilib.org/en/stable/docs/software/python/subcommands/deploy.html>`__"
+" sayfasına bakın."

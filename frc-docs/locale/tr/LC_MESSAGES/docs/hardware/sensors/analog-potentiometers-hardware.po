@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,18 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:4
 msgid "Analog Potentiometers - Hardware"
 msgstr "Analog Potansiyometreler - Donanım"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:6
+msgid ""
+"This section covers analog potentiometer hardware.  For a software guide to "
+"analog potentiometers, see `Analog Potentiometers - Software "
+"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/analog-potentiometers-software.html>`__."
+msgstr ""
+"Bu bölüm analog potansiyometre donanımını ele alır. Analog "
+"potansiyometrelere yönelik yazılım kılavuzu için `Analog Potentiometers - "
+"Software <https://docs.wpilib.org/en/stable/docs/software/hardware-"
+"apis/sensors/analog-potentiometers-software.html>`__ sayfasına bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:8
 msgid ""
@@ -60,6 +72,16 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:13
 msgid "Wiring an analog potentiometer"
 msgstr "Analog potansiyometre kablolama"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:15
+msgid ""
+"As suggested by the names, analog potentiometers connect to the roboRIO's "
+"analog input ports.  To understand how exactly to wire potentiometers, "
+"however, it is important to understand their internal circuitry."
+msgstr ""
+"Adlarından da anlaşılacağı gibi, analog potansiyometreler roboRIO'nun analog"
+" giriş portlarına bağlanır. Ancak potansiyometrelerin tam olarak nasıl "
+"bağlanacağını anlamak için iç devrelerini anlamak önemlidir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/analog-potentiometers-hardware.rst:17
 msgid "Wiring a potentiometer to an analog input of the roboRIO."

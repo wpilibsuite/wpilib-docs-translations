@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:2
 msgid "Binding Commands to Triggers"
 msgstr "Komutları Tetikleyicilere (Trigger) Bağlama"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:4
 msgid ""
 "Apart from autonomous commands, which are scheduled at the start of the "
 "autonomous period, and default commands, which are automatically scheduled "
@@ -41,7 +41,7 @@ msgstr ""
 "örneğin bir insan operatörün bir düğmeye basmasına bağlamaktır. Komut "
 "tabanlı paradigma bunu son derece kolaylaştırır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:6
 msgid ""
 "As mentioned earlier, command-based is a :term:`declarative programming` "
 "paradigm. Accordingly, binding buttons to commands is done declaratively; "
@@ -60,11 +60,24 @@ msgstr ""
 "yalnızca istedikleri kullanıcı arayüzü düzenini tasarlamaları yeterlidir - "
 "onu nasıl uygulayacaklarını düşünmelerine gerek yoktur!"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:8
+msgid ""
+"Command binding is done through the ``Trigger`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/Trigger.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_trigger.html>`__)."
+msgstr ""
+"Komut bağlama, ``Trigger`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/Trigger.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_trigger.html>`__)"
+" aracılığıyla yapılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:11
 msgid "Getting a Trigger Instance"
 msgstr "Bir Trigger Örneği Edinme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:13
 msgid ""
 "To bind commands to conditions, we need a ``Trigger`` object. There are "
 "three ways to get a Trigger object:"
@@ -72,27 +85,79 @@ msgstr ""
 "Komutları koşullara bağlamak için bir ``Trigger`` nesnesine ihtiyacımız "
 "vardır. Bir Trigger nesnesi edinmenin üç yolu vardır:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:16
 msgid "HID Factories"
 msgstr "HID Fabrikaları"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:18
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:18
 msgid "Update for CommandGamepad"
 msgstr "CommandGamepad için güncelle"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:20
+msgid ""
+"The command-based HID classes contain factory methods returning a "
+"``Trigger`` for a given button. ``CommandGenericHID`` has an index-based "
+"``button(int)`` factory (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandGenericHID.html#button(int)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_generic_h_i_d.html#a5d8367128251961432905706b8060181>`__),"
+" and its subclasses ``CommandGamepad`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandGamepad.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_gamepad.html>`__),"
+" and ``CommandJoystick`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandJoystick.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_joystick.html>`__)"
+" have named factory methods for each button."
+msgstr ""
+"Komut tabanlı HID sınıfları, belirli bir düğme için ``Trigger`` döndüren "
+"fabrika yöntemleri içerir. ``CommandGenericHID``'de indeks tabanlı bir "
+"``button(int)`` fabrikası (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandGenericHID.html#button(int)>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_generic_h_i_d.html#a5d8367128251961432905706b8060181>`__)"
+" bulunur; alt sınıfları ``CommandGamepad`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandGamepad.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_gamepad.html>`__)"
+" ve ``CommandJoystick`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/CommandJoystick.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_joystick.html>`__)"
+" ise her düğme için adlandırılmış fabrika yöntemlerine sahiptir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:37
 msgid "JoystickButton"
 msgstr "JoystickButton"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:39
+msgid ""
+"Alternatively, the :ref:`regular HID classes <docs/software/basic-"
+"programming/joystick:Joysticks>` can be used and passed to create an "
+"instance of ``JoystickButton`` `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/JoystickButton.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_joystick_button.html>`__),"
+" a constructor-only subclass of ``Trigger``:"
+msgstr ""
+"Alternatif olarak, :ref:`regular HID classes <docs/software/basic-"
+"programming/joystick:Joysticks>` kullanılabilir ve ``Trigger``'ın yalnızca "
+"yapıcıdan oluşan bir alt sınıfı olan ``JoystickButton`` `Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/button/JoystickButton.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_joystick_button.html>`__)"
+" örneğini oluşturmak için aktarılabilir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:56
 msgid "Arbitrary Triggers"
 msgstr "Rastgele Tetikleyiciler"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:58
 msgid ""
 "While binding to HID buttons is by far the most common use case, users may "
 "want to bind commands to arbitrary triggering events. This can be done "
@@ -102,11 +167,11 @@ msgstr ""
 "komutları herhangi bir tetikleme olayına bağlamak isteyebilir. Bu, "
 "``Trigger``'ın yapıcısına bir lambda aktarılarak satır içinde yapılabilir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:75
 msgid "Trigger Bindings"
 msgstr "Trigger Bağlamaları"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:77
 msgid ""
 "The C++ command-based library offers two overloads of each button binding "
 "method - one that takes an `rvalue reference "
@@ -127,7 +192,7 @@ msgstr ""
 "bir tanıtıcı (handle) tutmak için özel bir gereklilik olmadıkça "
 "kullanıcıların rvalue referans aşırı yüklemesini tercih etmesi önerilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:79
 msgid ""
 "There are a number of bindings available for the ``Trigger`` class. All of "
 "these bindings will automatically schedule a command when a certain trigger "
@@ -139,7 +204,7 @@ msgstr ""
 "gerçekleştiğinde bir komutu otomatik olarak zamanlar - ancak her bağlamanın "
 "kendine özgü bir davranışı vardır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:81
 msgid ""
 "``Trigger`` objects *do not need to survive past the call to a binding "
 "method*, so the binding methods may be simply called on a temp. Remember "
@@ -153,11 +218,11 @@ msgstr ""
 "bağlamaların yalnızca bir kez, ideal olarak robot başlatılırken bildirilmesi"
 " yeterlidir. Geri kalan her şeyi kütüphane halleder."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:84
 msgid "onTrue"
 msgstr "onTrue"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:86
 msgid ""
 "This binding schedules a command when a trigger changes from ``false`` to "
 "``true`` (or, accordingly, when a button is initially pressed). The command "
@@ -171,7 +236,7 @@ msgstr ""
 "yeniden ``true`` olmadıkça (ya da düğme bırakılıp yeniden basılmadıkça) "
 "tekrar zamanlanmaz."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:102
 msgid ""
 "The ``onFalse`` binding is identical, only that it schedules on ``false`` "
 "instead of on ``true``."
@@ -179,11 +244,11 @@ msgstr ""
 "``onFalse`` bağlaması da aynıdır; tek farkı ``true`` yerine ``false`` "
 "olduğunda zamanlamasıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:105
 msgid "whileTrue"
 msgstr "whileTrue"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:107
 msgid ""
 "This binding schedules a command when a trigger changes from ``false`` to "
 "``true`` (or, accordingly, when a button is initially pressed) and cancels "
@@ -201,7 +266,7 @@ msgstr ""
 "``RepeatCommand`` ile sarmalayın ya da ``InstantCommand`` yerine "
 "``RunCommand`` kullanın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:121
 msgid ""
 "The ``whileFalse`` binding is identical, only that it schedules on ``false``"
 " and cancels on ``true``."
@@ -209,11 +274,37 @@ msgstr ""
 "``whileFalse`` bağlaması da aynıdır; tek farkı ``false`` olduğunda "
 "zamanlaması ve ``true`` olduğunda iptal etmesidir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:124
 msgid "toggleOnTrue"
 msgstr "toggleOnTrue"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:140
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:126
+msgid ""
+"This binding toggles a command, scheduling it when a trigger changes from "
+"``false`` to ``true`` (or a button is initially pressed), and canceling it "
+"under the same condition if the command is currently running. Note that "
+"while this functionality is supported, toggles are not a highly-recommended "
+"option for user control, as they require the driver to keep track of the "
+"robot state.  The preferred method is to use two buttons; one to turn on and"
+" another to turn off.  Using a `StartEndCommand "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/StartEndCommand.html>`__"
+" or a `ConditionalCommand "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/ConditionalCommand.html>`__"
+" is a good way to specify the commands that you want to be toggled between."
+msgstr ""
+"Bu bağlama bir komutu aç/kapa yapar: bir tetikleyici ``false``'tan "
+"``true``'ya geçtiğinde (ya da bir düğmeye ilk basıldığında) komutu zamanlar,"
+" komut o anda çalışıyorsa aynı koşulda iptal eder. Bu işlev desteklense de, "
+"sürücünün robot durumunu takip etmesini gerektirdiğinden aç/kapa kullanıcı "
+"kontrolü için pek önerilen bir seçenek değildir. Tercih edilen yöntem iki "
+"düğme kullanmaktır; biri açmak, diğeri kapatmak için. Aralarında geçiş "
+"yapılmasını istediğiniz komutları belirtmek için bir `StartEndCommand "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/StartEndCommand.html>`__"
+" veya `ConditionalCommand "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/ConditionalCommand.html>`__"
+" kullanmak iyi bir yoldur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:140
 msgid ""
 "The ``toggleOnFalse`` binding is identical, only that it toggles on "
 "``false`` instead of on ``true``."
@@ -221,11 +312,11 @@ msgstr ""
 "``toggleOnFalse`` bağlaması da aynıdır; tek farkı ``true`` yerine ``false`` "
 "olduğunda aç/kapa yapmasıdır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:143
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:143
 msgid "Chaining Calls"
 msgstr "Çağrıları Zincirleme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:145
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:145
 msgid ""
 "It is useful to note that the command binding methods all return the trigger"
 " that they were called on, and thus can be chained to bind multiple commands"
@@ -236,11 +327,11 @@ msgstr ""
 "fazla komut bağlamak için zincirlenebileceğini belirtmekte fayda var. "
 "Örneğin:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:168
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:168
 msgid "Composing Triggers"
 msgstr "Tetikleyicileri Birleştirme"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:170
 msgid ""
 "The ``Trigger`` class can be composed to create composite triggers through "
 "the ``and()``, ``or()``, and ``negate()`` methods (or, in C++, the ``&&``, "
@@ -250,11 +341,11 @@ msgstr ""
 "C++'ta ``&&``, ``||`` ve ``!`` operatörleri) aracılığıyla birleştirilerek "
 "bileşik tetikleyiciler oluşturulabilir. Örneğin:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:191
 msgid "Debouncing Triggers"
 msgstr "Tetikleyicilerde Sıçrama Önleme (Debounce)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:193
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/binding-commands-to-triggers.rst:193
 msgid ""
 "To avoid rapid repeated activation, triggers (especially those originating "
 "from digital inputs) can be debounced with the :ref:`WPILib Debouncer class "

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2022-02-28 04:13+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:2
 msgid "On-Robot Telemetry Recording Into Data Logs"
 msgstr "Telemetrinin Robot İçerisindeki Veri Günlüklerinde Saklanması"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:4
 msgid ""
 "By default, no telemetry data is recorded (saved) on the robot. The "
 "``DataLogManager`` class provides a convenient wrapper around the lower-"
@@ -46,11 +46,11 @@ msgstr ""
 " bir iş parçacığında gerçekleştirilmesi yüzünden kayıt işleminin birçok "
 "mutex - karşılıklı dışlama edinimi ve veri kopyalamasından oluşmasıdır"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:7
 msgid "Structure of Data Logs"
 msgstr "Veri Günlüklerinin Yapısı"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:9
 msgid ""
 "Similar to NetworkTables, data logs have the concept of entries with string "
 "identifiers (keys) with a specified data type.  Unlike NetworkTables, the "
@@ -73,7 +73,7 @@ msgstr ""
 "``DataLogReader`` sınıfı yalnızca veri günlüklerini okuyabilir (veri "
 "günlüğündeki verilerin değiştirilmesini desteklememektedir)."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:11
 msgid ""
 "Data logs consist of a series of timestamped records.  Control records allow"
 " starting, finishing, or changing the metadata of entries, and data records "
@@ -89,7 +89,7 @@ msgstr ""
 "çalıştırılırken (``Timer.getFPGATimestamp()`` tarafıdan döndürülen zaman "
 "bilgisiyle aynı) FPGA zaman bilgisi kullanılmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:13
 msgid ""
 "For more information on the details of the data log file format, see the "
 "`WPILib Data Log File Format Specification "
@@ -100,11 +100,35 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.0.0-alpha-8/datalog/doc/datalog.adoc>`__'na"
 " bakın."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:16
 msgid "Standard Data Logging using DataLogManager"
 msgstr "DataLogManager ile Standart Veri Kaydı"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:18
+msgid ""
+"The ``DataLogManager`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`) provides a centralized"
+" data log that provides automatic data log file management.  It "
+"automatically cleans up old files when disk space is low and renames the "
+"file based either on current date/time or (if available) competition match "
+"number.  The data file will be saved to a USB flash drive in a folder called"
+" ``logs`` if one is attached, or to ``/home/lvuser/logs`` otherwise."
+msgstr ""
+"``DataLogManager`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`), otomatik veri log "
+"dosyası yönetimi sağlayan merkezi bir veri log'u sunar. Disk alanı "
+"azaldığında eski dosyaları otomatik olarak temizler ve dosyayı mevcut "
+"tarih/saate veya (varsa) yarışma maç numarasına göre yeniden adlandırır. "
+"Veri dosyası, takılıysa bir USB flash bellekte ``logs`` adlı bir klasöre, "
+"değilse ``/home/lvuser/logs`` konumuna kaydedilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:20
 msgid ""
 "USB flash drives need to be formatted as FAT32 to work with the roboRIO.  "
 "NTFS or exFAT formatted drives will not work. Flash drives of 32GB or "
@@ -116,7 +140,7 @@ msgstr ""
 "Windows 32GB'tan büyük sürücüleri FAT32 ile biçimlendirmediğinden 32GB veya "
 "daha küçük flash bellekler önerilir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:22
 msgid ""
 "Log files are initially named ``WPILib_TBD_{random}.wpilog`` until the DS "
 "connects.  After the DS connects, the log file is renamed to "
@@ -131,7 +155,7 @@ msgstr ""
 "dosyası ``WPILib_yyyyMMdd_HHmmss_{event}_{match}.wpilog`` olarak yeniden "
 "adlandırılır."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:24
 msgid ""
 "On startup, all existing log files where a DS has not been connected will be"
 " deleted.  If there is less than 50 MB of free space on the target storage, "
@@ -142,7 +166,7 @@ msgstr ""
 "depolamada 50 MB'tan az boş alan varsa, 50 MB boş alan olana VEYA 10 dosya "
 "kalana kadar ``WPILib_`` log dosyaları (en eskiden en yeniye) silinir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:26
 msgid ""
 "The most basic usage of DataLogManager only requires a single line of code "
 "(typically this would be called from ``Robot`` constructor). This will "
@@ -153,7 +177,7 @@ msgstr ""
 "çağırılmaktadır). Bu işlem tüm NetworkTables değişikliklerini veri günlüğüne"
 " kaydedecektir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:50
 msgid ""
 "DataLogManager provides a convenience function (``DataLogManager.log()``) "
 "for logging of text messages to the ``messages`` entry in the data log. The "
@@ -165,7 +189,7 @@ msgstr ""
 " sağlamaktadır. Ayrıca mesajın standart çıkışa çıktısı alınmaktadır, yani bu"
 " fonksiyon ``System.out.println()``'in yerine geçebilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:52
 msgid ""
 "DataLogManager also records the current roboRIO system time (in UTC) to the "
 "data log every ~5 seconds to the ``systemTime`` entry in the data log.  This"
@@ -177,7 +201,7 @@ msgstr ""
 " kayıt veri günlüğünü (kabaca) DS günlükleri veya müsabaka videosu gibi "
 "diğer kayıtlarla senkronize etmek için kullanılabilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:54
 msgid ""
 "For custom logging, the managed ``DataLog`` can be accessed via "
 "``DataLogManager.getLog()``."
@@ -185,11 +209,11 @@ msgstr ""
 "Özel veri kaydı için yönetilen ``DataLog``'a ``DataLogManager.getLog()`` ile"
 " erişilebilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:57
 msgid "Logging Joystick Data"
 msgstr "Kumanda Kolu Verilerinin Kaydı"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:59
 msgid ""
 "DataLogManager by default does not record joystick data.  The "
 "``DriverStation`` class provides support for logging of DS control and "
@@ -199,11 +223,29 @@ msgstr ""
 "``DriverStation`` sınıfı, DS kontrol ve kumanda kolu verilerinin "
 "``startDataLog()`` işlevi üzerinden kaydedilmesini desteklemektedir:"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:99
 msgid "Custom Data Logging using DataLog"
 msgstr "DataLog ile Özel Veri Kaydı"
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:101
+msgid ""
+"The ``DataLog`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.datalog/org/wpilib/datalog/DataLog.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1log_1_1_data_log.html>`__,"
+" :external:py:class:`Python <wpilog.DataLog>`) and its associated LogEntry "
+"classes (e.g. ``BooleanLogEntry``, ``DoubleLogEntry``, etc) provides low-"
+"level access for writing data logs."
+msgstr ""
+"``DataLog`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.datalog/org/wpilib/datalog/DataLog.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1log_1_1_data_log.html>`__,"
+" :external:py:class:`Python <wpilog.DataLog>`) ve ilişkili LogEntry "
+"sınıfları (ör. ``BooleanLogEntry``, ``DoubleLogEntry`` vb.) veri log'ları "
+"yazmak için düşük düzeyli erişim sağlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:103
 msgid ""
 "Unlike NetworkTables, there is no change checking performed.  **Every** call"
 " to a ``LogEntry.append()`` function will result in a record being written "
@@ -216,7 +258,7 @@ msgstr ""
 "kontrol etmek ve günlüğe sadece gerektiği takdirde eklemeler yapmak, "
 "çağırıyı yapan kişinin sorumluluğudur."
 
-#: ../../wpilib-docs/source/docs/software/telemetry/datalog.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:105
 msgid ""
 "The LogEntry classes can be used in conjunction with DataLogManager to "
 "record values only to a data log and not to NetworkTables:"

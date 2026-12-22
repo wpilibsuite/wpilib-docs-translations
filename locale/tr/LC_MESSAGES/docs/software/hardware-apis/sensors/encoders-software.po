@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,6 +25,10 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:4
 msgid "Encoders - Software"
 msgstr "Enkoderler - Yazılım"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:6
+msgid "This section covers encoders in software."
+msgstr "Bu bölüm enkoderlerin yazılımda kullanımını ele alır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:8
 msgid ""
@@ -43,6 +47,38 @@ msgstr ""
 "Bu belgedeki sınıflar yalnızca roboRIO'ya doğrudan bağlanan enkoderler için "
 "geçerlidir! Motor sürücülere bağlanan enkoderler için lütfen ilgili "
 "satıcıların dokümantasyonuna danışınız."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:13
+msgid "Quadrature Encoders - The :code:`QuadratureEncoder` Class"
+msgstr "Quadrature Enkoderler - :code:`QuadratureEncoder` Sınıfı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:15
+msgid ""
+"WPILib provides support for quadrature encoders through the "
+":code:`QuadratureEncoder` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/QuadratureEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_quadrature_encoder.html>`__))."
+"  This class provides a simple API for configuring and reading data from "
+"encoders."
+msgstr ""
+"WPILib, quadrature enkoderler için :code:`QuadratureEncoder` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/QuadratureEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_quadrature_encoder.html>`__))"
+" aracılığıyla destek sağlar. Bu sınıf enkoderleri yapılandırmak ve onlardan "
+"veri okumak için basit bir API sunar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:17
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:17
+msgid ""
+"Update the article for the rename from Encoder to QuadratureEncoder in 2027."
+msgstr ""
+"Makaleyi 2027'de Encoder'ın QuadratureEncoder olarak yeniden "
+"adlandırılmasına göre güncelleyin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:19
 msgid ""
@@ -332,6 +368,24 @@ msgstr ""
 msgid "Duty Cycle Encoders - The :code:`DutyCycleEncoder` class"
 msgstr "Görev Döngüsü Enkoderleri - :code:`DutyCycleEncoder` Sınıfı"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:195
+msgid ""
+"WPILib provides support for duty cycle (also marketed as :term:`PWM`) "
+"encoders through the :code:`DutyCycleEncoder` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/DutyCycleEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_duty_cycle_encoder.html>`__)."
+"  This class provides a simple API for configuring and reading data from "
+"duty cycle encoders."
+msgstr ""
+"WPILib, görev döngüsü (:term:`PWM` olarak da pazarlanır) enkoderleri için "
+":code:`DutyCycleEncoder` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/DutyCycleEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_duty_cycle_encoder.html>`__)"
+" aracılığıyla destek sağlar. Bu sınıf görev döngüsü enkoderlerini "
+"yapılandırmak ve onlardan veri okumak için basit bir API sunar."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:197
 msgid "The roboRIO's FPGA handles duty cycle encoders automatically."
 msgstr ""
@@ -462,6 +516,23 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:276
 msgid "Analog Encoders - The :code:`AnalogEncoder` Class"
 msgstr "Analog Enkoderler - :code:`AnalogEncoder` Sınıfı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:278
+msgid ""
+"WPILib provides support for analog absolute encoders through the "
+":code:`AnalogEncoder` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/AnalogEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_analog_encoder.html>`__)."
+"  This class provides a simple API for configuring and reading data from "
+"analog encoders."
+msgstr ""
+"WPILib, analog mutlak enkoderler için :code:`AnalogEncoder` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/rotation/AnalogEncoder.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_analog_encoder.html>`__)"
+" aracılığıyla destek sağlar. Bu sınıf analog enkoderleri yapılandırmak ve "
+"onlardan veri okumak için basit bir API sunar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:280
 msgid "Examples of analog encoders:"

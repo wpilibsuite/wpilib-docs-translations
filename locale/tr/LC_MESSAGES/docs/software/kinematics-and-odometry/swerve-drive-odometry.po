@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:2
 msgid "Swerve Drive Odometry"
 msgstr "Swerve Sürüş Odometrisi"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:3
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:3
 msgid ""
 "A user can use the swerve drive kinematics classes in order to perform "
 ":ref:`odometry <docs/software/kinematics-and-odometry/intro-and-chassis-"
@@ -40,7 +40,7 @@ msgstr ""
 "konumunu takip etmek için kullanılabilecek bir ``SwerveDriveOdometry`` "
 "sınıfı içerir."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:5
 msgid ""
 "Because this method only uses encoders and a gyro, the estimate of the "
 "robot's position on the field will drift over time, especially as your robot"
@@ -52,11 +52,11 @@ msgstr ""
 "kurduğunda zamanla kayacaktır. Bununla birlikte, odometri genellikle özerk "
 "dönemde çok doğrudur."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:8
 msgid "Creating the odometry object"
 msgstr "Odometri nesnesini oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:9
 msgid ""
 "The ``SwerveDriveOdometry<int NumModules>`` class constructor requires one "
 "template argument (only C++), three mandatory arguments, and one optional "
@@ -68,11 +68,11 @@ msgstr ""
 "Şablon argümanı (yalnızca C++) swerve modüllerinin sayısını temsil eden bir "
 "tamsayıdır."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:11
 msgid "The mandatory arguments are:"
 msgstr "Zorunlu argümanlar şunlardır:"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:13
 msgid ""
 "The kinematics object that represents your swerve drive (as a "
 "``SwerveDriveKinematics`` instance)"
@@ -80,11 +80,11 @@ msgstr ""
 "Swerve sürüşünüzü temsil eden kinematik nesnesi (bir "
 "``SwerveDriveKinematics`` örneği olarak)"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:14
 msgid "The angle reported by your gyroscope (as a ``Rotation2d``)"
 msgstr "Jiroskopunuzun bildirdiği açı (bir ``Rotation2d`` olarak)"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:15
 msgid ""
 "The initial positions of the swerve modules (as an array of "
 "``SwerveModulePosition``). In Java, this must be constructed with each wheel"
@@ -100,7 +100,7 @@ msgstr ""
 "kullanılmalıdır. ``SwerveModulePosition`` nesnelerini verdiğiniz sıranın "
 "kinematik nesnesini oluşturduğunuz sırayla aynı olması önemlidir."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:17
 msgid ""
 "The fourth optional argument is the starting pose of your robot on the field"
 " (as a ``Pose2d``). By default, the robot will start at ``x = 0, y = 0, "
@@ -110,7 +110,7 @@ msgstr ""
 "``Pose2d`` olarak). Varsayılan olarak robot ``x = 0, y = 0, theta = 0`` "
 "konumunda başlar."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:19
 msgid ""
 "0 degrees / radians represents the robot angle when the robot is facing "
 "directly toward your opponent's alliance station. As your robot turns to the"
@@ -126,11 +126,11 @@ msgstr ""
 "hakkında daha fazla bilgi için bkz. :doc:`/docs/software/basic-"
 "programming/coordinate-system`."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:104
 msgid "Updating the robot pose"
 msgstr "Robot duruşunu güncelleme"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:105
 msgid ""
 "The ``update`` method of the odometry class updates the robot position on "
 "the field. The update method takes in the gyro angle of the robot, along "
@@ -143,7 +143,7 @@ msgstr ""
 "nesneleri dizisini alır. ``SwerveModulePosition`` nesnelerini verdiğiniz "
 "sıranın kinematik nesnesini oluşturduğunuz sırayla aynı olması önemlidir."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:107
 msgid ""
 "This ``update`` method must be called periodically, preferably in the "
 "``periodic()`` method of a :ref:`Subsystem "
@@ -155,11 +155,11 @@ msgstr ""
 "``periodic()`` yönteminde çağrılmalıdır. ``update`` yöntemi robotun "
 "güncellenmiş yeni pozunu döndürür."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:154
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:154
 msgid "Resetting the Robot Pose"
 msgstr "Robot Duruşunu Sıfırlama"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:155
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:155
 msgid ""
 "The robot pose can be reset via the ``resetPosition`` method. This method "
 "accepts three arguments: the current gyro angle, an array of the current "
@@ -170,7 +170,7 @@ msgstr ""
 " kabul eder: mevcut jiroskop açısı, mevcut modül konumlarının bir dizisi "
 "(yapıcıda ve update yönteminde olduğu gibi) ve sahaya göre yeni poz."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:157
 msgid ""
 "If at any time, you decide to reset your gyroscope or wheel encoders, the "
 "``resetPosition`` method MUST be called with the new gyro angle and wheel "
@@ -180,7 +180,27 @@ msgstr ""
 " karar verirseniz, ``resetPosition`` yöntemi yeni jiroskop açısı ve tekerlek"
 " enkoderi konumlarıyla MUTLAKA çağrılmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:159
+msgid ""
+"The implementation of ``getPosition() / GetPosition()`` above is left to the"
+" user. The idea is to get the module position (distance and angle) from each"
+" module. For a full example, see here: `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SwerveBot>`__"
+" / `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/swervebot>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/SwerveBot>`__"
+msgstr ""
+"Yukarıdaki ``getPosition() / GetPosition()`` uygulaması kullanıcıya "
+"bırakılmıştır. Fikir, her modülden modül konumunu (mesafe ve açı) almaktır. "
+"Tam bir örnek için buraya bakın: `C++ "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SwerveBot>`__"
+" / `Java "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/swervebot>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/SwerveBot>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-odometry.rst:161
 msgid ""
 "In addition, the ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) "
 "methods can be used to retrieve the current robot pose without an update."

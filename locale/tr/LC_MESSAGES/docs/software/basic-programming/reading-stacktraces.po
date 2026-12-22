@@ -7,17 +7,17 @@
 # Ece Yiğit, 2022
 # Emre Bora KAYNAR, 2022
 # Çağan Uslu, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:04+0000\n"
-"Last-Translator: Deniz Şentürk, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,15 +25,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:2
 msgid "Reading Stacktraces"
 msgstr "Stacktrace'leri Okumak"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:4
 msgid "``An unexpected error has occurred.``"
 msgstr "``An unexpected error has occurred.``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:6
 msgid ""
 "When your robot code hits an unexpected error, you will see this message "
 "show up in some console output (Driver Station or RioLog). You'll probably "
@@ -46,7 +46,7 @@ msgstr ""
 "edeceksiniz. Bu beklenmeyen hatalar unhandled exception - *beklenmeyen "
 "durum* olarak adlandırılır.  "
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:8
 msgid ""
 "When an unhandled exception occurs, it means that your code has one or more "
 "bugs which need to be fixed."
@@ -54,7 +54,7 @@ msgstr ""
 "Beklenmeyen bir durum meydana gelmesi, kodunuzda düzeltilmesi gereken bir ya"
 " da birden fazla bug - hatanın olduğu anlamına gelmektedir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:10
 msgid ""
 "This article will explore some of the tools and techniques involved in "
 "finding and fixing those bugs."
@@ -62,11 +62,23 @@ msgstr ""
 "Bu yazı, bu hataların bulunması ve düzeltilmesinde kullanılan birkaç araç ve"
 " tekniği inceleyecektir. "
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:12
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:12
+msgid ""
+"Update the stack traces to reflect updates from new versions and no "
+"robotInit"
+msgstr ""
+"Stack trace'leri yeni sürümlerdeki güncellemeleri ve robotInit'in "
+"kaldırılmasını yansıtacak şekilde güncelleyin"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
 msgid "What's a \"Stack Trace\"?"
 msgstr "\"Stack Trace\" Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:17
 msgid ""
 "The ``unexpected error has occurred`` message is a signal that a *stack "
 "trace* has been printed out."
@@ -74,7 +86,7 @@ msgstr ""
 "``unexpected error has occurred`` mesajı bir yığın izlemesi - *stack "
 "trace*'in çıktı alındığının bir belirtisidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:19
 msgid ""
 "In Java and C++, the :term:`call stack` data structure is used to store "
 "information about which function or method is currently being executed."
@@ -83,7 +95,7 @@ msgstr ""
 "fonksiyon veya metodun çalıştırıldığına dair bilgileri saklamak için "
 "kullanılmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:21
 msgid ""
 "A *stack trace* prints information about what was on this stack when the "
 "unhandled exception occurred. This points you to the lines of code which "
@@ -96,11 +108,11 @@ msgstr ""
 " kod satırlarına yönlendirir. Sizi her zaman sorununuzun tam *kök nedenini* "
 "göstermese de, aramaya başlamak için genellikle en iyi yerdir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
 msgid "What's an \"Unhandled Exception\"?"
 msgstr "\"Beklenmeyen Bir Durum\" Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
 msgid ""
 "An unrecoverable error is any condition which arises where the processor "
 "cannot continue executing code. It almost always implies that, even though "
@@ -112,7 +124,7 @@ msgstr ""
 "başlamasına rağmen, yürütmeye devam edilmesinin artık mantıklı olmadığı "
 "anlamına gelir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:28
 msgid ""
 "In almost all cases, the root cause of an unhandled exception is code that "
 "isn't correctly implemented. It almost never implies that any hardware has "
@@ -122,15 +134,15 @@ msgstr ""
 "uygulanmamış koddur. Neredeyse hiçbir zaman donanımın arızalandığı anlamına "
 "gelmez."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:31
 msgid "So How Do I Fix My Issue?"
 msgstr "Peki Bu Sorunumu Nasıl Çözerim?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
 msgid "Read the Stack Trace"
 msgstr "Stack Trace'i Okuyun"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:36
 msgid ""
 "To start, search above the ``unexpected error has occurred`` for the stack "
 "trace."
@@ -138,41 +150,41 @@ msgstr ""
 "Başlangıçta stack trace için ``unexpected error has occurred`` belirtisinin "
 "yukarısını arayın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:43
 msgid "In Java, it should look something like this:"
 msgstr "Java dilinde şu şekilde görünür:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:55
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:103
 msgid "There's a few important things to pick out of here:"
 msgstr "Buradan çıkarılması gereken birkaç önemli nokta var:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:57
 msgid "There was an ``Error``"
 msgstr "Bir ``Error`` vardı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:59
 msgid "The error was due to an ``Unhandled exception``"
 msgstr "Bu hata ``Unhandled exception``'dan kaynaklanır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
 msgid "The exception was a ``java.lang.NullPointerException``"
 msgstr "Oluşan istisna ``java.lang.NullPointerException`` türündeydi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:63
 msgid "The error happened while running line ``24`` inside of ``Robot.java``"
 msgstr "Hata, ``Robot.java`` içindeki ``24``. satır çalıştırılırken oluştu"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:64
 msgid ""
 "``robotInit`` was the name of the method executing when the error happened."
 msgstr "``robotInit``, hata oluştuğunda yürütülen yöntemin adıydı."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:66
 msgid ""
 "``robotInit`` is a function in the ``frc.robot.Robot`` package (AKA, your "
 "team's code)"
@@ -180,7 +192,7 @@ msgstr ""
 "``robotInit``, ``frc.robot.Robot`` paketindeki bir fonksiyondur (yani "
 "takımınızın kodu)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:68
 msgid ""
 "``robotInit`` was called from a number of functions from the "
 "``edu.wpi.first.wpilibj`` package (AKA, the WPILib libraries)"
@@ -188,7 +200,7 @@ msgstr ""
 "``robotInit``, ``edu.wpi.first.wpilibj`` paketindeki (yani WPILib "
 "kütüphanelerindeki) bir dizi fonksiyon tarafından çağrılmıştır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:70
 msgid ""
 "The list of indented lines starting with the word ``at`` represent the state"
 " of the *stack* at the time the error happened. Each line represents one "
@@ -198,7 +210,7 @@ msgstr ""
 "*yığının* (stack) durumunu gösterir. Her satır, hemen altındaki metot "
 "*tarafından çağrılmış* bir metodu temsil eder."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:72
 msgid ""
 "For example, If the error happened deep inside your codebase, you might see "
 "more entries on the stack:"
@@ -206,7 +218,7 @@ msgstr ""
 "Örnek olarak, eğer hata kod tabanınızın derinlerinde gerçekleştiyse kod "
 "yığınında daha fazla girdi görebilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:87
 msgid ""
 "In this case: ``robotInit`` called ``fooInit``, which in turn called "
 "``barInit``, which in turn called ``buggyMethod``. Then, during the "
@@ -216,11 +228,11 @@ msgstr ""
 "``buggyMethod``'u çağırdı. Ardından ``buggyMethod`` yürütülürken "
 "``NullPointerException`` oluştu."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:91
 msgid ""
 "Java will usually produce stack traces automatically when programs run into "
 "issues. C++ will require more digging to extract the same info. Usually, a "
@@ -232,45 +244,45 @@ msgstr ""
 "gerektirir. Genellikle çalışan robot programına tek adımlı bir hata "
 "ayıklayıcı (debugger) bağlanması gerekir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:93
 msgid "Stack traces can be found in the debugger tab of VS Code:"
 msgstr ""
 "Stack trace'ler VS Code'un hata ayıklayıcı (debugger) sekmesinde "
 "bulunabilir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:95
 msgid "VS Code Stack Trace location"
 msgstr "VS Code'da Stack Trace konumu"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:98
 msgid "Stack traces in C++ will generally look similar to this:"
 msgstr "C++'ta stack trace'ler genellikle şuna benzer:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:100
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:240
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:240
 msgid "Stack Trace associated with a null-related error"
 msgstr "Null ile ilgili bir hatayla ilişkili stack trace"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:106
 msgid "The code execution is currently paused."
 msgstr "Kodun yürütülmesi şu anda duraklatılmış durumda."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:108
 msgid "The reason it paused was one thread having an ``exception``"
 msgstr ""
 "Durmasının nedeni, bir iş parçacığında (thread) ``exception`` (istisna) "
 "oluşmasıdır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:110
 msgid "The error happened while running line ``20`` inside of ``Robot.cpp``"
 msgstr "Hata, ``Robot.cpp`` içindeki ``20``. satır çalıştırılırken oluştu"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:111
 msgid ""
 "``RobotInit`` was the name of the method executing when the error happened."
 msgstr "Hata oluştuğunda çalışan metodun adı ``RobotInit`` idi."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:113
 msgid ""
 "``RobotInit`` is a function in the ``Robot::`` namespace (AKA, your team's "
 "code)"
@@ -278,7 +290,7 @@ msgstr ""
 "``RobotInit``, ``Robot::`` ad alanındaki bir fonksiyondur (yani takımınızın "
 "kodu)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:115
 msgid ""
 "``RobotInit`` was called from a number of functions from the ``wpi::`` "
 "namespace (AKA, the WPILib libraries)"
@@ -286,7 +298,7 @@ msgstr ""
 "``RobotInit``, ``wpi::`` ad alanındaki (yani WPILib kütüphanelerindeki) "
 "birkaç fonksiyondan çağrılmıştır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:118
 msgid ""
 "This \"call stack\" window represents the state of the *stack* at the time "
 "the error happened. Each line represents one method, which was *called by* "
@@ -296,7 +308,7 @@ msgstr ""
 "gösterir. Her satır, hemen altındaki metot *tarafından çağrılmış* bir metodu"
 " temsil eder."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:120
 msgid ""
 "The examples in this page assume you are running code examples in "
 "simulation, with the debugger connected and watching for unexpected errors. "
@@ -306,11 +318,11 @@ msgstr ""
 "bağlıyken ve beklenmedik hataları izlerken çalıştırdığınızı varsayar. Gerçek"
 " bir robotta çalışırken de benzer teknikler uygulanabilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:124
 msgid "Perform Code Analysis"
 msgstr "Kod Analizi Yapın"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:126
 msgid ""
 "Once you've found the stack trace, and found the lines of code which are "
 "triggering the unhandled exception, you can start the process of determining"
@@ -319,7 +331,7 @@ msgstr ""
 "Stack trace'i ve işlenmeyen istisnayı tetikleyen kod satırlarını bulduktan "
 "sonra temel nedeni belirleme sürecine başlayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:128
 msgid ""
 "Often, just looking in (or near) the problematic location in code will be "
 "fruitful. You may notice things you forgot, or lines which don't match an "
@@ -329,7 +341,7 @@ msgstr ""
 "Unuttuğunuz şeyleri veya referans aldığınız örnekle eşleşmeyen satırları "
 "fark edebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:130
 msgid ""
 "Developers who have lots of experience working with code will often have "
 "more luck looking at code than newer folks. That's ok, don't be discouraged!"
@@ -339,23 +351,23 @@ msgstr ""
 "bulmakta genellikle yeni başlayanlardan daha başarılıdır. Bu normaldir, "
 "cesaretiniz kırılmasın! Deneyim zamanla gelir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:132
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:132
 msgid "A key strategy for analyzing code is to ask the following questions:"
 msgstr ""
 "Kod analizi konusunda kilit bir strateji aşağıdaki soruları sormaktır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:134
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:134
 msgid ""
 "When was the last time the code \"worked\" (I.e., didn't have this "
 "particular error)?"
 msgstr "Kod en son ne zaman \"çalıştı\" (yani bu hatayı vermedi)?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:135
 msgid ""
 "What has changed in the code between the last working version, and now?"
 msgstr "Kodun en son çalışan haliyle şimdiki hali arasında ne değişti?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:137
 msgid ""
 "Frequent testing and careful code changes help make this particular strategy"
 " more effective."
@@ -363,11 +375,11 @@ msgstr ""
 "Sık sık yapılan testler ve koda yapılan dikkatli değişimler bu stratejiyi "
 "daha etkili kılmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:140
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:140
 msgid "Run the Single Step Debugger"
 msgstr "Tek Adımlı Hata Ayıklayıcıyı Çalıştırın"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:142
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:142
 msgid ""
 "Sometimes, just looking at code isn't enough to spot the issue. The "
 ":ref:`single-step debugger <docs/software/vscode-overview/debugging-robot-"
@@ -380,11 +392,11 @@ msgstr ""
 "program:Debugging a Robot Program>` harika bir seçenektir; işlenmeyen "
 "istisnaya yol açan olaylar dizisini incelemenizi sağlar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:145
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:145
 msgid "Search for More Information"
 msgstr "Daha Fazla Bilgi Arayın"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:147
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:147
 msgid ""
 "`Google <https://www.google.com/>`__ is a phenomenal resource for "
 "understanding the root cause of errors. Searches involving the programming "
@@ -397,11 +409,11 @@ msgstr ""
 "aramalar, hatanın ne anlama geldiği, nasıl ortaya çıktığı ve olası çözümler "
 "hakkında genellikle iyi açıklamalar sunar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:150
 msgid "Seeking Outside Help"
 msgstr "Dış Yardım Arama"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:152
 msgid ""
 "If all else fails, you can seek out advice and help from others (both in-"
 "person and online). When working with folks who aren't familiar with your "
@@ -411,7 +423,7 @@ msgstr ""
 "ve yardım isteyebilirsiniz. Kod tabanınızı bilmeyen kişilerle çalışırken "
 "aşağıdaki bilgileri vermek çok önemlidir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:154
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:154
 msgid ""
 "Access to your source code, (EX: :ref:`on github.com <docs/software/basic-"
 "programming/git-getting-started:Git Version Control Introduction>`)"
@@ -419,24 +431,24 @@ msgstr ""
 "Kaynak kodunuza erişim (ör. :ref:`github.com üzerinde <docs/software/basic-"
 "programming/git-getting-started:Git Version Control Introduction>`)"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:155
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:155
 msgid "The **full text** of the error, including the full stack trace."
 msgstr "Tam stack trace dahil hatanın **tam metni**."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:158
 msgid "Common Examples & Patterns"
 msgstr "Yaygın Örnekler ve Kalıplar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:160
 msgid ""
 "There are a number of common issues which result in runtime exceptions."
 msgstr "Çalışma zamanı istisnalarına yol açan bir dizi yaygın sorun vardır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:163
 msgid "Null Pointers and References"
 msgstr "Null İşaretçiler ve Referanslar"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:165
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:165
 msgid ""
 "Both C++ and Java have the concept of \"null\" - they use it to indicate "
 "something which has not yet been initialized, and does not refer to anything"
@@ -445,25 +457,25 @@ msgstr ""
 "Hem C++ hem de Java'da \"null\" kavramı vardır; henüz başlatılmamış ve "
 "anlamlı hiçbir şeye başvurmayan bir şeyi belirtmek için kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:167
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:167
 msgid "Manipulating a \"null\" reference will produce a runtime error."
 msgstr ""
 "\"null\" bir referans üzerinde işlem yapmak bir çalışma zamanı hatası "
 "üretir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:169
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:288
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:416
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:169
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:288
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:416
 msgid "For example, consider the following code:"
 msgstr "Örneğin aşağıdaki kodu ele alalım:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:198
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:320
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:448
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:320
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:448
 msgid "When run, you'll see output that looks like this:"
 msgstr "Çalıştırdığınızda çıktının şöyle göründüğünü göreceksiniz:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:220
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:220
 msgid ""
 "Reading the stack trace, you can see that the issue happened inside of the "
 "``robotInit()`` function, on line 23, and the exception involved \"Null "
@@ -473,7 +485,7 @@ msgstr ""
 "satırda oluştuğunu ve istisnanın \"Null Pointer\" ile ilgili olduğunu "
 "görebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:222
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:222
 msgid ""
 "By going to line 23, you can see there is only one thing which could be null"
 " - ``armMotorCtrl``. Looking further up, you can see that the "
@@ -483,7 +495,7 @@ msgstr ""
 "görebilirsiniz. Biraz yukarı bakınca ``armMotorCtrl`` nesnesinin "
 "bildirildiğini ancak hiç örneğinin oluşturulmadığını görürsünüz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:224
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:224
 msgid ""
 "Alternatively, you can step through lines of code with the single step "
 "debugger, and stop when you hit line 23. Inspecting the ``armMotorCtrl`` "
@@ -493,8 +505,8 @@ msgstr ""
 "ilerleyip 23. satırda durabilirsiniz. O noktada ``armMotorCtrl`` nesnesini "
 "incelediğinizde null olduğunu görürsünüz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:236
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:355
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:236
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:355
 msgid ""
 "In Simulation, this will show up in a debugger window that points to line 20"
 " in the above buggy code."
@@ -502,15 +514,15 @@ msgstr ""
 "Simülasyonda bu, yukarıdaki hatalı kodda 20. satırı gösteren bir hata "
 "ayıklayıcı penceresi olarak görünür."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:238
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:357
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:238
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:357
 msgid ""
 "You can view the full stack trace by clicking the debugger tab in VS Code:"
 msgstr ""
 "VS Code'da hata ayıklayıcı (debugger) sekmesine tıklayarak tam stack trace'i"
 " görüntüleyebilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:243
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:243
 msgid ""
 "The error is specific - our member variable ``motorRef`` was declared, but "
 "never assigned a value. Therefore, when we attempt to use it to call a "
@@ -520,15 +532,15 @@ msgstr ""
 "değere atanmamıştır. Bu nedenle, ``->`` operatörünü kullanarak bir yöntem "
 "çağırmak üzere bunu kullanmaya çalıştığımızda, özel durum oluşmaktadır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:245
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:245
 msgid "The exception states its type was ``nullptr``."
 msgstr "İstisna bunun türünün ``nullptr`` olduğunu ifade eder."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:248
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:248
 msgid "Fixing Null Object Issues"
 msgstr "Boş Nesne Sorunlarının Düzeltilmesi"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:250
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:250
 msgid ""
 "Generally, you will want to ensure each reference has been initialized "
 "before using it. In this case, there is a missing line of code to "
@@ -540,16 +552,16 @@ msgstr ""
 "çağrılmadan önce ``armMotorCtrl`` nesnesini oluşturacak bir kod satırı "
 "eksiktir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:252
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:375
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:252
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:375
 msgid "A functional implementation could look like this:"
 msgstr "İşlevsel bir uygulama şöyle görünecektir:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:284
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:284
 msgid "Divide by Zero"
 msgstr "Sıfıra Bölme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:286
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:286
 msgid ""
 "It is not generally possible to divide an integer by zero, and expect "
 "reasonable results. Most processors (including the roboRIO) will raise an "
@@ -559,7 +571,7 @@ msgstr ""
 "değildir. Çoğu işlemci (roboRIO dahil) bir Unhandled Exception (işlenmeyen "
 "istisna) oluşturur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:342
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:342
 msgid ""
 "Looking at the stack trace, we can see a ``java.lang.ArithmeticException: / "
 "by zero`` exception has occurred on line 24. If you look at the two "
@@ -576,7 +588,7 @@ msgstr ""
 "sıfır değerli değişken bir bölme işleminin paydasında kullanılıyor. Bu "
 "yüzden sıfıra bölme hatası oluşur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:344
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:344
 msgid ""
 "Alternatively, by running the single-step debugger and stopping on line 24, "
 "you could inspect the value of all variables to discover "
@@ -586,11 +598,11 @@ msgstr ""
 "durarak tüm değişkenlerin değerlerini inceleyebilir ve "
 "``shoulderToElbow_in`` değişkeninin değerinin ``0`` olduğunu görebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:359
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:359
 msgid "Stack Trace associated with a divide by zero error"
 msgstr "Sıfıra bölme hatasıyla ilişkili stack trace"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:362
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:362
 msgid ""
 "Looking at the message, we see the error is described as ``Integer division "
 "by zero``. If you look at the two variables which are used on the right-hand"
@@ -606,7 +618,7 @@ msgstr ""
 "sıfır değerli değişken bir bölme işleminin paydasında kullanılıyor. Bu "
 "yüzden sıfıra bölme hatası oluşur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:364
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:364
 msgid ""
 "Note that the error messages might look slightly different on the roboRIO, "
 "or on an operating system other than Windows."
@@ -614,11 +626,11 @@ msgstr ""
 "Hata mesajlarının roboRIO'da veya Windows dışındaki bir işletim sisteminde "
 "biraz farklı görünebileceğini unutmayın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:369
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:369
 msgid "Fixing Divide By Zero Issues"
 msgstr "Sıfıra Bölme Sorunlarını Düzeltme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:371
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:371
 msgid ""
 "Divide By Zero issues can be fixed in a number of ways. It's important to "
 "start by thinking about what a zero in the denominator of your calculation "
@@ -628,11 +640,11 @@ msgstr ""
 "hesaplamanızın paydasındaki sıfırın *ne anlama geldiğini* düşünerek başlamak"
 " önemlidir. Bu makul bir durum mu? Gördüğünüz bu özel durumda neden oldu?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:373
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:373
 msgid "Sometimes, you just need to use a different number other than 0."
 msgstr "Bazen tek ihtiyacınız olan 0’dan farklı bir sayı kullanmaktır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:406
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:406
 msgid ""
 "Alternatively, if zero *is* a valid value, adding ``if/else`` statements "
 "around the calculation can help you define alternate behavior to avoid "
@@ -642,7 +654,7 @@ msgstr ""
 "``if/else`` ifadeleri ekleyerek işlemcinin sıfıra bölme yapmasını önleyecek "
 "alternatif bir davranış tanımlayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:408
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:408
 msgid ""
 "Finally, changing variable types to be ``float`` or ``double`` can help you "
 "get around the issue - floating-point numbers have special values like "
@@ -656,11 +668,11 @@ msgstr ""
 "Ancak bu hesaplamanın değerini kullanan kodda bu durumu yine de ele almanız "
 "gerekebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:412
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:412
 msgid "HAL Resource Already Allocated"
 msgstr "HAL Kaynağı Zaten Ayrılmış"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:414
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:414
 msgid ""
 "A very common FRC-specific error occurs when the code attempts to put two "
 "hardware-related entities on the same HAL resource (usually, roboRIO IO "
@@ -670,7 +682,7 @@ msgstr ""
 "kaynağına (genellikle bir roboRIO IO pinine) yerleştirmeye çalışmasıyla "
 "ortaya çıkar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:482
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:482
 msgid ""
 "This stack trace shows that a ``edu.wpi.first.hal.util.AllocationException``"
 " has occurred. It also gives the helpful message: ``PWM or DIO 0 previously "
@@ -680,7 +692,7 @@ msgstr ""
 "oluştuğunu gösterir. Ayrıca yardımcı bir mesaj da verir: ``PWM or DIO 0 "
 "previously allocated.``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:484
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:484
 msgid ""
 "Looking at our stack trace, we see two stack traces. The first stack trace "
 "shows that the first allocation occurred in ``Robot.java:25``. The second "
@@ -696,7 +708,7 @@ msgstr ""
 "robot kodunda WPILib'i çağıran son satıra bir referans bulabilirsiniz: "
 "``Robot.java:25``."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:486
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:486
 msgid ""
 "Taking a peek at the code, we see line 24 is where the first motor "
 "controller is declared and line 25 is where the second motor controller is "
@@ -713,7 +725,7 @@ msgstr ""
 "gerçekleştirilemeyecek bir donanım yapılandırması konusunda uyarmak için "
 "kasıtlı olarak özel bir hata mesajı ve istisna üretir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:491
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:491
 msgid ""
 "In C++, you won't specifically see a stacktrace from this issue. Instead, "
 "you'll get messages which look like the following:"
@@ -721,7 +733,7 @@ msgstr ""
 "C++'ta bu sorun için özel olarak bir stack trace görmezsiniz. Bunun yerine "
 "aşağıdakine benzer mesajlar alırsınız:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:529
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:529
 msgid ""
 "The key thing to notice here is the string, ``PWM or DIO 0 previously "
 "allocated.``. That string is your primary clue that something in code has "
@@ -731,7 +743,7 @@ msgstr ""
 "allocated.`` dizesidir. Bu dize, koddaki bir şeyin pin 0'ı hatalı şekilde "
 "\"iki kez\" kullandığına dair temel ipucunuzdur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:531
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:531
 msgid ""
 "The message example above was generated on a roboRIO. If you are running in "
 "simulation, it might look different."
@@ -739,11 +751,11 @@ msgstr ""
 "Yukarıdaki örnek mesaj bir roboRIO üzerinde üretildi. Eğer bir simülasyon "
 "çalıştırıyorsanız, bu daha farklı görünebilir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:535
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:535
 msgid "Fixing HAL Resource Already Allocated Issues"
 msgstr "HAL Kaynağı Zaten Ayrılmış Sorunlarını Düzeltme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:537
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:537
 msgid ""
 "``HAL: Resource already allocated`` are some of the most straightforward "
 "errors to fix. Just spend a bit of time looking at the electrical wiring on "
@@ -753,7 +765,7 @@ msgstr ""
 "hatalardandır. Robottaki elektrik kablolamasına biraz zaman ayırıp bakın ve "
 "bunu koddakiyle karşılaştırın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:539
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:539
 msgid ""
 "In the example, the left motor controllers are plugged into :term:`PWM` "
 "ports ``0`` and ``1``. Therefore, corrected code would look like this:"
@@ -761,7 +773,7 @@ msgstr ""
 "Örnekte sol motor sürücüleri :term:`PWM` portlarından ``0`` ve ``1``'e "
 "bağlanmıştır. Bu yüzden doğru kod aşağıdaki gibi olacaktır:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:570
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:570
 msgid ""
 "Another way this error can manifest for teams using the Command framework is"
 " if a Subsystem is instantiated twice, which causes the hardware in the "
@@ -771,11 +783,11 @@ msgstr ""
 "başka durum, bir alt sistemin iki kez örneklenmesidir; bu da alt sistemdeki "
 "donanımın iki kez örneklenmesine neden olur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:573
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:573
 msgid "gradlew is not recognized..."
 msgstr "gradlew tanınmıyor..."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:575
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:575
 msgid ""
 "``gradlew is not recognized as an internal or external command`` is a common"
 " error that can occur when the project or directory that you are currently "
@@ -787,13 +799,13 @@ msgstr ""
 "``gradlew`` dosyası içermediğinde ortaya çıkabilen yaygın bir hatadır. "
 "Genellikle yanlış dizini açtığınızda oluşur."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:577
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:577
 msgid ""
 "Image containing that the left-hand VS Code sidebar does not contain gradlew"
 msgstr ""
 "Soldaki VS Code kenar çubuğunda gradlew bulunmadığını gösteren görüntü"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:580
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:580
 msgid ""
 "In the above screenshot, you can see that the left-hand sidebar does not "
 "contain many files. At a minimum, VS Code needs a couple of files to "
@@ -803,19 +815,19 @@ msgstr ""
 "olmadığını görebilirsiniz. VS Code'un projenizi düzgün şekilde derleyip "
 "yükleyebilmesi için en azından birkaç dosyaya ihtiyacı vardır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:582
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:582
 msgid "``gradlew``"
 msgstr "``gradlew``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:583
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:583
 msgid "``build.gradle``"
 msgstr "``build.gradle``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:584
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:584
 msgid "``gradlew.bat``"
 msgstr "``gradlew.bat``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:586
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:586
 msgid ""
 "If you do not see any one of the above files in your project directory, then"
 " you have two possible causes."
@@ -823,19 +835,19 @@ msgstr ""
 "Proje dizininizde yukarıdaki dosyalardan herhangi biri yoksa iki olası neden"
 " vardır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:588
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:588
 msgid "A corrupt or bad project."
 msgstr "Bozuk ya da hatalı bir proje."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:589
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:589
 msgid "You are in the wrong directory."
 msgstr "Yanlış dizindesiniz."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:592
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:592
 msgid "Fixing gradlew is not recognized..."
 msgstr "gradlew tanınmıyor... hatasını düzeltme"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:594
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:594
 msgid ""
 "``gradlew is not recognized...`` is a fairly easy problem to fix. First "
 "identify the problem source:"
@@ -843,7 +855,7 @@ msgstr ""
 "``gradlew is not recognized...`` düzeltilmesi oldukça kolay bir sorundur. "
 "Önce sorunun kaynağını belirleyin:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:596
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:596
 msgid ""
 "**Are you in the wrong directory?** - Verify that the project directory is "
 "the correct directory and open this."
@@ -851,7 +863,7 @@ msgstr ""
 "**Yanlış dizinde misiniz?** - Proje dizininin doğru dizin olduğunu "
 "doğrulayın ve onu açın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:599
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:599
 msgid ""
 "**Is your project missing essential files?** - This issue is more complex to"
 " solve. The recommended solution is to :ref:`recreate your project "

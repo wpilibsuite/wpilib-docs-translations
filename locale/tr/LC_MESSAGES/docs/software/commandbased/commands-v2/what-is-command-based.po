@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:01+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:2
 msgid "What Is \"Command-Based\" Programming?"
 msgstr "\"Komut Tabanlı\" Programlama Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:4
 msgid ""
 "WPILib supports a robot programming methodology called \"command-based\" "
 "programming. In general, \"command-based\" can refer to both the general "
@@ -38,7 +38,7 @@ msgstr ""
 "genel programlama paradigmasını hem de onu kolaylaştırmak için sunulan "
 "WPILib kütüphane kaynaklarını ifade edebilir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:6
 msgid ""
 "\"Command-based\" programming is one possible :term:`design pattern` for "
 "robot software. It is not the only way to write a robot program, but it is a"
@@ -51,7 +51,7 @@ msgstr ""
 "temiz, genişletilebilir ve (birkaç püf noktasıyla) yıldan yıla kolayca "
 "yeniden kullanılabilir olur."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:8
 msgid ""
 "The command-based paradigm is also an example of :term:`declarative "
 "programming`. The command-based library allows users to define desired robot"
@@ -69,7 +69,7 @@ msgstr ""
 ":ref:`lambda <docs/software/commandbased/commands-v2/index:Lambda "
 "Expressions (Java)>` kullanımına dikkat edin):"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:27
 msgid ""
 "In contrast, without using command-based, the user would need to check the "
 "button state every iteration, and perform the appropriate action based on "
@@ -79,15 +79,15 @@ msgstr ""
 "düğme durumunu kontrol etmesi ve düğmenin durumuna göre uygun eylemi yapması"
 " gerekirdi."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:66
 msgid "Subsystems and Commands"
 msgstr "Alt Sistemler ve Komutlar"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:68
 msgid "image of subsystems and commands"
 msgstr "alt sistemler ve komutlar görseli"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:71
 msgid ""
 "The command-based pattern is based around two core abstractions: "
 "**commands**, and **subsystems.**"
@@ -95,7 +95,7 @@ msgstr ""
 "Komut tabanlı model iki temel soyutlamaya dayanır: **komutlar (commands)** "
 "ve **alt sistemler (subsystems).**"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:73
 msgid ""
 "**Commands** represent actions the robot can take. Commands run when "
 "scheduled, until they are interrupted or their end condition is met. "
@@ -111,7 +111,7 @@ msgstr ""
 "birleştirilebilir. Daha fazla bilgi için bkz. "
 ":ref:`docs/software/commandbased/commands-v2/commands:Commands`."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:75
 msgid ""
 "**Subsystems** represent independently-controlled collections of robot "
 "hardware (such as motor controllers, sensors, pneumatic actuators, etc.) "
@@ -132,15 +132,39 @@ msgstr ""
 " değiştirmeden bir alt sistemin donanımının iç ayrıntılarında değişiklik "
 "yapılmasına olanak tanır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:78
 msgid "How Commands Are Run"
 msgstr "Komutlar Nasıl Çalıştırılır?"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:80
 msgid "For a more detailed explanation, see :doc:`command-scheduler`."
 msgstr "Daha ayrıntılı açıklama için :doc:`command-scheduler` bölümüne bakın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:82
+msgid ""
+"Commands are run by the ``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__,"
+" :external:py:class:`Python <commands2.CommandScheduler>`) singleton, which "
+"polls triggers (such as buttons) for commands to schedule, preventing "
+"resource conflicts, and executing scheduled commands. The scheduler's "
+"``run()`` method must be called; it is generally recommended to call it from"
+" the ``robotPeriodic()`` method of the ``Robot`` class, which is run at a "
+"default frequency of 50Hz (once every 20ms)."
+msgstr ""
+"Komutlar, zamanlanacak komutlar için tetikleyicileri (ör. düğmeleri) "
+"yoklayan, kaynak çakışmalarını önleyen ve zamanlanmış komutları yürüten "
+"tekil (singleton) ``CommandScheduler`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/CommandScheduler.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_scheduler.html>`__,"
+" :external:py:class:`Python <commands2.CommandScheduler>`) tarafından "
+"çalıştırılır. Zamanlayıcının ``run()`` yöntemi çağrılmalıdır; genellikle "
+"varsayılan olarak 50 Hz frekansında (her 20 ms'de bir) çalışan ``Robot`` "
+"sınıfının ``robotPeriodic()`` yönteminden çağrılması önerilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:84
 msgid ""
 "Multiple commands can run concurrently, as long as they do not require the "
 "same resources on the robot. Resource management is handled on a per-"
@@ -157,11 +181,11 @@ msgstr ""
 "Bu, örneğin kullanıcıların aynı motor sürücüsünü farklı çıkış değerlerine "
 "ayarlamaya çalışan iki farklı kod parçasıyla karşılaşmamasını sağlar."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:87
 msgid "Command Compositions"
 msgstr "Komut Kompozisyonları"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/what-is-command-based.rst:89
 msgid ""
 "It is often desirable to build complex commands from simple pieces. This is "
 "achievable by creating a :term:`composition` of commands. The command-based "

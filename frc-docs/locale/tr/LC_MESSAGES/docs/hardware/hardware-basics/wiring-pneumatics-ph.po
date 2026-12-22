@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2023-04-30 04:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,6 +26,21 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:2
 msgid "Wiring Pneumatics - REV Pneumatic Hub"
 msgstr "Pnömatik Kablolama - REV Pneumatic Hub"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:4
+msgid ""
+"This page describes wiring pneumatics with the REV Pneumatic Hub (`PH "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PH>`__). For instructions on wiring pneumatics with the CTRE Pneumatic "
+"Control Module (`PCM <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-PCM>`__) see :doc:`this page <wiring-pneumatics-pcm>`."
+msgstr ""
+"Bu sayfa REV Pneumatic Hub (`PH "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PH>`__) ile pnömatik kablolamayı anlatır. CTRE Pneumatic Control Module "
+"(`PCM <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-PCM>`__) ile pnömatik kablolamaya ilişkin talimatlar için"
+" :doc:`this page <wiring-pneumatics-pcm>` bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:6
 msgid ""
@@ -54,6 +69,20 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:17
 msgid "Wiring Overview"
 msgstr "Kablolamaya Genel Bakış"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:19
+msgid ""
+"A single PH will support most pneumatics applications, providing an output "
+"for the compressor, input for a pressure switch, and outputs for up to 16 "
+"solenoid channels (12V or 24V selectable). The module is connected to the "
+"roboRIO over the `CAN <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-CAN>`__ bus and powered via 12V from the PDP/PDH."
+msgstr ""
+"Tek bir PH, kompresör için bir çıkış, bir basınç anahtarı için bir giriş ve "
+"16'ya kadar solenoid kanalı (12V veya 24V seçilebilir) için çıkışlar "
+"sağlayarak çoğu pnömatik uygulamayı destekler. Modül roboRIO'ya `CAN "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"CAN>`__ veri yolu üzerinden bağlanır ve PDP/PDH'den 12V ile beslenir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/wiring-pneumatics-ph.rst:21
 msgid ""

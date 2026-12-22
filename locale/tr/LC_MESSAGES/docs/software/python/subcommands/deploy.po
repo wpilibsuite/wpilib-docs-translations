@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2024-01-08 16:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,6 +24,14 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:2
 msgid "Deploy Python program to roboRIO"
 msgstr "Python Programını roboRIO'ya Yükleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:4
+msgid ""
+"Before deploying the code to your robot, you must start by installing "
+"RobotPy on your computer"
+msgstr ""
+"Kodu robotunuza yüklemeden önce RobotPy'yi bilgisayarınıza kurarak "
+"başlamanız gerekir"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:6
 msgid ""
@@ -72,6 +80,16 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:39
 msgid "Copy the entire robot project directory to the roboRIO and execute it"
 msgstr "Tüm robot proje dizinini roboRIO'ya kopyalar ve çalıştırır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:41
+msgid ""
+"Avoid powering off the robot while deploying robot code. Interrupting the "
+"deployment process can corrupt the Systemcore filesystem and prevent your "
+"code from working until the Systemcore is re-imaged."
+msgstr ""
+"Robot kodunu yüklerken robotu kapatmaktan kaçının. Yükleme işlemini kesmek "
+"Systemcore dosya sistemini bozabilir ve Systemcore'a yeniden imaj yüklenene "
+"kadar kodunuzun çalışmasını engelleyebilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:43
 msgid ""

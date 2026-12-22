@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-22 16:03+0000\n"
 "PO-Revision-Date: 2020-11-20 04:22+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -50,6 +50,18 @@ msgstr ""
 msgid "Prerequisites"
 msgstr "Gereksinimler"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:13
+msgid ""
+"The recommended setup requires: 2 VH-109 radios, 1 VH-117 `PoE "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PoE>`__ Wall Adapter, and 1 Radio Heatsink.  Available `here "
+"<https://wcproducts.com/products/frc-radio>`__."
+msgstr ""
+"Önerilen kurulum şunları gerektirir: 2 adet VH-109 telsizi, 1 adet VH-117 "
+"`PoE <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-PoE>`__ duvar adaptörü ve 1 adet telsiz soğutucusu. "
+"`Buradan <https://wcproducts.com/products/frc-radio>`__ temin edilebilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:15
 msgid ""
 "Please see the :ref:`docs/zero-to-robot/step-3/radio-programming:Alternative"
@@ -79,6 +91,16 @@ msgid ""
 msgstr ""
 "Telsizi bir Ethernet kablosuyla :guilabel:`DS` portundan doğrudan "
 "bilgisayarınıza bağlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:26
+msgid ""
+"Ensure the radio has power either through the Weidmuller connectors or `PoE "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PoE>`__."
+msgstr ""
+"Telsizin Weidmuller konnektörleri veya `PoE "
+"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
+"PoE>`__ üzerinden güç aldığından emin olun."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:28
 msgid ""
@@ -414,6 +436,14 @@ msgstr ""
 msgid "Range and accessibility may be limited compared to the 6GHz band."
 msgstr "Menzil ve erişilebilirlik 6 GHz bandına göre sınırlı olabilir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:132
+msgid ""
+"No VH-117 `PoE <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-PoE>`__ Wall Adapter"
+msgstr ""
+"VH-117 `PoE <https://docs.wpilib.org/en/stable/docs/software/frc-"
+"glossary.html#term-PoE>`__ Duvar Adaptörü yok"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:134
 msgid ""
 "You can power the access point radio with a 12V wall plug connecting wires "
@@ -464,6 +494,27 @@ msgstr ""
 "hosting.net/miscellaneous/network-assistant-tool>`__ aracını indirip "
 "kullanın. Nasıl kullanılacağı için indirme bağlantısının altındaki "
 "talimatlara bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:151
+msgid ""
+"Disable `firewalls "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/windows-firewall-configuration.html>`__."
+msgstr ""
+"`Güvenlik duvarlarını "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/windows-firewall-configuration.html>`__ devre dışı bırakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:153
+msgid ""
+"Ensure an `mDNS responder "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/networking-basics.html#mdns-providers>`__ is installed."
+msgstr ""
+"Bir `mDNS yanıtlayıcısının "
+"<https://docs.wpilib.org/en/stable/docs/networking/networking-"
+"introduction/networking-basics.html#mdns-providers>`__ kurulu olduğundan "
+"emin olun."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:155
 msgid ""

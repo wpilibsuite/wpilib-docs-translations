@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -134,6 +134,17 @@ msgstr ""
 msgid "Connecting a simple switch to a DIO port"
 msgstr "Basit bir anahtarı bir DIO bağlantı noktasına bağlama"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:29
+msgid ""
+"The simplest device that can be connected to a DIO port is a switch (such as"
+" a limit switch).  When a switch is connected correctly to a DIO port, the "
+"port will read \"low\" when the circuit is open, and \"high\" when the "
+"circuit is closed."
+msgstr ""
+"Bir DIO portuna bağlanabilecek en basit cihaz bir anahtardır (örneğin bir "
+"limit switch). Bir anahtar DIO portuna doğru bağlandığında, devre açıkken "
+"port \"düşük\", devre kapalıyken \"yüksek\" okur."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:31
 msgid ""
 "A simple switch does not need to be powered, and thus only has two wires.  "
@@ -212,6 +223,18 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:51
 msgid "Connecting a sensor that uses multiple DIO ports"
 msgstr "Birden çok DIO bağlantı noktası kullanan bir sensörü bağlama"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:53
+msgid ""
+"Some sensors (such as quadrature encoders) may need to connect to multiple "
+"DIO ports in order to function.  In general, these sensors will only ever "
+"require a single power and a single ground pin - only the signal pin of the "
+"additional port(s) will be needed."
+msgstr ""
+"Bazı sensörlerin (örneğin quadrature enkoderler) çalışması için birden çok "
+"DIO portuna bağlanması gerekebilir. Genel olarak bu sensörler yalnızca tek "
+"bir güç ve tek bir toprak pini gerektirir; ek port(lar)ın yalnızca sinyal "
+"pini kullanılır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:55
 msgid ""

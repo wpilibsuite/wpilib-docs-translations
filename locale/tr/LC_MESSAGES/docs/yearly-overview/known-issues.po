@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-22 16:02+0000\n"
 "PO-Revision-Date: 2020-11-03 16:30+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -165,6 +165,17 @@ msgstr ""
 "`WiFi Analyzer <https://apps.microsoft.com/detail/9NBLGGH33N0N?hl=en-"
 "US&gl=US>`__ gibi bir araçla Wi-Fi bölgesinin yoğun trafiğe sahip olup "
 "olmadığını kontrol ediniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:41
+msgid ""
+"Utilize the recommended 2 radio setup. 1. Ensure the DS Radio is mounted "
+"high, away from interference and humans walking between the DS radio and the"
+" robot. 2. Use ethernet to connect the DS computer to the DS Radio"
+msgstr ""
+"Önerilen 2 radyolu kurulumu kullanın. 1. DS Radyosunun yüksekte, parazitten "
+"uzakta ve DS radyosu ile robot arasından insanların geçmeyeceği bir yere "
+"monte edildiğinden emin olun. 2. DS bilgisayarını DS Radyosuna bağlamak için"
+" ethernet kullanın"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:44
 msgid "Update the Wi-Fi drivers for the DS computer."
@@ -327,6 +338,31 @@ msgid ""
 msgstr ""
 "Ana cpp dosyasını açın (bir başlık dosyası değil). Intellisense şimdi "
 "çalışıyor olmalı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:91
+msgid ""
+"Issues with Glass / Robot Simulation Window Lacking a Header with Wayland"
+msgstr ""
+"Wayland ile Glass / Robot Simülasyonu Penceresinde Başlık Çubuğu Olmaması "
+"Sorunu"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:93
+msgid ""
+"**Issue:** In some instances the Glass / Robot Simulation window may not "
+"display a title bar and is locked in the center of the screen."
+msgstr ""
+"**Sorun:** Bazı durumlarda Glass / Robot Simülasyonu penceresi başlık çubuğu"
+" göstermeyebilir ve ekranın ortasına kilitlenmiş kalabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:95
+msgid ""
+"**Solution:** Install the Cairo window-decoration plugin for libdecor; on "
+"APT-based systems this can be done using the command: ``sudo apt update && "
+"sudo apt install libdecor-0-plugin-1-cairo``."
+msgstr ""
+"**Çözüm:** libdecor için Cairo pencere dekorasyonu eklentisini kurun; APT "
+"tabanlı sistemlerde bu işlem şu komutla yapılabilir: ``sudo apt update && "
+"sudo apt install libdecor-0-plugin-1-cairo``."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/known-issues.rst:98
 msgid "Issues with WPILib Dashboards and Simulation on Windows N Editions"
