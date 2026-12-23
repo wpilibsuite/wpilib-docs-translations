@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,33 +23,19 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:2
 msgid "Transforming Trajectories"
 msgstr "Yörüngeleri Dönüştürmek"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:4
-msgid ""
-"Trajectories can be transformed from one coordinate system to another and "
-"moved within a coordinate system using the ``relativeTo`` and the "
-"``transformBy`` methods. These methods are useful for moving trajectories "
-"within space, or redefining an already existing trajectory in another frame "
-"of reference."
-msgstr ""
-"Yörüngeler bir koordinat sisteminden diğerine dönüştürülebilir ve bir "
-"koordinat sistemi içinde ``relativeTo`` ve ``transformBy`` yöntemleri "
-"kullanılarak taşınabilir. Bu yöntemler, uzayda yörüngeleri hareket ettirmek "
-"veya başka bir referans çerçevesinde zaten var olan bir yörüngeyi yeniden "
-"tanımlamak için kullanışlıdır."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:6
 msgid "Neither of these methods changes the shape of the original trajectory."
 msgstr "Bu yöntemlerin hiçbiri orijinal yörüngenin şeklini değiştirmez."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:9
 msgid "The ``relativeTo`` Method"
 msgstr "``relativeTo`` Metodu"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:11
 msgid ""
 "The ``relativeTo`` method is used to redefine an already existing trajectory"
 " in another frame of reference. This method takes one argument: a pose, (via"
@@ -61,7 +47,7 @@ msgstr ""
 "yeni koordinat sisteminin başlangıcını temsil eden mevcut koordinat "
 "sistemine göre tanımlanan bir poz (bir ``Pose2d`` nesnesi aracılığıyla)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:13
 msgid ""
 "For example, a trajectory defined in coordinate system A can be redefined in"
 " coordinate system B, whose origin is at (3, 3, 30 degrees) in coordinate "
@@ -71,11 +57,11 @@ msgstr ""
 "sisteminde (3, 3, 30 derece) olan B koordinat sisteminde ``relativeTo`` "
 "yöntemi kullanılarak yeniden tanımlanabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:36
 msgid "Coordinate system representation of the trajectory."
 msgstr "Yörüngenin koordinat sistemi gösterimi."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:39
 msgid ""
 "In the diagram above, the original trajectory (``aTrajectory`` in the code "
 "above) has been defined in coordinate system A, represented by the black "
@@ -91,11 +77,11 @@ msgstr ""
 " ``relativeTo`` çağırmak, yörüngedeki tüm pozları B koordinat sistemine "
 "(kırmızı eksenler) göre olacak şekilde yeniden tanımlar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:42
 msgid "The ``transformBy`` Method"
 msgstr "``transformBy`` Metodu"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:44
 msgid ""
 "The ``transformBy`` method can be used to move (i.e. translate and rotate) a"
 " trajectory within a coordinate system. This method takes one argument: a "
@@ -109,7 +95,7 @@ msgstr ""
 "bir başlangıç konumuna eşleyen bir dönüşüm (bir ``Transform2d`` nesnesi "
 "aracılığıyla)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:46
 msgid ""
 "For example, one may want to transform a trajectory that begins at (2, 2, 30"
 " degrees) to make it begin at (4, 4, 50 degrees) using the ``transformBy`` "
@@ -119,11 +105,11 @@ msgstr ""
 " bir yörüngeyi (4, 4, 50 derece) başlaması için dönüştürmek "
 "isteyebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:70
 msgid "Coordinate system plot of a transformed trajectory."
 msgstr "Dönüştürülmüş bir yörüngenin koordinat sistemi grafiği."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/transforming-trajectories.rst:73
 msgid ""
 "In the diagram above, the original trajectory, which starts at (2, 2) and at"
 " 30° is visible in blue. After applying the transform above, the resultant "

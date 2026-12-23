@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:2
 msgid "IP Configurations"
 msgstr "IP Yapılandırmaları"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:4
 msgid ""
 "This document describes the IP configuration used at events, both on the "
 "fields and in the pits, potential issues, and workaround configurations."
@@ -37,19 +37,19 @@ msgstr ""
 "yapılandırmasını, olası sorunları ve geçici çözüm yapılandırmalarını "
 "açıklar."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:6
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:6
 msgid "Add FTC IP configurations"
 msgstr "FTC IP yapılandırmalarını ekle"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:9
 msgid "TE.AM IP Address Notation"
 msgstr "TE.AM IP Adresi Gösterimi"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:11
 msgid ""
 "The notation TE.AM is used as part of IPs in numerous places. This notation "
 "refers to splitting your five digit team number into digits for the IP "
@@ -63,55 +63,55 @@ msgstr ""
 "hanesidir. Baştaki sıfırlar isteğe bağlıdır. Bu düzen 25599'a kadar olan "
 "takım numaralarını destekler."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:13
 msgid "Example: ``10.TE.AM.2``"
 msgstr "Örnek: ``10.TE.AM.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:15
 msgid "Team 1 - ``10.0.1.2``"
 msgstr "Takım 1 - ``10.0.1.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:17
 msgid "Team 12 - ``10.0.12.2``"
 msgstr "Takım 12 - ``10.0.12.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:19
 msgid "Team 122 - ``10.1.22.2``"
 msgstr "Takım 122 - ``10.1.22.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:21
 msgid "Team 1002 - ``10.10.2.2``"
 msgstr "Takım 1002 - ``10.10.2.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:23
 msgid "Team 1212 - ``10.12.12.2``"
 msgstr "Takım 1212 - ``10.12.12.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:25
 msgid "Team 1202 - ``10.12.2.2``"
 msgstr "Takım 1202 - ``10.12.2.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:27
 msgid "Team 1220 - ``10.12.20.2``"
 msgstr "Takım 1220 - ``10.12.20.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:29
 msgid "Team 3456 - ``10.34.56.2``"
 msgstr "Takım 3456 - ``10.34.56.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:31
 msgid "Team 10000 - ``10.100.0.2``"
 msgstr "Takım 10000 - ``10.100.0.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:33
 msgid "Team 12345 - ``10.123.45.2``"
 msgstr "Takım 12345 - ``10.123.45.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:36
 msgid "DHCP configuration"
 msgstr "DHCP yapılandırması"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:38
 msgid ""
 "This section describes networking when using :term:`DHCP` to assign IP "
 "addresses on the field, in the pits, and at home."
@@ -119,11 +119,11 @@ msgstr ""
 "Bu bölüm, sahada, pitlerde ve evde IP adreslerini atamak için :term:`DHCP` "
 "kullanıldığında ağ yapısını açıklar."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:41
 msgid "On the Field DHCP Configuration"
 msgstr "Sahada DHCP Yapılandırması"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:43
 msgid ""
 "Both the Field Network and Robot Radio run DHCP servers with non-overlapping"
 " pools. The Field Network DHCP server provides an IP address for the Driver "
@@ -137,77 +137,73 @@ msgstr ""
 "adresleri sağlar. IP aralıkları, alt ağ maskesi ve varsayılan ağ geçidi "
 "aşağıdaki tabloda listelenmiştir."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:46
 msgid "Field Network"
 msgstr "Saha Ağı"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:46
 msgid "Robot Radio"
 msgstr "Robot Radyosu"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
 msgid "DHCP Range"
 msgstr "DHCP Aralığı"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
 msgid "``10.TE.AM.20`` to ``10.TE.AM.199``"
 msgstr "``10.TE.AM.20`` ile ``10.TE.AM.199`` arası"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
 msgid "``10.TE.AM.200`` to ``10.TE.AM.219``"
 msgstr "``10.TE.AM.200`` ile ``10.TE.AM.219`` arası"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:50
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
 msgid "Subnet Mask"
 msgstr "Alt Ağ Maskesi"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:50
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
 msgid "``255.255.255.0``"
 msgstr "``255.255.255.0``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:52
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
 msgid "Default Gateway"
 msgstr "Varsayılan Ağ Geçidi"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:52
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
 msgid "``10.TE.AM.4``"
 msgstr "``10.TE.AM.4``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:52
-msgid "``10.TE.AM.4`` (``10.TE.AM.1`` if using the OpenMesh radio)"
-msgstr "``10.TE.AM.4`` (OpenMesh radyosu kullanılıyorsa ``10.TE.AM.1``)"
-
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:55
 msgid ""
 "Vivid-Hosting VH-109 Robot Radio - Static ``10.TE.AM.1`` programmed by Kiosk"
 msgstr ""
 "Vivid-Hosting VH-109 Robot Radyosu - Kiosk tarafından programlanan statik "
 "``10.TE.AM.1``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:56
 msgid "Systemcore - DHCP ``10.TE.AM.2`` assigned by the Robot Radio"
 msgstr "Systemcore - Robot Radyosu tarafından atanan DHCP ``10.TE.AM.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:57
 msgid ""
 "Driver Station - DHCP (\"Obtain an IP address automatically\") "
 "``10.TE.AM.X`` assigned by field"
@@ -215,27 +211,27 @@ msgstr ""
 "Driver Station - Saha tarafından atanan DHCP (\"IP adresini otomatik olarak "
 "al\") ``10.TE.AM.X``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:58
 msgid "Other devices (if used) - DHCP ``10.TE.AM.YY`` assigned by Robot Radio"
 msgstr ""
 "Diğer cihazlar (kullanılıyorsa) - Robot Radyosu tarafından atanan DHCP "
 "``10.TE.AM.YY``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:61
 msgid "In the Pits DHCP Configuration"
 msgstr "Pitlerde DHCP Yapılandırması"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:63
 msgid "VH-109 radio - Static ``10.TE.AM.1`` programmed by Kiosk."
 msgstr "VH-109 radyosu - Kiosk tarafından programlanan statik ``10.TE.AM.1``."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:64
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:73
 msgid "Systemcore - ``10.TE.AM.2``, assigned by Robot Radio"
 msgstr "Systemcore - ``10.TE.AM.2``, Robot Radyosu tarafından atanır"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:65
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:75
 msgid ""
 "Driver Station - DHCP (\"Obtain an IP address automatically\"), "
 "``10.TE.AM.X``, assigned by Robot Radio"
@@ -243,26 +239,26 @@ msgstr ""
 "Driver Station - DHCP (\"IP adresini otomatik olarak al\"), ``10.TE.AM.X``, "
 "Robot Radyosu tarafından atanır"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:67
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:77
 msgid ""
 "Other devices (if used) - DHCP, ``10.TE.AM.Y``, assigned by Robot Radio"
 msgstr ""
 "Diğer cihazlar (kullanılıyorsa) - DHCP, ``10.TE.AM.Y``, Robot Radyosu "
 "tarafından atanır"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:70
 msgid "At Home DHCP Configuration"
 msgstr "Evde DHCP Yapılandırması"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:72
 msgid ""
 "VH-109 radio - Static ``10.TE.AM.1`` programmed when configuring robot radio"
 msgstr ""
 "VH-109 radyosu - Robot radyosu yapılandırılırken programlanan statik "
 "``10.TE.AM.1``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:74
 msgid ""
 "VH-109 access point radio - Static ``10.TE.AM.4``, programmed when "
 "configuring access point radio"
@@ -270,11 +266,11 @@ msgstr ""
 "VH-109 erişim noktası radyosu - Erişim noktası radyosu yapılandırılırken "
 "programlanan statik ``10.TE.AM.4``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:80
 msgid "Static Configuration"
 msgstr "Statik Yapılandırma"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:82
 msgid ""
 "It is also possible to configure static IPs on your devices to accommodate "
 "devices or software which do not support mDNS. When doing so, you must "
@@ -286,7 +282,7 @@ msgstr ""
 "ağına, radyoya veya DHCP havuzlarına ayrılmış ya da atanmış adreslerden "
 "kaçındığınızdan emin olmalısınız."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:84
 msgid ""
 "The table below outlines the general static IP address allocations and "
 "reserved ranges:"
@@ -294,71 +290,67 @@ msgstr ""
 "Aşağıdaki tablo, genel statik IP adresi tahsislerini ve ayrılmış aralıkları "
 "özetler:"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
 msgid "Device / Role"
 msgstr "Cihaz / Rol"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:87
 msgid "Static IP"
 msgstr "Statik IP"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
-msgid "Robot Radio (VH-109 / OpenMesh)"
-msgstr "Robot Radyosu (VH-109 / OpenMesh)"
-
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:89
 msgid "``10.TE.AM.1``"
 msgstr "``10.TE.AM.1``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
 msgid "Systemcore"
 msgstr "Systemcore"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:91
 msgid "``10.TE.AM.2``"
 msgstr "``10.TE.AM.2``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
 msgid "Field Network / Reserved"
 msgstr "Saha Ağı / Ayrılmış"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:93
 msgid "``10.TE.AM.3``"
 msgstr "``10.TE.AM.3``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:95
 msgid "Network Gateway / Field AP"
 msgstr "Ağ Geçidi / Saha Erişim Noktası"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
 msgid "Driver Station"
 msgstr "Driver Station"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
 msgid "``10.TE.AM.5``"
 msgstr "``10.TE.AM.5``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:97
 msgid "``255.0.0.0`` (1)"
 msgstr "``255.0.0.0`` (1)"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
 msgid "Additional On-Robot Devices"
 msgstr "Robot Üzerindeki Ek Cihazlar"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:99
 msgid "``10.TE.AM.6`` to ``10.TE.AM.19``"
 msgstr "``10.TE.AM.6`` ile ``10.TE.AM.19`` arası"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:101
 msgid "Field DHCP Pool (Avoid Static)"
 msgstr "Saha DHCP Havuzu (Statikten Kaçının)"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:103
 msgid "Robot Radio DHCP Pool (Avoid Static)"
 msgstr "Robot Radyosu DHCP Havuzu (Statikten Kaçının)"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/ip-configurations.rst:107
 msgid ""
 "The Driver Station static subnet mask **must** be set to ``255.0.0.0`` to "
 "enable the Driver Station to reach both the robot and :term:`FMS` Server "

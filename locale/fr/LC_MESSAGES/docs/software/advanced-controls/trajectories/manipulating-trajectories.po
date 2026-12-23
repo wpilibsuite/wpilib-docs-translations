@@ -3,16 +3,59 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Andre Theberge <atheberge2@videotron.ca>, 2020
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:01+0000\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2020\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:2
+msgid "Manipulating Trajectories"
+msgstr "La manipulation des trajectoires"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:3
+msgid ""
+"Once a trajectory has been generated, you can retrieve information from it "
+"using certain methods. These methods will be useful when writing code to "
+"follow these trajectories."
+msgstr ""
+"Une fois qu'une trajectoire a été générée, vous pouvez en extraire des "
+"informations à l'aide de certaines méthodes. Ces méthodes seront utiles lors"
+" de l'écriture de code pour suivre ces trajectoires."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:6
+msgid "Getting the total duration of the trajectory"
+msgstr "Obtenir la durée totale de la trajectoire"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:31
+msgid "Sampling the trajectory"
+msgstr "Échantillonnage de la trajectoire"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:60
+msgid "``pose``: The pose (x, y, heading) at the sample point."
+msgstr "``pose``: la pose (x, y, cap) au point d'échantillonnage."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:63
+msgid ""
+"``curvature``: The curvature (rate of change of heading with respect to "
+"distance along the trajectory) at the sample point."
+msgstr ""
+"``curvature``: la courbure (taux de changement de cap par rapport à la "
+"distance le long de la trajectoire) au point d'échantillonnage."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:68
+msgid "Getting all states of the trajectory (advanced)"
+msgstr "Obtention de tous les états de la trajectoire (avancé)"

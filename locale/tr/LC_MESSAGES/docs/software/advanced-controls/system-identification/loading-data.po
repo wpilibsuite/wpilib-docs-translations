@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,19 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:2
 msgid "Loading Data"
 msgstr "Verileri Yükleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:4
-msgid ""
-"After downloading the WPILog containing the tests from the roboRIO, go to "
-"the ``Log Loader`` pane in SysId and click ``Open data log file...``."
-msgstr ""
-"Testleri içeren WPILog'u roboRIO'dan indirdikten sonra SysId'de ``Log "
-"Loader`` paneline gidin ve ``Open data log file...``'a tıklayın."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:6
 msgid ""
 "After the file loads, look for a ``string`` type entry with a name "
 "containing \"state\". Drag this entry into the Data Selector pane's Test "
@@ -42,7 +34,7 @@ msgstr ""
 "Dosya yüklendikten sonra adında \"state\" geçen ``string`` türünde bir girdi"
 " arayın. Bu girdiyi Data Selector panelinin Test State yuvasına sürükleyin."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:8
 msgid ""
 "SysIdRoutine will name the entry \"sysid-test-state-mechanism\", where "
 "\"mechanism\" is the name passed to the ``Mechanism`` constructor or the "
@@ -52,7 +44,7 @@ msgstr ""
 "burada \"mechanism\", ``Mechanism`` yapıcısına aktarılan ad veya alt sistem "
 "adıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:10
 msgid ""
 "Log Loader and Data Selector panes showing the test state entry and where to"
 " move it"
@@ -60,7 +52,7 @@ msgstr ""
 "Test durumu girdisini ve nereye taşınacağını gösteren Log Loader ve Data "
 "Selector panelleri"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:13
 msgid ""
 "Now the ``Data Selector`` pane will present ``Position``, ``Velocity``, and "
 "``Voltage`` slots. In the ``Log Loader`` pane, find entries starting with "
@@ -72,12 +64,12 @@ msgstr ""
 " başlayan ve ``log`` geri çağırmasında belirlediğiniz motor adını içeren "
 "girdileri bulun ve bunları ``Data Selector`` yuvalarına sürükleyin."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:15
 msgid "Data Selector pane showing the Position, Velocity, and Voltage slots"
 msgstr ""
 "Position, Velocity ve Voltage yuvalarını gösteren Data Selector paneli"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:18
 msgid ""
 "The Data Selector pane after the Position, Velocity, and Voltage entries "
 "have been selected"
@@ -85,7 +77,7 @@ msgstr ""
 "Position, Velocity ve Voltage girdileri seçildikten sonra Data Selector "
 "paneli"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:21
 msgid ""
 "Ideally, the correct units for the position and velocity entries would have "
 "been set in the code before running the tests. If this was not the case, use"
@@ -102,11 +94,11 @@ msgstr ""
 "oranını ya da başka bir etkeni hesaba katmadıysanız, verilen kutulara konum "
 "ve hız ölçek katsayıları girerek bunu telafi edebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:23
 msgid "Unit adjustment and scaling controls"
 msgstr "Birim ayarlama ve ölçekleme kontrolleri"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/loading-data.rst:26
 msgid ""
 "Ensure the correct analysis type has been selected, then click the ``Load`` "
 "button and move on to checking the fit diagnostics  in the ``Diagnostics`` "

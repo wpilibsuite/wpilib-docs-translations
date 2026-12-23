@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -13,9 +13,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,11 +25,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:4
 msgid "Robot Preemptive Troubleshooting"
 msgstr "Robot Önleyici Sorun Giderme"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:8
 msgid ""
 "In *FIRST*\\ |reg| Robotics Competition, robots take a lot of stress while "
 "driving around the field. It is important to make sure that connections are "
@@ -41,15 +41,15 @@ msgstr ""
 " sabitlendiğinden ve her şeyin monte edildiğinden emin olmak önemlidir, "
 "böylece sahada gezinen bir robot kırılmaz."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:11
 msgid "Check Battery Connections"
 msgstr "Akü Bağlantılarını Kontrol Edin"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:13
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:13
 msgid "Trying to wiggle the battery terminal by hand."
 msgstr "Akü terminalini el yordamıyla kımıldatmaya çalışmak"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:17
 msgid ""
 "The tape that should be covering the battery connection in these examples "
 "has been removed to illustrate what is going on. On your robots, the "
@@ -58,7 +58,7 @@ msgstr ""
 "Bu örneklerde akü bağlantısını örtmesi gereken bant, neler olup bittiğini "
 "göstermek için çıkarılmıştır. Robotlarınızda bağlantılar örtülü olmalıdır."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:19
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:19
 msgid ""
 "Wiggle battery harness connector. Often these are loose because the screws "
 "loosen, or sometimes the crimp is not completely closed.  You will only "
@@ -72,7 +72,7 @@ msgstr ""
 "şekilde sertleştirir. Bir voltmetre veya Battery Beak kullanmak bu konuda "
 "yardımcı olacaktır."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:21
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:21
 msgid ""
 "Apply considerable force onto the battery cable at 90 degrees to try to move"
 " the direction of the cable leaving the battery, if successful the "
@@ -86,15 +86,15 @@ msgstr ""
 "<docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` daha "
 "detaylı akü bilgisine sahiptir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:24
 msgid "Securing the Battery to the Robot"
 msgstr "Aküyü Robota Sabitlemek"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:26
 msgid "Disconnected battery of a robot mid match."
 msgstr "Maç ortasında bağlantısı kesilmiş robotun aküsü"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:30
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:30
 msgid ""
 "In almost every event we see at least one robot where a not properly secured"
 " battery connector (the large Anderson) comes apart and disconnects power "
@@ -118,11 +118,11 @@ msgstr ""
 "sert savunma, engeller veya tırmanma içeren oyunlarda akünüzü şasiye cırt "
 "cırt bant veya başka bir yöntemle sabitleyin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:33
 msgid "Securing the Battery Connector & Main Power Leads"
 msgstr "Akü konektörünü ve ana güç kablolarının güvenliğini sağlamak"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:35
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:35
 msgid ""
 "A loose robot-side battery connector (the large Anderson SB) can allow the "
 "main power leads to be tugged when the battery is replaced. If the main "
@@ -142,11 +142,11 @@ msgstr ""
 "sabitleyen bir çift bağ sargısı koymak bunu önleyebilir ve aküyü bağlamayı "
 "kolaylaştırabilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:38
 msgid "Main Breaker (120 Amp Circuit Breaker)"
 msgstr "Ana sigorta (120 Amper devre kesicisi)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:40
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:40
 msgid ""
 "Ensure nuts are tightened firmly and the breaker is attached to a rigid "
 "element."
@@ -154,15 +154,15 @@ msgstr ""
 "Somunların iyice sıkıldığından ve devre kesici anahtarın sert bir elemana "
 "bağlandığından emin olun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:42
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:42
 msgid "Applying a twisting force to the first cable on the breaker."
 msgstr "Sigortanın ilk kablosuna bükme kuvveti uygulamak."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:46
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:46
 msgid "Applying a twisting force to the second cable on the breaker."
 msgstr "Sigortanın ikinci kablosuna bükme kuvveti uygulamak."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:50
 msgid ""
 "Apply a strong twisting force to try to rotate the crimped lug.  If the lug "
 "rotates then the nut is not tight enough.  After tightening the nut, retest "
@@ -172,7 +172,7 @@ msgstr ""
 " Pabuç dönerse, somun yeterince sıkı değildir. Somunu sıktıktan sonra, "
 "pabucu bir kez daha döndürmeye çalışarak tekrar test edin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:52
 msgid ""
 "The original nut has a star locking feature, which can wear out over time: "
 "these may require checking every few matches, especially if your robot-side "
@@ -182,7 +182,7 @@ msgstr ""
 " durum özellikle akü konektörü şasiye bağlı değilse bütün eşleştirmeleri "
 "kontrol etmeyi gerektirebilir. "
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:54
 msgid ""
 "The nut is normally a relatively uncommon 1/4-28 thread: ensure this is "
 "correct if the nut is replaced."
@@ -190,7 +190,7 @@ msgstr ""
 "Somun normalde diğerlerine kıyasla nadir bir 1/4-28 diştir: somun "
 "değiştirilirse bunun doğru olduğundan emin olmak gerekir. "
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:56
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:56
 msgid ""
 "Because the metal stud is just molded into the case, every once in awhile "
 "you may break off the stud. Don't stress, just replace the assembly."
@@ -198,7 +198,7 @@ msgstr ""
 "Metal saplama kasanın içine yeni kalıplanmış olduğundan, arada bir saplamayı"
 " kırabilirsiniz. Paniklenmeyin, sadece montajı değiştirin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:58
 msgid ""
 "When subjected to multiple competition seasons, the Main Breaker is "
 "susceptible to fatigue damage from vibration and use, and can start opening "
@@ -212,15 +212,15 @@ msgstr ""
 " etmesi gittikçe kolaylaşabilir. Bir sürü veteran takım her sezon yeni bir "
 "ana sigorta ile başlarlar ve yedek parça taşırlar. "
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:61
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:61
 msgid "Power Distribution Panel (PDP)"
 msgstr "Power Distribution Panel (PDP) - Güç Dağıtım Paneli"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:63
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:63
 msgid "Battery terminals on the PDP."
 msgstr "PDP üzerindeki akü terminalleri."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:67
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:67
 msgid ""
 "Make sure that split washers were placed under the PDP screws, but it is not"
 " easy to visually confirm, and sometimes you can’t.  You can check by "
@@ -232,29 +232,19 @@ msgstr ""
 "Kapağı çıkararak kontrol edebilirsiniz. Ayrıca kırmızı ve siyah kabloları "
 "birlikte sıkarsanız bazen çok gevşek bağlantıları yakalayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:71
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:71
 msgid "Tug Testing"
 msgstr "Çekme Testi"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:73
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:73
 msgid "Tug test on the roboRIO power."
 msgstr "RoboRIO gücü üzerinde çekme testi."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:77
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:77
 msgid "Tug test on the connectors at the bottom of the PDP."
 msgstr "PDP’nin tabanı üzerinde çekme testi."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:81
-msgid ""
-"The Weidmuller contacts for power, compressor output, roboRIO power "
-"connector, and radio power are important to verify by tugging on the "
-"connections as shown.  Make sure that none of the connections pull out."
-msgstr ""
-"Güç, kompresör çıkışı, roboRIO güç komnektörü ve radyo gücü için Weidmuller "
-"bağlantılarını gösterildiği gibi kabloları çekerek doğrulamak önemlidir. "
-"Bağlantılardan hiçbirinin çıkmadığından emin olun."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:83
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:83
 msgid ""
 "Look for possible or impending shorts with Weidmuller connections that are "
 "close to each other, and have too-long wire-lead lengths (wires that are "
@@ -264,7 +254,7 @@ msgstr ""
 "kablolar) sahip Weidmuller bağlantılarını olası veya yaklaşan kısa devreler "
 "için kontrol edin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:85
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:85
 msgid ""
 "Spade connectors can also fail due to improper crimps, so tug-test those as "
 "well."
@@ -272,11 +262,11 @@ msgstr ""
 "Takıp çıkarılabilen kablo pabuçları da yanlış sıkıştırma nedeniyle "
 "bağlanamayabilir, bu yüzden bunları da çekerek test edin."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:88
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:88
 msgid "Blade Fuses"
 msgstr "Bıçak Sigortalar"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:90
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:90
 msgid ""
 "Be sure to place the 20A fuse (yellow) on the left and the 10A fuse (red) on"
 " the right."
@@ -284,15 +274,15 @@ msgstr ""
 "20A sigortayı (sarı) sola ve 10A sigortayı (kırmızı) sağa "
 "yerleştirdiğinizden emin olun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:92
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:92
 msgid "PDP diagram showing the bottom connections and fuses."
 msgstr "Alt bağlantıları ve sigortaları gösteren PDP diyagramı."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:96
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:96
 msgid "Bottom of the PDP focusing on the 20A and 10A fuses."
 msgstr "20A ve 10A sigortalarına odaklanan PDP altı."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:100
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:100
 msgid ""
 "Take care to ensure fuses are fully seated into the fuse holders. The fuses "
 "should descend at least as far as the figure below (different brand fuses "
@@ -306,7 +296,7 @@ msgstr ""
 "çıkarmak neredeyse imkansız olmalıdır (pense kullanmadan). Bu doğru şekilde "
 "yapılmazsa, robot / radyo bağlantısı kesinti sorunları gösterebilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:102
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:102
 msgid ""
 "If you can remove the blade fuses by hand then they are not in completely. "
 "Make sure that they are completely seated in the PDP so that they don't pop "
@@ -316,56 +306,15 @@ msgstr ""
 "değillerdir. Robot çalışması sırasında dışarı çıkmamaları için PDP'ye "
 "tamamen oturduklarından emin olun."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:105
-msgid "roboRIO swarf"
-msgstr "roboRIO üzerinde metal talaş"
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:107
-msgid ""
-"Swarf is fine chips or filings of stone, metal, or other material produced "
-"by a machining operation. Often modifications must be made to a robot while "
-"the control system parts are in place. The circuit board for the roboRIO is "
-"conformally coated, but that doesn't absolutely guarantee that metal chips "
-"won't short out traces or components inside the case. In this case, you must"
-" exercise care in making sure that none of the chips end up in the roboRIO "
-"or any of the other components. In particular, the exposed 3 pin headers are"
-" a place where chips can enter the case. A quick sweep through each of the "
-"four sides with a flashlight is usually sufficient to find the really bad "
-"areas of infiltration."
-msgstr ""
-"Metal talaş, bir parça işlenirken üretilen taş, metal veya diğer "
-"malzemelerin ince parçalarıdır. Bazen bütün kontrol sistemi parçaları "
-"üzerindeyken robotta değişiklikler yapmanız gerekir. RoboRIO'nun devre kartı"
-" uygun bir şekilde kaplanmıştır, ancak bu, metal talaşların kasa içindeki "
-"devre yolları veya bileşenlerine temas edip kısa devre yapmayacağını garanti"
-" etmez. Bu durumda, talaşların hiçbirinin roboRIO'ya veya diğer "
-"bileşenlerden herhangi birinin içine kaçmamasına özen göstermelisiniz. "
-"Özellikle, açıkta kalan 3 pinli başlık talaşların kasaya girebileceği "
-"yerlerdir. Bir el feneri ile dört bir tarafı hızlıca taramak, gerçekten kötü"
-" sızma alanlarını bulmak için genellikle yeterlidir."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:110
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:112
 msgid "Ethernet Cable"
 msgstr "Ethernet kablosu"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:112
-msgid ""
-"If the RIO to radio ethernet cable is missing the clip that locks the "
-"connector in, get another cable.  This is a common problem that will happen "
-"several times in every competition. Make sure that your cables are secure. "
-"The clip often breaks off, especially when pulling it through a tight path, "
-"it snags on something then breaks."
-msgstr ""
-"RIO'yu radyoya bağlayan ethernet kablosunun konnektörü kilitleyen klipsi "
-"yoksa, başka bir kablo alın. Bu, her yarışmada birkaç kez meydana gelen "
-"yaygın bir sorundur. Kablolarınızın sağlam olduğundan emin olun. Klips, "
-"özellikle de dar bir yerden geçirirken, bir şeye takılır ve kopar,  "
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:117
 msgid "Loose Cables"
 msgstr "Gevşek Kablolar"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:117
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:119
 msgid ""
 "Cables must be tightened down, particularly the radio power and ethernet "
 "cable."
@@ -373,7 +322,7 @@ msgstr ""
 "Kablolar, özellikle radyo güç kablosu ve Ethernet kablosu sıkıca "
 "sabitlenmelidir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:119
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:121
 msgid ""
 "Ethernet cable is also pretty heavy, if it’s allowed to swing freely, the "
 "plastic clip may not be enough to hold the ethernet pin connectors in "
@@ -383,11 +332,11 @@ msgstr ""
 "plastik klips ethernet pin konnektörlerini yuvada tutmak için yeterli "
 "olmayabilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:122
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:124
 msgid "Reproducing Problems in the Pit"
 msgstr "Sorunları Pitte Simüle Etmek"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:124
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:126
 msgid ""
 "Beyond the normal shaking of cables whilst the robot is powered and "
 "tethered, it is suggested that one side of the robot be picked up and "
@@ -401,7 +350,7 @@ msgstr ""
 " test hiçbir şeyin yerinden çıkmadığından emin olmanıza yardımcı olur. "
 "Robotun bir maçın ortasında değil, pitte arıza vermesi daha iyidir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:126
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:128
 msgid ""
 "When doing this test it’s important to be ethernet tethered and not USB "
 "tethered, otherwise you are not testing all of the critical paths."
@@ -409,11 +358,11 @@ msgstr ""
 "Bu testi yaparken, USB bağlantılı değil, ethernet bağlantılı olmak "
 "önemlidir, aksi takdirde tüm kritik yolları test etmemiş olursunuz."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:129
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:131
 msgid "Check Firmware and Versions"
 msgstr "Fabrika Yazılım ve Sürümleri Kontrol Edin"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:131
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:133
 msgid ""
 "Robot inspectors do this, but you should do it as well, it helps robot "
 "inspectors out and they appreciate it.  And it guarantees that you are "
@@ -426,16 +375,16 @@ msgstr ""
 " hataları giderilmiş kodla çalıştığınızı garanti eder. Robotunuzdaki güncel "
 "olmayan bir kontrol sistemi yazılımı yüzünden maç kaybetmek istemezsiniz."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:134
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:136
 msgid "Driver Station Checks"
 msgstr "Driver Station Kontrolleri"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:136
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:138
 msgid "We often see problems with the Driver Station. You should:"
 msgstr ""
 "Driver Station ile ilgili sık sık sorunlar görüyoruz. Şunları yapmalısınız:"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:138
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:140
 msgid ""
 "ALWAYS bring the laptop power cable to the field, it doesn’t matter how good"
 " the battery is, you are allowed to plug in at the field."
@@ -443,7 +392,7 @@ msgstr ""
 "HER ZAMAN dizüstü bilgisayarınızın şarj kablosunu sahaya getirin, akünüzün "
 "ne kadar iyi olduğu önemli değildir, sahada fişe takmanıza izin verilir."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:139
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:141
 msgid ""
 "Check the power and sleep settings, turn off sleep and hibernate, screen "
 "savers, etc."
@@ -451,28 +400,28 @@ msgstr ""
 "Güç ve uyku ayarlarını kontrol edin, uyku ve hazırda bekletme, ekran "
 "koruyucuları vb. kapatın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:140
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:142
 msgid "Turn off power management for USB devices (dev manager)"
 msgstr "USB cihazları için güç yönetimini kapatın (aygıt yöneticisi)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:141
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:143
 msgid "Turn off power management for ethernet ports (dev manager)"
 msgstr ""
 "Ethernet bağlantı noktaları için güç yönetimini kapatın (aygıt yöneticisi)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:142
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:144
 msgid "Turn off windows defender"
 msgstr "Windows Defender'ı kapatın"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:143
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:145
 msgid "Turn off firewall"
 msgstr "Güvenlik duvarını kapatın"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:144
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:146
 msgid "Close all apps except for DS/Dashboard when out on the field."
 msgstr "Sahadayken DS/Dashboard dışındaki tüm uygulamaları kapatın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:145
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:147
 msgid ""
 "Verify that there is nothing unnecessary running in the application tray in "
 "the start menu (bottom right side)"
@@ -480,15 +429,15 @@ msgstr ""
 "Başlat menüsünde (sağ alt taraf) uygulama menüsünde gereksiz hiçbir şeyin "
 "çalışmadığını doğrulayın."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:148
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:150
 msgid "Handy Tools"
 msgstr "Kullanışlı Araçlar"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:150
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:152
 msgid "A Wago screwdriver and flashlight."
 msgstr "Bir Wago tornavida ve el feneri."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:154
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:156
 msgid ""
 "There never seems to be enough light inside robots, at least not enough to "
 "scrutinize the critical connection points, so consider using a handheld LED "
@@ -501,7 +450,7 @@ msgstr ""
 "feneri kullanmayı düşünebilirsiniz. Herhangi bir hırdavat/otomotiv "
 "mağazasından temin edilebilirler."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:156
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:158
 msgid ""
 "A WAGO tool is nice tool for redoing Weidmuller connections with stranded "
 "wires.  Often I’ll do one to show the team, and then have them do the rest "

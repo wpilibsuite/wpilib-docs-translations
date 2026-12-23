@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the WPILib Documentation package.
+# This file is distributed under the same license as the FRC Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -10,9 +10,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: WPILib Documentation 2027\n"
+"Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Pedro Henrique Dias Pellicioli <pehendipe.trabalho@gmail.com>, 2021\n"
 "Language-Team: Portuguese (https://app.transifex.com/wpilib/teams/109324/pt/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: pt\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:4
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:4
 msgid "Robot Preemptive Troubleshooting"
 msgstr "Solução preventiva de problemas do robô"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:8
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:8
 msgid ""
 "In *FIRST*\\ |reg| Robotics Competition, robots take a lot of stress while "
 "driving around the field. It is important to make sure that connections are "
@@ -38,15 +38,15 @@ msgstr ""
 "sejam firmes, as partes estejam aparafusadas seguramente em seu lugar e que "
 "tudo está montado para que o robô não quebre enquanto saltita pelo campo."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:11
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:11
 msgid "Check Battery Connections"
 msgstr "Verifique as conexões da bateria"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:13
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:13
 msgid "Trying to wiggle the battery terminal by hand."
 msgstr "Tentando mexer o terminal da bateria com as mãos."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:17
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:17
 msgid ""
 "The tape that should be covering the battery connection in these examples "
 "has been removed to illustrate what is going on. On your robots, the "
@@ -56,7 +56,7 @@ msgstr ""
 "para ilustrar o que está acontecendo. Em seus robôs, as conexões devem estar"
 " cobertas."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:19
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:19
 msgid ""
 "Wiggle battery harness connector. Often these are loose because the screws "
 "loosen, or sometimes the crimp is not completely closed.  You will only "
@@ -70,7 +70,7 @@ msgstr ""
 "muitas vezes a fita isolante reforça a conexão a um ponto em que parece "
 "rígida. Usar um voltímetro ou Battery Beak ajudará nisso."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:21
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:21
 msgid ""
 "Apply considerable force onto the battery cable at 90 degrees to try to move"
 " the direction of the cable leaving the battery, if successful the "
@@ -84,19 +84,19 @@ msgstr ""
 "<docs/hardware/hardware-basics/robot-battery:Robot Battery Basics>` tem "
 "informações mais detalhadas sobre a bateria."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:24
 msgid "Securing the Battery to the Robot"
 msgstr "Fixando a Bateria no Robô"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:26
 msgid "Disconnected battery of a robot mid match."
 msgstr "Bateria desconectada de um robô no meio da partida."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:33
 msgid "Securing the Battery Connector & Main Power Leads"
 msgstr "Fixando o conector da bateria e os cabos de alimentação principais"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:35
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:35
 msgid ""
 "A loose robot-side battery connector (the large Anderson SB) can allow the "
 "main power leads to be tugged when the battery is replaced. If the main "
@@ -117,11 +117,11 @@ msgstr ""
 " ao chassi e aparafusando o conector da bateria do lado do robô pode evitar "
 "isso, além de facilitar a conexão da bateria."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:38
 msgid "Main Breaker (120 Amp Circuit Breaker)"
 msgstr "Disjuntor principal (disjuntor de 120 A)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:40
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:40
 msgid ""
 "Ensure nuts are tightened firmly and the breaker is attached to a rigid "
 "element."
@@ -129,15 +129,15 @@ msgstr ""
 "Certifique-se de que as porcas estejam apertadas firmemente e o disjuntor "
 "esteja preso a um elemento rígido."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:42
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:42
 msgid "Applying a twisting force to the first cable on the breaker."
 msgstr "Aplicando uma força de torção ao primeiro cabo do disjuntor."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:46
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:46
 msgid "Applying a twisting force to the second cable on the breaker."
 msgstr "Aplicando uma força de torção ao segundo cabo do disjuntor."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:50
 msgid ""
 "Apply a strong twisting force to try to rotate the crimped lug.  If the lug "
 "rotates then the nut is not tight enough.  After tightening the nut, retest "
@@ -147,7 +147,7 @@ msgstr ""
 "o terminal girar, a porca não está apertada o suficiente. Depois de apertar "
 "a porca, teste novamente tentando girar o terminal."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:52
 msgid ""
 "The original nut has a star locking feature, which can wear out over time: "
 "these may require checking every few matches, especially if your robot-side "
@@ -158,7 +158,7 @@ msgstr ""
 "partidas, especialmente se o conector da bateria do lado do robô não estiver"
 " conectado ao chassi."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:54
 msgid ""
 "The nut is normally a relatively uncommon 1/4-28 thread: ensure this is "
 "correct if the nut is replaced."
@@ -166,7 +166,7 @@ msgstr ""
 "A porca é normalmente uma rosca 1/4-28 relativamente incomum: certifique-se "
 "de que isso esteja correto se a porca for substituída."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:56
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:56
 msgid ""
 "Because the metal stud is just molded into the case, every once in awhile "
 "you may break off the stud. Don't stress, just replace the assembly."
@@ -174,7 +174,7 @@ msgstr ""
 "Como o pino de metal é apenas moldado na carcaça, de vez em quando você pode"
 " quebrar o pino. Não se espante, apenas substitua o conjunto."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:58
 msgid ""
 "When subjected to multiple competition seasons, the Main Breaker is "
 "susceptible to fatigue damage from vibration and use, and can start opening "
@@ -188,38 +188,27 @@ msgstr ""
 " progressivamente mais fácil de desarmar. Muitas equipes veteranas começam "
 "cada temporada com um disjuntor principal novo e carregam sobressalentes."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:61
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:61
 msgid "Power Distribution Panel (PDP)"
 msgstr "Power Distribution Panel (PDP)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:63
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:63
 msgid "Battery terminals on the PDP."
 msgstr "Terminais de bateria no PDP."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:71
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:71
 msgid "Tug Testing"
 msgstr "Teste de Puxão"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:73
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:73
 msgid "Tug test on the roboRIO power."
 msgstr "Teste de puxão na alimentação do roboRIO."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:77
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:77
 msgid "Tug test on the connectors at the bottom of the PDP."
 msgstr "Teste de puxão nos conectores na parte inferior do PDP."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:81
-msgid ""
-"The Weidmuller contacts for power, compressor output, roboRIO power "
-"connector, and radio power are important to verify by tugging on the "
-"connections as shown.  Make sure that none of the connections pull out."
-msgstr ""
-"Os conectores Weidmuller para alimentação, saída do compressor, conector de "
-"alimentação do roboRIO e alimentação do rádio são importantes de verificar "
-"puxando as conexões conforme mostrado. Certifique-se de que nenhuma das "
-"conexões seja desconectada."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:83
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:83
 msgid ""
 "Look for possible or impending shorts with Weidmuller connections that are "
 "close to each other, and have too-long wire-lead lengths (wires that are "
@@ -229,7 +218,7 @@ msgstr ""
 " um dos outros e com comprimentos de fio desencapados muito longos (fios "
 "descascados extra longos)."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:85
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:85
 msgid ""
 "Spade connectors can also fail due to improper crimps, so tug-test those as "
 "well."
@@ -237,11 +226,11 @@ msgstr ""
 "Os conectores de espadilha também podem falhar devido a crimpagens "
 "inadequadas, portanto, teste-os também."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:88
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:88
 msgid "Blade Fuses"
 msgstr "Fusíveis de lâmina"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:90
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:90
 msgid ""
 "Be sure to place the 20A fuse (yellow) on the left and the 10A fuse (red) on"
 " the right."
@@ -249,15 +238,15 @@ msgstr ""
 "Certifique-se de colocar o fusível de 20A (amarelo) à esquerda e o fusível "
 "de 10A (vermelho) à direita."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:92
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:92
 msgid "PDP diagram showing the bottom connections and fuses."
 msgstr "Diagrama do PDP mostrando as conexões e fusíveis inferiores."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:96
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:96
 msgid "Bottom of the PDP focusing on the 20A and 10A fuses."
 msgstr "Parte inferior do PDP com foco nos fusíveis 20A e 10A."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:100
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:100
 msgid ""
 "Take care to ensure fuses are fully seated into the fuse holders. The fuses "
 "should descend at least as far as the figure below (different brand fuses "
@@ -272,7 +261,7 @@ msgstr ""
 "alicate). Se isso não for feito corretamente, o robô/rádio pode apresentar "
 "problemas de conectividade intermitentes."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:102
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:102
 msgid ""
 "If you can remove the blade fuses by hand then they are not in completely. "
 "Make sure that they are completely seated in the PDP so that they don't pop "
@@ -282,58 +271,15 @@ msgstr ""
 "completamente encaixados. Certifique-se de que eles estejam completamente "
 "encaixados no PDP para que não se soltem durante a operação do robô."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:105
-msgid "roboRIO swarf"
-msgstr "roboRIO e limalha"
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:107
-msgid ""
-"Swarf is fine chips or filings of stone, metal, or other material produced "
-"by a machining operation. Often modifications must be made to a robot while "
-"the control system parts are in place. The circuit board for the roboRIO is "
-"conformally coated, but that doesn't absolutely guarantee that metal chips "
-"won't short out traces or components inside the case. In this case, you must"
-" exercise care in making sure that none of the chips end up in the roboRIO "
-"or any of the other components. In particular, the exposed 3 pin headers are"
-" a place where chips can enter the case. A quick sweep through each of the "
-"four sides with a flashlight is usually sufficient to find the really bad "
-"areas of infiltration."
-msgstr ""
-"As limalhas são cavacos finos ou fragmentos de pedra, metal ou outro "
-"material produzido por uma operação de usinagem. Frequentemente, "
-"modificações devem ser feitas em um robô enquanto as peças do sistema de "
-"controle estão em seu lugar. A placa de circuito do roboRIO tem revestimento"
-" isolante, mas isso não garante absolutamente que os cavacos de metal não "
-"causem curto-circuito em trilhas ou componentes dentro da carcaça. Neste "
-"caso, você deve ter cuidado para garantir que nenhum dos cavacos vá para o "
-"roboRIO ou qualquer um dos outros componentes. Em particular, os cabeçotes "
-"de 3 pinos expostos são um lugar onde os cavacos podem entrar na carcaça. "
-"Uma rápida varredura em cada um dos quatro lados com uma lanterna geralmente"
-" é suficiente para encontrar as áreas realmente propícias a infiltração."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:110
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:112
 msgid "Ethernet Cable"
 msgstr "Cabo Ethernet"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:112
-msgid ""
-"If the RIO to radio ethernet cable is missing the clip that locks the "
-"connector in, get another cable.  This is a common problem that will happen "
-"several times in every competition. Make sure that your cables are secure. "
-"The clip often breaks off, especially when pulling it through a tight path, "
-"it snags on something then breaks."
-msgstr ""
-"Se o cabo Ethernet do roboRIO para o rádio não tiver o clipe que trava o "
-"conector, pegue outro cabo. Este é um problema comum que acontecerá várias "
-"vezes em todas as competições. Certifique-se de que seus cabos estejam bem "
-"presos. O clipe frequentemente quebra, especialmente quando puxado por um "
-"caminho estreito, ele se agarra em algo e quebra."
-
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:117
 msgid "Loose Cables"
 msgstr "Cabos Soltos"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:119
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:121
 msgid ""
 "Ethernet cable is also pretty heavy, if it’s allowed to swing freely, the "
 "plastic clip may not be enough to hold the ethernet pin connectors in "
@@ -343,11 +289,11 @@ msgstr ""
 "de plástico pode não ser suficiente para segurar os conectores Ethernet "
 "conectados."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:122
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:124
 msgid "Reproducing Problems in the Pit"
 msgstr "Reproduzindo Problemas no Pit"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:126
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:128
 msgid ""
 "When doing this test it’s important to be ethernet tethered and not USB "
 "tethered, otherwise you are not testing all of the critical paths."
@@ -355,15 +301,15 @@ msgstr ""
 "Ao fazer este teste, é importante estar conectado por Ethernet e não por "
 "USB, caso contrário, você não está testando todos os caminhos críticos."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:129
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:131
 msgid "Check Firmware and Versions"
 msgstr "Verifique o Firmware e Versões"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:134
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:136
 msgid "Driver Station Checks"
 msgstr "Verificações da Estação do Piloto"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:138
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:140
 msgid ""
 "ALWAYS bring the laptop power cable to the field, it doesn’t matter how good"
 " the battery is, you are allowed to plug in at the field."
@@ -371,7 +317,7 @@ msgstr ""
 "SEMPRE traga o cabo de alimentação do laptop para o campo, não importa o "
 "quão boa seja a bateria, você pode ligá-lo na tomada no campo."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:139
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:141
 msgid ""
 "Check the power and sleep settings, turn off sleep and hibernate, screen "
 "savers, etc."
@@ -379,32 +325,32 @@ msgstr ""
 "Verifique as configurações de energia e suspensão, desligue a suspensão e "
 "hibernação, protetores de tela, etc."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:140
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:142
 msgid "Turn off power management for USB devices (dev manager)"
 msgstr ""
 "Desligue o gerenciamento de energia para dispositivos USB (gerenciador de "
 "desenvolvimento)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:141
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:143
 msgid "Turn off power management for ethernet ports (dev manager)"
 msgstr ""
 "Desligue o gerenciamento de energia para portas Ethernet (gerenciador de "
 "desenvolvimento)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:142
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:144
 msgid "Turn off windows defender"
 msgstr "Desligue o Windows Defender"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:143
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:145
 msgid "Turn off firewall"
 msgstr "Desligue o firewall"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:144
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:146
 msgid "Close all apps except for DS/Dashboard when out on the field."
 msgstr ""
 "Feche todos os aplicativos, exceto DS/Dashboard quando estiver em campo."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:145
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:147
 msgid ""
 "Verify that there is nothing unnecessary running in the application tray in "
 "the start menu (bottom right side)"
@@ -412,15 +358,15 @@ msgstr ""
 "Verifique se não há nada desnecessário em execução na bandeja do sistema no "
 "menu iniciar (canto inferior direito)"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:148
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:150
 msgid "Handy Tools"
 msgstr "Ferramentas Úteis"
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:150
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:152
 msgid "A Wago screwdriver and flashlight."
 msgstr "Uma chave de fenda Wago e uma lanterna."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:154
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:156
 msgid ""
 "There never seems to be enough light inside robots, at least not enough to "
 "scrutinize the critical connection points, so consider using a handheld LED "
@@ -432,7 +378,7 @@ msgstr ""
 "uso de uma lanterna LED portátil para inspecionar as conexões em seu robô. "
 "Elas estão disponíveis em qualquer loja de ferragens/automotiva."
 
-#: ../../wpilib-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:156
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:158
 msgid ""
 "A WAGO tool is nice tool for redoing Weidmuller connections with stranded "
 "wires.  Often I’ll do one to show the team, and then have them do the rest "

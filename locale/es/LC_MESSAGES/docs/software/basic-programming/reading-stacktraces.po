@@ -7,20 +7,18 @@
 # Austin Shalit <austinshalit@gmail.com>, 2021
 # Gibrán Verástegui <Gibranbasket1526@gmail.com>, 2021
 # Miguel Angel de León Adame <miguelangeldla14@gmail.com>, 2021
-# Emiliano Arellano, 2021
 # Angel Michel, 2021
 # emilia plancarte, 2021
 # Luis Enrique Vázquez Marín <luisenriqueva08@gmail.com>, 2022
-# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:04+0000\n"
-"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
+"Last-Translator: Luis Enrique Vázquez Marín <luisenriqueva08@gmail.com>, 2022\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,15 +26,15 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:2
 msgid "Reading Stacktraces"
 msgstr "Leyendo Stacktraces"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:4
 msgid "``An unexpected error has occurred.``"
 msgstr "``Ha ocurrido un error inesperado.``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:6
 msgid ""
 "When your robot code hits an unexpected error, you will see this message "
 "show up in some console output (Driver Station or RioLog). You'll probably "
@@ -49,7 +47,7 @@ msgstr ""
 "posiblemente nunca se mueva. Estos errores inesperados se denominan "
 "*unhandled exceptions*."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:8
 msgid ""
 "When an unhandled exception occurs, it means that your code has one or more "
 "bugs which need to be fixed."
@@ -57,7 +55,7 @@ msgstr ""
 "Cuando se produce una excepción no controlada, significa que su código tiene"
 " uno o más errores que deben corregirse."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:10
 msgid ""
 "This article will explore some of the tools and techniques involved in "
 "finding and fixing those bugs."
@@ -65,11 +63,11 @@ msgstr ""
 "Este artículo explorará algunas de las herramientas y técnicas involucradas "
 "en encontrar y corregir esos errores."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:13
 msgid "What's a \"Stack Trace\"?"
 msgstr "¿Qué es un \"Stack Trace\"?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:15
 msgid ""
 "The ``unexpected error has occurred`` message is a signal that a *stack "
 "trace* has been printed out."
@@ -77,7 +75,7 @@ msgstr ""
 "El mensaje ``unexpected error has occurred`` es una señal de que se ha "
 "impreso un *stack trace*."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:19
 msgid ""
 "A *stack trace* prints information about what was on this stack when the "
 "unhandled exception occurred. This points you to the lines of code which "
@@ -92,11 +90,11 @@ msgstr ""
 "*causa principal* de su problema, normalmente es el mejor lugar para empezar"
 " a buscar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:22
 msgid "What's an \"Unhandled Exception\"?"
 msgstr "¿Qué es una \"Unhandled Exception\"?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:24
 msgid ""
 "An unrecoverable error is any condition which arises where the processor "
 "cannot continue executing code. It almost always implies that, even though "
@@ -108,7 +106,7 @@ msgstr ""
 " pesar de que el código haya sido compilado y se está ejecutando, no hace "
 "sentido que la ejecución continúe."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:26
 msgid ""
 "In almost all cases, the root cause of an unhandled exception is code that "
 "isn't correctly implemented. It almost never implies that any hardware has "
@@ -118,15 +116,15 @@ msgstr ""
 "código no está correctamente implementado. Casi nunca implica que cualquier "
 "parte del hardware no esté funcionando."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:29
 msgid "So How Do I Fix My Issue?"
 msgstr "¿Cómo resuelvo mi problema?"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:32
 msgid "Read the Stack Trace"
 msgstr "Leyendo el Stack Trace"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:34
 msgid ""
 "To start, search above the ``unexpected error has occurred`` for the stack "
 "trace."
@@ -134,52 +132,31 @@ msgstr ""
 "Para empezar, busque arriba de ``unexpected error has occurred`` para el "
 "stack trace."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:41
 msgid "In Java, it should look something like this:"
 msgstr "En Java, debería verse como algo así:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:55
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:99
 msgid "There's a few important things to pick out of here:"
 msgstr "Hay algunas cosas importantes que entender de aquí:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:54
 msgid "There was an ``Error``"
 msgstr "Hubo un ``Error``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:56
 msgid "The error was due to an ``Unhandled exception``"
 msgstr "El error se provocó por una ``Excepción no manejada``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:58
 msgid "The exception was a ``java.lang.NullPointerException``"
 msgstr "La excepción fue un ``java.lang.NullPointerException``"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:63
-msgid "The error happened while running line ``24`` inside of ``Robot.java``"
-msgstr ""
-"El error ocurrió mientras se ejecutaba la línea ``24`` adentro de "
-"``Robot.java``"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:64
-msgid ""
-"``robotInit`` was the name of the method executing when the error happened."
-msgstr ""
-"``robotInit`` era el nombre de el método que se estaba ejecutando cuando el "
-"error sucedió."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:66
-msgid ""
-"``robotInit`` is a function in the ``frc.robot.Robot`` package (AKA, your "
-"team's code)"
-msgstr ""
-"``robotInit`` es una función en el paquete de ``frc.robot.Robot`` (AKA, el "
-"código de su equipo)"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
 msgid "C++"
 msgstr "C++"

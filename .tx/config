@@ -1,6 +1,6 @@
 [main]
 host     = https://www.transifex.com
-lang_map = fr_CA: fr, he_IL: he, tr_TR: tr, es_MX: es
+lang_map = he_IL: he, tr_TR: tr, es_MX: es, fr_CA: fr
 
 [o:wpilib:p:wpilib-docs:r:404]
 file_filter   = locale/<lang>/LC_MESSAGES/404.po
@@ -1654,12 +1654,12 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--systemcore-info--index
 
-[o:wpilib:p:wpilib-docs:r:docs--software--systemcore-info--roborio-brownouts]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/software/systemcore-info/roborio-brownouts.po
-source_file   = locale/pot/docs/software/systemcore-info/roborio-brownouts.pot
+[o:wpilib:p:wpilib-docs:r:docs--software--systemcore-info--systemcore-brownouts]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/systemcore-info/systemcore-brownouts.po
+source_file   = locale/pot/docs/software/systemcore-info/systemcore-brownouts.pot
 type          = PO
 minimum_perc  = 0
-resource_name = docs--software--systemcore-info--roborio-brownouts
+resource_name = docs--software--systemcore-info--systemcore-brownouts
 
 [o:wpilib:p:wpilib-docs:r:docs--software--systemcore-info--systemcore-introduction]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/systemcore-info/systemcore-introduction.po
@@ -1794,33 +1794,33 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--vision-processing--introduction--what-is-vision
 
-[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--roborio--cameraserver-webserver]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/roborio/cameraserver-webserver.po
-source_file   = locale/pot/docs/software/vision-processing/roborio/cameraserver-webserver.pot
+[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--systemcore--cameraserver-webserver]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/systemcore/cameraserver-webserver.po
+source_file   = locale/pot/docs/software/vision-processing/systemcore/cameraserver-webserver.pot
 type          = PO
 minimum_perc  = 0
-resource_name = docs--software--vision-processing--roborio--cameraserver-webserver
+resource_name = docs--software--vision-processing--systemcore--cameraserver-webserver
 
-[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--roborio--index]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/roborio/index.po
-source_file   = locale/pot/docs/software/vision-processing/roborio/index.pot
+[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--systemcore--index]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/systemcore/index.po
+source_file   = locale/pot/docs/software/vision-processing/systemcore/index.pot
 type          = PO
 minimum_perc  = 0
-resource_name = docs--software--vision-processing--roborio--index
+resource_name = docs--software--vision-processing--systemcore--index
 
-[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--roborio--using-multiple-cameras]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/roborio/using-multiple-cameras.po
-source_file   = locale/pot/docs/software/vision-processing/roborio/using-multiple-cameras.pot
+[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--systemcore--using-multiple-cameras]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/systemcore/using-multiple-cameras.po
+source_file   = locale/pot/docs/software/vision-processing/systemcore/using-multiple-cameras.pot
 type          = PO
 minimum_perc  = 0
-resource_name = docs--software--vision-processing--roborio--using-multiple-cameras
+resource_name = docs--software--vision-processing--systemcore--using-multiple-cameras
 
-[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--roborio--using-the-cameraserver-on-the-roborio]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.po
-source_file   = locale/pot/docs/software/vision-processing/roborio/using-the-cameraserver-on-the-roborio.pot
+[o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--systemcore--using-the-cameraserver-on-systemcore]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.po
+source_file   = locale/pot/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.pot
 type          = PO
 minimum_perc  = 0
-resource_name = docs--software--vision-processing--roborio--using-the-cameraserver-on-the-roborio
+resource_name = docs--software--vision-processing--systemcore--using-the-cameraserver-on-systemcore
 
 [o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--wpilibpi--basic-vision-example]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/wpilibpi/basic-vision-example.po
@@ -2255,13 +2255,6 @@ source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-3/index.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--zero-to-robot--step-3--index
-
-[o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--openmesh]
-file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/openmesh.po
-source_file   = frc-docs/locale/pot/docs/zero-to-robot/step-3/openmesh.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--zero-to-robot--step-3--openmesh
 
 [o:wpilib:p:wpilib-docs:r:docs--zero-to-robot--step-3--radio-programming]
 file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/zero-to-robot/step-3/radio-programming.po

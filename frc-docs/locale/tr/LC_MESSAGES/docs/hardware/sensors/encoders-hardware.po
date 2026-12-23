@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,18 +26,6 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:4
 msgid "Encoders - Hardware"
 msgstr "Enkoderler-Donanım"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:6
-msgid ""
-"This section covers encoder hardware.  For a software guide to encoders, see"
-" `Encoders - Software "
-"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/encoders-software.html>`__."
-msgstr ""
-"Bu bölüm enkoder donanımını kapsar. Enkoderlere yönelik yazılım kılavuzu "
-"için `Encoders - Software "
-"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/encoders-software.html>`__ sayfasına bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:8
 msgid ""
@@ -111,15 +99,15 @@ msgstr "`Analog encoders`_"
 msgid "Some encoders may support more than one communication method"
 msgstr "Bazı enkoderler birden fazla iletişim yöntemini destekleyebilir"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:30
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:32
 msgid "Shafted Encoders"
 msgstr "Shafted Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:32
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:34
 msgid "Diagram of the Greyhill 63R Optical Encoder."
 msgstr "Greyhill 63R Optik Enkoderin şeması."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:36
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:38
 msgid ""
 "Shafted encoders have a sealed body with a shaft protruding out of it that "
 "must be coupled rotationally to a mechanism.  This is often done with a "
@@ -136,12 +124,12 @@ msgstr ""
 "satılan birçok FRC dişli kutusunda milli enkoderler için özel olarak "
 "tasarlanmış montaj noktaları bulunur."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:40
 msgid "Examples of shafted encoders:"
 msgstr "Milli enkoder örnekleri:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:40
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:92
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:42
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:94
 msgid ""
 "`Grayhill 63r "
 "<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
@@ -149,9 +137,9 @@ msgstr ""
 "`Grayhill 63r "
 "<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:41
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:139
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:153
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:143
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:157
 msgid ""
 "`US Digital MA3 "
 "<https://www.usdigital.com/products/encoders/absolute/shaft/ma3/>`__"
@@ -159,15 +147,15 @@ msgstr ""
 "`US Digital MA3 "
 "<https://www.usdigital.com/products/encoders/absolute/shaft/ma3/>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:44
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:46
 msgid "On-shaft Encoders"
 msgstr "On-shaft Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:46
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:48
 msgid "Diagram of the AMT103 and the AMT102 shaft encoders."
 msgstr "AMT103 ve AMT102 mil enkoderlerinin şeması."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:52
 msgid ""
 "On-shaft encoders couple to a shaft by fitting *around* it, forming a "
 "friction coupling between the shaft and a rotating hub inside the encoder."
@@ -176,12 +164,12 @@ msgstr ""
 "dönen bir göbek arasında sürtünmeli bir bağlantı oluşturur ve mile bu "
 "şekilde bağlanır."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:54
 msgid "Examples of On-shaft encoders:"
 msgstr "Mil üstü enkoder örnekleri:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:54
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:89
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:56
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:91
 msgid ""
 "`AMT103-V <https://www.cuidevices.com/product/motion/rotary-"
 "encoders/incremental/modular/amt10-v-kit/amt103-v>`__ available through "
@@ -191,25 +179,25 @@ msgstr ""
 "<https://www.cuidevices.com/product/motion/rotary-"
 "encoders/incremental/modular/amt10-v-kit/amt103-v>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:55
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:90
-msgid ""
-"`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
-"high-resolution>`__"
-msgstr ""
-"`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
-"high-resolution>`__"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:56
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:93
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:137
-msgid ""
-"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
-msgstr ""
-"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
-
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:57
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:94
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:92
+msgid ""
+"`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
+"high-resolution>`__"
+msgstr ""
+"`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
+"high-resolution>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:95
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:141
+msgid ""
+"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
+msgstr ""
+"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:59
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:96
 msgid ""
 "`US Digital E4T <https://www.andymark.com/products/e4t-oem-miniature-"
 "optical-encoder-kit>`__"
@@ -217,15 +205,15 @@ msgstr ""
 "`US Digital E4T <https://www.andymark.com/products/e4t-oem-miniature-"
 "optical-encoder-kit>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:60
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:62
 msgid "Magnetic Encoders"
 msgstr "Magnetic Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:64
 msgid "Picture of the CTRE Mag Encoder."
 msgstr "CTRE Mag Encoder'ın resmi."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:66
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:68
 msgid ""
 "Magnetic encoders require no mechanical coupling to the shaft at all; "
 "rather, they track the orientation of a magnet fixed to the shaft.  While "
@@ -238,31 +226,31 @@ msgstr ""
 " temassız yapısı kullanışlı olsa da mıknatısın enkodere göre doğru "
 "konumlandırılmasını sağlamak için çoğu zaman hassas bir yapım gerektirir."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:68
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:70
 msgid "Examples of magnetic encoders:"
 msgstr "Manyetik enkoder örnekleri:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:70
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:136
-msgid ""
-"`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
-msgstr ""
-"`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:71
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:152
-msgid ""
-"`Thrifty Absolute Magnetic Encoder "
-"<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
-"encoder>`__"
-msgstr ""
-"`Thrifty Absolute Magnetic Encoder "
-"<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
-"encoder>`__"
-
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:72
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:138
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:151
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:140
+msgid ""
+"`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
+msgstr ""
+"`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:73
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:156
+msgid ""
+"`Thrifty Absolute Magnetic Encoder "
+"<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
+"encoder>`__"
+msgstr ""
+"`Thrifty Absolute Magnetic Encoder "
+"<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
+"encoder>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:74
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:142
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:155
 msgid ""
 "`Team 221 Lamprey2 <https://www.andymark.com/products/lamprey-absolute-"
 "encoder>`__"
@@ -270,11 +258,11 @@ msgstr ""
 "`Takım 221 Lamprey2 <https://www.andymark.com/products/lamprey-absolute-"
 "encoder>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:76
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:78
 msgid "Quadrature Encoders"
 msgstr "Quadrature Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:78
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:80
 msgid ""
 "The term \"quadrature\" refers to the method by which the motion is "
 "measured/encoded.  A quadrature encoder produces two square-wave pulses that"
@@ -284,7 +272,7 @@ msgstr ""
 "Bir quadrature enkoder, aşağıdaki resimde görüldüğü gibi, birbirinden 90 "
 "derece faz farkı olan iki kare dalga darbesi üretir:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:80
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:82
 msgid ""
 "The signal pattern in both directions and how using two channels allows us "
 "to tell the direction."
@@ -292,7 +280,7 @@ msgstr ""
 "Her iki yöndeki sinyal deseni ve iki kanal kullanmanın yönü belirlememizi "
 "nasıl sağladığı."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:83
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:85
 msgid ""
 "Thus, across both channels, there are four total \"edges\" per period (hence"
 " \"quad\").  The use of two out-of-phase pulses allows the direction of "
@@ -303,48 +291,25 @@ msgstr ""
 " yönünün, hangi darbenin diğerini \"yönlendirdiği\" net bir şekilde "
 "belirlenmesine izin verir."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:85
-msgid ""
-"As each square wave pulse is a digital signal, quadrature encoders connect "
-"to the digital input ports on the roboRIO."
-msgstr ""
-"Her kare dalga darbesi dijital bir sinyal olduğundan, quadrature enkoderler "
-"roboRIO üzerindeki dijital giriş portlarına bağlanır."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:87
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:89
 msgid "Examples of quadrature encoders:"
 msgstr "Dördün enkoder örnekleri:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:91
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:93
 msgid ""
 "`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`_"
 msgstr ""
 "`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:97
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:99
 msgid "Quadrature Encoder Wiring"
 msgstr "Quadrature Enkoder Kablolaması"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:99
-msgid "Wiring the E4T Optical Encoder to two DIO ports."
-msgstr "E4T Optik Enkoderi iki DIO bağlantı noktasına kablolama."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:103
-msgid ""
-"Quadrature Encoders, such as the `E4T OEM Miniature Optical Encoder "
-"<https://www.andymark.com/products/e4t-oem-miniature-optical-encoder-"
-"kit>`__, can be wired to two digital input ports as shown above."
-msgstr ""
-"`E4T OEM Miniature Optical Encoder "
-"<https://www.andymark.com/products/e4t-oem-miniature-optical-encoder-kit>`__"
-" gibi quadrature enkoderler, yukarıda gösterildiği gibi iki dijital giriş "
-"portuna kablolanabilir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:106
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:110
 msgid "Index"
 msgstr "İndeks"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:108
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:112
 msgid ""
 "Some quadrature encoders have a third index pin which pulses when the "
 "encoder completes a revolution."
@@ -352,11 +317,11 @@ msgstr ""
 "Bazı quadrature enkoderlerde, enkoder bir devri tamamladığında darbe üreten "
 "üçüncü bir indeks pini bulunur."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:111
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:115
 msgid "Quadrature Encoder Resolution"
 msgstr "Quadrature Enkoder Çözünürlüğü"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:117
 msgid ""
 "The acronyms \"CPR\" and \"PPR\" are *both* used by varying sources to "
 "denote both edges per revolution *and* cycles per revolution, so the acronym"
@@ -369,7 +334,7 @@ msgstr ""
 "kastedildiğini anlamak için kısaltma tek başına yeterli değildir. Emin "
 "olmadığınızda kullandığınız enkoderin teknik kılavuzuna başvurun."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:119
 msgid ""
 "As encoders measure rotation with digital pulses, the accuracy of the "
 "measurement is limited by the number of pulses per given amount of "
@@ -382,7 +347,7 @@ msgstr ""
 "enkoderin \"çözünürlüğü\" olarak bilinir ve geleneksel olarak iki farklı "
 "yoldan biriyle ölçülür: devir başına kenar veya devir başına döngü."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:117
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:121
 msgid ""
 "*Edges per revolution* refers to the total number of transitions from high-"
 "to-low or low-to-high across both channels per revolution of the encoder "
@@ -392,7 +357,7 @@ msgstr ""
 "düşüğe veya düşükten yükseğe geçişlerin toplam sayısını ifade eder. Tam bir "
 "nokta *dört* kenar içerir."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:119
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:123
 msgid ""
 "*Cycles per revolution* refers to the total number of *complete periods* of "
 "both channels per revolution of the encoder shaft.  A full period is *one* "
@@ -401,7 +366,7 @@ msgstr ""
 "*Devir başına döngü*, enkoder milinin dönüşü başına her iki kanalın toplam "
 "*tam dönem* sayısını ifade eder. Tam bir peryod *bir* döngüdür."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:121
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:125
 msgid ""
 "Thus, a resolution stated in edges per revolution has a value four times "
 "that of the same resolution stated in cycles per revolution."
@@ -409,7 +374,7 @@ msgstr ""
 "Bu nedenle, devir başına kenarlarda belirtilen bir çözünürlük, devir başına "
 "döngülerde belirtilen aynı çözünürlüğün dört katı bir değere sahiptir."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:123
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:127
 msgid ""
 "In general, the resolution of your encoder in edges-per-revolution should be"
 " somewhat finer than your smallest acceptable error in positioning.  Thus, "
@@ -422,53 +387,28 @@ msgstr ""
 "istiyorsanız, dönüş başına 360 kenardan biraz daha yüksek çözünürlüğe sahip "
 "bir enkodere sahip olmalısınız."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:126
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:130
 msgid "Duty Cycle Encoders"
 msgstr "Duty Cycle Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:128
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:132
 msgid "The PWM signal pattern for minimum and maximum angles."
 msgstr "Minimum ve maksimum açılar için PWM sinyal deseni."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:131
-msgid ""
-"Duty cycle encoders connect to a single digital input on the roboRIO. They "
-"output a pulse where the length of a pulse is proportional to the absolute "
-"position of the encoder."
-msgstr ""
-"Görev döngüsü enkoderleri roboRIO üzerindeki tek bir dijital girişe "
-"bağlanır. Uzunluğu enkoderin mutlak konumuyla orantılı olan bir darbe "
-"üretirler."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:133
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:137
 msgid "Examples of duty cycle encoders:"
 msgstr "Görev döngüsü enkoderleri örnekleri:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:135
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:139
 msgid ""
 "`AndyMark Mag Encoder <https://www.andymark.com/products/am-mag-encoder>`__"
 msgstr ""
 "`AndyMark Mag Encoder <https://www.andymark.com/products/am-mag-encoder>`__"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:142
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:146
 msgid "Analog Encoders"
 msgstr "Analog Encoders"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:144
-msgid ""
-"The connection of a US Digital MA3 Analog encoder to the roboRIO analog "
-"input."
-msgstr ""
-"Bir US Digital MA3 Analog enkoderin roboRIO analog girişine bağlantısı."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:147
-msgid ""
-"Analog encoders connect to an analog input on the roboRIO. They output a "
-"voltage proportional to the absolute position of the encoder."
-msgstr ""
-"Analog enkoderler roboRIO üzerindeki bir analog girişe bağlanır. Enkoderin "
-"mutlak konumuyla orantılı bir gerilim üretirler."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:149
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:153
 msgid "Examples of analog encoders:"
 msgstr "Analog enkoder örnekleri:"

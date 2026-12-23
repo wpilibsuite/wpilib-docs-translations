@@ -5,19 +5,19 @@
 # 
 # Translators:
 # Ranferi Lozano <ranferilozano@hotmail.com>, 2020
-# Paulina Maynez <paump22@hotmail.com>, 2021
-# Diana Ramos <dianaracasas@gmail.com>, 2022
+# Diana Ramos <dianaracasas@gmail.com>, 2020
 # Austin Shalit <austinshalit@gmail.com>, 2022
 # Román Hernandez sosa, 2023
+# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
-"Last-Translator: Román Hernandez sosa, 2023\n"
+"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,24 +25,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/networktables/client-side-program.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:12
 msgid "A basic client program looks like the following example."
 msgstr "Un programa personalizado básico es como el siguiente ejemplo."
 
-#: ../../wpilib-docs/source/docs/software/networktables/client-side-program.rst:169
-msgid ""
-"Then this instance is started as a NetworkTables client with the team number"
-" (the roboRIO is always the server). Additionally, if the program is running"
-" on the Driver Station computer, by using the startDSClient() method, "
-"NetworkTables will get the robot IP address from the Driver Station."
-msgstr ""
-"A continuación, esta instancia se inicia como cliente de NetworkTables con "
-"el número de equipo (el roboRIO es siempre el servidor). Además, si el "
-"programa se ejecuta en la Driver Station, mediante el método "
-"startDSClient(), NetworkTables obtendrá la dirección IP del robot de la "
-"Driver Station."
-
-#: ../../wpilib-docs/source/docs/software/networktables/client-side-program.rst:171
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:138
 msgid ""
 "Then this sample program simply loops once a second and gets the values for "
 "x and y and prints them on the console. In a more realistic program, the "
@@ -53,6 +40,6 @@ msgstr ""
 " más realista, el cliente podría estar procesando o generando valores para "
 "que el robot los consuma."
 
-#: ../../wpilib-docs/source/docs/software/networktables/client-side-program.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:141
 msgid "Building using Gradle"
 msgstr "Compilando usando using Gradle"

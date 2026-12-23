@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -28,16 +28,6 @@ msgstr "Analog Potansiyometreler - Yazılım"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:4
 msgid "This section covers analog potentiometers in software."
 msgstr "Bu bölüm analog potansiyometrelerin yazılımda kullanımını ele alır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:6
-msgid ""
-"Potentiometers are variable resistors that allow information about position "
-"to be converted into an analog voltage signal.  This signal can be read by "
-"the roboRIO to control whatever device is attached to the potentiometer."
-msgstr ""
-"Potansiyometreler, konum hakkındaki bilgilerin analog voltaj sinyaline "
-"dönüştürülmesini sağlayan değişken dirençlerdir. Bu sinyal, potansiyometreye"
-" bağlı olan cihazı kontrol etmek için roboRIO tarafından okunabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:8
 msgid ""
@@ -71,18 +61,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:13
 msgid "The AnalogPotentiometer class"
 msgstr "AnalogPotentiometer Sınıfı"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:15
-msgid ""
-"The \"full range\" or \"scale\" parameters in the "
-":code:`AnalogPotentiometer` constructor are scale factors from a range of "
-"0-1 to the actual range, *not* from 0-5.  That is, they represent a native "
-"fractional scale, rather than a voltage scale."
-msgstr ""
-":code:`AnalogPotentiometer` yapıcısındaki \"full range\" veya \"scale\" "
-"parametreleri, 0-5 arası *değil*, 0-1 aralığından gerçek aralığa kadar ölçek"
-" faktörleridir. Yani, bir voltaj ölçeği yerine yerel bir kesirli ölçeği "
-"temsil ederler."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:17
 msgid "An AnalogPotentiometer can be initialized as follows:"

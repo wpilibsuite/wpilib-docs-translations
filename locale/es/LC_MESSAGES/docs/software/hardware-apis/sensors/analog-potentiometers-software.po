@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Diana Ramos <dianaracasas@gmail.com>, 2021\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -25,17 +25,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:2
 msgid "Analog Potentiometers - Software"
 msgstr "Potenciómetros analógicos - Software"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:6
-msgid ""
-"Potentiometers are variable resistors that allow information about position "
-"to be converted into an analog voltage signal.  This signal can be read by "
-"the roboRIO to control whatever device is attached to the potentiometer."
-msgstr ""
-"Los potenciómetros son resistencias variables que permiten que la "
-"información sobre la posición se convierta en una señal de voltaje "
-"analógica. La roboRIO puede leer esta señal para controlar cualquier "
-"dispositivo conectado al potenciómetro."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:10
 msgid ""
@@ -50,18 +39,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:13
 msgid "The AnalogPotentiometer class"
 msgstr "La clase AnalogPotentiometer "
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:15
-msgid ""
-"The \"full range\" or \"scale\" parameters in the "
-":code:`AnalogPotentiometer` constructor are scale factors from a range of "
-"0-1 to the actual range, *not* from 0-5.  That is, they represent a native "
-"fractional scale, rather than a voltage scale."
-msgstr ""
-"Los parámetros de \"rango completo\" o \"escala\" en el constructor "
-"AnalogPotentiometer son factores de escala de un rango de 0-1 al rango real,"
-" no de 0-5. Es decir, representan una escala fraccional nativa, en lugar de "
-"una escala de voltaje."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-potentiometers-software.rst:17
 msgid "An AnalogPotentiometer can be initialized as follows:"

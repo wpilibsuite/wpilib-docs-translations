@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Yitong Zhao <lucius300er@outlook.com>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
@@ -57,42 +57,35 @@ msgstr ""
 "NC开关通常是“更安全的”，因为布线故障会导致系统像按下开关一样工作-"
 "因为经常使用开关来防止机械装置自身损坏，因此在这种情况下，可以减轻机械装置损坏的机会接线故障。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:17
-msgid ""
-"The digital inputs on the roboRIO have pull-up resistors that will make the "
-"input be high (1 value) when the switch is open, but when the switch closes "
-"the value goes to 0 since the input is now connected to ground."
-msgstr "roboRIO上的数字输入具有上拉电阻，当开关断开时，上拉电阻会使输入为高（1值），但是当开关闭合时，该值将变为0，因为现在输入已接地。"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:20
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
 msgid "Types of Proximity Switches"
 msgstr "接近开关的种类"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:28
 msgid "`Mechanical Proximity Switches (\"limit switches\")`_"
 msgstr "机械接近开关（“限位开关”）_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:25
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:29
 msgid "`Magnetic Proximity Switches`_"
 msgstr "`磁性接近开关`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:30
 msgid "`Inductive Proximity Switches`_"
 msgstr "`感应接近开关`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:27
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:31
 msgid "`Photoelectric Proximity Switches`_"
 msgstr "`光电接近开关`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:32
 msgid "`Time-of-flight Proximity Switches`_"
 msgstr "飞行时间接近开关_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:35
 msgid "Mechanical Proximity Switches (\"limit switches\")"
 msgstr "机械接近开关（“限位开关”）"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:44
 msgid ""
 "Limit switches vary in size, the geometry of the switch-arm, and in the "
 "amount of \"throw\" required to activate the switch.  While limit switches "
@@ -103,18 +96,18 @@ msgid ""
 msgstr ""
 "限位开关的大小，开关臂的几何形状以及激活开关所需的“投掷”量各不相同。尽管限位开关非常便宜，但其机械致动有时不如无触点替代品可靠。但是，它们也具有极强的通用性，因为它们可以由能够移动开关臂的任何物理物体触发。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:49
 msgid "Magnetic Proximity Switches"
 msgstr "磁性接近开关"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:48
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
 msgid ""
 "Magnetic proximity switches are activated when a magnet comes within a "
 "certain range of the sensor.  Accordingly, they are \"no-contact\" switches "
 "- they do not require contact with the object being sensed."
 msgstr "当磁铁进入传感器的特定范围内时，将激活磁性接近开关。因此，它们是“非接触式”开关-它们不需要与被感测的物体接触。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:58
 msgid ""
 "Magnetic proximity switches may be either \"unipolar,\" \"bipolar,\" or "
 "\"omnipolar.\"  A unipolar switch activates and deactivates depending on the"
@@ -126,7 +119,7 @@ msgid ""
 msgstr ""
 "磁性接近开关可以是“单极”，“双极”或“全极”。单极开关根据磁铁的给定磁极的存在（根据开关的不同，是南极还是北极）来激活和停用。双极开关从一个极的附近激活，而从相对极的附近去激活。全极性开关将在任一极存在时激活，并在没有磁体的情况下禁用。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:60
 msgid ""
 "While magnetic proximity switches are often more reliable than their "
 "mechanical counterparts, they require the user to mount a magnet on the "
@@ -134,18 +127,18 @@ msgid ""
 "location."
 msgstr "尽管磁性接近开关通常比机械接近开关更可靠，但是它们要求用户将磁体安装在要感测的物体上-因此，它们大多用于感测机构的位置。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:57
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:63
 msgid "Inductive Proximity Switches"
 msgstr "电感式接近开关"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:68
 msgid ""
 "Inductive proximity switches are activated when a conductor of any sort "
 "comes within a certain range of the sensor.  Like magnetic proximity "
 "switches, they are \"no-contact\" switches."
 msgstr "当任何类型的导体进入传感器的特定范围内时，感应式接近开关就会激活。像磁性接近开关一样，它们是“无触点”开关。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:70
 msgid ""
 "Inductive proximity switches are used for many of the same purposes as "
 "magnetic proximity switches.  Their more-general nature (activating in the "
@@ -154,10 +147,10 @@ msgid ""
 msgstr ""
 "电感式接近开关用于许多与磁性接近开关相同的目的。根据应用的性质，它们的更一般的性质（在任何导体而不是仅在磁体的存在下激活）可以是帮助或阻碍。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:67
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:73
 msgid "Photoelectric Proximity Switches"
 msgstr "光电接近开关"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:82
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:88
 msgid "Time-of-flight Proximity Switches"
 msgstr "飞行时间接近开关"

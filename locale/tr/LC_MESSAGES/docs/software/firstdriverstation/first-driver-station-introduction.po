@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Deniz Şentürk, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -12,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2026-09-20 04:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -798,19 +797,6 @@ msgid "This is the first tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan ilk sekmedir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:194
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:209
-msgid "Todo"
-msgstr "Yapılacaklar"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:194
-msgid ""
-"Update screenshot to show graph tab in FIRST Driver Station in Alpha 7 or "
-"later"
-msgstr ""
-"Ekran görüntüsünü Alpha 7 veya sonraki FIRST Driver Station'daki grafik "
-"sekmesini gösterecek şekilde güncelle"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:196
 msgid ""
 "The Graph tab plots and displays advanced indicators of robot status to help"
 " teams diagnose robot issues:"
@@ -818,39 +804,31 @@ msgstr ""
 "Graph sekmesi, takımların robot sorunlarını teşhis etmesine yardımcı olmak "
 "için robot durumuna ait gelişmiş göstergeleri çizer ve gösterir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:196
 msgid "The yellow line displays battery voltage."
 msgstr "Sarı çizgi akü voltajını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:197
 msgid "The orange line displays lost packets."
 msgstr "Turuncu çizgi kaybolan paketleri gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:200
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:198
 msgid "The green line displays a graph of the ping."
 msgstr "Yeşil çizgi ping grafiğini gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:199
 msgid "The red line displays a graph of the CPU."
 msgstr "Kırmızı çizgi CPU grafiğini gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:204
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:202
 msgid "Logs Tab"
 msgstr "Logs Sekmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:204
 msgid "This is the second tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan ikinci sekmedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:209
-msgid ""
-"Update screenshot to show logs tab in FIRST Driver Station in Alpha 7 or "
-"later"
-msgstr ""
-"Ekran görüntüsünü Alpha 7 veya sonraki FIRST Driver Station'daki günlükler "
-"sekmesini gösterecek şekilde güncelle"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:207
 msgid ""
 "The Logs tab displays diagnostic messages from the DS, WPILib, User Code, "
 "and/or the Systemcore. See :doc:`/docs/software/vscode-overview/viewing-"
@@ -860,15 +838,15 @@ msgstr ""
 "tanılama mesajlarını gösterir. Robot konsolu hakkında daha fazla bilgi için "
 "bkz. :doc:`/docs/software/vscode-overview/viewing-console-output`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:210
 msgid "Display and Alerts Tab"
 msgstr "Ekran ve Uyarılar Sekmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:212
 msgid "This is the third tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan üçüncü sekmedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:219
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:215
 msgid ""
 "The DS Display and Alerts tab. The Display window shows output from the "
 "``DriverStationDisplay`` class (`Java "
@@ -889,7 +867,7 @@ msgstr ""
 ":ref:`docs/software/telemetry/persistent-alerts:Recording Faults with "
 "Persistent Alerts`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:221
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:217
 msgid ""
 "On both the Display and Alert windows, you can press the pop-out button to "
 "open the window in a separate window."
@@ -897,19 +875,19 @@ msgstr ""
 "Hem Display hem de Alert pencerelerinde, pencereyi ayrı bir pencerede açmak "
 "için açılır pencere (pop-out) düğmesine basabilirsiniz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:223
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:219
 msgid "This is the alerts window popped out into a separate window."
 msgstr "Bu, ayrı bir pencerede açılmış uyarılar penceresidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:227
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:223
 msgid "Camera Tab"
 msgstr "Kamera Sekmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:225
 msgid "This is the fourth tab from the top on the right hand side."
 msgstr "Bu, sağ taraftaki yukarıdan dördüncü sekmedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:232
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/firstdriverstation/first-driver-station-introduction.rst:228
 msgid ""
 "The Camera tab displays camera images from cameras connected to the robot. "
 "Select the camera and choose :guilabel:`View Camera` to view the camera "

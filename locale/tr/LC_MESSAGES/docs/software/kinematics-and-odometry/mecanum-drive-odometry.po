@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -119,11 +119,11 @@ msgstr ""
 "hakkında daha fazla bilgi için bkz. :doc:`/docs/software/basic-"
 "programming/coordinate-system`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:104
 msgid "Updating the robot pose"
 msgstr "Robot duruşunu güncelleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:105
 msgid ""
 "The ``update`` method of the odometry class updates the robot position on "
 "the field. The update method takes in the gyro angle of the robot, along "
@@ -141,21 +141,11 @@ msgstr ""
 "``periodic()`` yönteminde çağrılmalıdır. ``update`` yöntemi robotun "
 "güncellenmiş yeni pozunu döndürür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:155
 msgid "Resetting the Robot Pose"
 msgstr "Robot Duruşunu Sıfırlama"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:159
-msgid ""
-"The robot pose can be reset via the ``resetPosition`` method. This method "
-"accepts three arguments: the current gyro angle, the current wheel "
-"positions, and the new field-relative pose."
-msgstr ""
-"Robot pozu ``resetPosition`` yöntemiyle sıfırlanabilir. Bu yöntem üç argüman"
-" kabul eder: mevcut jiroskop açısı, mevcut tekerlek konumları ve sahaya göre"
-" yeni poz."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:158
 msgid ""
 "If at any time, you decide to reset your gyroscope or encoders, the "
 "``resetPosition`` method MUST be called with the new gyro angle and wheel "
@@ -165,7 +155,7 @@ msgstr ""
 "verirseniz, ``resetPosition`` yöntemi yeni jiroskop açısı ve tekerlek "
 "konumlarıyla MUTLAKA çağrılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:160
 msgid ""
 "A full example of a mecanum drive robot with odometry is available here: "
 "`C++ "
@@ -182,11 +172,3 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumbot>`__"
 " / `Python "
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/MecanumBot>`__"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-odometry.rst:165
-msgid ""
-"In addition, the ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) "
-"methods can be used to retrieve the current robot pose without an update."
-msgstr ""
-"Ayrıca ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) yöntemleri, "
-"güncelleme yapmadan mevcut robot pozunu almak için kullanılabilir."

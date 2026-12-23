@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Andre Theberge <atheberge2@videotron.ca>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -53,19 +53,11 @@ msgstr "Un :code:`AnalogInput` peut être initialisé comme suit:"
 msgid "Reading values from an AnalogInput"
 msgstr "Lecture des valeurs à partir d'une entrée analogique"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:40
-msgid "getValue"
-msgstr "getValue"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:55
-msgid "getVoltage"
-msgstr "getVoltage"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:57
 msgid "Using analog inputs in code"
 msgstr "Utilisation d'entrées analogiques dans le code"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:59
 msgid ""
 "The :code:`AnalogInput` class can be used to write code for a wide variety "
 "of sensors (including potentiometers, accelerometers, gyroscopes, "
@@ -85,7 +77,7 @@ msgstr ""
 "doivent utiliser :code:`AnalogInput` en \"dernier recours\", et privilégier "
 "les routines de haut-niveau d'abord."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:61
 msgid ""
 "Accordingly, for examples of how to effectively use analog sensors in code, "
 "users should refer to the other pages of this chapter that deal with more-"

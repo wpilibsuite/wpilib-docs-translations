@@ -4,21 +4,21 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# -T.K.-, 2020
 # zetian chen <CHENZETIAN.OK@GMAIL.COM>, 2021
 # 怡静 陆 <2238710874@qq.com>, 2021
-# Yuhao Li <yuhao_li@hotmail.com>, 2021
-# Team 5308 <team5308@163.com>, 2022
 # Nathan zhou, 2024
+# Team 5308 <team5308@163.com>, 2026
+# Yuhao Li <yuhao_li@hotmail.com>, 2026
+# -T.K.-, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Nathan zhou, 2024\n"
+"Last-Translator: -T.K.-, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -43,12 +43,6 @@ msgid "Robot On and Disabled"
 msgstr "机器人通电并处于 Disabled 状态"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:426
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:452
 msgid "Blinking"
 msgstr "闪烁"
 
@@ -57,193 +51,209 @@ msgid "Robot On and Enabled"
 msgstr "机器人通电并处于 Enabled 状态"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:62
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:72
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:162
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:343
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:70
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:160
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:341
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:392
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:455
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:530
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:599
 msgid "Off"
 msgstr "不亮"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
-msgid "**Mode**"
-msgstr "**模式**"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
-msgid "**Status**"
-msgstr "**指示**"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
-msgid "Power"
-msgstr "电源"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:191
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:420
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-msgid "Green"
-msgstr "绿色 (Green)"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:60
-msgid "On or Powering up"
-msgstr "开机或通电"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:64
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:74
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:72
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:557
 msgid "Solid Green"
 msgstr "稳定的绿色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:86
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+msgid "**Mode**"
+msgstr "**模式**"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+msgid "**Status**"
+msgstr "**指示**"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:553
+msgid "Solid Red"
+msgstr "稳定的红色"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:330
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
+msgid "Blinking Red"
+msgstr "红色闪烁"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:58
+msgid "Power"
+msgstr "电源"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+msgid "Green"
+msgstr "绿色 (Green)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:58
+msgid "On or Powering up"
+msgstr "开机或通电"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
 msgid "Power Distribution Panel"
 msgstr "配电板"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:93
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:91
 msgid "PDP Status/Comm LEDs"
 msgstr "PDP指示/通信 LEDs"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:208
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:187
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:206
 msgid "LED"
 msgstr "LED"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:187
 msgid "Strobe"
 msgstr "频闪"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:187
 msgid "Slow"
 msgstr "慢"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
 msgid "No Fault - Robot Enabled"
 msgstr "无故障-机器人已启用"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:96
 msgid "No Fault - Robot Disabled"
 msgstr "无故障-机器人已禁用"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:450
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:192
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
 msgid "Orange"
 msgstr "橙色"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:102
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:191
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:192
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
 msgid "NA"
 msgstr "NA"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:191
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:98
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:192
 msgid "Sticky Fault"
 msgstr "Sticky 故障"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:102
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:424
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:517
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:529
 msgid "Red"
 msgstr "红色 (Red)"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:102
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:100
 msgid "No CAN Comm"
 msgstr "没有CAN通信"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:105
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:103
 msgid ""
 "If a PDP LED is showing more than one color, see the PDP LED special states "
 "table below. For more information on resolving PDP faults see the PDP User "
 "Manual."
 msgstr "如果PDP LED显示不止一种颜色，请参阅下面的PDP LED特殊状态表。有关解决PDP故障的更多信息，请参见《 PDP用户手册》。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:110
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:108
 msgid "PDP Special States"
 msgstr "PDP特殊状态"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:111
 msgid "LED Colors"
 msgstr "LED颜色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:111
 msgid "Problem"
 msgstr "问题"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:115
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:210
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:208
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:311
 msgid "Red/Orange"
 msgstr "红色/橙色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:115
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:210
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:208
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:311
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:378
 msgid "Damaged Hardware"
 msgstr "受损的硬件"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:117
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:212
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:210
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "Green/Orange"
 msgstr "绿色/橙色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:117
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:212
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:210
 msgid "In Bootloader"
 msgstr "在引导程序中"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:119
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:117
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:212
 msgid "No LED"
 msgstr "无LED"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:119
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:117
 msgid "No Power/ Incorrect Polarity"
 msgstr "无电源/极性错误"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:160
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:240
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:265
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:417
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:133
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:158
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:238
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:263
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:571
 msgid "Status"
 msgstr "状态"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:244
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:267
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:278
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:511
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:242
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:265
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:427
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:580
 msgid "Green Solid"
 msgstr "绿色常亮"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:164
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:162
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
 msgid "Red Solid"
 msgstr "红灯常亮"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:166
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:164
 msgid "Red Blinking"
 msgstr "红灯闪烁"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:170
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:168
 msgid "Voltage Regulator Module"
 msgstr "稳压器模块"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:176
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:174
 msgid ""
 "The status LEDs on the VRM indicate the state of the two power supplies. If "
 "the supply is functioning properly the LED should be lit bright green. If "
@@ -251,54 +261,54 @@ msgid ""
 "current."
 msgstr "VRM上的指示LED标识两个电源的状态。如果电源正常运行，则LED应当亮绿色。如果LED不亮或暗淡，则输出可能短路或消耗过多电流。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:179
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:177
 msgid "Pneumatics Control Module (PCM)"
 msgstr "气动控制模块（PCM）"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:186
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:184
 msgid "PCM Status LED"
 msgstr "PCM状态指示LED灯"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:187
 msgid "Long"
 msgstr "长"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:191
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:189
 msgid "No Fault Robot Enabled"
 msgstr "无故障机器人已启用"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
 msgid "No CAN Comm or Solenoid Fault (Blinks Solenoid Index)"
 msgstr "没有CAN通讯或电磁阀故障（闪烁电磁阀索引）"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:194
 msgid "Compressor Fault"
 msgstr "压缩机故障"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:200
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:198
 msgid ""
 "If a PCM LED is showing more than one color, see the PCM LED special states "
 "table below. For more information on resolving PCM faults see the PCM User "
 "Manual."
 msgstr "如果PCM LED显示不止一种颜色，请参阅下面的PCM LED特殊状态表。有关解决PCM故障的更多信息，请参见《 PCM用户手册》。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:205
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:203
 msgid "PCM LED Special States Table"
 msgstr "PCM LED特殊状态表"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:208
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:206
 msgid "Problems"
 msgstr "问题"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:212
 msgid "No Power/Incorrect Polarity"
 msgstr "无电源/极性错误"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:218
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
 msgid "PCM Comp LED"
 msgstr "PCM Comp LED"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:220
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:218
 msgid ""
 "This is the Compressor LED. This LED is green when the compressor output is "
 "active (compressor is currently on) and off when the compressor output is "
@@ -307,153 +317,144 @@ msgstr ""
 "这是Compressor "
 "LED。当压缩机输出处于激活状态（压缩机当前处于开启状态）时，此LED呈绿色；当压缩机输出未处于活动状态时，该LED处于熄灭状态。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:223
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:221
 msgid "PCM Solenoid Channel LEDs"
 msgstr "PCM电磁阀通道LED"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:223
 msgid ""
 "These LEDs are lit red if the Solenoid channel is enabled and not lit if it "
 "is disabled."
 msgstr "如果启用了电磁阀通道，则这些LED呈红色点亮，如果禁用则不点亮。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:297
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:295
 msgid "LEDs"
 msgstr "LEDs"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:297
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:295
 msgid "Colors"
 msgstr "颜色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:299
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:302
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:297
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
 msgid "Both"
 msgstr "都"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:299
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:330
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:297
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:328
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:496
 msgid "Blinking Green"
 msgstr "绿色闪烁"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:299
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:297
 msgid "Forward throttle is applied. Blink rate is proportional to Duty Cycle."
 msgstr "应用前进油门时。闪烁速率与占空比成正比。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:302
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:332
-msgid "Blinking Red"
-msgstr "红色闪烁"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:302
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
 msgid "Reverse throttle is applied. Blink rate is proportional to Duty Cycle."
 msgstr "应用了前进油门。闪烁速率与占空比成正比。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:305
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:303
 msgid "None"
 msgstr "一无所有"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:305
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:307
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:309
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:311
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
 msgid "LEDs Alternate"
 msgstr "LED交替"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:307
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:305
 msgid "Off/Orange"
 msgstr "关/橙色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:307
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:305
 msgid "CAN bus detected, robot disabled"
 msgstr "检测到CAN总线，禁用了机器人"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:309
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:307
 msgid "Off/Slow Red"
 msgstr "关/慢红"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:309
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:307
 msgid "CAN bus/PWM is not detected"
 msgstr "未检测到 CAN总线/ PWM"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:311
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:309
 msgid "Off/Fast Red"
 msgstr "关/快红"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:311
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:309
 msgid "Fault Detected"
 msgstr "检测到故障"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
 msgid "LEDs Strobe towards (M-)"
 msgstr "LED频闪朝向（M-）"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "Off/Red"
 msgstr "关/红色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:313
 msgid "Forward Limit Switch or Forward Soft Limit"
 msgstr "正向限位开关或正向软限位"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
 msgid "LEDs Strobe towards (M+)"
 msgstr "LED频闪朝向（M +）"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:315
 msgid "Reverse Limit Switch or Reverse Soft Limit"
 msgstr "反向限位开关或反向软限位"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "LED1 Only (closest to M+/V+)"
 msgstr "仅LED1（最接近M + / V +）"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "In Boot-loader"
 msgstr "在引导程序中"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:326
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:324
 msgid "Status LEDs Blink Code"
 msgstr "指示LED闪烁代码"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:328
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:326
 msgid "Flashing Red/Green"
 msgstr "闪烁红色/绿色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:328
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:326
 msgid "Calibration Mode"
 msgstr "校正模式"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:330
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:328
 msgid "Successful Calibration"
 msgstr "成功校准"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:332
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:330
 msgid "Failed Calibration"
 msgstr "失败校准"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:388
 msgid "B/C CAL Button Color"
 msgstr "B/C CAL按钮颜色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:341
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:484
-msgid "Solid Red"
-msgstr "稳定的红色"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:341
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:390
 msgid "Brake Mode"
 msgstr "刹车模式"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:343
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:341
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:392
 msgid "Coast Mode"
 msgstr "滑行模式"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:356
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:354
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:486
 msgid "LED State"
 msgstr "LED状态"
 
@@ -461,129 +462,56 @@ msgstr "LED状态"
 msgid "SPARK-MAX Motor Controller"
 msgstr "SPARK-MAX电机控制器"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:402
-msgid "REV Robotics SPARK"
-msgstr "REV Robotics SPARK"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:408
-msgid "Victor-SP Motor Controller"
-msgstr "Victor-SP电机控制器"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:414
-msgid ""
-"Brake/Coast/Cal Button/LED - Red if the controller is in brake mode, off if "
-"the controller is in coast mode"
-msgstr "制动/惯性/校准按钮/ LED-如果控制器处于制动模式，则为红色；如果控制器处于惯性模式，则为关"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:420
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:424
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:450
-msgid "Solid"
-msgstr "稳定"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:420
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-msgid "Full forward output"
-msgstr "全前向输出"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
-msgid "Proportional to forward output voltage"
-msgstr "正比输出电压"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:424
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
-msgid "Full reverse output"
-msgstr "全反向输出"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:426
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
-msgid "Proportional to reverse output voltage"
-msgstr "与输出电压成正比"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
-msgid ""
-"FRC robot disabled, PWM signal lost, or signal in deadband range (+/- 4% "
-"output)"
-msgstr "FRC 机器人禁用，PWM信号丢失或信号在死区范围内（+/- 4％输出）"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
-msgid "Red/Green"
-msgstr "红色/绿色"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
-msgid ""
-"Ready for calibration. Several green flashes indicates successful "
-"calibration, and red several times indicates unsuccessful calibration."
-msgstr "准备进行校准。几次绿色闪烁表示校准成功，而多次红色表示校准失败。"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:436
-msgid "Talon Motor Controller"
-msgstr "Talon电机控制器"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:450
-msgid "No CAN devices are connected"
-msgstr "没有连接CAN设备"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:452
-msgid ""
-"Disabled state, PWM signal lost, FRC robot disabled, or signal in deadband "
-"range (+/- 4% output)"
-msgstr "禁用状态，PWM信号丢失，FRC机械手禁用或信号在死区范围内（+/- 4％输出）"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:455
-msgid "No input power to Talon"
-msgstr "Talon无输入电源"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
-msgid "Flashing"
-msgstr "闪烁"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
-msgid "Venom Motor Controller"
-msgstr "Venom电机控制器"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
-msgid "REV Robotics Servo Power Module"
-msgstr "REV Robotics Servo 电源模块"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
-msgid "Status LEDs"
-msgstr "指示LED"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:480
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:407
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:549
 msgid "State"
 msgstr "状态"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:480
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
+msgid "REV Robotics SPARK"
+msgstr "REV Robotics SPARK"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:473
+msgid "Venom Motor Controller"
+msgstr "Venom电机控制器"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:515
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:549
 msgid "Pattern"
 msgstr "模式"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:482
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:523
+msgid "Solid"
+msgstr "稳定"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
+msgid "REV Robotics Servo Power Module"
+msgstr "REV Robotics Servo 电源模块"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:544
+msgid "Status LEDs"
+msgstr "指示LED"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:551
 msgid "No Signal"
 msgstr "无信号"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:482
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:551
 msgid "Blinking Amber"
 msgstr "橙黄色闪烁"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:484
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:553
 msgid "Left/Reverse Signal"
 msgstr "左/反向信号"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:486
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:555
 msgid "Center/Neutral Signal"
 msgstr "中间/中性信号"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:486
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:555
 msgid "Solid Amber"
 msgstr "稳定的橙黄色"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:557
 msgid "Right/Forward Signal"
 msgstr "右/前信号"

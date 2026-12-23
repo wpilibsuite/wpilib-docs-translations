@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -29,17 +29,6 @@ msgstr "Analog Girişler - Yazılım"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:4
 msgid "This section covers analog inputs in software."
 msgstr "Bu bölüm analog girişlerin yazılımda kullanımını ele alır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:6
-msgid ""
-"The Systemcore's Smart I/O supports up to 6 analog input channels that can "
-"be used to read the value of an analog voltage from a sensor.  Analog inputs"
-" may be used for any sensor that outputs a simple voltage."
-msgstr ""
-"Systemcore'un Smart I/O'su, bir sensörden analog gerilim değerini okumak "
-"için kullanılabilecek en fazla 6 analog giriş kanalını destekler. Analog "
-"girişler basit bir gerilim çıkışı veren herhangi bir sensör için "
-"kullanılabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:8
 msgid ""
@@ -95,29 +84,7 @@ msgstr "Bir :code:`AnalogInput` aşağıdaki gibi başlatılabilir:"
 msgid "Reading values from an AnalogInput"
 msgstr "AnalogInput'tan değer okuma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:37
-msgid ""
-"Values can be read from an AnalogInput with one of two different methods:"
-msgstr "Bir AnalogInput'tan değerler iki farklı yöntemden biriyle okunabilir:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:40
-msgid "getValue"
-msgstr "getValue"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:42
-msgid ""
-"The :code:`getValue` method returns the raw instantaneous measured value "
-"from the analog input, without applying any calibration.  The returned value"
-" is an integer."
-msgstr ""
-":code:`getValue` yöntemi, herhangi bir kalibrasyon uygulamadan analog "
-"girişten ölçülen ham anlık değeri döndürür. Döndürülen değer bir tamsayıdır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:55
-msgid "getVoltage"
-msgstr "getVoltage"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:39
 msgid ""
 "The :code:`getVoltage` method returns the instantaneous measured voltage "
 "from the analog input.  The value is rescaled to represent a voltage.  The "
@@ -127,11 +94,11 @@ msgstr ""
 " Değer bir gerilimi temsil edecek şekilde yeniden ölçeklenir. Döndürülen "
 "değer bir double'dır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:52
 msgid "Differences between roboRIO and Systemcore"
 msgstr "roboRIO ile Systemcore Arasındaki Farklar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:54
 msgid ""
 "Systemcore does not support oversampling or averaging, nor does it have an "
 "accumulator on the Smart I/O ports (used for Analog Gyros)."
@@ -139,11 +106,11 @@ msgstr ""
 "Systemcore aşırı örneklemeyi veya ortalama almayı desteklemez ve Smart I/O "
 "portlarında bir biriktirici (Analog Jiroskoplar için kullanılan) da yoktur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:57
 msgid "Using analog inputs in code"
 msgstr "Kodda analog girişlerin kullanılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:59
 msgid ""
 "The :code:`AnalogInput` class can be used to write code for a wide variety "
 "of sensors (including potentiometers, accelerometers, gyroscopes, "
@@ -162,7 +129,7 @@ msgstr ""
 "uygundur. Kullanıcılar yalnızca \"son çare\" olarak doğrudan "
 ":code:`AnalogInput` kullanmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:61
 msgid ""
 "Accordingly, for examples of how to effectively use analog sensors in code, "
 "users should refer to the other pages of this chapter that deal with more-"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:2
 msgid "Commands v2 Programming"
 msgstr "Commands v2 ile Programlama"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:4
 msgid ""
 "This sequence of articles serves as an introduction to and reference for the"
 " WPILib Commands v2 framework."
@@ -33,7 +33,7 @@ msgstr ""
 "Bu makale dizisi, WPILib Commands v2 çerçevesine bir giriş ve başvuru "
 "kaynağı niteliğindedir."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:6
 msgid ""
 "Commands v2 is the stable, production-ready command-based framework that "
 "supports Java, C++, and Python. It uses a declarative programming style with"
@@ -44,7 +44,7 @@ msgstr ""
 "zincirleme ve lambda ifadeleriyle bildirimsel bir programlama stili "
 "kullanır."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:8
 msgid ""
 "For a collection of example projects using Commands v2, see "
 ":ref:`docs/software/examples-tutorials/wpilib-examples:Commands v2 "
@@ -54,44 +54,37 @@ msgstr ""
 ":ref:`docs/software/examples-tutorials/wpilib-examples:Commands v2 "
 "Examples`."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:27
 msgid "Why Commands v2?"
 msgstr "Neden Commands v2?"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:29
 msgid "Commands v2 is recommended for:"
 msgstr "Commands v2 şu durumlar için önerilir:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:31
 msgid "**Multi-language support**: Full support for Java, C++, and Python"
 msgstr "**Çok dilli destek**: Java, C++ ve Python için tam destek"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:32
 msgid "**Proven stability**: Battle-tested across thousands of FRC robots"
 msgstr "**Kanıtlanmış kararlılık**: Binlerce FRC robotunda denenmiş"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:33
 msgid ""
 "**Rich ecosystem**: Extensive examples, tutorials, and community resources"
 msgstr ""
 "**Zengin ekosistem**: Kapsamlı örnekler, eğitimler ve topluluk kaynakları"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:34
 msgid "**Team flexibility**: Works well for teams of all experience levels"
 msgstr "**Takım esnekliği**: Her deneyim düzeyindeki takım için uygundur"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:35
-msgid ""
-"**Broad platform support**: Works on roboRIO, simulation, and coprocessors"
-msgstr ""
-"**Geniş platform desteği**: roboRIO, simülasyon ve yardımcı işlemcilerde "
-"çalışır"
-
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:38
 msgid "Passing Functions As Parameters"
 msgstr "Fonksiyonları Parametre Olarak Aktarma"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:40
 msgid ""
 "In order to provide a concise inline syntax, the command-based library often"
 " accepts functions as parameters of constructors, factories, and decorators."
@@ -105,11 +98,11 @@ msgstr ""
 ":ref:`pass functions as objects <docs/software/basic-programming/functions-"
 "as-data:Treating Functions as Data>` olanağı sunar:"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:43
 msgid "Method References (Java)"
 msgstr "Metot Referansları (Java)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:45
 msgid ""
 "In Java, a reference to a function that can be passed as a parameter is "
 "called a method reference. The general syntax for a method reference is "
@@ -129,11 +122,11 @@ msgstr ""
 " referansları hakkında daha fazla bilgi için bkz. :ref:`docs/software/basic-"
 "programming/functions-as-data:Method References`."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:48
 msgid "Lambda Expressions (Java)"
 msgstr "Lambda İfadeleri (Java)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:50
 msgid ""
 "While method references work well for passing a function that has already "
 "been written, often it is inconvenient/wasteful to write a function solely "
@@ -155,11 +148,11 @@ msgstr ""
 "bkz. :ref:`docs/software/basic-programming/functions-as-data:Lambda "
 "Expressions in Java`."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:53
 msgid "Lambda Expressions (C++)"
 msgstr "Lambda İfadeleri (C++)"
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:55
 msgid ""
 "Due to complications in C++ semantics, capturing ``this`` in a C++ lambda "
 "can cause a null pointer exception if done from a component command of a "
@@ -174,7 +167,7 @@ msgstr ""
 "ayrıntı için `here <https://github.com/wpilibsuite/allwpilib/issues/3109>`__"
 " bakın."
 
-#: ../../wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/index.rst:57
 msgid ""
 "C++ lacks a close equivalent to Java method references - pointers to member "
 "functions are generally not directly usable as parameters due to the "

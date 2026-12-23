@@ -3,16 +3,83 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Austin Shalit <austinshalit@gmail.com>, 2020
+# Román Hernandez sosa, 2023
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Román Hernandez sosa, 2023\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:2
+msgid "Working with Contours"
+msgstr "Trabajar con Contornos"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:4
+msgid ""
+"After thresholding and removing noise with morphological operations, you are"
+" now ready to use OpenCV's ``findContours`` method. This method allows you "
+"to generate contours based on your binary image."
+msgstr ""
+"Después de reducir y eliminar el ruido con operaciones morfológicas, ahora "
+"está listo para usar el método findContours de OpenCV. Este método le "
+"permite generar contornos basados ​​en tu imagen binaria."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:7
+msgid "Finding and Filtering Contours"
+msgstr "Encontrar y filtrar Contornos"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:32
+msgid ""
+"If you draw the contour you just found, it should look something like this:"
+msgstr ""
+"Si dibuja el contorno que acaba de encontrar, debería verse más o menos así:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:38
+msgid "Extracting Information from Contours"
+msgstr "Extracción de información de Contornos"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:40
+msgid ""
+"Now that you've found the contour(s) that you want, you now want to get "
+"information about it, such as the center, corners, and rotation."
+msgstr ""
+"Ahora que ha encontrado los contorno(s) que desea, ahora desea obtener "
+"información sobre estos como el centro, las esquinas y la rotación."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:43
+msgid "Center"
+msgstr "Centro"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:55
+msgid "Corners"
+msgstr "Esquinas"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:66
+msgid "Rotation"
+msgstr "Rotación"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:75
+msgid ""
+"For more information on how you can use these values, see "
+":ref:`docs/software/vision-processing/introduction/identifying-and-"
+"processing-the-targets:Measurements`"
+msgstr ""
+"Para obtener más información sobre cómo puede usar estos valores, consulte "
+":ref:`docs/software/vision-processing/introduction/identifying-and-"
+"processing-the-targets:Measurements`"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:78
+msgid "Publishing to NetworkTables"
+msgstr "Publicar a NetworkTables"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Austin Shalit <austinshalit@gmail.com>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -24,30 +24,30 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:4
 msgid "Using the WPILib Classes to Drive your Robot"
 msgstr "Utilisation des classes WPILib pour piloter votre robot"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:6
 msgid ""
 "WPILib includes many classes to help make your robot get driving faster."
 msgstr ""
 "WPILib comprend de nombreuses classes pour faciliter le développement de la "
 "programmation et obtenir un robot fonctionnel plus rapidement."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:9
 msgid "Standard drivetrains"
 msgstr "Transmissions standard"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:12
 msgid "Differential Drive Robots"
 msgstr "Robots à entraînement différentiel"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:13
 msgid "The wiring of a simple differential drive robot."
 msgstr "Le câblage d’un simple robot à entraînement différentiel."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:17
 msgid ""
 "These drive bases typically have two or more in-line traction or omni  "
 "wheels per side (e.g., 6WD or 8WD) and may also be known as  \"skid-steer\","
@@ -67,16 +67,16 @@ msgstr ""
 " roues latéralement. Ces transmissions ne sont pas capables d'exécuter des "
 "mouvements de translation latéraux."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:20
 msgid "Mecanum Drive"
 msgstr "Entraînement de type Mécanum"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:21
 msgid "A four wheel Mecanum robot using the KOP chassis."
 msgstr ""
 "Un robot Mecanum à quatre roues utilisant le châssis fourni dans le KOP."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:25
 msgid ""
 "Mecanum drive is a method of driving using specially designed wheels that "
 "allow the robot to drive in any direction without changing the orientation "
@@ -98,7 +98,7 @@ msgstr ""
 "conduite sont appliquées à un angle de 45 degrés plutôt que droit comme dans"
 " le cas d'un entraînement conventionnel."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:27
 msgid ""
 "When viewed from the top, the rollers on a mecanum drivetrain should form an"
 " 'X' pattern. This results in the force vectors (when driving the wheel "
@@ -124,23 +124,23 @@ msgstr ""
 "mouvements peuvent être combinés, ce qui entraîne une translation dans "
 "n'importe quelle direction et rotation, simultanément."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:39
 msgid "Drive Class Conventions"
 msgstr "Conventions utilisées par les classes"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:42
 msgid "Motor Inversion"
 msgstr "Motor Inversion"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:70
 msgid "Squaring Inputs"
 msgstr "Squaring Inputs"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:72
 msgid ""
 "When driving robots, it is often desirable to manipulate the joystick inputs"
 " such that the robot has finer control at low speeds while still using the "
@@ -160,52 +160,15 @@ msgstr ""
 " des méthodes d'entraînement et initialiser le paramètre squaredInputs à "
 "False."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:75
 msgid "Maximum Output"
 msgstr "Maximum Output"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:80
 msgid "Motor Safety"
 msgstr "La sécurité moteur (Motor Safety)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:82
-msgid ""
-"Motor Safety is a mechanism in WPILib that takes the concept of a watchdog "
-"and breaks it out into one watchdog (Motor Safety timer) for each individual"
-" actuator. Note that this protection mechanism is in addition to the System "
-"Watchdog which is controlled by the Network Communications code and the FPGA"
-" and will disable all actuator outputs if it does not receive a valid data "
-"packet for 125ms."
-msgstr ""
-"Motor Safety est un mécanisme dans WPILib qui prend le concept d'un chien de"
-" garde (Watchdog) et crée une minuterie de sécurité pour chaque dispositif "
-"actionneur qui contrôle un moteur.  Notez que ce mécanisme de protection "
-"s'ajoute au System Watchdog, celui-ci étant contrôlé par le code de "
-"communication réseau et le FPGA.  Le Watchdog désactivera toutes les sorties"
-" du dispositif actionneur s'il ne reçoit pas de paquet de données valides "
-"pendant un délai de 125 ms."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:86
-msgid ""
-"The Motor Safety feature operates by maintaining a timer that tracks how "
-"long it has been since the feed() method has been called for that actuator. "
-"Code in the Driver Station class initiates a comparison of these timers to "
-"the timeout values for any actuator with safety enabled every 5 received "
-"packets (100ms nominal). The set() methods of each motor controller class "
-"and the set() and setAngle() methods of the servo class call feed() to "
-"indicate that the output of the actuator has been updated."
-msgstr ""
-"La fonction Motor Safety d'un actionneur fonctionne en maintenant un timer "
-"qui surveille et enregistre le temps qui s'est écoulé depuis que le dernier "
-"appel de la méthode ``feed()`` pour cet actionneur. Un code dans la classe "
-"DriverStation initie une comparaison de ces timers aux valeurs de délai "
-"d’attente pour tout actionneur avec la sécurité activé tous les 5 paquets "
-"reçus (100ms nominal). Les méthodes set() de chaque classe de contrôleur de "
-"moteur et les méthodes ``set()`` et ``setAngle()`` de la classe servo font "
-"un appel à la méthode ``feed()`` pour indiquer que la sortie de l’actionneur"
-" a été mise à jour."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:88
 msgid ""
 "The Motor Safety interface of motor controllers can be interacted with by "
 "the user using the following methods:"
@@ -213,7 +176,7 @@ msgstr ""
 "L’interface Motor Safety des contrôleurs moteurs peut être en interaction "
 "avec l’utilisateur par l'intermédiaire des méthodes suivantes:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:106
 msgid ""
 "By default all Drive objects enable Motor Safety. Depending on the mechanism"
 " and the structure of your program, you may wish to configure the timeout "
@@ -227,17 +190,17 @@ msgstr ""
 " durée du timeout est configurée par actionneur et n'est pas un paramètre "
 "global. La valeur par défaut (et minimale utile) est de 100 ms."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:109
 msgid "Axis Conventions"
 msgstr "Conventions des axes"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:118
 msgid "Using the DifferentialDrive class to control Differential Drive robots"
 msgstr ""
 "Utilisation de la classe DifferentialDrive pour contrôler les robots à "
 "entraînement différentiel (WCD)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:122
 msgid ""
 "DifferentialDrive is a method provided for the control of \"skid-steer\" or "
 "\"West Coast\" drivetrains, such as the Kit of Parts chassis. Instantiating "
@@ -247,19 +210,19 @@ msgstr ""
 " \"skid-steer\" ou \"West Coast\", comme le châssis du Kit de pièces. "
 "L'instanciation d'un DifferentialDrive est aussi simple que cela:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
 msgid "C++ (Header)"
 msgstr "C++ (Header ou en-tête)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:0
 msgid "C++ (Source)"
 msgstr "C++ (Source)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:195
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:195
 msgid "Drive Modes"
 msgstr "Modes de conduite"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:197
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:197
 msgid ""
 "The DifferentialDrive class contains three default methods for controlling "
 "skid-steer or WCD robots. Note that you can create your own methods of "
@@ -271,7 +234,7 @@ msgstr ""
 "propres méthodes de contrôle de la conduite du robot et les faire appeler "
 "tankDrive() avec les entrées dérivées pour les moteurs gauche et droit."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:203
 msgid ""
 "Like Arcade Drive, the Curvature Drive mode is used to control the "
 "drivetrain using speed/throttle and rotation rate. The difference is that "
@@ -288,13 +251,13 @@ msgstr ""
 "activée lorsque le troisième paramètre :code:`boolean` est à l'état vrai "
 "(true)."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:229
 msgid "Using the MecanumDrive class to control Mecanum Drive robots"
 msgstr ""
 "Utilisation de la classe MecanumDrive pour contrôler les robots avec trains "
 "d'entraînement Mécanum"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:231
 msgid ""
 "MecanumDrive is a method provided for the control of holonomic drivetrains "
 "with Mecanum wheels, such as the Kit of Parts chassis with the mecanum drive"
@@ -306,11 +269,11 @@ msgstr ""
 "augmenté du kit Mécanum, comme illustré ci-dessus.  Instancier un "
 "MecanumDrive est aussi simple que ceci:"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:248
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:248
 msgid "Mecanum Drive Modes"
 msgstr "Modes d'entraînement Mécanum"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:250
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:250
 msgid ""
 "The drive axis conventions are different from common joystick axis "
 "conventions. See the `Axis Conventions`_ above for more information."
@@ -319,7 +282,7 @@ msgstr ""
 "de joystick courantes. Voir les `Conventions d'axe`_ ci-dessus pour plus "
 "d'informations."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:252
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:252
 msgid ""
 "The MecanumDrive class contains two different default modes of driving your "
 "robot's motors."
@@ -327,16 +290,7 @@ msgstr ""
 "La classe MecanumDrive contient deux différents modes de pilotage (par "
 "défaut)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:254
-msgid ""
-"driveCartesian: Angles are measured clockwise from the positive X axis. The "
-"robot's speed is independent from its angle or rotation rate."
-msgstr ""
-"driveCartesian: Les angles sont mesurés dans le sens horaire à partir de "
-"l'axe X positif. La vitesse du robot est indépendante de son angle ou de sa "
-"vitesse de rotation."
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:256
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:256
 msgid ""
 "drivePolar: Angles are measured counter-clockwise from straight ahead. The "
 "speed at which the robot drives (translation) is independent from its angle "
@@ -346,11 +300,11 @@ msgstr ""
 "ligne droite. La vitesse à laquelle le robot roule (translation) est "
 "indépendante de son angle ou de sa vitesse de rotation."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:280
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:280
 msgid "Field-Oriented Driving"
 msgstr "Conduite orientée sur le terrain"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:286
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:286
 msgid ""
 "Just remember to get the gyro angle each time ``driveCartesian()`` is "
 "called."
@@ -358,7 +312,7 @@ msgstr ""
 "N'oubliez pas d'obtenir l'angle gyroscopique chaque fois que la méthode "
 "``driveCartesian()`` est appelée."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:288
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:288
 msgid ""
 "Many teams also like to ramp the joysticks inputs over time to promote a "
 "smooth acceleration and reduce jerk.  This can be accomplished with a "

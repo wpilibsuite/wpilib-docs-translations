@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2023-04-28 04:06+0000\n"
 "Last-Translator: Hirose Yuto, 2023\n"
 "Language-Team: Japanese (https://app.transifex.com/wpilib/teams/109324/ja/)\n"
@@ -49,21 +49,6 @@ msgstr ""
 msgid "Tethered Operation"
 msgstr "有線操作"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:16
-msgid ""
-"Running your test program while tethered to the Driver Station via ethernet "
-"or USB cable will confirm the program was successfully deployed and that the"
-" driver station and roboRIO are properly configured."
-msgstr ""
-"イーサネットまたは USB ケーブルでドライバーステーションに接続した状態でテストプログラムを実行すると、プロ "
-"グラムが正常にデプロイされ、ドライバーステーションと roboRIO が正しく設定されていることを確認できます。"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:18
-msgid ""
-"The roboRIO should be powered on and connected to the PC over Ethernet or "
-"USB."
-msgstr "roboRIOの電源を入れ、イーサネットまたはUSBでPCに接続します。"
-
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:23
 msgid "The Driver Station icon found on the desktop."
 msgstr "デスクトップにあるドライバーステーションのアイコン。"
@@ -91,60 +76,35 @@ msgstr ""
 msgid "Confirm Connectivity"
 msgstr "接続の確認"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:46
-msgid "Tethered"
-msgstr "有線"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:50
-msgid "Wireless"
-msgstr "無線"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:52
-msgid ""
-"Using the Driver Station software, click Diagnostics and confirm that the "
-"Enet Link (or Robot Radio led, if operating wirelessly) and Robot leds are "
-"green."
-msgstr ""
-"ドライバーステーションソフトウェアを使用して、「Diagnostics」をクリックし、Enet "
-"Link（またはワイヤレスで動作している場合はロボット無線の LED）とロボットの LED が緑色になっていることを確認します。"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:48
 msgid "Operate the Robot"
 msgstr "ロボットを操作する"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
-msgid "Highlights the different sections of the Drive Tab (1st)"
-msgstr "ドライブタブの各セクションのハイライト（1番目）"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:60
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:53
 msgid "Click the Operation Tab"
 msgstr "Operationタブをクリックします"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
 msgid "Confirm that battery voltage is displayed"
 msgstr "バッテリー電圧が表示されていることを確認する"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:63
-msgid "Communications, Robot Code, and Joysticks indicators are green."
-msgstr "Communications、Robot Code、Joysticksのインジケータが緑色に点灯する。"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
 msgid "Put the robot in Teleop Mode"
 msgstr "ロボットをTeleopモードにする"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:65
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:58
 msgid "Click Enable. Move the joysticks and observe how the robot responds."
 msgstr "Enableをクリックする。ジョイスティックを動かし、ロボットの反応を確認する。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:66
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:59
 msgid "Click Disable"
 msgstr "Disableをクリックする"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:69
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:62
 msgid "Wireless Operation"
 msgstr "ワイヤレス操作"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:71
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:64
 msgid ""
 "Before attempting wireless operation, tethered operation should have been "
 "confirmed as described in `Tethered Operation`_. Running your test program "
@@ -154,11 +114,11 @@ msgstr ""
 "ワイヤレス操作を試す前に、 `有線操作`_ セクションで説明されているように、有線接続での操作を確認する必要があります。WiFi "
 "経由でドライバーステーションに接続した状態でテストプログラムを実行することで、アクセスポイントが適切に設定されていることを確認できます。"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:74
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:67
 msgid "Configuring the Access Point"
 msgstr "アクセスポイントの設定"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:80
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:73
 msgid ""
 "You can now confirm wireless operation using the same steps in **Confirm "
 "Connectivity** and **Operate the Robot** above."

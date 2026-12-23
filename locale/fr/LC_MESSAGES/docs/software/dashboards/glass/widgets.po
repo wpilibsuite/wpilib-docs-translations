@@ -3,16 +3,75 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Andre Theberge <atheberge2@videotron.ca>, 2021
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2021-06-22 22:05+0000\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:2
+msgid "Glass Widgets"
+msgstr "Widgets pour Glass"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:6
+msgid ""
+"Widget support in Glass is still in its infancy -- therefore, there are only"
+" a handful of widgets available. This list will grow as development work "
+"continues."
+msgstr ""
+"La prise en charge des widgets dans Glass en est encore à ses débuts - par "
+"conséquent, il n'y a qu'un petit ensemble de widgets disponibles. Cette "
+"liste augmentera au fur et à mesure que le travail de développement se "
+"poursuivra."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:8
+msgid ""
+"A widget can be renamed by right-clicking on its header and specifying a new"
+" name."
+msgstr ""
+"Un widget peut être renommé en cliquant avec le bouton droit de la souris "
+"sur son en-tête et en spécifiant un nouveau nom."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:11
+msgid "Hardware Widgets"
+msgstr "Widgets matériels (Hardware)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:36
+msgid "``DigitalInput``"
+msgstr "``DigitalInput``"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:37
+msgid "``DigitalOutput``"
+msgstr "``DigitalOutput``"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:71
+msgid "PID Controller Widget"
+msgstr "Widget de contrôleur PID"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:92
+msgid ""
+"This allows you to quickly tune P, I, and D values for various setpoints."
+msgstr ""
+"Cela vous permet de régler rapidement les valeurs P, I et D pour divers "
+"points de consigne."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:94
+msgid ""
+"PID widget for the Elevator PID Controller. P = 3.0, I = 0.001, D = 0.050, "
+"Setpoint = 0.0."
+msgstr ""
+"Widget PID pour le contrôleur PID du mécanisme Elevator. P = 3,0, I = 0,001,"
+" D = 0,050, Setpoint = 0,0."

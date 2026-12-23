@@ -5,20 +5,18 @@
 # 
 # Translators:
 # Fernando Soltero <fersg806@gmail.com>, 2020
-# Diana Ramos <dianaracasas@gmail.com>, 2020
 # Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2020
 # Pierre Cote <persini24@outlook.com>, 2020
 # Diego Lozano Rangel, 2022
-# Román Hernandez sosa, 2023
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:05+0000\n"
-"Last-Translator: Román Hernandez sosa, 2023\n"
+"Last-Translator: Diego Lozano Rangel, 2022\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,11 +24,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:4
 msgid "Strategies for Vision Programming"
 msgstr "Estrategias para la programación de la visión "
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:6
 msgid ""
 "Using computer vision is a great way of making your robot be responsive to "
 "the elements on the field and make it much more autonomous. Often in FRC\\ "
@@ -49,7 +47,7 @@ msgstr ""
 "desafío, entonces puede ser usado durante el período de teleoperado para "
 "ayudar a los conductores."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:8
 msgid ""
 "There are many options for choosing the components for vision processing and"
 " where the vision program should run. WPILib and associated tools support a "
@@ -63,38 +61,19 @@ msgstr ""
 "mucha flexibilidad para decidir qué hacer. Este artículo tratará de darte un"
 " poco de de muchas de las opciones y compensaciones que están disponibles."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:14
 msgid "OpenCV Computer Vision Library"
 msgstr "Biblioteca de Visión por Computadora OpenCV"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:19
-msgid "Vision Code on roboRIO"
-msgstr "Código de visión en roboRIO"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:28
-msgid ""
-"Using functions provided by the CameraServer class, the video stream can be "
-"sent to dashboards such as Shuffleboard so operators can see what the camera"
-" sees. In addition, annotations can be added to the images using OpenCV "
-"commands so targets or other interesting objects can be identified in the "
-"dashboard view."
-msgstr ""
-"Utilizando las funciones proporcionadas por la clase CameraServer, el flujo "
-"de vídeo puede ser enviado a tableros como el Shuffleboard para que los "
-"operadores puedan ver lo que la cámara ve. Además, se pueden agregar "
-"anotaciones a las imágenes usando comandos OpenCV para que los objetivos u "
-"otros interesantes, los objetos pueden ser identificados en la vista del "
-"tablero."
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:31
 msgid "Vision Code on DS Computer"
 msgstr "Código de visión en computadora DS"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:43
 msgid "Vision Code on Coprocessor"
 msgstr "Código de video en coprocesador "
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:48
 msgid ""
 "Coprocessors such as the Raspberry Pi are ideal for supporting vision code "
 "(see :ref:`docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-"
@@ -120,21 +99,7 @@ msgstr ""
 " mayor velocidad y resolución, aunque este enfoque generalmente requiere "
 "conocimientos avanzados de Linux y de programación."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:50
-msgid ""
-"This approach takes a bit more programming expertise as well as a small "
-"amount of additional weight, but otherwise it brings the best of both worlds"
-" compared to the other two approaches, as coprocessors are much faster than "
-"the roboRIO and the image processing can be performed with minimal latency "
-"or bandwidth use."
-msgstr ""
-"Este enfoque requiere un poco más de experiencia en programación así como "
-"una pequeña cantidad adicional de espacio pero, por lo demás, aporta lo "
-"mejor de ambos mundos en comparación con los otros dos enfoques, ya que los "
-"coprocesadores son mucho más rápidos que el roboRIO y el procesamiento de la"
-" imagen se puede realizar con un mínimo de latencia o uso de ancho de banda."
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:52
 msgid ""
 "Data can be sent from the vision program on the coprocessor to the robot "
 "using NetworkTables or a private protocol over a network or serial "
@@ -144,11 +109,11 @@ msgstr ""
 " al robot usando NetworkTables o un protocolo privado a través de una red o "
 "una conexión en serie."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:55
 msgid "Camera Options"
 msgstr "Opciones de cámara "
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:57
 msgid ""
 "There are a number of camera options supported by WPILib. Cameras have a "
 "number of parameters that affect operation; for example, frame rate and "

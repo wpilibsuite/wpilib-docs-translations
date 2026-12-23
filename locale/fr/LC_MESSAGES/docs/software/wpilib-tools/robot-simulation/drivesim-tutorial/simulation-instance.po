@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:50+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
 msgid "Step 1: Creating Simulated Instances of Hardware"
 msgstr "Étape 1: Création d'instances simulées du matériel (Hardware)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
 msgid ""
 "The WPILib simulation framework contains several ``XXXSim`` classes, where "
 "``XXX`` represents physical hardware such as encoders or gyroscopes. These "
@@ -46,30 +46,11 @@ msgstr ""
 "classes de matériel de simulation et la simulation des périphériques des "
 "fournisseur."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
 msgid "Simulating Encoders"
 msgstr "Simulation d'encodeurs"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
-msgid ""
-"The ``EncoderSim`` class allows users to set encoder positions and "
-"velocities on a given ``Encoder`` object. When running on real hardware, the"
-" ``Encoder`` class interacts with real sensors to count revolutions (and "
-"convert them to distance units automatically if configured to do so); "
-"however, in simulation there are no such measurements to make. The "
-"``EncoderSim`` class can accept these simulated readings from a model of "
-"your drivetrain."
-msgstr ""
-"La classe ``EncoderSim`` permet aux utilisateurs de définir les positions et"
-" les vitesses de l'encodeur sur un objet ``Encoder`` donné. Lorsqu'elle "
-"fonctionne sur du matériel réel, la classe ``Encoder`` interagit avec de "
-"vrais capteurs pour compter les révolutions (et les convertir "
-"automatiquement en unités de distance si elle est configurée pour le faire);"
-" cependant, en simulation, il n'y a pas de telles mesures à faire. La classe"
-" ``EncoderSim`` peut accepter ces lectures simulées à partir d'un modèle de "
-"votre transmission."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
 msgid ""
 "It is not possible to simulate encoders that are directly connected to CAN "
 "motor controllers using WPILib classes. For more information about your "

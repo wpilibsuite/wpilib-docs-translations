@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:4
 msgid "PWM Motor Controllers in Depth"
 msgstr " PWM Motor Sürücüleri Derinlikleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:6
 msgid ""
 "WPILib has extensive support for motor control. There are a number of "
 "classes that represent different types of motor controllers and servos.  "
@@ -44,11 +44,11 @@ msgstr ""
 "Bu makale PWM motor sürücülerinin ayrıntılarını kapsayacaktır; CAN "
 "sürücüleri ve bileşik sınıflar ayrı makalelerde ele alınacaktır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:9
 msgid "PWM Controllers, brief theory of operation"
 msgstr "PWM Sürücüleri, Kısa Çalışma Prensibi"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:11
 msgid ""
 "The acronym :term:`PWM` stands for Pulse Width Modulation. For motor "
 "controllers, PWM can refer to both the input signal and the method the "
@@ -72,7 +72,7 @@ msgstr ""
 " voltaj uygulanmasıyla eşdeğer bir etkiyi yaratmaktadır (değişimin %50'si "
 "~6V uygulamakla aynı etkiyi yaratmaktadır)."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:13
 msgid ""
 "The PWM signal the controllers use for an input is a little bit different. "
 "Even at the bounds of the signal range (max forward or max reverse) the "
@@ -88,44 +88,15 @@ msgstr ""
 " ms olan bir sinyal kullanır. Sürücülerin çoğu, tipik hobi RC "
 "kontrolcülerinin 1 ms ile 2 ms arasındaki zamanlamasını kullanır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:16
 msgid "Raw vs Scaled output values"
 msgstr "Ham ve Ölçeklenmiş Çıktı Değerleri Karşılaştırması"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:18
-msgid ""
-"In general, all of the motor controller classes in WPILib take a scaled -1.0"
-" to 1.0 value as the output to an actuator. The PWM module in the FPGA on "
-"the roboRIO is capable of generating PWM signals with periods of 5, 10, or "
-"20ms and can vary the pulse width in 4096 steps of 1us each . The raw values"
-" sent to this module are in this 0-4096 range with 0 being a special case "
-"which holds the signal low (disabled). The class for each motor controller "
-"contains information about what the typical bound values (min, max, and each"
-" side of the deadband) are as well as the typical midpoint. WPILib can then "
-"use these values to map the scaled value into the proper range for the motor"
-" controller. This allows for the code to switch seamlessly between different"
-" types of controllers and abstracts out the details of the specific "
-"signaling."
-msgstr ""
-"Genellikle WPILib'deki tüm sürücü sınıfları bir aktüatör çıktısı olarak -1.0"
-" ila 1.0 arasında dereceli bir değer kabul etmektedir. roboRIO üzerindeki "
-"FPGA'nın PWM modülü 5, 10 veya 20ms'lik aralıklarla PWM sinyalleri "
-"oluşturuabilmekte ve darbe süresini her biri 1us'de 4096 adım olacak şekilde"
-" kipleyebilmektedir. Bu modüle gönderilen ham değerler, 0'ın sinyali aşağıda"
-" tutan (etkisiz bırakan) özel bir durum olduğu, bu 0-4096 aralığındadır. Her"
-" bir motor sınıfının motor sürücüsü, yaygın sınır değerlerinin (min, maks ve"
-" ölü bölgenin her iki tarafının) ne olduğu bilgisinin yanı sıra yaygın orta "
-"noktanın ne olduğunu içermektedir. WPILib ardıdan bu değerleri, ölçeli "
-"değerleri motor sürücü için uygun bir aralığa atamak için kullanmaktadır. Bu"
-" işlem kodun pürüzsüz bir şekilde farklı sürücü türleri arasında geçiş "
-"yapmasına olanak tanımakta ve belirli sinyalleşmenin ayrıntılarını "
-"ayırmaktadır. "
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:21
 msgid "Calibrating Motor Controllers"
 msgstr "Motor Sürücülerini Kalibre Etme"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/pwm-controllers.rst:23
 msgid ""
 "So if WPILib handles all this scaling, why would you ever need to calibrate "
 "your motor controller? The values WPILib uses for scaling are approximate "

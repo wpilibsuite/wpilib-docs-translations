@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Alexis Moreno, 2024\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -57,7 +57,7 @@ msgstr ""
 " En adición a este tipo de codificadores, algunos mecanismos de FRC vienen "
 "con codificadores de cuadratura integrados en el diseño."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:78
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:80
 msgid ""
 "The term \"quadrature\" refers to the method by which the motion is "
 "measured/encoded.  A quadrature encoder produces two square-wave pulses that"
@@ -68,7 +68,7 @@ msgstr ""
 "pulsos de 90 grados fuera de fase entre ellos como se ve en la imagen "
 "debajo:"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:83
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:85
 msgid ""
 "Thus, across both channels, there are four total \"edges\" per period (hence"
 " \"quad\").  The use of two out-of-phase pulses allows the direction of "
@@ -79,7 +79,7 @@ msgstr ""
 " movimiento para ser inequívocamente determinada por cuál pulso lidera a "
 "otro."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:119
 msgid ""
 "As encoders measure rotation with digital pulses, the accuracy of the "
 "measurement is limited by the number of pulses per given amount of "
@@ -93,7 +93,7 @@ msgstr ""
 " codificadores y es tradicionalmente medido en una de las 2 formas "
 "diferentes: bordes por revolución o ciclos por revolución."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:117
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:121
 msgid ""
 "*Edges per revolution* refers to the total number of transitions from high-"
 "to-low or low-to-high across both channels per revolution of the encoder "
@@ -103,7 +103,7 @@ msgstr ""
 "alto a bajo o de bajo a alto a través de ambos canales por revolución del "
 "codificador de eje. Un periodo completo contiene *cuatro* bordes."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:119
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:123
 msgid ""
 "*Cycles per revolution* refers to the total number of *complete periods* of "
 "both channels per revolution of the encoder shaft.  A full period is *one* "
@@ -113,7 +113,7 @@ msgstr ""
 "ambos canales por revolución del codificador por eje. Un periodo completo es"
 " igual a un ciclo."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:121
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:125
 msgid ""
 "Thus, a resolution stated in edges per revolution has a value four times "
 "that of the same resolution stated in cycles per revolution."
@@ -121,7 +121,7 @@ msgstr ""
 "Así, una resolución expresada en bordes por revolución tiene un valor 4 "
 "veces mayor que la misma resolución expresada en ciclos por revolución."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:123
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:127
 msgid ""
 "In general, the resolution of your encoder in edges-per-revolution should be"
 " somewhat finer than your smallest acceptable error in positioning.  Thus, "

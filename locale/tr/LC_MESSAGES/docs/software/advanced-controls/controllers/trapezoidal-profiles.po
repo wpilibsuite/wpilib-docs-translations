@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -27,9 +27,9 @@ msgstr "WPILib'de Trapezoid Hareket Profilleri"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:4
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:55
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:111
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:149
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:184
 msgid "Todo"
 msgstr "Yapılacaklar"
 
@@ -164,9 +164,9 @@ msgstr ""
 "örneğini oluştururuz:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:55
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:111
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:149
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:184
 msgid "Replace with an RLI when a WPILib snippet is available."
 msgstr "WPILib kod parçası hazır olduğunda bir RLI ile değiştirilecek."
 
@@ -206,57 +206,19 @@ msgstr ""
 "başlatıcı listesi (sınıf adı olmadan) parametre olarak gönderilebilir. Tam "
 "sınıf adları, netlik açısından aşağıdaki örnekte verilmiştir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:81
-msgid ""
-"Now that we know how to create a set of constraints and the desired "
-"start/end states, we are ready to create our motion profile.  The "
-"``TrapezoidProfile`` constructor takes 1 parameter: the constraints."
-msgstr ""
-"Artık bir kısıtlar kümesini ve istenen başlangıç/bitiş durumlarını nasıl "
-"oluşturacağımızı bildiğimize göre hareket profilimizi oluşturmaya hazırız. "
-"``TrapezoidProfile`` yapıcısı 1 parametre alır: kısıtlar."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:130
 msgid "Using a ``TrapezoidProfile``"
 msgstr "Bir ``TrapezoidProfile`` Kullanmak"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:117
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:133
 msgid "Sampling the Profile"
 msgstr "Profili Örnekleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:119
-msgid ""
-"Once we've created a ``TrapezoidProfile``, using it is very simple: to get "
-"the profile state at the given time after the profile has started, call the "
-"``calculate()`` method with the goal state and initial state:"
-msgstr ""
-"Bir ``TrapezoidProfile`` oluşturduktan sonra kullanımı çok basittir: profil "
-"başladıktan sonraki belirli bir zamandaki profil durumunu almak için "
-"``calculate()`` yöntemini hedef durum ve başlangıç durumuyla çağırın:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:152
-msgid "Using the State"
-msgstr "Profil Durumunun Kullanılması"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:154
-msgid ""
-"The ``calculate`` method returns a ``TrapezoidProfile.State`` class (the "
-"same one that was used to specify the initial/end states when calculating "
-"the profile state).  To use this for actual control, simply pass the "
-"contained position and velocity values to whatever controller you wish (for "
-"example, a PIDController):"
-msgstr ""
-"``calculate`` yöntemi bir ``TrapezoidProfile.State`` sınıfı döndürür (profil"
-" durumunu hesaplarken başlangıç/bitiş durumlarını belirtmek için "
-"kullanılanla aynı). Bunu gerçek kontrol için kullanmak üzere içindeki konum "
-"ve hız değerlerini istediğiniz kontrolcüye (örneğin bir PIDController'a) "
-"aktarmanız yeterlidir:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:187
 msgid "Complete Usage Example"
 msgstr "Tam Kullanım Örneği"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:189
 msgid ""
 "In this example, the initial state is re-computed every timestep. This is a "
 "somewhat different usage technique than is detailed above, but works "
@@ -269,7 +231,7 @@ msgstr ""
 "ilkelere göre çalışır - profil, sonraki döngü yinelemesinin ayar noktasını "
 "elde etmek için döngü periyoduna karşılık gelen bir zamanda örneklenir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:183
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:191
 msgid ""
 "A more complete example of ``TrapezoidProfile`` usage is provided in the "
 "ElevatorTrapezoidProfile example project (`Java "

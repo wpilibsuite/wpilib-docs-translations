@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -83,16 +83,6 @@ msgstr ""
 "güvenilirdir. Yukarıdaki resimde `Garmin LIDAR-Lite Optik Mesafe Sensörü "
 "<https://www.andymark.com/products/lidar-lite-3>`__ görülmektedir."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/lidar.rst:23
-msgid ""
-"1D LIDAR sensors generally output an analog voltage proportional to the "
-"measured distance, and thus connect to the roboRIO's analog input ports or "
-"to one of the :doc:`roboRIO's serial buses <serial-buses>`."
-msgstr ""
-"1D LIDAR sensörleri genellikle ölçülen mesafeyle orantılı bir analog gerilim"
-" çıkışı verir ve bu nedenle roboRIO'nun analog giriş portlarına veya "
-":doc:`roboRIO'nun seri hatlarından <serial-buses>` birine bağlanır."
-
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/lidar.rst:26
 msgid "2-Dimensional LIDAR"
 msgstr "2 Boyutlu LIDAR"
@@ -110,16 +100,6 @@ msgstr ""
 "2 boyutlu (2D) bir LIDAR sensörü, bir düzlemdeki tüm yönlerdeki mesafeyi "
 "ölçer. Genel olarak bu işlem ( kabaca ), sabit bir hızda dönen döner tablaya"
 " 1D LIDAR sensörü yerleştirilerek  gerçekleştirilir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/lidar.rst:33
-msgid ""
-"Since, by nature, 2D LIDAR sensors need to send a large amount of data back "
-"to the roboRIO, they almost always connect to one of the roboRIO's "
-":doc:`serial buses <serial-buses>`."
-msgstr ""
-"Doğası gereği, 2D LIDAR sensörlerinin büyük miktarda veriyi roboRIO'ya geri "
-"göndermesi gerektiğinden, neredeyse her zaman roboRIO'nun :doc:`seri veri "
-"yollarından<serial-buses>` birine direkt bağlanırlar ."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/lidar.rst:36
 msgid "Caveats"

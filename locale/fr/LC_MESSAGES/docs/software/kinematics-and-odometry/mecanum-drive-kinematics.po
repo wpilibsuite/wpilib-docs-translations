@@ -3,16 +3,55 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Andre Theberge <atheberge2@videotron.ca>, 2020
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:03+0000\n"
+"Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2020\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:2
+msgid "Mecanum Drive Kinematics"
+msgstr "La cinématique de l'entraînement Mécanum"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:8
+msgid "Constructing the Kinematics Object"
+msgstr "Construction de l'objet cinématique"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:9
+msgid ""
+"The ``MecanumDriveKinematics`` class accepts four constructor arguments, "
+"with each argument being the location of a wheel relative to the robot "
+"center (as a ``Translation2d``). The order for the arguments is front left, "
+"front right, back left, and back right. The locations for the wheels must be"
+" relative to the center of the robot. Positive x values represent moving "
+"toward the front of the robot whereas positive y values represent moving "
+"toward the left of the robot."
+msgstr ""
+"La classe ``MecanumDriveKinematics`` accepte quatre arguments de "
+"constructeur, chaque argument étant l'emplacement d'une roue par rapport au "
+"centre du robot (en tant que ``Translation2d``). L'ordre des arguments est "
+"avant gauche, avant droit, arrière gauche et arrière droit. L'emplacement "
+"des roues doit être relatif au centre du robot. Les valeurs x positives "
+"représentent le déplacement vers l'avant du robot tandis que les valeurs y "
+"positives représentent le déplacement vers la gauche du robot."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:103
+msgid "Field-oriented drive"
+msgstr "Entraînement orienté terrain"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:152
+msgid "Using custom centers of rotation"
+msgstr "Utilisation de centres de rotation personnalisés"

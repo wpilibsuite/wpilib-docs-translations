@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2022
 # Lal Serdaroğlu, 2023
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Deniz Şentürk, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Deniz Şentürk, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,27 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:6
 msgid "Creating a Client-side Program"
 msgstr "İstemci Tarafı Program Oluşturma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:6
-msgid ""
-"If all you need to do is have your robot program communicate with a "
-":term:`COTS` coprocessor or a dashboard running on the Driver Station "
-"laptop, then the previous examples of writing robot programs are sufficient."
-" But if you would like to write some custom client code that would run on "
-"the driver station or on a coprocessor then you need to know how to build "
-":term:`NetworkTables` programs for those (non-roboRIO) platforms."
-msgstr ""
-"Tek yapmanız gereken robot programınızın bir :term:`COTS` yardımcı "
-"işlemciyle veya Driver Station dizüstü bilgisayarında çalışan bir dashboard "
-"ile iletişim kurmasını sağlamaksa, önceki robot programı yazma örnekleri "
-"yeterlidir. Ancak sürücü istasyonunda veya bir yardımcı işlemcide çalışacak "
-"özel istemci kodu yazmak istiyorsanız, bu (roboRIO olmayan) platformlar için"
-" :term:`NetworkTables` programlarının nasıl derleneceğini bilmeniz gerekir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:12
 msgid "A basic client program looks like the following example."
 msgstr "Temel bir istemci programı aşağıdaki örneğe benzer."
 
@@ -60,14 +44,10 @@ msgid "C++ (Handle-based)"
 msgstr "C++ (Handle tabanlı)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:0
-msgid "C"
-msgstr "C"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:0
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:167
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:134
 msgid ""
 "In this example an instance of NetworkTables is created and subscribers are "
 "created to reference the values of \"x\" and \"y\" from a table called "
@@ -77,19 +57,7 @@ msgstr ""
 "tablodaki \"x\" ve \"y\" değerlerine başvurmak için abone (subscriber) "
 "nesneleri oluşturulur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:169
-msgid ""
-"Then this instance is started as a NetworkTables client with the team number"
-" (the roboRIO is always the server). Additionally, if the program is running"
-" on the Driver Station computer, by using the startDSClient() method, "
-"NetworkTables will get the robot IP address from the Driver Station."
-msgstr ""
-"Ardından bu örnek takım numarasıyla bir NetworkTables istemcisi olarak "
-"başlatılır (roboRIO her zaman sunucudur). Ayrıca program Driver Station "
-"bilgisayarında çalışıyorsa, startDSClient() yöntemi kullanılarak "
-"NetworkTables robotun IP adresini Driver Station'dan alır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:171
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:138
 msgid ""
 "Then this sample program simply loops once a second and gets the values for "
 "x and y and prints them on the console. In a more realistic program, the "
@@ -99,11 +67,11 @@ msgstr ""
 "alır ve bunları konsolda yazdırır. Daha gerçekçi bir programda, istemci "
 "robotun tüketmesi için değerleri işliyor veya üretiyor olabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:141
 msgid "Building using Gradle"
 msgstr "Gradle kullanarak inşa etme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:143
 msgid ""
 "Example build.gradle files are provided in the `StandaloneAppSamples "
 "Repository <https://github.com/wpilibsuite/StandaloneAppSamples>`__. Update "
@@ -114,14 +82,14 @@ msgstr ""
 "sağlanmıştır. GradleRIO sürümünü istenen WPILib sürümüne karşılık gelecek "
 "şekilde güncelleyin."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:158
 msgid "Uncomment the appropriate platform as highlighted."
 msgstr "Vurgulandığı gibi uygun platformun yorum işaretini kaldırın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:166
 msgid "Building Python"
 msgstr "Python için Derleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/client-side-program.rst:168
 msgid "For Python, refer to the RobotPy install documentation."
 msgstr "Python için RobotPy kurulum dokümantasyonuna başvurun."

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,27 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:2
 msgid "Differential Drive Kinematics"
 msgstr "Differential Drive Kinematiği"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:3
-msgid ""
-"The ``DifferentialDriveKinematics`` class is a useful tool that converts "
-"between a ``ChassisSpeeds`` object and a ``DifferentialDriveWheelSpeeds`` "
-"object, which contains velocities for the left and right sides of a "
-"differential drive robot."
-msgstr ""
-"``DifferentialDriveKinematics`` sınıfı, ``ChassisSpeeds``  nesnesi ile bir "
-"diferansiyel sürücü robotunun sol ve sağ tarafları için hızları içeren bir "
-"``DifferentialDriveWheelSpeeds`` nesnesi arasında dönüşüm sağlayan "
-"kullanışlı bir araçtır. ."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:6
 msgid "Constructing the Kinematics Object"
 msgstr "Kinematik Nesnesini Oluşturmak"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:7
 msgid ""
 "The ``DifferentialDriveKinematics`` object accepts one constructor argument,"
 " which is the track width of the robot. This represents the distance between"
@@ -52,7 +40,7 @@ msgstr ""
 "yapıcı argümanını kabul eder. Bu, bir diferansiyel sürücü üzerindeki iki "
 "tekerlek seti arasındaki mesafeyi temsil eder."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:9
 msgid ""
 "In Java and Python, the track width must be in meters. In C++, the units "
 "library can be used to pass in the track width using any length unit."
@@ -60,41 +48,3 @@ msgstr ""
 "Java ve Python'da iz genişliği metre cinsinden olmalıdır. C++'ta iz "
 "genişliğini herhangi bir uzunluk birimiyle vermek için units kütüphanesi "
 "kullanılabilir."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:12
-msgid "Converting Chassis Speeds to Wheel Speeds"
-msgstr "Şasi Hızlarını Tekerlek Hızlarına Dönüştürme"
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:13
-msgid ""
-"The ``toWheelSpeeds(ChassisSpeeds speeds)`` (Java / Python) / "
-"``ToWheelSpeeds(ChassisSpeeds speeds)`` (C++) method should be used to "
-"convert a ``ChassisSpeeds`` object to a ``DifferentialDriveWheelSpeeds`` "
-"object. This is useful in situations where you have to convert a linear "
-"velocity (``vx``) and an angular velocity (``omega``) to left and right "
-"wheel velocities."
-msgstr ""
-"Bir ``ChassisSpeeds`` nesnesini bir ``DifferentialDriveWheelSpeeds`` "
-"nesnesine dönüştürmek için ``toWheelSpeeds(ChassisSpeeds speeds)`` (Java / "
-"Python) / ``ToWheelSpeeds(ChassisSpeeds speeds)`` (C++) yöntemi "
-"kullanılmalıdır. Bu, bir doğrusal hızı (``vx``) ve bir açısal hızı "
-"(``omega``) sol ve sağ tekerlek hızlarına dönüştürmeniz gereken durumlarda "
-"yararlıdır."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:65
-msgid "Converting Wheel Speeds to Chassis Speeds"
-msgstr "Tekerlek Hızlarını Şasi Hızlarına Dönüştürme"
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-kinematics.rst:66
-msgid ""
-"One can also use the kinematics object to convert individual wheel speeds "
-"(left and right) to a singular ``ChassisSpeeds`` object. The "
-"``toChassisSpeeds(DifferentialDriveWheelSpeeds speeds)`` (Java / Python) / "
-"``ToChassisSpeeds(DifferentialDriveWheelSpeeds speeds)`` (C++) method should"
-" be used to achieve this."
-msgstr ""
-"Kinematik nesnesi, tek tek tekerlek hızlarını (sol ve sağ) tek bir "
-"``ChassisSpeeds`` nesnesine dönüştürmek için de kullanılabilir. Bunu yapmak "
-"için ``toChassisSpeeds(DifferentialDriveWheelSpeeds speeds)`` (Java / "
-"Python) / ``ToChassisSpeeds(DifferentialDriveWheelSpeeds speeds)`` (C++) "
-"yöntemi kullanılmalıdır."

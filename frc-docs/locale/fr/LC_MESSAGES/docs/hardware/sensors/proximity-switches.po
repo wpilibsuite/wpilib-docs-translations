@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Sidney Lavoie, 2024\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -73,56 +73,38 @@ msgstr ""
 "de s’endommager, ce qui atténue les risques de dommages au mécanisme en cas "
 "de défaillance du câblage."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:17
-msgid ""
-"The digital inputs on the roboRIO have pull-up resistors that will make the "
-"input be high (1 value) when the switch is open, but when the switch closes "
-"the value goes to 0 since the input is now connected to ground."
-msgstr ""
-"Les entrées numériques sur le roboRIO ont des résistances pull-up qui feront"
-" monter l’entrée au niveau haut (ce qui correspond à la valeur 1) lorsque le"
-" commutateur est ouvert, mais lorsque le commutateur se ferme la valeur "
-"passe à 0 puisque l’entrée est maintenant connectée à la masse."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:20
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
 msgid "Types of Proximity Switches"
 msgstr "Types de commutateurs de proximité"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:28
 msgid "`Mechanical Proximity Switches (\"limit switches\")`_"
 msgstr ""
 "`Interrupteurs de proximité mécaniques (\"interrupteurs de fin de "
 "course\")`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:25
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:29
 msgid "`Magnetic Proximity Switches`_"
 msgstr "`Interrupteurs de proximité magnétiques`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:30
 msgid "`Inductive Proximity Switches`_"
 msgstr "`Interrupteurs de proximité inductifs`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:27
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:31
 msgid "`Photoelectric Proximity Switches`_"
 msgstr "`Interrupteurs de proximité photoélectriques`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:28
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:32
 msgid "`Time-of-flight Proximity Switches`_"
 msgstr "`Interrupteurs de proximité dans le temps de vol`_"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:31
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:35
 msgid "Mechanical Proximity Switches (\"limit switches\")"
 msgstr ""
 "Interrupteurs de proximité mécaniques («interrupteurs de fin de course»)"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:33
-msgid ""
-"A normally open limit switch connected to a channel of the roboRIO DIO."
-msgstr ""
-"Un interrupteur de fin de course normalement ouvert connecté à un port DIO "
-"du roboRIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:38
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:44
 msgid ""
 "Limit switches vary in size, the geometry of the switch-arm, and in the "
 "amount of \"throw\" required to activate the switch.  While limit switches "
@@ -139,16 +121,11 @@ msgstr ""
 "polyvalents, car ils peuvent être déclenchés par tout objet physique capable"
 " de déplacer le bras de commutation."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:43
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:49
 msgid "Magnetic Proximity Switches"
 msgstr "Interrupteurs de proximité magnétiques"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:45
-msgid "A magnetic proximity switch hooked up to a DIO channel of the roboRIO."
-msgstr ""
-"Un commutateur de proximité magnétique connecté à un port DIO du roboRIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:48
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
 msgid ""
 "Magnetic proximity switches are activated when a magnet comes within a "
 "certain range of the sensor.  Accordingly, they are \"no-contact\" switches "
@@ -159,7 +136,7 @@ msgstr ""
 "commutateurs \"sans contact\" - ils ne nécessitent pas de contact avec "
 "l'objet détecté."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:58
 msgid ""
 "Magnetic proximity switches may be either \"unipolar,\" \"bipolar,\" or "
 "\"omnipolar.\"  A unipolar switch activates and deactivates depending on the"
@@ -177,7 +154,7 @@ msgstr ""
 "présenté. Un interrupteur omnipolaire s'activera en présence de l'un ou "
 "l'autre des pôles et se désactivera en l'absence d'aimant."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:60
 msgid ""
 "While magnetic proximity switches are often more reliable than their "
 "mechanical counterparts, they require the user to mount a magnet on the "
@@ -189,15 +166,15 @@ msgstr ""
 " aimant sur l'objet à détecter - ils sont donc principalement utilisés pour "
 "détecter le positionnement d'un mécanisme intégré au robot."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:57
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:63
 msgid "Inductive Proximity Switches"
 msgstr "Interrupteurs de proximité inductifs"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:59
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:65
 msgid "Example industrial inductive proximity switch."
 msgstr "Exemple d'un commutateur de proximité inductif industriel."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:68
 msgid ""
 "Inductive proximity switches are activated when a conductor of any sort "
 "comes within a certain range of the sensor.  Like magnetic proximity "
@@ -208,7 +185,7 @@ msgstr ""
 "interrupteurs magnétiques de proximité, ce sont des détecteurs «sans "
 "contact»."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:70
 msgid ""
 "Inductive proximity switches are used for many of the same purposes as "
 "magnetic proximity switches.  Their more-general nature (activating in the "
@@ -221,16 +198,11 @@ msgstr ""
 "aimant) peut être un avantage, ou un inconvéniant, selon la nature de "
 "l'application."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:67
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:73
 msgid "Photoelectric Proximity Switches"
 msgstr "Interrupteurs de proximité photoélectriques"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:69
-msgid "Connecting a photoelectric proximity switch to a DIO port."
-msgstr ""
-"Connexion d’un commutateur de proximité photoélectrique à un port DIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:74
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:80
 msgid ""
 "Since photoelectric proximity switches rely on measuring the amount of "
 "reflected light, they are often inconsistent in their triggering range "
@@ -249,7 +221,7 @@ msgstr ""
 "extrêmement polyvalents, car ils peuvent détecter une plus grande variété "
 "d'objets que les autres types de commutateurs sans contact."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:76
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:82
 msgid ""
 "Photoelectric sensors are also often used in a \"beam break\" configuration,"
 " in which the emitter is separate from the sensor.  These typically activate"
@@ -264,18 +236,6 @@ msgstr ""
 " de faisceau avec un émetteur IR LED et un récepteur IR "
 "<https://www.adafruit.com/product/2167>`__."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:78
-msgid ""
-"Connecting a beam break receiver and transmitter each to one DIO channel on "
-"the roboRIO."
-msgstr ""
-"Connexion d’un récepteur optique et d’un émetteur optique chacun à un port "
-"DIO sur le roboRIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:82
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:88
 msgid "Time-of-flight Proximity Switches"
 msgstr "Interrupteurs de proximité à temps de vol"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:84
-msgid "VL53L0X time of flight sensor hooked up to the I2C port."
-msgstr "Capteur de temps de vol VL53L0X connecté au port I2C."

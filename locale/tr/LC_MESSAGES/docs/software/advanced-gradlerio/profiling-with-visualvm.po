@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-02-18 04:04+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:2
 msgid "Profiling with VisualVM"
 msgstr "VisualVM ile Profil Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:4
 msgid ""
 "This document is intended to familiarize the reader with the diagnostic tool"
 " that is `VisualVM <https://visualvm.github.io/>`__ for debugging Java robot"
@@ -44,11 +44,11 @@ msgstr ""
 "eğitim ayrıca kullanıcının temel terminal/komut satırı bilgisine sahip "
 "olduğunu varsayar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:7
 msgid "Unpacking VisualVM"
 msgstr "VisualVM'i Açma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:9
 msgid ""
 "To begin, `download VisualVM <https://visualvm.github.io/download.html>`__ "
 "and unpack it to the WPILib installation folder where YYYY is the WPILib "
@@ -65,11 +65,11 @@ msgstr ""
 "Linux'ta ise ``XDG_DATA_HOME/wpilib/YYYY``'dir (muhtemelen "
 "``~/.local/share/wpilib/YYYY``)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:12
 msgid "Setting up Gradle"
 msgstr "Gradle'ı Ayarlama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:14
 msgid ""
 "GradleRIO supports passing JVM launch arguments, and this is what is "
 "necessary to enable remote debugging. Remote debugging is a feature that "
@@ -86,31 +86,31 @@ msgstr ""
 "bulunan ``wpilibJava`` kod bloğunu bulun. Aşağıda nasıl göründüğü "
 "verilmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:23
 msgid "We will be replacing the highlighted lines with:"
 msgstr "Vurgulanan satırları şununla değiştireceğiz:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:40
 msgid "We are adding a few arguments here. In order:"
 msgstr "Burada birkaç argüman ekliyoruz. Sırasıyla:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:42
 msgid "Enable remote debugging"
 msgstr "Uzaktan hata ayıklamayı etkinleştir"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:43
 msgid "Set the remote debugging port to 1198"
 msgstr "Uzaktan hata ayıklama portunu 1198 olarak ayarla"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:44
 msgid "Allow listening from remote targets"
 msgstr "Uzak hedeflerden dinlemeye izin ver"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:45
 msgid "Disable SSL authentication being required"
 msgstr "SSL kimlik doğrulaması zorunluluğunu devre dışı bırak"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:46
 msgid ""
 "Set the hostname to the Systemcore's team number. Be sure to replace this. "
 "(:ref:`TE.AM IP Notation <docs/networking/networking-introduction/ip-"
@@ -121,16 +121,11 @@ msgstr ""
 "<docs/networking/networking-introduction/ip-configurations:TE.AM IP Address "
 "Notation>`)"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:48
-msgid "The hostname when connected via USB-B should be ``172.22.11.2``."
-msgstr ""
-"USB-B ile bağlanıldığında ana bilgisayar adı ``172.22.11.2`` olmalıdır."
-
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:51
 msgid "Running VisualVM"
 msgstr "VisualVM'i Çalıştırma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:53
 msgid ""
 "Launching VisualVM is done via the commandline with a few parameters. First,"
 " we navigate to the directory containing VisualVM. Then, launch it with "
@@ -141,7 +136,7 @@ msgstr ""
 "VisualVM'i içeren dizine gideriz. Ardından WPILib JDK yolunu vererek "
 "parametrelerle başlatırız. Bir Windows makinede şöyle görünür:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:60
 msgid ""
 "The exact path ``visualvm_2110`` may vary and depends on the version of "
 "VisualVM downloaded."
@@ -149,7 +144,7 @@ msgstr ""
 "``visualvm_2110`` tam yolu değişebilir ve indirilen VisualVM sürümüne "
 "bağlıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:62
 msgid ""
 "This should launch VisualVM. Once launched, open the :guilabel:`Add JMX "
 "Connection` dialog."
@@ -157,11 +152,11 @@ msgstr ""
 "Bu VisualVM'i başlatmalıdır. Başlatıldıktan sonra :guilabel:`Add JMX "
 "Connection` iletişim kutusunu açın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:64
 msgid "Add visualvm connection menu option"
 msgstr "VisualVM bağlantısı ekleme menü seçeneği"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:68
 msgid ""
 "Once opened, configure the connection details and hostname. Ensure that "
 ":guilabel:`Do not require SSL connection` is ticked."
@@ -170,11 +165,11 @@ msgstr ""
 "yapılandırın. :guilabel:`Do not require SSL connection` seçeneğinin işaretli"
 " olduğundan emin olun."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:70
 msgid "VisualVM connection dialog is ticked"
 msgstr "VisualVM bağlantı iletişim kutusunda seçenek işaretli"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:74
 msgid ""
 "If correctly done, a new menu option in the left-hand sidebar will appear. "
 "Clicking on it will show you a detailed dashboard of the running JVM "
@@ -183,15 +178,15 @@ msgstr ""
 "Doğru yapıldıysa sol kenar çubuğunda yeni bir menü seçeneği görünür. Ona "
 "tıklamak çalışan JVM uygulamasının ayrıntılı bir panosunu gösterir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:76
 msgid "VisualVM diagnostics dashboard"
 msgstr "VisualVM tanılama panosu"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:81
 msgid "Analyzing Function Timings"
 msgstr "Fonksiyon Sürelerini Analiz Etme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:83
 msgid ""
 "An important feature of VisualVM is the ability to view how much time a "
 "specific function is taking up. This is *without* having a code debugger "
@@ -205,11 +200,11 @@ msgstr ""
 ":guilabel:`CPU`'ya tıklayın. Bu hemen hangi fonksiyonların CPU zamanı "
 "harcadığının dökümünü verir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:85
 msgid "Analyzing the VisualVM function timing tree"
 msgstr "VisualVM fonksiyon süre ağacını analiz etme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:89
 msgid ""
 "The above screenshot shows a breakdown of the total time a specific function"
 " takes. You can see that ``totallyNotSlowFunction()`` accounts for ``61.9%``"
@@ -222,25 +217,11 @@ msgstr ""
 "programımızla ilişkilendirebiliriz. ``totallyNotSlowFunction()``'da şu koda "
 "sahibiz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:99
-msgid ""
-"In this code snippet, we can identify 2 major causes of concern. A long "
-"running ``for`` loop blocks the rest of the robot program from running. "
-"Additionally, ``System.out.println()`` calls on the roboRIO are typically "
-"quite expensive. We found this information by profiling the Java application"
-" on the roboRIO!"
-msgstr ""
-"Bu kod parçasında 2 önemli endişe kaynağı belirleyebiliriz. Uzun süren bir "
-"``for`` döngüsü robot programının geri kalanının çalışmasını engeller. "
-"Ayrıca roboRIO'da ``System.out.println()`` çağrıları genellikle oldukça "
-"maliyetlidir. Bu bilgiyi roboRIO'daki Java uygulamasının profilini çıkararak"
-" bulduk!"
-
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:102
 msgid "Creating a Heap Dump"
 msgstr "Heap Dökümü Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:104
 msgid ""
 "Besides viewing the remote system's CPU and memory usage, VisualVM is most "
 "useful for creating a **Heap Dump**. When a Java object is created, it "
@@ -256,7 +237,7 @@ msgstr ""
 "collection-java/>`__ adı verilen bir süreç başlar. Çöp toplama, geleneksel "
 "bir Java robot programında döngü aşımlarının yaygın bir nedeni olabilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:106
 msgid ""
 "To begin, ensure you are on the :guilabel:`Monitor` tab and click "
 ":guilabel:`Heap Dump`."
@@ -264,11 +245,11 @@ msgstr ""
 "Başlamak için :guilabel:`Monitor` sekmesinde olduğunuzdan emin olun ve "
 ":guilabel:`Heap Dump`'a tıklayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:108
 msgid "Location of heap dump button in VisualVM"
 msgstr "VisualVM'de heap dökümü düğmesinin konumu"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:112
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:112
 msgid ""
 "This heap dump will be stored on the target system (Systemcore) and must be "
 "retrieved using SFTP. See :doc:`this article </docs/software/systemcore-"
@@ -279,11 +260,11 @@ msgstr ""
 "alınmalıdır. Dökümü Systemcore'dan alma hakkında bilgi için :doc:`this "
 "article </docs/software/systemcore-info/systemcore-sftp>` bakın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:114
 msgid "Once downloaded, the dump can be analyzed with VisualVM."
 msgstr "İndirildikten sonra döküm VisualVM ile analiz edilebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:116
 msgid ""
 "You can also :ref:`configure the JVM to take a heap dump automatically when "
 "your robot code runs out of memory <docs/software/basic-programming/java-"
@@ -293,11 +274,11 @@ msgstr ""
 "robot code runs out of memory <docs/software/basic-programming/java-"
 "gc:Diagnosing Out of Memory Errors with Heap Dumps>`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:119
 msgid "Analyzing a Heap Dump"
 msgstr "Heap Dump Analizi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:121
 msgid ""
 "Reopen VisualVM if closed using the previous instructions. Then click on "
 ":guilabel:`File` and :guilabel:`Load`. Navigate to the retrieved dump file "
@@ -307,11 +288,11 @@ msgstr ""
 "Ardından :guilabel:`File` ve :guilabel:`Load`'a tıklayın. Alınan döküm "
 "dosyasına gidip yükleyin."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:123
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:123
 msgid "Viewing a dump in VisualVM"
 msgstr "VisualVM'de bir dökümü görüntüleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:127
 msgid ""
 "Clicking on :guilabel:`Summary` and selecting :guilabel:`Objects` instead "
 "will show a breakdown of objects by quantity. The below screenshot showcases"
@@ -323,27 +304,27 @@ msgstr ""
 " boş bir robot programını ve ardından bir milyon öğeli tamsayı "
 "``ArrayList``'i oluşturan bir programı gösterir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:129
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:129
 msgid "Blank robot program:"
 msgstr "Boş robot programı:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:131
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:131
 msgid "List of objects in a blank robot program"
 msgstr "Boş bir robot programındaki nesnelerin listesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:135
 msgid "with an ``ArrayList`` of ~10000 integers."
 msgstr "~10000 tamsayılık bir ``ArrayList`` ile."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:137
 msgid "List of objects in a modified robot program"
 msgstr "Değiştirilmiş bir robot programındaki nesnelerin listesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:142
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:142
 msgid "Additional Info"
 msgstr "Ek Bilgi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:144
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/profiling-with-visualvm.rst:144
 msgid ""
 "For more information on VisualVM, check out the `VisualVM documentation "
 "pages <https://visualvm.github.io/documentation.html>`__."

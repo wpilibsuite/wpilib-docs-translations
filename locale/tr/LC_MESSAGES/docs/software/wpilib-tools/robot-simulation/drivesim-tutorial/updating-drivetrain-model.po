@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:2
 msgid "Step 3: Updating the Drivetrain Model"
 msgstr "Adım 3: Drivetrain Modelini Güncelleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:3
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:3
 msgid ""
 "Now that the drivetrain model has been made, it needs to be updated "
 "periodically with the latest motor voltage commands. It is recommended to do"
@@ -38,7 +38,7 @@ msgstr ""
 "ayrı bir ``simulationPeriodic()`` / ``SimulationPeriodic()`` yönteminde "
 "yapmanız ve bu yöntemi yalnızca simülasyonda çağırmanız önerilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:5
 msgid ""
 "If you are using the Commands v2 framework, every subsystem that extends "
 "``SubsystemBase`` has a ``simulationPeriodic()`` / ``SimulationPeriodic()`` "
@@ -57,11 +57,11 @@ msgstr ""
 "çağırdığınızdan emin olun. Bu periyodik yöntemler de yalnızca simülasyon "
 "sırasında otomatik olarak çağrılır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:7
 msgid "There are three main steps to updating the model:"
 msgstr "Modeli güncellemenin üç ana adımı vardır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:9
 msgid ""
 "Set the :term:`input` of the drivetrain model. These are the motor voltages "
 "from the two sides of the drivetrain."
@@ -69,7 +69,7 @@ msgstr ""
 "Drivetrain modelinin :term:`girişini <input>` ayarlayın. Bunlar, "
 "drivetrain'in iki tarafındaki motor voltajlarıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:10
 msgid ""
 "Advance the model forward in time by the nominal periodic timestep (Usually "
 "20 ms). This updates all of the drivetrain's states (i.e. pose, encoder "
@@ -79,7 +79,7 @@ msgstr ""
 "doğru ilerletin. Bu, tüm drivestation durumlarını (yani poz, enkoder "
 "konumları ve hızları) 20 ms geçmiş gibi günceller."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:11
 msgid ""
 "Update simulated sensors with new positions, velocities, and angles to use "
 "in other places."
@@ -87,7 +87,7 @@ msgstr ""
 "Simüle edilmiş sensörleri başka yerlerde kullanmak için yeni konumlar, "
 "hızlar ve açılarla güncelleyin."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:33
 msgid ""
 "If the right side of your drivetrain is inverted, you MUST negate the right "
 "voltage in the ``SetInputs()`` call to ensure that positive voltages "
@@ -97,23 +97,7 @@ msgstr ""
 "harekete karşılık gelmesini sağlamak için ``SetInputs()`` çağrısında sağ "
 "voltajın işaretini MUTLAKA tersine çevirmelisiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:73
-msgid ""
-"Because the drivetrain simulator model returns positions and velocities in "
-"meters and m/s respectively, these must be converted to encoder ticks and "
-"ticks/s when calling ``SetDistance()`` and ``SetRate()``. Alternatively, you"
-" can configure ``SetDistancePerPulse`` on the encoders to have the "
-"``Encoder`` object take care of this automatically -- this is the approach "
-"that is taken in the example above."
-msgstr ""
-"Drivetrain  simülatörü modeli sırasıyla metre ve m / s cinsinden konumları "
-"ve hızları döndürdüğü için, bunlar  ``SetDistance()``  ve ``SetRate()`` "
-"çağrılırken enkoder işaretlerine ve işaretlere dönüştürülmelidir. Alternatif"
-" olarak, ``Encoder`` nesnesinin bunu otomatik olarak halletmesi için "
-"enkoderlerde ``SetDistancePerPulse`` yapılandırabilirsiniz - yukarıdaki "
-"örnekte uygulanan yaklaşım budur."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/updating-drivetrain-model.rst:37
 msgid ""
 "Now that the simulated encoder positions, velocities, and gyroscope angles "
 "have been set, you can call ``m_leftEncoder.GetDistance()``, etc. in your "

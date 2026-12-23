@@ -3,16 +3,211 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Hirose Yuto, 2023
+# Jacob Lubecki, 2024
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2021-04-02 04:11+0000\n"
+"Last-Translator: Jacob Lubecki, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/wpilib/teams/109324/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:4
+msgid "FRC Glossary"
+msgstr "FRCの用語集"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:7
+msgid "accelerometer"
+msgstr "加速度センサー"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:9
+msgid "A common sensor used to measure acceleration in one or more axis."
+msgstr "1つまたは複数の軸の加速度を測定するために使用される一般的なセンサーです。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:10
+msgid "AM"
+msgstr "AM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:16
+msgid "auto"
+msgstr "auto"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:18
+msgid ""
+"The first phase of each match is called Autonomous (auto) and consists of "
+"the robot's running pre-programmed instructions."
+msgstr "各試合の最初のフェーズはオートノマス（auto）と呼ばれ、ロボットが事前にプログラムされた指示を実行します。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:19
+msgid "back-EMF"
+msgstr "逆起電力"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:22
+msgid "boolean"
+msgstr "boolean"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:28
+msgid "CAD"
+msgstr "CAD"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:31
+msgid "CAM"
+msgstr "CAM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:34
+msgid "CAN"
+msgstr "CAN"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:37
+msgid "CD"
+msgstr "CD"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:43
+msgid "CIM"
+msgstr "CIM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:64
+msgid "CTRE"
+msgstr "CTRE"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:67
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:82
+msgid "DHCP"
+msgstr "DHCP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:100
+msgid "FIRST"
+msgstr "FIRST"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:103
+msgid "FLL"
+msgstr "FLL"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:112
+msgid "FMS"
+msgstr "FMS"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:115
+msgid "FRC"
+msgstr "FRC"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:130
+msgid "GradleRIO"
+msgstr "GradleRIO"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:142
+msgid "IMU"
+msgstr "IMU"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:145
+msgid "I2C"
+msgstr "I2C"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:148
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:151
+msgid "JSON"
+msgstr "JSON"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:154
+msgid "KOP"
+msgstr "KOP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:163
+msgid "LED"
+msgstr "LED"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:178
+msgid "NetworkTables"
+msgstr "NetworkTables"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:187
+msgid "OPR"
+msgstr "OPR"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:190
+msgid "PCM"
+msgstr "PCM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:193
+msgid "PDH"
+msgstr "PDH"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:196
+msgid "PDP"
+msgstr "PDP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:205
+msgid "PH"
+msgstr "PH"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:217
+msgid "pose"
+msgstr "ポーズ"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:223
+msgid "PWM"
+msgstr "PWM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:226
+msgid "Python"
+msgstr "Python"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:229
+msgid "RAII"
+msgstr "RAII"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:231
+msgid ""
+"Resource Acquisition Is Initialization - a language behavior (in C++, but "
+"not in Java) where holding a resource is tied to object lifetime."
+msgstr ""
+"「Resource Acquisition Is "
+"Initialization」：「リソース取得は初期化である」を意味し、リソースの保持がオブジェクトの寿命に連動する言語機能（C++では、Javaではありません）です。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:241
+msgid "REV"
+msgstr "REV"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:244
+msgid "RPM"
+msgstr "RPM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:247
+msgid "RSL"
+msgstr "RSL"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:262
+msgid "SPI"
+msgstr "SPI"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:271
+msgid "TBA"
+msgstr "TBA"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:292
+msgid "VRM"
+msgstr "VRM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:295
+msgid "WCP"
+msgstr "WCP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:298
+msgid "WFA"
+msgstr "WFA"

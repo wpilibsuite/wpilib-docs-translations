@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,22 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:2
 msgid "Mecanum Drive Kinematics"
 msgstr "Mecanum Drive Kinematik"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:3
-msgid ""
-"The ``MecanumDriveKinematics`` class is a useful tool that converts between "
-"a ``ChassisSpeeds`` object and a ``MecanumDriveWheelSpeeds`` object, which "
-"contains velocities for each of the four wheels on a mecanum drive."
-msgstr ""
-"``MecanumDriveKinematics`` sınıfı, bir ``ChassisSpeeds`` nesnesi ile bir "
-"mecanum sürücüsündeki dört tekerleğin her biri için hızları içeren bir "
-"``MecanumDriveWheelSpeeds`` nesnesi arasında dönüşüm sağlayan kullanışlı bir"
-" araçtır."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:5
 msgid ""
 "Mecanum kinematics uses a common coordinate system. You may wish to "
 "reference the :doc:`/docs/software/basic-programming/coordinate-system` "
@@ -47,11 +36,11 @@ msgstr ""
 ":doc:`/docs/software/basic-programming/coordinate-system` bölümüne başvurmak"
 " isteyebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:8
 msgid "Constructing the Kinematics Object"
 msgstr "Kinematik Nesnesinin Oluşturulması"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:9
 msgid ""
 "The ``MecanumDriveKinematics`` class accepts four constructor arguments, "
 "with each argument being the location of a wheel relative to the robot "
@@ -68,101 +57,10 @@ msgstr ""
 "Pozitif x değerleri robotun önüne doğru hareket etmeyi temsil ederken, "
 "pozitif y değerleri robotun soluna doğru hareket etmeyi temsil eder."
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:55
-msgid "Converting Chassis Speeds to Wheel Speeds"
-msgstr "Şasi Hızlarını Tekerlek Hızlarına Dönüştürme"
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:56
-msgid ""
-"The ``toWheelSpeeds(ChassisSpeeds speeds)`` (Java / Python) / "
-"``ToWheelSpeeds(ChassisSpeeds speeds)`` (C++) method should be used to "
-"convert a ``ChassisSpeeds`` object to a ``MecanumDriveWheelSpeeds`` object. "
-"This is useful in situations where you have to convert a forward velocity, "
-"sideways velocity, and an angular velocity into individual wheel speeds."
-msgstr ""
-"Bir ``ChassisSpeeds`` nesnesini bir ``MecanumDriveWheelSpeeds`` nesnesine "
-"dönüştürmek için ``toWheelSpeeds(ChassisSpeeds speeds)`` (Java / Python) / "
-"``ToWheelSpeeds(ChassisSpeeds speeds)`` (C++) yöntemi kullanılmalıdır. Bu, "
-"ileri hızı, yan hızı ve açısal hızı tek tek tekerlek hızlarına dönüştürmeniz"
-" gereken durumlarda yararlıdır."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:103
 msgid "Field-oriented drive"
 msgstr "Field-oriented / Saha-odaklı sürüş"
 
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:100
-msgid ""
-":ref:`Recall <docs/software/kinematics-and-odometry/intro-and-chassis-"
-"velocities:Creating a Robot-Relative ChassisVelocities Object from Field-"
-"Relative Velocities>` that a ``ChassisSpeeds`` object can be created from a "
-"set of desired field-oriented speeds. This feature can be used to get wheel "
-"speeds from a set of desired field-oriented speeds."
-msgstr ""
-"Bir ``ChassisSpeeds`` nesnesinin istenen sahaya yönelik hızlar kümesinden "
-"oluşturulabileceğini :ref:`Recall <docs/software/kinematics-and-"
-"odometry/intro-and-chassis-velocities:Creating a Robot-Relative "
-"ChassisVelocities Object from Field-Relative Velocities>`. Bu özellik, "
-"istenen sahaya yönelik hızlar kümesinden tekerlek hızlarını elde etmek için "
-"kullanılabilir."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:147
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:152
 msgid "Using custom centers of rotation"
 msgstr "Özel döndürme merkezlerini kullanma"
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:148
-msgid ""
-"Sometimes, rotating around one specific corner might be desirable for "
-"certain evasive maneuvers. This type of behavior is also supported by the "
-"WPILib classes. The same ``ToWheelSpeeds()`` method accepts a second "
-"parameter for the center of rotation (as a ``Translation2d``). Just like the"
-" wheel locations, the ``Translation2d`` representing the center of rotation "
-"should be relative to the robot center."
-msgstr ""
-"Bazen belirli kaçış manevraları için belirli bir köşe etrafında dönmek "
-"istenebilir. Bu tür davranış WPILib sınıfları tarafından da desteklenir. "
-"Aynı ``ToWheelSpeeds()`` yöntemi, dönüş merkezi için ikinci bir parametre "
-"(``Translation2d`` olarak) kabul eder. Tekerlek konumlarında olduğu gibi, "
-"dönüş merkezini temsil eden ``Translation2d`` de robot merkezine göre "
-"olmalıdır."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:150
-msgid ""
-"Because all robots are a rigid frame, the provided ``vx`` and ``vy`` "
-"velocities from the ``ChassisSpeeds`` object will still apply for the "
-"entirety of the robot. However, the ``omega`` from the ``ChassisSpeeds`` "
-"object will be measured from the center of rotation."
-msgstr ""
-"Tüm robotlar sabit bir çerçeve olduğundan, ``ChassisSpeeds`` nesnesinden "
-"sağlanan ``vx`` ve ``vy`` hızları, robotun tamamı için geçerli olmaya devam "
-"edecektir. Bununla birlikte, ``ChassisSpeeds`` nesnesindeki ``omega``, dönüş"
-" merkezinden ölçülecektir."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:152
-msgid ""
-"For example, one can set the center of rotation on a certain wheel and if "
-"the provided ``ChassisSpeeds`` object has a ``vx`` and ``vy`` of zero and a "
-"non-zero ``omega``, the robot will appear to rotate around that particular "
-"wheel."
-msgstr ""
-"Örneğin, belirli bir tekerlek üzerinde dönme merkezi ayarlanabilir ve "
-"sağlanan ``ChassisSpeeds`` nesnesi sıfır olan bir ``vx`` ve ``vy``  ye ve "
-"sıfır olmayan bir ``omega`` ya sahipse, robot, o tekerleğin etrafında "
-"dönüyormuş gibi görünecektir."
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:155
-msgid "Converting wheel speeds to chassis speeds"
-msgstr "Tekerlek hızlarını şasi hızlarına dönüştürme"
-
-#: ../../wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:156
-msgid ""
-"One can also use the kinematics object to convert a "
-"``MecanumDriveWheelSpeeds`` object to a singular ``ChassisSpeeds`` object. "
-"The ``toChassisSpeeds(MecanumDriveWheelSpeeds speeds)`` (Java / Python) / "
-"``ToChassisSpeeds(MecanumDriveWheelSpeeds speeds)`` (C++) method can be used"
-" to achieve this."
-msgstr ""
-"Kinematik nesnesi, bir ``MecanumDriveWheelSpeeds`` nesnesini tek bir "
-"``ChassisSpeeds`` nesnesine dönüştürmek için de kullanılabilir. Bunu yapmak "
-"için ``toChassisSpeeds(MecanumDriveWheelSpeeds speeds)`` (Java / Python) / "
-"``ToChassisSpeeds(MecanumDriveWheelSpeeds speeds)`` (C++) yöntemi "
-"kullanılabilir."

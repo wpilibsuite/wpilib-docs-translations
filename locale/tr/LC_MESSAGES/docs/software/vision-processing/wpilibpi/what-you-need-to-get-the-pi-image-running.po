@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:25+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:4
 msgid "What you need to get the Pi image running"
 msgstr "Pi görüntüsünü çalıştırmak için neye ihtiyacınız var?"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:6
 msgid ""
 "To start using the Raspberry Pi as a video or image coprocessor you need the"
 " following:"
@@ -35,11 +34,11 @@ msgstr ""
 "Raspberry Pi'yi bir video veya görüntü işlemcisi olarak kullanmaya başlamak "
 "için aşağıdakilere ihtiyacınız vardır:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:8
 msgid "A Raspberry Pi 3 B, Raspberry Pi 3 B+, or a Raspberry Pi 4 B"
 msgstr "Raspberry Pi 3 B, Raspberry Pi 3 B+ veya Raspberry Pi 4 B"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:9
 msgid ""
 "A micro SD card that is at least 8 GB to hold all the provided software, "
 "with a recommended Speed Class of 10 (10MB/s)"
@@ -47,22 +46,7 @@ msgstr ""
 "Önerilen Hız Sınıfı 10 (10 MB/sn) olan, sağlanan tüm yazılımları saklamak "
 "için en az 8 Gb olan bir mikro SD kart"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:10
-msgid "An ethernet cable to connect the Pi to your roboRIO network"
-msgstr "Pi'yi roboRIO ağınıza bağlamak için ethernet kablosu"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:11
-msgid ""
-"A USB micro power cable to connect to the Voltage Regulator Module (VRM) on "
-"your robot. It is recommended to use the VRM connection for power rather "
-"than powering it from one of the roboRIO USB ports for higher reliability"
-msgstr ""
-"Robotunuzdaki Voltaj Düzenleyici Modülüne (VRM) bağlanmak için bir USB mikro"
-" güç kablosu. Daha yüksek güvenilirlik için roboRIO USB bağlantı "
-"noktalarından birinden güç sağlamak yerine güç için VRM bağlantısının "
-"kullanılması önerilir"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:13
 msgid ""
 "A laptop that can write the MicroSD card, either using a USB dongle "
 "(preferred) or an SD to MicroSD adapter that ships with most MicroSD cards"
@@ -70,7 +54,7 @@ msgstr ""
 "MicroSD kartı, USB dongle (tercih edilir) veya çoğu MicroSD kartla birlikte "
 "gelen SD-MicroSD adaptörü kullanarak yazabilen bir dizüstü bilgisayar"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/what-you-need-to-get-the-pi-image-running.rst:18
 msgid ""
 "Shown is an inexpensive USB dongle that will write the FRC\\ |reg| image to "
 "the  MicroSD card."

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:04+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -311,15 +311,6 @@ msgstr ""
 msgid "Timestamps"
 msgstr "Zaman Damgaları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:52
-msgid ""
-"All NetworkTable value updates are timestamped at the time they are "
-"published. Timestamps in NetworkTables are measured in integer microseconds."
-msgstr ""
-"Tüm NetworkTable değer güncellemeleri yayınlandıkları anda zaman damgasıyla "
-"işaretlenir. NetworkTables'taki zaman damgaları tamsayı mikrosaniye "
-"cinsinden ölçülür."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:54
 msgid ""
 "NetworkTables automatically synchronizes time between the server and "
@@ -339,23 +330,6 @@ msgstr ""
 " örneğin bir robot programının bir değerin yardımcı işlemcide ne zaman "
 "yayınlandığını mevcut zamana göre makul şekilde tahmin etmesini mümkün "
 "kılar."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:56
-msgid ""
-"Because of this, two timestamps are visible through the API: a server "
-"timestamp indicating the time (estimated) on the server, and a local "
-"timestamp indicating the time on the client. When the RoboRIO is the "
-"NetworkTables server, the server timestamp is the same as the FPGA timestamp"
-" returned by ``Timer.getFPGATimestamp()`` (except the units are different: "
-"NetworkTables uses microseconds, while ``getFPGATimestamp()`` returns "
-"seconds)."
-msgstr ""
-"Bu nedenle API aracılığıyla iki zaman damgası görünür: sunucudaki (tahmini) "
-"zamanı gösteren bir sunucu zaman damgası ve istemcideki zamanı gösteren bir "
-"yerel zaman damgası. RoboRIO NetworkTables sunucusu olduğunda sunucu zaman "
-"damgası ``Timer.getFPGATimestamp()`` tarafından döndürülen FPGA zaman "
-"damgasıyla aynıdır (birimlerin farklı olması dışında: NetworkTables "
-"mikrosaniye kullanırken ``getFPGATimestamp()`` saniye döndürür)."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:59
 msgid "NetworkTables Organization"
@@ -439,47 +413,11 @@ msgstr "Tablo ismi"
 msgid "Use"
 msgstr "Kullanım"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
-msgid "/SmartDashboard"
-msgstr "/SmartDashboard"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
-msgid ""
-"Used to store values written to the SmartDashboard or Shuffleboard using the"
-" ``SmartDashboard.put()`` set of methods."
-msgstr ""
-"``SmartDashboard.put()`` yöntem kümesi kullanılarak SmartDashboard veya "
-"Shuffleboard'a yazılan değerleri depolamak için kullanılır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
-msgid "/LiveWindow"
-msgstr "/LiveWindow"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
-msgid ""
-"Used to store Test mode (Test on the Driver Station) values. Typically these"
-" are Subsystems and the associated sensors and actuators."
-msgstr ""
-"Test modu (Sürücü İstasyonunda Test) değerlerini saklamak için kullanılır. "
-"Tipik olarak bunlar Alt sistemler ve ilgili sensörler ve aktüatörlerdir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:85
-msgid "/FMSInfo"
-msgstr "/FMSInfo"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:85
-msgid ""
-"Information about the currently running match that comes from the Driver "
-"Station and the Field Management System"
-msgstr ""
-"Driver Station ve Saha Yönetim Sisteminden gelen şu anda devam eden maç "
-"hakkında bilgiler"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:90
 msgid "NetworkTables API Variants"
 msgstr "NetworkTables API Varyantları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:92
 msgid ""
 "There are two major variants of the NetworkTables API. The object-oriented "
 "API (C++ and Java) is recommended for robot code and general team use, and "
@@ -493,11 +431,11 @@ msgstr ""
 "dilleri için nesne yönelimli sarmalayıcılar yazmak gibi ileri kullanım "
 "senaryoları için ayrıca C/C++ handle tabanlı bir API de vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:95
 msgid "Lifetime Management"
 msgstr "Ömür Yönetimi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:97
 msgid ""
 "Publishers, subscribers, and entries only exist as long as the objects "
 "exist."
@@ -505,7 +443,7 @@ msgstr ""
 "Publisher'lar, subscriber'lar ve entry'ler yalnızca nesneler var olduğu "
 "sürece var olur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:99
 msgid ""
 "In Java, a common bug is to create a subscriber or publisher and not "
 "properly release it by calling ``close()``, as this will result in the "
@@ -521,7 +459,7 @@ msgstr ""
 "boyunca var olan bir örnek değişkeninde saklandığı sürece bu, robot "
 "programlarında daha az yaygın bir sorundur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:101
 msgid ""
 "In C++, publishers, subscribers, and entries are :term:`RAII`, which means "
 "they are automatically destroyed when they go out of scope. "
@@ -534,7 +472,7 @@ msgstr ""
 "``NetworkTableInstance`` bunun bir istisnasıdır; açıkça yok edilecek şekilde"
 " tasarlanmıştır, bu yüzden global bir örneğini tutmak gerekmez."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:103
 msgid ""
 "Python is similar to Java, except that subscribers or publishers are "
 "released when they are garbage collected."

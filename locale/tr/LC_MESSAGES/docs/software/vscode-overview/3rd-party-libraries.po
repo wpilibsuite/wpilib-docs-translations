@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,11 +26,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:2
 msgid "3rd Party Libraries"
 msgstr "3. Taraf Kütüphaneleri"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
 msgid ""
 "Teams that are using non-:term:`PWM` motor controllers or advanced sensors "
 "will most likely need to install external vendor dependencies."
@@ -39,11 +39,11 @@ msgstr ""
 "takımların yüksek ihtimalle harici satıcı destek dosyalarını kurması "
 "gerekecektir. "
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:7
 msgid "What Are Vendor Dependencies?"
 msgstr "Satıcı Destek Dosyaları Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
 msgid ""
 "A vendor dependency is a way for vendors to add their :term:`software "
 "library` to robot projects. This library can interface with motor "
@@ -57,11 +57,11 @@ msgstr ""
 "takımlar cihazlarıyla CAN üzerinden iletişim kurabilmekte ve geleneksel PWM "
 "kontrolüne kıyasla daha karmaşık ve etraflı özelliklere erişebilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:12
 msgid "Managing Vendor Dependencies"
 msgstr "Satıcı Destek Dosyalarının Yönetimi"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:14
 msgid ""
 "Vendor dependencies are installed on a per-project basis (so each robot "
 "project can have its own set of vendor dependencies). Vendor dependencies "
@@ -75,7 +75,7 @@ msgstr ""
 "internetten indirilmesiyle yapılır, çevrimdışı kurulum ise genellikle "
 "üreticiye özel bir yükleyiciyle sağlanır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:16
 msgid ""
 "If installing a vendor dependency via the \"online\" mode, make sure to "
 "reconnect the computer to the internet and rebuild about every 30 days "
@@ -87,7 +87,7 @@ msgstr ""
 "derlediğinizden emin olun; aksi halde önbellek temizlenir ve indirilen "
 "kütüphane kurulumu tamamen silinir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:18
 msgid ""
 "Vendors recommend using their offline installers when available, because the"
 " offline installer is typically bundled with additional programs that are "
@@ -97,26 +97,26 @@ msgstr ""
 "çünkü çevrimdışı yükleyici genellikle cihazlarıyla çalışırken son derece "
 "faydalı olan ek programlarla birlikte gelir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:21
 msgid "Installing Libraries"
 msgstr "Kütüphanelerin Kurulumu"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Java/C++"
 msgstr "Java/C++"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:28
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:108
 msgid "**VS Code**"
 msgstr "**VS Code**"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
 msgid ""
 "The activity bar of VS Code showing the WPILib icon that opens the "
 "Dependency Manager."
 msgstr "VS Code etkinlik çubuğunda Dependency Manager'ı açan WPILib simgesi."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
 msgid ""
 "All vendordep operations can be controlled by the Dependency Manager.  Click"
 " the WPILib logo in the activity bar as shown above to access the interface."
@@ -125,7 +125,7 @@ msgstr ""
 "erişmek için yukarıda gösterildiği gibi etkinlik çubuğundaki WPILib logosuna"
 " tıklayın."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
 msgid ""
 "The interface of the Dependency Manager with the installed vendordeps at the"
 " top and a list of available vendordeps below it."
@@ -133,7 +133,7 @@ msgstr ""
 "Kurulu vendordep'lerin üstte, kullanılabilir vendordep'lerin altında "
 "listelendiği Dependency Manager arayüzü."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
 msgid ""
 "Select the desired libraries to add to the project by clicking the "
 ":guilabel:`Install` button next to each. The JSON file will be copied to the"
@@ -145,7 +145,7 @@ msgstr ""
 "``vendordeps`` klasörüne kopyalanır ve kütüphane projeye bağımlılık olarak "
 "eklenir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
 msgid ""
 "When an update is available for an installed vendordep you will see the "
 ":guilabel:`To Latest` button become available.  To update you can either "
@@ -157,7 +157,7 @@ msgstr ""
 "vendordep'leri en son sürüme taşımak için :guilabel:`Update All` düğmesine "
 "basabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
 msgid ""
 "The button with the trash icon will uninstall the vendordep.  The dropdown "
 "shows what version is currently installed but you can change that to a "
@@ -169,7 +169,7 @@ msgstr ""
 ":guilabel:`update` (yükseltme) veya :guilabel:`downgrade` (düşürme) "
 "yapabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
 msgid ""
 "The Dependency Manager will automatically build your program when it loses "
 "focus.  This allows you to use the changed dependencies."
@@ -177,11 +177,11 @@ msgstr ""
 "Dependency Manager odağı kaybettiğinde programınızı otomatik olarak derler. "
 "Bu, değiştirilen bağımlılıkları kullanabilmenizi sağlar."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:49
 msgid ""
 "All RobotPy project dependencies are specified in ``pyproject.toml``. You "
 "can specify optional WPILib components by adding the component name to "
@@ -191,81 +191,81 @@ msgstr ""
 "İsteğe bağlı WPILib bileşenlerini bileşen adını ``components``'a ekleyerek "
 "belirtebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
 msgid ":doc:`/docs/software/python/pyproject_toml`"
 msgstr ""
 "Ya da :doc:`/docs/software/python/pyproject_toml` ile ekleyebilirsiniz"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
 msgid "Optional WPILib components:"
 msgstr "İsteğe bağlı WPILib bileşenleri:"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
 msgid "components"
 msgstr "components"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
 msgid "requires"
 msgstr "requires"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "Apriltag"
 msgstr "Apriltag"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "apriltag"
 msgstr "apriltag"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "robotpy-apriltag"
 msgstr "robotpy-apriltag"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
 msgid "Commands"
 msgstr "Commands"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
 msgid "commands2"
 msgstr "commands2"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
 msgid "robotpy-commands-v2"
 msgstr "robotpy-commands-v2"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
 msgid "cscore"
 msgstr "cscore"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
 msgid "robotpy-cscore"
 msgstr "robotpy-cscore"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
 msgid "Romi"
 msgstr "Romi"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
 msgid "romi"
 msgstr "romi"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
 msgid "robotpy-romi"
 msgstr "robotpy-romi"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "XRP"
 msgstr "XRP"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "xrp"
 msgstr "xrp"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "robotpy-xrp"
 msgstr "robotpy-xrp"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:69
 msgid ""
 "To add vendor libraries to your project, you must add the PyPI package name "
 "to ``requires``."
@@ -273,7 +273,7 @@ msgstr ""
 "Projenize tedarikçi kütüphaneleri eklemek için PyPI paket adını "
 "``requires``'a eklemeniz gerekir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
 msgid ""
 "Optional vendor-specific components (not all are available at the beginning "
 "of the season):"
@@ -281,98 +281,98 @@ msgstr ""
 "İsteğe bağlı, üreticiye özel bileşenler (hepsi sezon başında mevcut "
 "değildir):"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
 msgid "Origin"
 msgstr "Origin"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
 msgid "ChoreoLib"
 msgstr "ChoreoLib"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "Vendor"
 msgstr "Vendor"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
 msgid "sleipnirgroup-choreolib"
 msgstr "sleipnirgroup-choreolib"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
 msgid "CTRE Phoenix 6"
 msgstr "CTRE Phoenix 6"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
 msgid "phoenix6"
 msgstr "phoenix6"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
 msgid "CTRE Phoenix 5"
 msgstr "CTRE Phoenix 5"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "Community"
 msgstr "Community"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
 msgid "robotpy-ctre"
 msgstr "robotpy-ctre"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
 msgid "PathPlannerLib"
 msgstr "PathPlannerLib"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
 msgid "robotpy-pathplannerlib"
 msgstr "robotpy-pathplannerlib"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "PhotonVision"
 msgstr "PhotonVision"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "photonlibpy"
 msgstr "photonlibpy"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
 msgid "Playing With Fusion"
 msgstr "Playing With Fusion"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
 msgid "robotpy-playingwithfusion"
 msgstr "robotpy-playingwithfusion"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
 msgid "REVLib"
 msgstr "REVLib"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
 msgid "robotpy-rev"
 msgstr "robotpy-rev"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
 msgid "Studica"
 msgstr "Studica"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
 msgid "robotpy-navx"
 msgstr "robotpy-navx"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "URCL"
 msgstr "URCL"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "robotpy-urcl"
 msgstr "robotpy-urcl"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:95
 msgid ""
 "When using ``requires``, you should specify a version by appending "
 "``==<version>`` to the package name, e.g. ``robotpy-commands-v2==2024.0.0``."
@@ -382,7 +382,7 @@ msgstr ""
 "belirtmelisiniz, ör. ``robotpy-commands-v2==2024.0.0``. Sürüm belirtmezseniz"
 " en son sürüm kurulur."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:97
 msgid ""
 "To check what version of packages are currently installed, run the command "
 "``pip list``."
@@ -390,7 +390,7 @@ msgstr ""
 "Paketlerin anlık hangi sürümünün kurulu olduğunu kontrol etmek için ``pip "
 "list`` komutunu çalıştırınız."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:99
 msgid ""
 "Note that pinning versions may cause issues with incompatibilities between "
 "different components. Unpinning all versions, installing, then re-pinning to"
@@ -401,7 +401,7 @@ msgstr ""
 "kaldırmak, kurulumu yapmak ve ardından en son sürüm kümesine yeniden "
 "sabitlemek iyi bir uygulamadır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:101
 msgid ""
 "Pinning versions is a good practice to do after most robot code is written "
 "and validated, before and during a competition. However, outside of this "
@@ -414,7 +414,7 @@ msgstr ""
 "sağlayacağı için bileşenleri en yeni sürümlerinde bırakmak tavsiye "
 "edilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:103
 msgid ""
 "See https://pip.pypa.io/en/stable/topics/repeatable-installs/ for more "
 "information on how to specify versions."
@@ -422,16 +422,16 @@ msgstr ""
 "Sürümlerin nasıl belirtileceği hakkında daha fazla bilgi için bkz. "
 "https://pip.pypa.io/en/stable/topics/repeatable-installs/"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Java/C++ (Legacy)"
 msgstr "Java/C++ (Legacy)"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:110
 msgid ""
 "Using the Manage Vendor Libraries option of the WPILib Command Palette."
 msgstr "WPILib Komut Paletindeki Manage Vendor Libraries seçeneğini kullanma"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
 msgid ""
 "To add a vendor library that has been installed by an offline installer, "
 "press :kbd:`Ctrl+Shift+P` and type WPILib or click on the WPILib icon in the"
@@ -445,11 +445,11 @@ msgstr ""
 "Libraries` yazmaya başlayıp menüden seçin. Ardından :guilabel:`Install new "
 "libraries (offline)` seçeneğini seçin."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:115
 msgid "Select the libraries to add."
 msgstr "Eklenecek kütüphaneleri seçiniz."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
 msgid ""
 "Select the desired libraries to add to the project by checking the box next "
 "to each, then click :guilabel:`OK`. The JSON file will be copied to the "
@@ -461,7 +461,7 @@ msgstr ""
 "kütüphaneyi projeye bağımlılık olarak ekleyerek projedeki ``vendordeps`` "
 "klasörüne kopyalanacaktır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:120
 msgid ""
 "In order to install a vendor library in online mode, press "
 ":kbd:`Ctrl+Shift+P` and type WPILib or click on the WPILib icon in the top "
@@ -476,11 +476,11 @@ msgstr ""
 "başlayıp menüden seçin, ardından :guilabel:`Install new libraries (online)` "
 "seçeneğine tıklayıp vendor JSON URL'sini kopyalayıp yapıştırın."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
 msgid "**Checking for Updates (Offline)**"
 msgstr "**Güncelleme Sorgulamak (Çevrimdışı)**"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:124
 msgid ""
 "Since dependencies are version managed on a per-project basis, even when "
 "installed offline, you will need to :guilabel:`Manage Vendor Libraries` and "
@@ -492,11 +492,11 @@ msgstr ""
 "Vendor Libraries` seçeneğini açıp :guilabel:`Check for updates (offline)` "
 "seçmeniz gerekir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
 msgid "**Checking for Updates (Online)**"
 msgstr "**Güncelleme Sorgulamak (Çevrimiçi)**"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:128
 msgid ""
 "Part of the JSON file that vendors may optionally populate is an online "
 "update location. If a library has an appropriate location specified, running"
@@ -509,11 +509,11 @@ msgstr ""
 "kitaplığın daha yeni bir sürümünün uzak konumdan mevcut olup olmadığını "
 "kontrol eder."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
 msgid "**Removing a Library Dependency**"
 msgstr "**Bir Kütüphane Bağımlılığını Kaldırma**"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
 msgid ""
 "To remove a library dependency from a project, select :guilabel:`Manage "
 "Current Libraries` from the :guilabel:`Manage Vendor Libraries` menu, check "
@@ -526,11 +526,11 @@ msgstr ""
 ":guilabel:`OK`.  Bu kitaplıklar projeden bağımlılıklar olarak "
 "kaldırılacaktır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Command-Line"
 msgstr "Command-Line"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
 msgid ""
 "Adding a vendor library dependency from the vendor URL can also be done "
 "through the command-line via a gradle task. Open a command-line instance at "
@@ -546,25 +546,11 @@ msgstr ""
 "dosyasını projenin ``vendordeps`` klasörüne ekler. Üretici kütüphaneleri de "
 "aynı şekilde güncellenebilir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:138
-msgid ""
-"The ``vendordep`` gradle task can also fetch vendordep JSONs from the user "
-"``wpilib`` folder. To do so, pass ``FIRSTLOCAL/Filename.json`` as the file "
-"URL. For example, ``gradlew vendordep "
-"--url=FIRSTLOCAL/WPILibNewCommands.json`` will fetch the JSON for the "
-"command-based framework."
-msgstr ""
-"``vendordep`` gradle görevi vendordep JSON'larını kullanıcı ``wpilib`` "
-"klasöründen de alabilir. Bunu yapmak için dosya URL'si olarak "
-"``FIRSTLOCAL/Filename.json`` verin. Örneğin ``gradlew vendordep "
-"--url=FIRSTLOCAL/WPILibNewCommands.json`` komut tabanlı çerçevenin JSON'unu "
-"alır."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:141
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:141
 msgid "How Does It Work?"
 msgstr "Nasıl Çalışır?"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:148
 msgid ""
 "For Java and C++, a :term:`JSON` file describing the vendor library is "
 "installed on your system to the vendordeps folder in WPILib Installation "
@@ -600,7 +586,7 @@ msgstr ""
 "(önerilir) veya kütüphaneyi uzak bir Maven konumundan almak için ilk derleme"
 " sırasında kullanıcıların internete bağlı olmasını gerektirebilir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:150
 msgid ""
 "This JSON file allows specification of complex libraries with multiple "
 "components (Java, C++, JNI, etc.) and also helps handle some complexities "
@@ -609,18 +595,3 @@ msgstr ""
 "JSON dosyası birden fazla bileşene (Java, C++, JNI vb.) sahip karmaşık "
 "kütüphanelerin tanımlanmasına olanak tanımakta ve simülasyonla ilişkili bazı"
 " karmaşıklıkların çözülmesine de yardımcı olmaktadır."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:155
-msgid ""
-"Third party libraries are packaged into Python wheels and uploaded to PyPI "
-"(if pure python) and/or WPILib's artifactory. Users can enable them as "
-"dependencies by adding an explicit dependency for the PyPI package in "
-"``requires``. The dependencies are downloaded when ``robotpy sync`` is "
-"executed, and installed on the roboRIO when ``robotpy deploy`` is executed."
-msgstr ""
-"Üçüncü taraf kütüphaneler Python wheel'leri olarak paketlenir ve PyPI'ye "
-"(saf python ise) ve/veya WPILib'in artifactory'sine yüklenir. Kullanıcılar "
-"``requires``'a PyPI paketi için açık bir bağımlılık ekleyerek bunları "
-"bağımlılık olarak etkinleştirebilir. Bağımlılıklar ``robotpy sync`` "
-"çalıştırıldığında indirilir ve ``robotpy deploy`` çalıştırıldığında "
-"roboRIO'ya kurulur."

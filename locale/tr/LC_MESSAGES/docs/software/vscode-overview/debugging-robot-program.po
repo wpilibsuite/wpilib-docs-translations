@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
 msgid "Debugging a Robot Program"
 msgstr "Bir Robot Programında Debugging -Hata Ayıklama"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
 msgid ""
 "Inevitably, a program will not behave in the way we expect it to behave.  "
 "When this occurs, it becomes necessary to figure out why the program is "
@@ -41,7 +41,7 @@ msgstr ""
 " istenmeyen program davranışına \"bug\" hata adı verilir ve düzeltme "
 "işlemine \"debugging\" hata ayıklama denir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
 msgid ""
 "A debugger is a tool used to control program flow and monitor variables in "
 "order to assist in debugging a program. This section will describe how to "
@@ -52,7 +52,7 @@ msgstr ""
 "Bu bölümde bir FRC \\ |reg| için bir hata ayıklama oturumunun nasıl "
 "ayarlanacağı açıklanacaktır. robot programı."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
 msgid ""
 "For beginning users who need to debug their programs but do not know/have "
 "time to learn how to use a debugger, it is often possible to debug a program"
@@ -66,31 +66,19 @@ msgstr ""
 "öğrencilerin sonunda bir hata ayıklayıcı-debugger kullanmayı öğrenmeleri "
 "şiddetle tavsiye edilir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
 msgid "Running the Debugger"
 msgstr "Hata Ayıklayıcının Çalıştırılması"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
 msgid "Running the debugger via the Command Palette."
 msgstr "Komut Paleti üzerinden hata ayıklayıcının çalıştırılması."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:18
-msgid ""
-"Press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or click on the "
-":guilabel:`WPILib Menu Item` to open the Command palette with WPILib pre-"
-"populated. Type Debug and select the Debug Robot Code menu item to start "
-"debugging. The code will download to the roboRIO and begin debugging."
-msgstr ""
-"WPILib önceden yazılmış hâlde Komut paletini açmak için :kbd:`Ctrl+Shift+P` "
-"tuşlarına basıp ``WPILib`` yazın ya da :guilabel:`WPILib Menu Item`'a "
-"tıklayın. Hata ayıklamayı başlatmak için Debug yazıp Debug Robot Code menü "
-"öğesini seçin. Kod roboRIO'ya indirilir ve hata ayıklama başlar."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
 msgid "Breakpoints"
 msgstr "Breakpoints-Duraksatma Noktaları"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
 msgid ""
 "A \"breakpoint\" is a line of code at which the debugger will pause the "
 "program execution so that the user can examine the program state.  This is "
@@ -104,21 +92,21 @@ msgstr ""
 " belirlemek için sorunlu koddaki belirli noktalarda programı duraklatmasına "
 "izin verdiği için hata ayıklama sırasında son derece yararlıdır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
 msgid ""
 "The debugger will automatically pause at the first breakpoint it encounters."
 msgstr ""
 "Hata ayıklayıcı, karşılaştığı ilk breakpoint da otomatik olarak durur."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
 msgid "Setting a Breakpoint"
 msgstr "Breakpoint-Duraksatma Noktası Belirleme"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:30
 msgid "Where to place the cursor to create a breakpoint."
 msgstr "Kesme noktası (breakpoint) oluşturmak için imlecin getirileceği yer."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
 msgid ""
 "Click in the left margin of the source code window (to the left of the line "
 "number) to set a breakpoint in your user program: A small red circle "
@@ -129,11 +117,11 @@ msgstr ""
 "Küçük kırmızı bir daire, ilgili satırda kesme noktasının ayarlandığını "
 "gösterir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
 msgid "Debugging with Print Statements"
 msgstr "Baskı İfadeleri ile Hata Ayıklama"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:38
 msgid ""
 "Another way to debug your program is to use print statements in your code "
 "and view them using the RioLog in Visual Studio Code or the Driver Station."
@@ -147,11 +135,11 @@ msgstr ""
 "kullanıldığında pek verimli olmadıkları için dikkatle eklenmelidir. Döngü "
 "aşımlarına neden olabilecekleri için yarışma öncesinde kaldırılmalıdırlar."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:53
 msgid "Debugging with NetworkTables"
 msgstr "NetworkTables ile Hata Ayıklama"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:55
 msgid ""
 ":doc:`NetworkTables </docs/software/networktables/networktables-intro>` can "
 "be used to share robot information with your debugging computer.  "
@@ -174,11 +162,11 @@ msgstr ""
 "kullanılabilmesidir. Bu, konsola yazdırmak gibi daha basit yöntemlerden çok "
 "daha sezgiseldir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
 msgid "Learn More"
 msgstr "Daha fazla bilgi edin"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:60
 msgid ""
 "To learn more about debugging with VS Code see this `link "
 "<https://code.visualstudio.com/docs/editor/debugging>`__."
@@ -186,7 +174,7 @@ msgstr ""
 "VS Code ile hata ayıklama hakkında daha fazla bilgi için bu `bağlantıya "
 "<https://code.visualstudio.com/docs/editor/debugging>`__ bakın."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:61
 msgid ""
 "Some of the features mentioned in this VS Code `article "
 "<https://code.visualstudio.com/docs/editor/editingevolved>`__ will help you "
@@ -200,7 +188,7 @@ msgstr ""
 "etmenize yardımcı olacaktır. Hızlı Onarım (sarı ampul) özelliği, neyin içe "
 "aktarılacağı dahil olmak üzere çeşitli sorunlarda çok yardımcı olabilir."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
 msgid ""
 "One of the best ways to prevent having to debug so many issues is to do Unit"
 " Testing."
@@ -208,7 +196,7 @@ msgstr ""
 "Bu kadar çok sorunda hata ayıklama zorunluluğunu önlemenin en iyi "
 "yollarından biri Birim Testi yapmaktır."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
 msgid ""
 "Verifying that your robot works in :doc:`Simulation </docs/software/wpilib-"
 "tools/robot-simulation/introduction>` is also a great way to prevent having "

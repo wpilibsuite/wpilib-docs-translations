@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-09-29 04:10+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:2
 msgid "The Mechanism2d Widget"
 msgstr "Le widget Mechanism2d"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:4
 msgid ""
 "Glass supports displaying stick-figure representations of your robot's "
 "mechanisms using the :guilabel:`Mechanism2d` widget. It supports "
@@ -51,15 +51,11 @@ msgstr ""
 "tools/robot-simulation/physics-sim>` pour visualiser et programmer les "
 "mécanismes de votre robot avant sa construction effective."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:7
 msgid "Creating and Configuring the Mechanism2d Instance"
 msgstr "Création et configuration de l’instance Mechanism2d"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:51
-msgid "Then, publish the ``Mechanism2d`` object to NetworkTables:"
-msgstr "Ensuite, publiez l’objet ``Mechanism2d`` sur NetworkTables :"
-
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:69
 msgid ""
 "To manipulate a ligament angle or length, call ``setLength()`` or "
 "``setAngle()`` on the ``MechanismLigament2d`` object. When manipulating "
@@ -72,11 +68,11 @@ msgstr ""
 "capteur, assurez-vous d’ajouter la longueur minimale pour éviter les "
 "ligaments de longueur 0 (et donc invisibles)."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:89
 msgid "Viewing the Mechanism2d in Glass"
 msgstr "Affichage de Mechanism2d sous Glass"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:91
 msgid ""
 "After sending the ``Mechanism2d`` instance over NetworkTables, the "
 ":guilabel:`Mechanism2d` widget can be added to Glass by selecting "
@@ -89,7 +85,7 @@ msgstr ""
 "la table sur laquelle l’instance a été envoyée, puis en cliquant sur le "
 "bouton  :guilabel:`Field`."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:95
 msgid ""
 "Once the widget appears as shown below, you can resize and place it on the "
 "Glass workspace as you desire. Right-clicking the top of the widget will "
@@ -103,6 +99,6 @@ msgstr ""
 "potentiomètre du poignet et l’encodeur de l'élevateur changent, les "
 "paramètres du mécanisme se mettent à jour dans le widget."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:109
 msgid "Next Steps"
 msgstr "Prochaines étapes"

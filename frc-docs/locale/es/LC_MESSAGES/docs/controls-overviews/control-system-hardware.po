@@ -7,16 +7,14 @@
 # Ricardo Rentería <richier_99@hotmail.com>, 2020
 # Sofia Fernandez <sofiafdz.val@gmail.com>, 2020
 # Austin Shalit <austinshalit@gmail.com>, 2021
-# Miguel Angel de León Adame <miguelangeldla14@gmail.com>, 2021
 # Gibrán Verástegui <Gibranbasket1526@gmail.com>, 2021
 # Paulina Maynez <paump22@hotmail.com>, 2021
 # Pierre Cote <persini24@outlook.com>, 2021
 # Lian Eng <lianengc@gmail.com>, 2022
+# Diego Lozano Rangel, 2022
 # Román Hernandez sosa, 2023
 # Dylan Gallegos, 2023
-# Diego Lozano Rangel, 2024
 # Alexis Moreno, 2024
-# Rodrigo Acosta <raar7366@gmail.com>, 2024
 # Alan Chavez, 2025
 # Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
@@ -25,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -55,43 +53,25 @@ msgstr ""
 msgid "Overview of Control System"
 msgstr "Descripción general del Sistema de Control"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:113
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:115
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:98
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:100
 msgid "120A Circuit Breaker"
 msgstr "Interruptor de circuito 120A"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:119
-msgid ""
-"The 120A Main Circuit Breaker serves two roles on the robot: the main robot "
-"power switch and a protection device for downstream robot wiring and "
-"components. The 120A circuit breaker is wired to the positive terminals of "
-"the robot battery and Power Distribution boards. For more information, "
-"please see the `Cooper Bussmann 18X Series Datasheet (PN: 185120F) "
-"<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__"
-msgstr ""
-"El interruptor de circuito de 120A cumple dos funciones en el robot: el "
-"interruptor de alimentación principal del robot y un dispositivo de "
-"protección para el cableado y los componentes del robot después de este. El "
-"interruptor de 120A está conectado a los terminales positivos de la batería "
-"del robot y a los tableros de distribución de energía. Para obtener más "
-"información, consulte la `Cooper Bussmann 18X Series Datasheet (PN: 185120F)"
-" "
-"<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:122
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:107
 msgid "Snap Action Circuit Breakers"
 msgstr "Interruptores de circuito de acción inmediata"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:124
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:109
 msgid "Snap Action Circuit Breakers to be inserted in the PDP."
 msgstr "Disyuntores de acción rápida para insertar en el PDP."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:149
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:151
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:143
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:145
 msgid "Robot Battery"
 msgstr "Batería del robot"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:155
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:149
 msgid ""
 "The power supply for an FRC robot is a single 12V 18Ah Sealed Lead Acid "
 "(SLA) battery, capable of meeting the high current demands of an FRC robot. "
@@ -104,42 +84,40 @@ msgstr ""
 ":ref:`Batería del robot. <docs/hardware/hardware-basics/robot-"
 "battery:Conceptos básicos de la batería del robot>`"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:160
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:154
 msgid "Robot Signal Light"
 msgstr "Luz de Señal del Robot "
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:203
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:197
 msgid "Motor Controllers"
 msgstr "Controladores de motor"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:210
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:212
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:204
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:206
 msgid "SPARK MAX Motor Controller"
 msgstr "Controlador de motor SPARK MAX"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:219
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:221
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:213
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:215
 msgid "TalonFX Motor Controller"
 msgstr "Controlador de motor TalonFX"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:228
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:230
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:222
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:224
 msgid "Victor SPX"
 msgstr "Víctor SPX"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:237
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:239
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:231
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:233
 msgid "Talon SRX"
 msgstr "Talon SRX"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:246
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:248
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:240
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:242
 msgid "SPARK Motor Controller"
 msgstr "Controlador de motor SPARK"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:252
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:263
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:282
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:246
 msgid ""
 "While this motor controller is still legal for FRC use, the manufacturer has"
 " discontinued this product."
@@ -147,23 +125,13 @@ msgstr ""
 "Aunque este controlador de motor es aún legal para el uso en FRC, el "
 "fabricante ha descontinuado el producto."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:257
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:259
-msgid "Victor SP"
-msgstr "Víctor SP"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:277
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:279
-msgid "Talon Motor Controller"
-msgstr "Controlador de motor Talon"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:287
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:289
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:260
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:262
 msgid "Venom Motor Controller"
 msgstr "Controlador de motor de veneno"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:333
-#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:335
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:315
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:317
 msgid "Servo Power Module"
 msgstr "Servo Power Module"
 

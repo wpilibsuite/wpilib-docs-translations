@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:07+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:4
 msgid "Simulation Specific User Interface Elements"
 msgstr "Simulation d’éléments spécifiques de l’interface utilisateur"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:6
 msgid ""
 "WPILib has extended robot simulation to introduce a graphical user interface"
 " (GUI) component. This allows teams to easily visualize their robot's inputs"
@@ -36,7 +36,7 @@ msgstr ""
 "d’interface utilisateur graphique (GUI). Cela permet aux équipes de "
 "visualiser facilement les entrées et les sorties de leur robot."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:8
 msgid ""
 "The Simulation GUI is very similar in many ways to :ref:`Glass "
 "<docs/software/dashboards/glass/introduction:Introduction to Glass>`.  Some "
@@ -49,42 +49,42 @@ msgstr ""
 "Certaines des pages suivantes seront liées à des sections Glass qui "
 "décrivent des éléments communs aux deux interfaces graphiques."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:11
 msgid "Running the GUI"
 msgstr "Exécution de l’interface graphique"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:13
 msgid "Running simulation via VS Code"
 msgstr "Exécution d’une simulation via VS Code"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:18
 msgid "Picking Sim GUI simulation extension"
 msgstr "Choisir l’extension de simulation SIM GUI"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:23
 msgid "The simulation graphical user interface"
 msgstr "L’interface utilisateur graphique de simulation"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:32
 msgid "Using the GUI"
 msgstr "Utilisation de l’interface graphique"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:35
 msgid "Learning the Layout"
 msgstr "Comprendre la disposition graphique"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:37
 msgid "Simulation graphical user interface but with labels"
 msgstr ""
 "Interface utilisateur graphique de simulation mais avec des étiquettes"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:40
 msgid "The following items are shown on the simulation GUI by default:"
 msgstr ""
 "Les éléments suivants sont affichés sur l’interface graphique de simulation "
 "par défaut:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:42
 msgid ""
 "**Robot State** - This is the robot's current state or \"mode\". You can "
 "click on the labels to change mode as you would on the normal Driver "
@@ -95,7 +95,7 @@ msgstr ""
 " (si c'est le logiciel) Vous pouvez cliquer sur les étiquettes pour changer "
 "de mode comme vous le feriez sur la Driver Station."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:43
 msgid ""
 "**Timing** - Shows the values of the Robot's timers and allows the timing to"
 " be manipulated."
@@ -103,7 +103,7 @@ msgstr ""
 "**Timing** - Affiche les valeurs des minuteurs ou timers du robot et permet "
 "de gérer le timing."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:44
 msgid ""
 "**System Joysticks** - This is a list of joysticks connected to your system "
 "currently."
@@ -111,7 +111,7 @@ msgstr ""
 "**System Joysticks** - Il s’agit de la liste des joysticks actuellement "
 "connectés à votre système. "
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:46
 msgid ""
 "**NetworkTables** - This shows the data that has been published to "
 "NetworkTables."
@@ -119,7 +119,7 @@ msgstr ""
 "**NetworkTables** - Ceci affiche les données qui ont été publiées sur les "
 "NetworkTables."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:47
 msgid ""
 "**Joysticks** - This is joysticks that the robot code can directly pull "
 "from."
@@ -127,18 +127,7 @@ msgstr ""
 "**Joysticks** - Ce sont des joysticks dont le code robot peut tirer "
 "directement des données."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:48
-msgid ""
-"**Other Devices** - This includes devices that do not fall into any of the "
-"other categories, such as the ADXRS450 gyro that is included in the Kit of "
-"Parts or third party devices that support simulation."
-msgstr ""
-"**Other Devices** - Cela inclut les dispositifs qui ne font partie d’aucune "
-"des autres catégories, tel que le gyroscope ADXRS450 qui est inclus dans le "
-"kit de pièces ou les périphériques tiers qui prennent en charge la "
-"simulation."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:51
 msgid ""
 "The following items can be added from the Hardware menu, but are not shown "
 "by default."
@@ -146,7 +135,7 @@ msgstr ""
 "Les éléments suivants peuvent être ajoutés à partir du menu Hardware, mais "
 "ne sont pas affichés par défaut."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:53
 msgid ""
 "**Addressable LEDs** - This shows LEDs controlled by the ``AddressableLED`` "
 "Class."
@@ -154,38 +143,7 @@ msgstr ""
 "**Addressable LEDs** - Ceci montre les LED contrôlées par la classe "
 "``AddressableLED``"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:53
-msgid ""
-"**Analog Inputs** - This includes any devices that would normally use the "
-"**ANALOG IN** connector on the roboRIO, such as any Analog based gyros."
-msgstr ""
-"**Analog Inputs** - Cela inclut tous les dispositifs qui utiliseraient "
-"normalement le connecteur **ANALOG IN** sur le roboRIO, tels que n’importe "
-"quel gyros analogique."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:54
-msgid ""
-"**DIO** - (Digital Input Output) This includes any devices that use the "
-"**DIO** connector on the roboRIO."
-msgstr ""
-"**DIO** - (Digital Input Output ou Entrée Sortie Numérique) Cela inclut tous"
-" les dispositifs qui utilisent le connecteur **DIO** sur le roboRIO."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:55
-msgid ""
-"**Encoders** - This will show any instantiated devices that extend or use "
-"the ``Encoder`` class."
-msgstr ""
-"**Encoders** -  Cela affichera tous les dispositfs instanciés qui prolongent"
-" ou utilisent la classe ``Encoder``."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:56
-msgid "**PDPs** - This shows the Power Distribution Panel object."
-msgstr ""
-"**PDPs** - Ceci montre l’objet  Power Distribution Panel (Panneau de "
-"distribution de puissance)"
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:59
 msgid ""
 "**Solenoids** - This is a list of \"connected\" solenoids. When you create a"
 " solenoid object and push outputs, these are shown here."
@@ -194,33 +152,21 @@ msgstr ""
 "\"connected\". Lorsque vous créez un objet solenoid et poussez (extend) les "
 "sorties, celles-ci sont affichées ici."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:62
 msgid "Adding a System Joystick to Joysticks"
 msgstr "Ajout d’un joystick du système aux joysticks"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:66
 msgid "Dragging a joystick from System Joysticks to Joysticks"
 msgstr ""
 "Faire glisser un joystick à partir du système de joysticks vers les "
 "joysticks"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:68
-msgid ""
-"The FRC\\ |reg| Driver Station does special mapping to gamepads connected "
-"and the WPILib simulator does not \"map\" these by default. You can turn on "
-"this behavior by pressing the \"Map gamepad\" toggle underneath the "
-"\"Joysticks\" menu."
-msgstr ""
-"L'application FRC\\ |reg| Driver Station établit une correspondance spéciale"
-" pour les manettes de jeu connectées et le simulateur WPILib ne fait pas par"
-" défaut cette \"correspondance\". Vous pouvez activer ce comportement en "
-"appuyant sur la bascule \"Map gamepad\" sous le menu \"Joysticks\"."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:72
 msgid "Using the Keyboard as a Joystick"
 msgstr "Utilisation du clavier comme joystick"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:74
 msgid ""
 "You add a keyboard to the list of system joysticks by clicking and dragging "
 "one of the keyboard items (e.g. Keyboard 0) just like a joystick above.  To "
@@ -239,22 +185,18 @@ msgstr ""
 " montrant la façon de rendre le clavier semblable à un split sticks arcade "
 "drive sur une manette Xbox (utilise l’axe 1 & 4):"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:76
 msgid ""
 "How to configure the keyboard so it acts similar to an Xbox controller."
 msgstr ""
 "Comment configurer le clavier pour qu’il agisse de manière similaire à une "
 "manette Xbox."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:79
-msgid "Modifying ADXRS450 Inputs"
-msgstr "Modification des entrées ADXRS450"
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:85
 msgid "Determining Simulation from Robot Code"
 msgstr "Détermination de la simulation à partir du code robot"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:87
 msgid ""
 "In cases where vendor libraries do not compile when running the robot "
 "simulation, you can wrap their content with ``RobotBase.isReal()`` which "
@@ -264,7 +206,7 @@ msgstr ""
 "l’exécution de la simulation de robot, vous pouvez envelopper leur contenu "
 "avec ``RobotBase.isReal()`` laquelle renvoie un ``boolean``."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:103
 msgid ""
 "Reassigning value types in C++ requires move or copy assignment; vendors "
 "classes that both do not support the SIM and lack a move or copy assignment "
@@ -278,11 +220,11 @@ msgstr ""
 "allocation conditionnelle à moins qu’un pointeur ne soit utilisé, au lieu "
 "d’un type de valeur."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:106
 msgid "Changing View Settings"
 msgstr "Modification des paramètres d'affichage"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:108
 msgid ""
 "The :guilabel:`View` menu item contains :guilabel:`Zoom` and "
 ":guilabel:`Style` settings that can be customized. The :guilabel:`Zoom` "
@@ -296,31 +238,10 @@ msgstr ""
 "l'option :guilabel:`Style` vous permet de choisir entre les options "
 "``Classic``, ``Light``, et ``Dark``."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:110
 msgid "An example of the ``Dark`` style setting is below:"
 msgstr "Un exemple du paramètre de style ``Dark`` est ci-dessous:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:115
 msgid "Clearing Application Data"
 msgstr "Effacement des données d'application"
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:118
-msgid ""
-"Application data for the Simulation GUI, including widget sizes and "
-"positions as well as other custom information for widgets is stored in a "
-"``imgui.ini`` file. This file is stored in the root of the project directory"
-" that the simulation is run from."
-msgstr ""
-"Les données d’application pour l’interface graphique de simulation, y "
-"compris la taille et les positions des widgets ainsi que d’autres "
-"informations personnalisées pour les widgets, sont stockées dans un fichier "
-"``imgui.ini``. Ce fichier est situé dans la racine du dossier contenant le "
-"projet à partir  duquel la simulation est lancée."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:120
-msgid ""
-"The ``imgui.ini`` configuration file can simply be deleted to restore the "
-"Simulation GUI to a \"clean slate\"."
-msgstr ""
-"Le fichier de configuration ``imgui.ini`` peut simplement être supprimé pour"
-" restaurer l’interface graphique de simulation à un \"état vierge\"."

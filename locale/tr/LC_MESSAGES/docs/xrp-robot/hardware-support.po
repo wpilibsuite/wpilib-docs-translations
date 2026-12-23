@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2023-10-13 16:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,32 +23,23 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:2
 msgid "XRP Hardware Support"
 msgstr "XRP Donanım Desteği"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:4
-msgid ""
-"The XRP robot, having a different hardware architecture than a roboRIO, is "
-"compatible with a subset of commonly used FIRST control system components."
-msgstr ""
-"roboRIO'dan farklı bir donanım mimarisine sahip olan XRP robotu, yaygın "
-"olarak kullanılan FIRST kontrol sistemi bileşenlerinin bir alt kümesiyle "
-"uyumludur."
-
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:7
 msgid "Compatible Hardware"
 msgstr "Uyumlu Donanım"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:9
 msgid "In general, the XRP is compatible with the following:"
 msgstr "Genel olarak XRP şunlarla uyumludur:"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:11
 msgid "Hobby DC motors with built-in encoders (6-pin connector)"
 msgstr "Yerleşik enkoderli hobi DC motorları (6 pinli konektör)"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:12
 msgid ""
 "Standard RC-style :term:`PWM` output devices (e.g. servos, PWM based motor "
 "controllers)"
@@ -56,37 +47,37 @@ msgstr ""
 "Standart RC tarzı :term:`PWM` çıkış cihazları (örn. servolar, PWM tabanlı "
 "motor sürücüleri)"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:13
 msgid "\"Ping\" style ultrasonic sensors (only when connected to the RANGE port)"
 msgstr ""
 "\"Ping\" tarzı ultrasonik sensörler (yalnızca RANGE portuna bağlandığında)"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:16
 msgid "Incompatible Hardware"
 msgstr "Uyumsuz Donanım"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:18
 msgid ""
 "Due to hardware limitations, the XRP is not compatible with the following:"
 msgstr "Donanım sınırlamaları nedeniyle XRP şunlarla uyumlu değildir:"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:20
 msgid "Encoders other than those already integrated into hobby motors"
 msgstr "Hobi motorlarına zaten entegre olanlar dışındaki enkoderler"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:21
 msgid "Timing based sensors"
 msgstr "Zamanlama tabanlı sensörler"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:22
 msgid "CAN based devices"
 msgstr "CAN tabanlı cihazlar"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:25
 msgid "Compatible Classes"
 msgstr "Uyumlu Sınıflar"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:27
 msgid ""
 "All classes listed here are supported by the XRP. If a class is not listed "
 "here, assume that it is not supported and *will not* work."
@@ -94,27 +85,27 @@ msgstr ""
 "Burada listelenen tüm sınıflar XRP tarafından desteklenir. Bir sınıf burada "
 "listelenmemişse desteklenmediğini ve çalış*mayacağını* varsayın."
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:29
 msgid "``Encoder``"
 msgstr "``Encoder``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:30
 msgid "``AnalogInput``"
 msgstr "``AnalogInput``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:31
 msgid "``DigitalInput``"
 msgstr "``DigitalInput``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:32
 msgid "``DigitalOutput``"
 msgstr "``DigitalOutput``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:33
 msgid "``BuiltInAccelerometer``"
 msgstr "``BuiltInAccelerometer``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:35
 msgid ""
 "The PWM motor controller classes (e.g. ``Spark``) and ``Servo`` are not "
 "supported. The XRP requires use of specialized ``XRPMotor`` and ``XRPServo``"
@@ -124,25 +115,25 @@ msgstr ""
 " özelleşmiş ``XRPMotor`` ve ``XRPServo`` sınıflarının kullanılmasını "
 "gerektirir."
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:37
 msgid ""
 "The following classes are provided by the XRP Vendordep (built-in to "
 "WPILib)."
 msgstr ""
 "Aşağıdaki sınıflar XRP Vendordep'i (WPILib'e yerleşik) tarafından sağlanır."
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:39
 msgid "``XRPGyro``"
 msgstr "``XRPGyro``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:40
 msgid "``XRPMotor``"
 msgstr "``XRPMotor``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:41
 msgid "``XRPServo``"
 msgstr "``XRPServo``"
 
-#: ../../wpilib-docs/source/docs/xrp-robot/hardware-support.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-support.rst:42
 msgid "``XRPOnBoardIO``"
 msgstr "``XRPOnBoardIO``"

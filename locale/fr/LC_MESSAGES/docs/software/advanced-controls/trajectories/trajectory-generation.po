@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Sidney Lavoie, 2024\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:2
 msgid "Trajectory Generation"
 msgstr "La génération de trajectoire"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:5
 msgid ""
 "This article goes over how to generate a trajectory. The next few articles "
 "in this series will go over how to actually follow the generated trajectory."
@@ -41,7 +41,7 @@ msgstr ""
 "être capable de faire tout d'abord les mesures suivantes, en utilisant "
 "certains senseurs:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:7
 msgid ""
 "A way to measure the position and velocity of each side of the robot. An "
 "encoder is the best way to do this; however, other options may include "
@@ -51,7 +51,7 @@ msgstr ""
 "est le meilleur moyen de le faire; cependant, d'autres options peuvent "
 "inclure des capteurs optiques de débit (optical flow sensors), etc."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:8
 msgid ""
 "A way to measure the angle or angular rate of the robot chassis. A gyroscope"
 " is the best way to do this. Although the angular rate can be calculated "
@@ -64,7 +64,7 @@ msgstr ""
 "cette méthode n'est PAS recommandée en raison du glissement éventuel des "
 "roues lors d'un virage (Scrubbing)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:10
 msgid ""
 "If you are looking for a simpler way to perform autonomous navigation, see "
 ":ref:`the section on driving to a distance <docs/software/hardware-"
@@ -75,11 +75,11 @@ msgstr ""
 "<docs/software/hardware-apis/sensors/encoders-software:Driving to a "
 "distance>`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:13
 msgid "Splines"
 msgstr "Courbes d'interpolation (Splines)"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:14
 msgid ""
 "A spline refers to a set of curves that interpolate between points. Think of"
 " it as connecting dots, except with curves. WPILib supports two types of "
@@ -88,7 +88,7 @@ msgstr ""
 "(N.D.T. Le mot anglais Spline sera utilisé dans cette section pour alléger le texte).\n"
 "Une Spline fait référence à un ensemble de courbes qui interpolent entre les points. Considérez-les comme des points de connexion, sauf avec des courbes. WPILib prend en charge deux types de Splines: \"hermite cubic clamped\" et \"hermite quintic\"."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:16
 msgid ""
 "Hermite clamped cubic: This is the recommended option for most users. "
 "Generation of trajectories using these splines involves specifying the (x, "
@@ -105,7 +105,7 @@ msgstr ""
 " une courbure continue (taux de changement du cap) sur tout le long du "
 "parcours."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:18
 msgid ""
 "Hermite quintic: This is a more advanced option which requires the user to "
 "specify (x, y) coordinates and headings for *all* waypoints. This should be "
@@ -120,7 +120,7 @@ msgstr ""
 "Splines cubiques décrites ci-dessus, ou si vous souhaitez un contrôle plus "
 "fin des caps sur points intérieurs au parcours."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:20
 msgid ""
 "Splines are used as a tool to generate trajectories; however, the spline "
 "itself does not have any information about velocities and accelerations. "
@@ -134,11 +134,11 @@ msgstr ""
 "directement les classes de splines. Afin de générer un chemin lisse avec des"
 " vitesses et des accélérations, une *trajectoire* doit être générée."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:23
 msgid "Creating the trajectory config"
 msgstr "La création de la configuration de trajectoire"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:24
 msgid ""
 "A configuration must be created in order to generate a trajectory. The "
 "config contains information about special constraints, the max velocity, the"
@@ -165,7 +165,7 @@ msgstr ""
 "``false``, ``{}``) lorsque l'objet est créé. Si vous souhaitez modifier les "
 "valeurs de l'un de ces champs, vous pouvez appeler les méthodes suivantes:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:32
 msgid ""
 "The ``reversed`` property simply represents whether the robot is traveling "
 "backward. If you specify four waypoints, a, b, c, and d, the robot will "
@@ -185,26 +185,11 @@ msgstr ""
 "l'arrière vers un élément situé sur le terrain, le point de cheminement de "
 "départ doit avoir une rotation de 180 degrés."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:36
 msgid "Generating the trajectory"
 msgstr "La génération de la trajectoire"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:38
-msgid ""
-"The method used to generate a trajectory is ``generateTrajectory(...)``. "
-"There are four overloads for this method. Two that use clamped cubic splines"
-" and the two others that use quintic splines. For each type of spline, there"
-" are two ways to construct a trajectory. The easiest methods are the "
-"overloads that accept ``Pose2d`` objects."
-msgstr ""
-"La méthode utilisée pour générer une trajectoire est "
-"``generateTrajectory(...)``. Il existe quatre \"surcharges\" (Overloads) "
-"pour cette méthode. Deux qui utilisent des Splines cubiques et les deux "
-"autres qui utilisent des splines quintiques. Pour chaque type de Spline, il "
-"existe deux façons de construire une trajectoire. Les méthodes les plus "
-"simples utilisent des surcharges qui acceptent les objets ``Pose2d``."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:40
 msgid ""
 "For clamped cubic splines, this method accepts two ``Pose2d`` objects, one "
 "for the starting waypoint and one for the ending waypoint. The method takes "
@@ -223,28 +208,7 @@ msgstr ""
 " d'objets ``Pose2d``, chaque ``Pose2d`` représentant un point et un cap sur "
 "le champ."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:42
-msgid ""
-"The more complex overload accepts \"control vectors\" for splines. This "
-"method is used when generating trajectories with Pathweaver, where you are "
-"able to control the magnitude of the tangent vector at each point. The "
-"``ControlVector`` class consists of two ``double`` arrays. Each array "
-"represents one dimension (x or y), and its elements represent the "
-"derivatives at that point. For example, the value at element 0 of the ``x`` "
-"array represents the x coordinate (0th derivative), the value at element 1 "
-"represents the 1st derivative in the x dimension and so on."
-msgstr ""
-"La surcharge qui est plus complexe accepte les \"vecteurs de contrôle\" pour"
-" les Splines. Cette méthode est utilisée lors de la génération de "
-"trajectoires avec \"Pathweaver\", où vous pouvez contrôler l'amplitude du "
-"vecteur tangent à chaque point. La classe ``ControlVector``  se compose de "
-"deux tableaux ``double``. Chaque tableau représente une dimension (x ou y) "
-"et ses éléments représentent les dérivées à ce point. Par exemple, la valeur"
-" à l'élément 0 du tableau ``x`` représente la coordonnée x (dérivée 0), la "
-"valeur à l'élément 1 représente la dérivée 1 dans la dimension x et ainsi de"
-" suite."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:46
 msgid ""
 "Here is an example of generating a trajectory using clamped cubic splines "
 "for the 2018 game, FIRST Power Up:"
@@ -252,19 +216,19 @@ msgstr ""
 "Voici un exemple de génération d'une trajectoire à l'aide de splines "
 "cubiques serrées pour le jeu 2018, FIRST Power Up:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:0
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:0
 msgid "C++"
 msgstr "C++"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:73
 msgid "Concatenating Trajectories"
 msgstr "Concaténation des trajectoires"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/trajectory-generation.rst:77
 msgid ""
 "It is up to the user to ensure that the end of the initial and start of the "
 "appended trajectory match. It is also the user's responsibility to ensure "

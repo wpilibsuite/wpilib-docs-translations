@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -34,21 +34,13 @@ msgstr "Codificadores - Software"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
 msgid ""
-"The WPILib :code:`Encoder` class can decode encoder signals in three "
-"different modes:"
-msgstr ""
-"La clase WPILib :code:`Encoder` puede decodificar señales de codificador en "
-"tres modos diferentes:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:58
-msgid ""
 "**1X Decoding**: Increments the distance for every complete period of the "
 "encoder signal (once per four edges)."
 msgstr ""
 "**Decodificación 1X**: aumenta la distancia por cada período completo de la "
 "señal del codificador (una vez cada cuatro bordes)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:57
 msgid ""
 "**2X Decoding**: Increments the distance for every half-period of the "
 "encoder signal (once per two edges)."
@@ -56,7 +48,7 @@ msgstr ""
 "**Decodificación 2X**: Incrementa la distancia por cada medio período de la "
 "señal del codificador (una vez por dos bordes)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:58
 msgid ""
 "**4X Decoding**: Increments the distance for every edge of the encoder "
 "signal (four times per period)."
@@ -64,46 +56,11 @@ msgstr ""
 "**Decodificación 4X**: aumenta la distancia para cada borde de la señal del "
 "codificador (cuatro veces por período)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:62
-msgid ""
-"4X decoding offers the greatest precision, but at the potential cost of "
-"increased \"jitter\" in rate measurements.  To use a different decoding "
-"type, use the following constructor:"
-msgstr ""
-"La decodificación 4X ofrece la mayor precisión, pero a costa de un aumento "
-"de la \"fluctuación\" en las mediciones de velocidad. Para usar un tipo de "
-"decodificación diferente, use el siguiente constructor:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:77
-msgid ""
-"The :code:`Encoder` class does not make any assumptions about units of "
-"distance; it will return values in whatever units were used to calculate the"
-" distance-per-pulse value.  Users thus have complete control over the "
-"distance units used.  However, units of time are *always* in seconds."
-msgstr ""
-"La clase :code:`Encoder` no hace ninguna suposición sobre las unidades de "
-"distancia; devolverá valores en las unidades que se hayan utilizado para "
-"calcular el valor de distancia por pulso. De este modo, los usuarios tienen "
-"un control completo sobre las unidades de distancia utilizadas. Sin embargo,"
-" las unidades de tiempo son *siempre* en segundos."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:81
-msgid "The :code:`Encoder` class offers a number of configuration methods:"
-msgstr "La clase :code:`Encoder` ofrece varios métodos de configuración:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:96
-msgid ""
-"The :code:`Encoder` class provides a wealth of information to the user about"
-" the motion of the encoder."
-msgstr ""
-"La clase :code:`Encoder` proporciona una gran cantidad de información al "
-"usuario sobre el movimiento del codificador."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:97
 msgid "Distance"
 msgstr "Distancia"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:101
 msgid ""
 "Users can obtain the total distance traveled by the encoder with the "
 ":code:`getDistance()` method:"
@@ -111,17 +68,11 @@ msgstr ""
 "Los usuarios pueden obtener la distancia total recorrida por el codificador "
 "con el método :code:`getDistance()`:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:114
 msgid "Rate"
 msgstr "Velocidad"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:118
-msgid "Units of time for the :code:`Encoder` class are *always* in seconds."
-msgstr ""
-"Las unidades de tiempo para la clase :code:`Encoder` son *siempre* en "
-"segundos."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:120
 msgid ""
 "Users can obtain the current rate of change of the encoder with the "
 ":code:`getRate()` method:"
@@ -152,15 +103,3 @@ msgid ""
 msgstr ""
 "Los usuarios pueden obtener la dirección en la que el codificador se movió "
 "por última vez con el método :code:`getDirection()`:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:163
-msgid "Period"
-msgstr "Período"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:165
-msgid ""
-"Users can obtain the period of the encoder pulses (in seconds) with the "
-":code:`getPeriod()` method:"
-msgstr ""
-"Los usuarios pueden obtener el período de los pulsos del codificador (en "
-"segundos) con el método :code:`getPeriod()`:"

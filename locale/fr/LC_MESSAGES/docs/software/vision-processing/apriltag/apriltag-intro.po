@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 04:05+0000\n"
 "Last-Translator: Martin Rioux <martin.rioux2@gmail.com>, 2025\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -25,18 +25,18 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:4
 msgid "What Are AprilTags?"
 msgstr "Que sont les AprilTags?"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:6
 msgid ""
 "A demonstration of AprilTag fiducial targets attached to generic robots."
 msgstr ""
 "Une démonstration des cibles fiduciaires AprilTags attachées à des robots "
 "génériques."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:9
 msgid ""
 "AprilTags are a system of visual tags developed by researchers at the "
 "University of Michigan to provide low overhead, high accuracy localization "
@@ -47,11 +47,11 @@ msgstr ""
 "d'emplacement à basse consommation de ressources et haute précision adaptée "
 "à plusieurs applications."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:14
 msgid "Application to FRC"
 msgstr "Application en FRC"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:16
 msgid ""
 "In the context of FRC, AprilTags are useful for helping your robot know "
 "where it is at on the field, so it can align itself to some goal position."
@@ -60,7 +60,7 @@ msgstr ""
 " à savoir où il se trouve sur le terrain, afin qu'Il puisse s'aligner avec "
 "les positions de buts."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:18
 msgid ""
 "AprilTags have been in development since 2011, and have been refined over "
 "the years to increase the robustness and speed of detection."
@@ -68,7 +68,7 @@ msgstr ""
 "Les AprilTags sont développées depuis 2011 et se sont raffinées avec les "
 "années, afin d'augmenter leur robustesse et la vitesse de détection."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:30
 msgid ""
 "Be robust against some bit flips (IE, issues where a bit has its color "
 "incorrectly identified)."
@@ -76,7 +76,7 @@ msgstr ""
 "Être robustes contre le basculement de bit (ex: problèmes où le bit a sa "
 "couleur identifiée incorrectement)."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:31
 msgid ""
 "Not involve \"simple\" geometric patterns likely to be found on things which"
 " are not tags. (IE, squares, stripes, etc.)"
@@ -84,7 +84,7 @@ msgstr ""
 "Ne pas contenir de motifs géométriques \"simples\" qui pourraient se trouver"
 " sur des choses qui ne sont pas des cibles (ex: carrés, lignes, etc...)."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:32
 msgid ""
 "Ensure the geometric pattern is asymmetric enough that you can always figure"
 " out which way is up."
@@ -92,7 +92,7 @@ msgstr ""
 "S'assurer que le motif géométrique est assez asymétrique que vous pouvez "
 "toujours savoir quel côté pointe vers le haut."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:35
 msgid ""
 "All tags will be printed such that the tag's main \"body\" is 6.5 inches in "
 "length."
@@ -100,11 +100,11 @@ msgstr ""
 "Toutes les étiquettes seront imprimées de sorte que le \"corps\" principal "
 "de l'étiquette mesure 6,5 pouces de longueur."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:37
 msgid "Diagram showing the dimensions of an FRC AprilTag fiducial target."
 msgstr "Diagramme montrant les dimensions d'un cible fiduciaire AprilTag FRC."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:41
 msgid ""
 "For home usage, tag files may be printed off and placed around your practice"
 " area. Mount them to a rigid backing material to ensure the tag stays flat, "
@@ -115,54 +115,19 @@ msgstr ""
 "support rigide afin que les étiquettes restent plate, puisque l'algorithme "
 "de vision assume que l'étiquette est plate."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:44
 msgid "Software Support"
 msgstr "Support Logiciel"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:48
-msgid ""
-"WPILib has forked the repository to add new features for FRC. These include:"
-msgstr ""
-"WPIlib a ramifié la bibliothèque afin d'ajouter des nouvelles "
-"fonctionnalités pour la FRC. Entre autres:"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:50
-msgid ""
-"Building the source code for common FRC targets, including the roboRIO and "
-"Raspberry Pi."
-msgstr ""
-"Compiler le code source pour des cibles FRC courantes, incluant le roboRIO "
-"et Raspberry Pi."
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:51
-msgid ""
-"Adding Java Native Interface (JNI) support to allow invoking its "
-"functionality from Java"
-msgstr ""
-"Ajouter un support Java Native Interface (JNI) pour permettre l'invocation "
-"de ses fonctionnalités depuis Java"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:50
 msgid "Gradle & Maven publishing support"
 msgstr "Support de publication Gradle et Maven"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:54
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:169
-msgid "Todo"
-msgstr "À faire"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:54
-msgid ""
-"Work in this library is still ongoing, this list may change in the future."
-msgstr ""
-"Le travail dans cette bibliothèque est toujours en cours, cette liste "
-"pourrait changer dans le futur."
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:53
 msgid "Processing Technique"
 msgstr "Technique de calcul"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:55
 msgid ""
 "While most FRC teams should not have to implement their own code to identify"
 " AprilTags in a camera image, it is useful to know the basics of how the "
@@ -173,15 +138,15 @@ msgstr ""
 "est utile de connaître les bases du fonctionnement des bibliothèques sous-"
 "jacentes."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Original Image"
 msgstr "Image d'origine"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:61
 msgid "Original, unprocessed image"
 msgstr "Original, image non calculée"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:64
 msgid ""
 "An image from a camera is simply an array of values, corresponding to the "
 "color and brightness of each pixel."
@@ -189,15 +154,15 @@ msgstr ""
 "Une image d'une caméra est simplement une liste de valeurs correspondant à "
 "la couleur et la luminosité de chaque pixel."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Remove Colors"
 msgstr "Retirer les couleurs"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:68
 msgid "Image converted to be grey-scale"
 msgstr "Images converties en échelles de gris."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:71
 msgid ""
 "The first step is to convert the image to a grey-scale (brightness-only) "
 "image. Color information is not needed to detect the black-and-white tags."
@@ -206,15 +171,15 @@ msgstr ""
 "seulement). L'information des couleurs n'est pas nécessaire pour détecter "
 "les étiquettes en noir et blanc."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Decimate"
 msgstr "Décimer"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:75
 msgid "Image converted to a lower resolution"
 msgstr "Image convertie vers une résolution plus basse"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:78
 msgid ""
 "The next step is to convert the image to a lower resolution. Working with "
 "fewer pixels helps the algorithm work faster. The full-resolution image will"
@@ -225,15 +190,15 @@ msgstr ""
 "L'image en pleine résolution sera utilisée plus tard pour raffiner les "
 "estimations préliminaires."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Adaptive Threshold"
 msgstr "Seuil adaptatif"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:82
 msgid "Image with adaptive threshold algorithm applied"
 msgstr "Image avec l'algorithme de seuil adaptatif appliqué"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:86
 msgid ""
 "An adaptive threshold algorithm is run to classify each pixel as "
 "\"definitely light\", \"definitely dark\", or \"not sure\"."
@@ -242,7 +207,7 @@ msgstr ""
 "pixels en \"définitivement clair\", \"définitivement foncé\" ou "
 "\"incertain\". "
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:88
 msgid ""
 "The threshold is calculated by looking at the pixel's brightness, compared "
 "to a small neighborhood of pixels around it."
@@ -250,11 +215,11 @@ msgstr ""
 "Le seuil est calculé en regardant la luminosité du pixel comparé à celle du "
 "voisinage des pixels."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Segmentation"
 msgstr "Segmentation"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:92
 msgid ""
 "Adaptive thresholded image, but with clusters of similar pixels grouped "
 "together"
@@ -262,7 +227,7 @@ msgstr ""
 "Image avec seuil adaptatif, mais avec des pixels similaires regroupés "
 "ensemble"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:95
 msgid ""
 "Next, the known pixels are clumped together. Any clumps which are too small "
 "to reasonably be a meaningful part of a tag are discarded."
@@ -270,21 +235,21 @@ msgstr ""
 "Ensuite, les pixels connus sont regroupés ensemble. Tout les groupes trop "
 "petits pour être une partie significative d'une étiquette sont supprimés."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Quad Detection"
 msgstr "Détection des quadrilatères"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:99
 msgid "Image with quadrilateral areas identified and marked"
 msgstr "Image avec les aires quadrilatérales identifiées et marquées"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:102
 msgid "An algorithm for fitting a quadrilateral to each clump is now run:"
 msgstr ""
 "Un algorithme pour associer un quadrilatère à chaque groupe est maintenant "
 "exécuté:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:104
 msgid ""
 "Identify likely \"corner\" candidates by pixels which are outliers in both "
 "dimensions."
@@ -292,7 +257,7 @@ msgstr ""
 "Identifier les \"coins\" probables par les pixels qui sont des valeurs "
 "aberrantes dans les deux dimensions."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:105
 msgid ""
 "Iterate through all possible combinations of corners, evaluating the fit "
 "each time"
@@ -300,11 +265,11 @@ msgstr ""
 "Itérer au travers de toutes les combinaison possibles de coins, tout en "
 "évaluant l'appartenance à chaque fois."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:106
 msgid "Pick the best-fit quadrilateral"
 msgstr "Choisir le quadrilatère avec le meilleur ajustement"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:112
 msgid ""
 "If all has gone well so far, we are left with a four-sided region of pixels "
 "that is likely a valid tag."
@@ -312,17 +277,17 @@ msgstr ""
 "Si tout s'est bien passé jusqu'ici, il nous reste une région de pixels à "
 "quatre côtés qui est sûrement une étiquette valide."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Decode ID"
 msgstr "Décoder l'identifiant"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:116
 msgid "Image with AprilTag data decoded into a target identification number."
 msgstr ""
 "L'image avec des données AprilTag est décodée en un nombre d'identification "
 "cible."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:120
 msgid ""
 "Now that we have one or more regions of pixels which we believe to be a "
 "valid AprilTag, we need to identify which tag we are looking at. This is "
@@ -333,7 +298,7 @@ msgstr ""
 "regardons. Cela est fait en \"décodant\" le motif de carrés clairs et foncés"
 " à l'intérieur."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:122
 msgid ""
 "Calculate the expected interior pixel coordinates where the center of each "
 "bit should be"
@@ -341,7 +306,7 @@ msgstr ""
 "Calculer les coordonnées attendues des pixels intérieurs où le centre de "
 "chaque bit devrait être"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:123
 msgid ""
 "Mark each location as \"1\" or \"0\" by comparing the pixel intensity to a "
 "threshold"
@@ -349,7 +314,7 @@ msgstr ""
 "Marquer chaque emplacement en tant que \"1\" ou \"0\" en comparant "
 "l'intensité des pixels à un seuil"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:124
 msgid ""
 "Find the tag ID which most closely matches what was seen in the image, "
 "allowing for one or two bit errors."
@@ -357,7 +322,7 @@ msgstr ""
 "Trouver l'identifiant d'étiquette qui correspond de près avec ce qui a été "
 "vu dans l'image, en permettant une erreur d'un ou deux bits."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:126
 msgid ""
 "It is possible there is no valid tag ID which matches the suspect tag. In "
 "this case, the decoding process stops."
@@ -366,16 +331,16 @@ msgstr ""
 "correspond à l'étiquette suspectée. Dans ce cas, le processus de décodage "
 "s'arrête."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Fit External Quad"
 msgstr "Adapter le quadrilatère externe"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:134
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:130
 msgid "External quadrilateral fitting process applied to each target"
 msgstr ""
 "Processus d'adaptation du quadrilatère externe appliqué à chaque cible"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:133
 msgid ""
 "Now that we have a tag ID for the region of pixels, we need to do something "
 "useful with it."
@@ -383,7 +348,7 @@ msgstr ""
 "Maintenant que nous avons un identifiant d'étiquette pour la région de "
 "pixels, nous devons faire quelque chose d'utile avec."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:139
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:135
 msgid ""
 "For most FRC applications, we care about knowing the precise location of the"
 " corners of the tag, or its center. In both cases, we expect the resolution-"
@@ -396,11 +361,11 @@ msgstr ""
 " que nous avons effectué au débit ait déformé l'image et nous voulons "
 "renverser ces effets."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:141
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:137
 msgid "The algorithm to do this is:"
 msgstr "L'algorithme pour faire cela est:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:143
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:139
 msgid ""
 "Use the detected tag location to define a region of interest in the "
 "original-resolution image"
@@ -408,7 +373,7 @@ msgstr ""
 "Utiliser la position de l'étiquette détectée pour définir une région "
 "d'intérêt dans l'image de résolution originale"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:144
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:140
 msgid ""
 "Calculate the :term:`gradient` at pre-defined points in the region of "
 "interest to detect where the image most sharply transitions between black to"
@@ -417,7 +382,7 @@ msgstr ""
 "Calculer la :term:`pente` à des points prédéfinis dans la région d'intérêt "
 "pour détecter où l'image transitionne nettement entre le blanc et le noir"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:145
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:141
 msgid ""
 "Use these gradient measurements to rapidly re-fit an exterior quadrilateral "
 "at full resolution"
@@ -425,12 +390,12 @@ msgstr ""
 "Utiliser ces mesures de pente pour rapidement réajuster un quadrilatère "
 "extérieur à la pleine résolution"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:142
 msgid "Use geometry to calculate the exact center of the re-fit quadrilateral"
 msgstr ""
 "Utiliser la géométrie pour calculer le centre exact du quadrilatère réajusté"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:144
 msgid ""
 "Note that this step is optional, and can be skipped for faster image "
 "processing. However, skipping it can induce significant errors into your "
@@ -441,15 +406,15 @@ msgstr ""
 "significative dans le comportement de votre robot, dépendamment de la "
 "manière que vous utilisez les sorties des étiquettes."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:148
 msgid "Usage"
 msgstr "Utilisation"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:155
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:151
 msgid "2D Alignment"
 msgstr "Alignement 2D"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:155
 msgid ""
 "Using a camera, identify the *centroid* of the AprilTags in view. If the "
 "tag's ID is correct, apply drivetrain commands to rotate the robot left or "
@@ -460,7 +425,7 @@ msgstr ""
 "conduite pour tourner le robot vers la gauche ou la droite jusqu'à ce que "
 "l'étiquette soit centrée dans l'image."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:157
 msgid ""
 "This method does not require calibrating the camera or performing the "
 "homography step."
@@ -468,15 +433,11 @@ msgstr ""
 "Cette méthode ne requiert pas de calibration ou de performer l'étape "
 "d'homographie. "
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:165
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:161
 msgid "3D Alignment"
 msgstr "Alignement 3D"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:169
-msgid "Code examples coming soon!"
-msgstr "Les exemples de code arriveront bientôt!"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:177
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:171
 msgid ""
 "Knowing the position of the tag on the field, and the position of the camera"
 " relative to the tag, the 3D geometry classes can be used to estimate the "
@@ -486,7 +447,7 @@ msgstr ""
 "la caméra en relation avec l'étiquette, les classes de géométrie 3D peuvent "
 "être utilisées pour estimer la position de la caméra sur le terrain."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:173
 msgid ""
 "If the camera's position on the robot is known, the robot's position on the "
 "field can also be estimated."
@@ -494,18 +455,18 @@ msgstr ""
 "Si la positon de la caméra sur le robot est connue, la position du robot sur"
 " le terrain peut aussi être estimée."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:175
 msgid ""
 "These estimates can be incorporated into the WPILib pose estimation classes."
 msgstr ""
 "Ces estimations peuvent être incorporées dans les classes d'estimation de "
 "pose de la WPILib."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:184
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:194
 msgid "2D to 3D Ambiguity"
 msgstr "Ambiguïté 2D vers 3D"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:186
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:196
 msgid ""
 "The process of translating the four known corners of the target in the image"
 " (two-dimensional) into a real-world position relative to the camera (three-"
@@ -519,7 +480,7 @@ msgstr ""
 "plusieurs positions réelles qui résultent en les coins cibles étant aux "
 "mêmes endroits dans l'image de la caméra."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:188
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:198
 msgid ""
 "Humans can often use lighting or background clues to understand how objects "
 "are oriented in space. However, computers do not have this benefit. They can"
@@ -530,27 +491,27 @@ msgstr ""
 "Cependant, les ordinateurs n'ont pas ce bienfait. Ils peuvent être confus "
 "par des cibles similaires:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:190
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:200
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:204
 msgid "First optical illusion example of planar ambiguity"
 msgstr "Premier exemple d'illusion d'optique d'ambiguïté planaire"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:208
 msgid "Second optical illusion example of planar ambiguity"
 msgstr "Deuxième exemple d'illusion d'optique d'ambiguïté planaire"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:202
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:212
 msgid "Third optical illusion example of planar ambiguity"
 msgstr "Troisième exemple d'illusion d'optique d'ambiguïté planaire"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:216
 msgid ""
 "Resolving which position is \"correct\" can be done in a few different ways:"
 msgstr ""
 "Résoudre quelle position est \"correcte\" peut être fait de quelques "
 "manières différentes:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:209
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:219
 msgid ""
 "Reject poses which are very unlikely (ex: outside the field perimeter, or up"
 " in the air)"
@@ -558,7 +519,7 @@ msgstr ""
 "Rejeter les poses très improbables (ex : hors du périmètre du terrain, ou en"
 " l'air)"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:210
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:220
 msgid ""
 "Ignore pose estimates which are very close together (and hard to "
 "differentiate)"
@@ -566,7 +527,7 @@ msgstr ""
 "Ignorer les estimations de poses qui sont très proche l'une de l'autre (et "
 "difficile à différencier)"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:221
 msgid ""
 "Use multiple cameras to look at the same target, such that at least one "
 "camera can generate a good pose estimate"
@@ -574,7 +535,7 @@ msgstr ""
 "Utiliser plusieurs caméras pour regarder la même cible afin qu'au moins une "
 "caméra puisse générer une assez bonne estimation"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:212
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:222
 msgid ""
 "Look at many targets at once, using each to generate multiple pose "
 "estimates. Discard the outlying estimates, use the ones which are tightly "
@@ -584,11 +545,11 @@ msgstr ""
 "plusieurs estimations de pose. Rejeter les estimations externes, en "
 "utilisant celles qui sont regroupées fermement ensemble."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:215
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:225
 msgid "Adjustable Parameters"
 msgstr "Paramètres ajustables"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:217
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:227
 msgid ""
 "``Decimation factor`` impacts how much the image is down-sampled before "
 "processing. Increasing it will increase detection speed, at the cost of not "
@@ -598,7 +559,7 @@ msgstr ""
 "avant le traitement. L'augmenter accroîtra la vitesse de détection, au coût "
 "de ne pas voir les étiquettes qui sont éloignées."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:219
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:229
 msgid ""
 "``Blur`` applies smoothing to the input image to decrease noise, which "
 "increases speed when fitting quads to pixels, at the cost of precision. For "
@@ -609,7 +570,7 @@ msgstr ""
 "quadrilatères, au coût de la précision. Pour la plupart des caméras, ceci "
 "peut être laissé à zéro."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:221
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:231
 msgid ""
 "``Threads`` changes the number of parallel threads which the algorithm uses "
 "to process the image. Certain steps may be sped up by allowing "
@@ -623,11 +584,11 @@ msgstr ""
 "peu près égal au nombre de cœurs physiques dans votre processeur, moins le "
 "nombre de cœurs qui seront utilisés dans d'autres tâches de traitement."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:226
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:236
 msgid "Further Learning"
 msgstr "Pour en savoir plus"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:228
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:238
 msgid ""
 "The three major versions of AprilTags are described in three academic "
 "papers. It's recommended to read them in order, as each builds upon the "
@@ -637,18 +598,18 @@ msgstr ""
 "académiques. Il est recommandé de les lire en ordre, puisque chacun ajoute "
 "au précédent:"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:230
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:240
 msgid ":download:`AprilTags v1 <files/olson2011tags.pdf>`"
 msgstr ":download:`AprilTags v1 <files/olson2011tags.pdf>`"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:241
 msgid ":download:`AprilTags v2 <files/wang2016iros.pdf>`"
 msgstr ":download:`AprilTags v2 <files/wang2016iros.pdf>`"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:232
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:242
 msgid ":download:`AprilTags v3 <files/krogius2019iros.pdf>`"
 msgstr ":download:`AprilTags v3 <files/krogius2019iros.pdf>`"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:233
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:243
 msgid ":download:`Pose Ambiguity <files/mmsp2014_spe.pdf>`"
 msgstr ":download:`Pose Ambiguity <files/mmsp2014_spe.pdf>`"

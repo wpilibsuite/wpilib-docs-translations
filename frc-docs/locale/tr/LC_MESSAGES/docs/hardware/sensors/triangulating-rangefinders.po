@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2020
-# Lal Serdaroğlu, 2022
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -63,28 +62,11 @@ msgstr ""
 msgid "Using IR rangefinders"
 msgstr "IR telemetreleri kullanma"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:16
-msgid ""
-"Connecting the Sharp GP2Y0A21YK IR rangefinder to the analog in port of the "
-"roboRIO."
-msgstr ""
-"Sharp GP2Y0A21YK IR telemetreyi roboRIO’nun analog giriş portuna bağlama."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:19
-msgid ""
-"IR Rangefinders generally output an analog voltage proportional to the "
-"distance to the target, and thus connect to the analog input ports on the "
-"RIO."
-msgstr ""
-"IR mesafe ölçerler genellikle hedefe olan mesafeyle orantılı bir analog "
-"gerilim çıkışı verir ve bu nedenle RIO üzerindeki analog giriş portlarına "
-"bağlanır."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
 msgid "Caveats"
 msgstr "Uyarılar"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
 msgid ""
 "IR rangefinders suffer similar drawbacks to 1D LIDAR sensors - they are very"
 " sensitive to the reflectivity of the target in the wavelength of the "
@@ -93,7 +75,7 @@ msgstr ""
 "IR telemetreler, 1D LIDAR sensörlerine benzer dezavantajlardan muzdariptir -"
 " yayılan lazerin dalga boyundaki hedefin yansıtıcılığına çok duyarlıdırlar."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:28
 msgid ""
 "Additionally, while IR rangefinders tend to offer better resolution than "
 "LIDAR sensors when measuring at short distances, they are also usually more "

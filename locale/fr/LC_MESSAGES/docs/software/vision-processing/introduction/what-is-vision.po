@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-06-12 20:56+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2020\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:4
 msgid "What is Vision?"
 msgstr "Qu'est-ce que la vision?"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:6
 msgid ""
 "Vision in FRC\\ |reg| uses a camera connected to the robot in order to help "
 "teams score and drive, during both the autonomous and teleoperated periods."
@@ -35,15 +35,15 @@ msgstr ""
 "les équipes à marquer des points et d'aider à la conduite du robot, tant "
 "pendant les périodes autonomes que téléopérées."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:9
 msgid "Vision Methods"
 msgstr "Méthodes de vision"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:14
 msgid "Streaming"
 msgstr "Diffusion"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:16
 msgid ""
 "This method involves streaming the camera to the Driver Station so that the "
 "driver and manipulator can get visual information from the robot's point of "
@@ -57,21 +57,11 @@ msgstr ""
 " option si vous n'avez pas besoin des fonctionnalités de traitement de la "
 "vision."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:18
-msgid ""
-":ref:`Streaming using the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Using the "
-"CameraServer on the roboRIO>`"
-msgstr ""
-":ref:`Streaming using the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Using the "
-"CameraServer on the roboRIO>`"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:21
 msgid "Processing"
 msgstr "Traitement de données"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:25
 msgid ""
 ":ref:`Vision Processing with Raspberry Pi <docs/software/vision-"
 "processing/wpilibpi/index:Vision with WPILibPi>`"
@@ -79,17 +69,7 @@ msgstr ""
 ":ref:`Vision Processing with Raspberry Pi <docs/software/vision-"
 "processing/wpilibpi/index:Vision with WPILibPi>`"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:26
-msgid ""
-":ref:`Vision Processing with the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Advanced Camera "
-"Server Program>`"
-msgstr ""
-":ref:`Vision Processing with the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Advanced Camera "
-"Server Program>`"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:28
 msgid ""
 "For additional information on the pros and cons of using a coprocessor for "
 "vision processing, see the next page, :ref:`docs/software/vision-"

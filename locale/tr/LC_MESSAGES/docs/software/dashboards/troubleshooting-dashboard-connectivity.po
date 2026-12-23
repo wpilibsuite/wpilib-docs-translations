@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-02-11 04:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:2
 msgid "Troubleshooting Dashboard Connectivity"
 msgstr "Dashboard Bağlantı Sorunlarını Giderme"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:4
 msgid ""
 "This document will help explain how to recognize if the Dashboard is not "
 "connected to your robot, steps to troubleshoot this condition and a code "
@@ -36,15 +36,15 @@ msgstr ""
 "durumu gidermek için adımları ve yapabileceğiniz bir kod değişikliğini "
 "açıklamaya yardımcı olacaktır."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:7
 msgid "Recognizing Glass Connectivity"
 msgstr "Glass Bağlantısını Tanıma"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:9
 msgid "The titlebar of Glass showing a connection to 127.0.0.1"
 msgstr "127.0.0.1'e bağlantıyı gösteren Glass başlık çubuğu"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:12
 msgid ""
 "Glass indicates if it is connected or not in the title bar. It shows the IP "
 "address it is connected to. See this :ref:`page "
@@ -56,15 +56,11 @@ msgstr ""
 " :ref:`page <docs/software/dashboards/glass/networktables-"
 "connection:Establishing NetworkTables Connections>`'ya bakın."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:15
 msgid "Recognizing AdvantageScope Connectivity"
 msgstr "AdvantageScope Bağlantısını Anlama"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:17
-msgid "The titlebar of AdvantageScope showing a connection to 172.22.11.2"
-msgstr "172.22.11.2'ye bağlantıyı gösteren AdvantageScope başlık çubuğu"
-
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:20
 msgid ""
 "AdvantageScope indicates if it is connected or not in the title bar. It "
 "shows the IP address it is connected to, or else the IP address it is "
@@ -77,15 +73,15 @@ msgstr ""
 "yapılandırma hakkında daha fazla bilgi için `AdvantageScope Documentation "
 "<https://docs.advantagescope.org/getting-started/connect-live>`__'na bakın."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:23
 msgid "Recognizing Elastic Connectivity"
 msgstr "Elastic Bağlantısını Anlama"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:25
 msgid "The lower left corner of Elastic showing a connection to localhost"
 msgstr "localhost'a bağlantıyı gösteren Elastic'in sol alt köşesi"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:28
 msgid ""
 "Elastic indicates if it is connected or not in the lower left corner. It "
 "shows what it is connected to. See the `Elastic Documentation <https://frc-"
@@ -97,11 +93,11 @@ msgstr ""
 "Documentation <https://frc-elastic.gitbook.io/docs/getting-"
 "started/connecting-to-your-robot>`__'na bakın."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:31
 msgid "Troubleshooting Connectivity"
 msgstr "Bağlantı Sorunlarını Giderme"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:33
 msgid ""
 "If the Dashboard does not connect to the Robot (after the Driver Station has"
 " connected to the robot) the recommended troubleshooting steps are:"
@@ -109,7 +105,7 @@ msgstr ""
 "Dashboard Robota bağlanmazsa (Driver Station robota bağlandıktan sonra) "
 "önerilen sorun giderme adımları şunlardır:"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:35
 msgid ""
 "Restart the Dashboard (there is no need to restart the Driver Station "
 "software)"
@@ -117,7 +113,7 @@ msgstr ""
 "Dashboard'u yeniden başlatın (Driver Station yazılımını yeniden başlatmaya "
 "gerek yoktur)"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:37
 msgid ""
 "If that doesn't work, restart the Robot Code using the Restart Robot Code "
 "button on the Diagnostics tab of the Driver Station"
@@ -125,7 +121,7 @@ msgstr ""
 "Bu işe yaramazsa, Driver Station'ın Diagnostics sekmesindeki Robot Kodunu "
 "Yeniden Başlat düğmesini kullanarak Robot Kodunu yeniden başlatın."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/troubleshooting-dashboard-connectivity.rst:39
 msgid ""
 "If it still doesn't connect, verify that the Team Number / Server is set "
 "properly in the Dashboard and that your Robot Code writes a value during "

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -106,11 +106,11 @@ msgstr ""
 "hakkında daha fazla bilgi için bkz. :doc:`/docs/software/basic-"
 "programming/coordinate-system`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:56
 msgid "Updating the Robot Pose"
 msgstr "Robot Duruşunu Güncelleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:57
 msgid ""
 "The ``update`` method can be used to update the robot's position on the "
 "field. This method must be called periodically, preferably in the "
@@ -127,7 +127,7 @@ msgstr ""
 "güncellenmiş yeni pozunu döndürür. Bu yöntem robotun jiroskop açısını, sol "
 "enkoder mesafesini ve sağ enkoder mesafesini alır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:59
 msgid ""
 "If the robot is moving forward in a straight line, **both** distances (left "
 "and right) must be increasing positively -- the rate of change must be "
@@ -136,21 +136,11 @@ msgstr ""
 "Robot düz bir çizgide ileri gidiyorsa **her iki** mesafe de (sol ve sağ) "
 "pozitif yönde artmalıdır -- değişim hızı pozitif olmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:100
 msgid "Resetting the Robot Pose"
 msgstr "Robot Duruşunu Sıfırlama"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:103
-msgid ""
-"The robot pose can be reset via the ``resetPosition`` method. This method "
-"accepts four arguments: the current gyro angle, the left and right wheel "
-"positions, and the new field-relative pose."
-msgstr ""
-"Robot pozu ``resetPosition`` yöntemiyle sıfırlanabilir. Bu yöntem dört "
-"argüman kabul eder: mevcut jiroskop açısı, sol ve sağ tekerlek konumları ve "
-"sahaya göre yeni poz."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:105
 msgid ""
 "If at any time, you decide to reset your gyroscope or encoders, the "
 "``resetPosition`` method MUST be called with the new gyro angle and wheel "
@@ -160,7 +150,7 @@ msgstr ""
 "verirseniz, ``resetPosition`` yöntemi yeni jiroskop açısı ve tekerlek "
 "mesafeleriyle MUTLAKA çağrılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:105
 msgid ""
 "A full example of a differential drive robot with odometry is available "
 "here: `C++ "
@@ -177,11 +167,3 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/differentialdrivebot>`__"
 " / `Python "
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/DifferentialDriveBot>`__"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:109
-msgid ""
-"In addition, the ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) "
-"methods can be used to retrieve the current robot pose without an update."
-msgstr ""
-"Ayrıca ``GetPose`` (C++) / ``getPoseMeters`` (Java / Python) yöntemleri, "
-"güncelleme yapmadan mevcut robot pozunu almak için kullanılabilir."

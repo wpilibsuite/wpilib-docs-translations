@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -92,7 +92,7 @@ msgstr ""
 " ``DifferentialDrive`` sınıfı aracılığıyla \"arcade\" tarzı kontroller "
 "kullanan basit bir diferansiyel sürüş uygulamasını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:21
 msgid ""
 "**Getting Started** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/gettingstarted>`__,"
@@ -112,7 +112,7 @@ msgstr ""
 " İki saniye boyunca yarım hızda ileri giden basit bir otonom rutini "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:22
 msgid ""
 "**Mecanum Drive** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumdrive>`__,"
@@ -132,7 +132,7 @@ msgstr ""
 " ``MecanumDrive`` sınıfını kullanan basit bir mecanum sürüş uygulamasını "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:23
 msgid ""
 "**TankDrive** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/tankdrivegamepad>`__,"
@@ -152,11 +152,11 @@ msgstr ""
 " ``DifferentialDrive`` sınıfı aracılığıyla \"tank\" tarzı kontroller "
 "kullanan basit bir diferansiyel sürüş uygulamasını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:27
 msgid "Control Examples"
 msgstr "Kontrol Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:29
 msgid ""
 "These examples demonstrate WPILib implementations of common robot controls."
 "  Sensors may be present, but are not the emphasized concept of these "
@@ -165,7 +165,7 @@ msgstr ""
 "Bu örnekler, yaygın robot kontrollerinin WPILib uygulamalarını gösterir. "
 "Sensörler mevcut olabilir, ancak bu örneklerin vurgulanan konsepti değildir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:31
 msgid ""
 "**DifferentialDriveBot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/differentialdrivebot>`__,"
@@ -189,7 +189,7 @@ msgstr ""
 "aracılığıyla PID hız kontrolüyle bileşim içeren gelişmiş bir diferansiyel "
 "sürüş uygulamasını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:32
 msgid ""
 "**DifferentialDrivePoseEstimator** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/differentialdriveposeestimator>`__,"
@@ -209,7 +209,7 @@ msgstr ""
 "konumunu takip etmek için ``DifferentialDrivePoseEstimator`` kullanır. Bu "
 "özellikleri WPILib Simülasyonu kullanarak gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:33
 msgid ""
 "**Elevator with Profiled PID Controller** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorprofiledpid>`__,"
@@ -229,7 +229,7 @@ msgstr ""
 " Bir asansör mekanizmasının konumunu kontrol etmek için "
 "``ProfiledPIDController`` sınıfının kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:34
 msgid ""
 "**Elevator with Trapezoid Profiled PID** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatortrapezoidprofile>`__,"
@@ -250,7 +250,7 @@ msgstr ""
 " Bir asansör mekanizmasının konumunu kontrol etmek için ``TrapezoidProfile``"
 " sınıfının bir \"akıllı motor sürücüsü\" ile birlikte kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:35
 msgid ""
 "**Elevator with Exponential Profiled PID** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorexponentialprofile>`__,"
@@ -268,7 +268,7 @@ msgstr ""
 "``ExponentialProfile`` sınıfının bir \"akıllı motor sürücüsü\" ile birlikte "
 "kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:36
 msgid ""
 "**MecanumBot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumbot>`__,"
@@ -292,7 +292,7 @@ msgstr ""
 "hız kontrolüyle bileşim içeren gelişmiş bir mecanum sürüş uygulamasını "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:37
 msgid ""
 "**Mecanum Drive PoseEstimator** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mecanumdriveposeestimator>`__,"
@@ -310,7 +310,7 @@ msgstr ""
 "uygulamasını gösterir. Bu örnek ayrıca robotun sahadaki konumunu takip etmek"
 " için ``MecanumDrivePoseEstimator`` kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:38
 msgid ""
 "**SwerveBot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/swervebot>`__,"
@@ -334,7 +334,7 @@ msgstr ""
 "konum ve hız kontrolüyle bileşim içeren gelişmiş bir swerve sürüş "
 "uygulamasını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:39
 msgid ""
 "**Swerve Drive PoseEstimator** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/swervedriveposeestimator>`__,"
@@ -352,11 +352,11 @@ msgstr ""
 "uygulamasını gösterir. Bu örnek ayrıca robotun sahadaki konumunu takip etmek"
 " için ``SwerveDrivePoseEstimator`` kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:43
 msgid "Sensor Examples"
 msgstr "Sensör Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:45
 msgid ""
 "These examples demonstrate sensor reading and data processing using WPILib."
 "  Mechanisms control may be present, but is not the emphasized concept of "
@@ -366,7 +366,7 @@ msgstr ""
 "Mekanizma kontrolü mevcut olabilir, ancak bu örneklerin vurgulanan konsepti "
 "değildir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:47
 msgid ""
 "**Duty Cycle Encoder** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/dutycycleencoder>`__,"
@@ -386,27 +386,7 @@ msgstr ""
 " PWM türü mutlak bir enkoderden değer okumak için ``DutyCycleEncoder`` "
 "sınıfının kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:45
-msgid ""
-"**QuadratureEncoder** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/quadratureencoder>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/QuadratureEncoder>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/Encoder>`__):"
-" Demonstrates the use of the ``Encoder`` class to read values from a "
-"quadrature encoder."
-msgstr ""
-"**QuadratureEncoder** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/quadratureencoder>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/QuadratureEncoder>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/Encoder>`__):"
-" Bir quadrature enkoderden değer okumak için ``Encoder`` sınıfının "
-"kullanımını gösterir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:49
 msgid ""
 "**Gyro** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/gyro>`__,"
@@ -426,7 +406,7 @@ msgstr ""
 "Robot yönelimini ölçmek ve sürüşü dengelemek için ``OnboardIMU`` sınıfının "
 "kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:50
 msgid ""
 "**SysIdRoutine** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/sysidroutine>`__,"
@@ -446,11 +426,11 @@ msgstr ""
 " Diferansiyel bir drivetrain için karakterizasyon verisi toplamak üzere "
 "SysIdRoutine API'sinin kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:54
 msgid "Commands v2 Examples"
 msgstr "Commands v2 Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:56
 msgid ""
 "These examples demonstrate the use of the :ref:`Commands v2 framework "
 "<docs/software/commandbased/commands-v2/what-is-command-based:What Is "
@@ -460,7 +440,7 @@ msgstr ""
 "<docs/software/commandbased/commands-v2/what-is-command-based:What Is "
 "\"Command-Based\" Programming?>`'nün kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:58
 msgid ""
 "**DriveDistanceOffboard** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/drivedistanceoffboard>`__,"
@@ -482,7 +462,7 @@ msgstr ""
 "``TrapezoidProfileCommand``'ın bir \"akıllı motor sürücüsü\" ile birlikte "
 "kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:59
 msgid ""
 "**Rapid React Command Bot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot>`__,"
@@ -498,7 +478,7 @@ msgstr ""
 " Bu proje en son komut tabanlı en iyi uygulamaları ve Epilogue kayıt "
 "sistemini kullanır. FRC 2022 oyunu Rapid React'i oynayabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:60
 msgid ""
 "**Inlined Hatchbot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotinlined>`__,"
@@ -520,7 +500,7 @@ msgstr ""
 "taşıyıcı robota ait eksiksiz bir robot kodu seti. Komutlar, ``Command``'dan "
 "açıkça alt sınıf türetmekten kaçınılan \"satır içi\" bir tarzda yazılmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:61
 msgid ""
 "**Traditional Hatchbot** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbottraditional>`__,"
@@ -544,11 +524,11 @@ msgstr ""
 " için ``Command`` alt sınıflarının yazıldığı \"geleneksel\" bir tarzda "
 "yazılmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:64
 msgid "Commands v3 Examples"
 msgstr "Commands v3 Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:66
 msgid ""
 "These examples demonstrate the use of the :doc:`Commands v3 framework "
 "</docs/software/commandbased/commands-v3/index>`."
@@ -556,7 +536,7 @@ msgstr ""
 "Bu örnekler :doc:`Commands v3 framework "
 "</docs/software/commandbased/commands-v3/index>`'nün kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:68
 msgid ""
 "**HatchbotCmdv3** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotcmdv3>`__):"
@@ -579,11 +559,11 @@ msgstr ""
 "yapılandırılacağını ve Commands v3 kullanımına ilişkin en iyi uygulamaları "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:72
 msgid "State-Space Examples"
 msgstr "State-Space Durum Uzayı Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:74
 msgid ""
 "These examples demonstrate the use of the :ref:`State-Space Control "
 "<docs/software/advanced-controls/state-space/state-space-intro:Introduction "
@@ -593,7 +573,7 @@ msgstr ""
 "controls/state-space/state-space-intro:Introduction to State-Space "
 "Control>`. 'ın kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:76
 msgid ""
 "**StateSpaceFlywheel** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheel>`__,"
@@ -611,7 +591,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/StateSpaceFlywheel>`__):"
 " Bir volanın durum uzayı kontrolünü gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:77
 msgid ""
 "**StateSpaceFlywheelSysId** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceflywheelsysid>`__,"
@@ -631,7 +611,7 @@ msgstr ""
 " Bir volanı kontrol etmek için SysId'nin Sistem Tanılamasını kullanan durum "
 "uzayı kontrolünü gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:78
 msgid ""
 "**StateSpaceElevator** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespaceelevator>`__,"
@@ -649,7 +629,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/StateSpaceElevator>`__):"
 " Bir asansörün durum uzayı kontrolünü gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:79
 msgid ""
 "**StateSpaceArm** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/statespacearm>`__,"
@@ -667,15 +647,15 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/StateSpaceArm>`__):"
 " Bir Kolun durum uzayı kontrolünü gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:83
 msgid "Simulation Physics Examples"
 msgstr "Simülasyon Fiziği Örnekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:85
 msgid "These examples demonstrate the use of the physics simulation."
 msgstr "Bu örnekler, fizik simülasyonunun kullanımını göstermektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:87
 msgid ""
 "**ElevatorSimulation** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorsimulation>`__,"
@@ -693,7 +673,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/ElevatorSimulation>`__):"
 " Basit bir asansörle fizik simülasyonunun kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:88
 msgid ""
 "**ElevatorSimulation with Exponential PID** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorexponentialsimulation>`__,"
@@ -709,7 +689,7 @@ msgstr ""
 " Üstel profilli PID ile kontrol edilen bir asansörün fizik simülasyonunun "
 "kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:89
 msgid ""
 "**ArmSimulation** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation>`__,"
@@ -728,7 +708,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/ArmSimulation>`__):"
 " Basit tek eklemli bir kolla fizik simülasyonunun kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:90
 msgid ""
 "**SimpleDifferentialDriveSimulation** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/simpledifferentialdrivesimulation>`__,"
@@ -742,11 +722,11 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SimpleDifferentialDriveSimulation>`__):"
 " Simülasyonda kullanılabilecek temel bir drivetrain'in yalın bir örneği."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:94
 msgid "Miscellaneous Examples"
 msgstr "Çeşitli Örnekler"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:96
 msgid ""
 "These examples demonstrate miscellaneous WPILib functionality that does not "
 "fit into any of the above categories."
@@ -754,7 +734,7 @@ msgstr ""
 "Bu örnekler, yukarıdaki kategorilerin hiçbirine uymayan çeşitli WPILib "
 "işlevselliğini gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:100
 msgid ""
 "**HAL** (`C++ "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HAL>`__):"
@@ -767,7 +747,7 @@ msgstr ""
 "kullanımını gösterir. Bu örnek ileri düzey kullanıcılar içindir (yalnızca "
 "C++)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:101
 msgid ""
 "**RomiReference** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/romireference>`__,"
@@ -787,7 +767,7 @@ msgstr ""
 " :doc:`Romi robot </docs/romi-robot/index>`'nun nasıl çalıştırılacağına dair"
 " komut tabanlı bir örnek."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:102
 msgid ""
 "**XRPReference** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/xrpreference>`__,"
@@ -803,7 +783,7 @@ msgstr ""
 " :doc:`XRP robot </docs/xrp-robot/index>`'nun nasıl çalıştırılacağına dair "
 "komut tabanlı bir örnek."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:104
 msgid ""
 "**Mechanism2d** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mechanism2d>`__,"
@@ -823,7 +803,7 @@ msgstr ""
 " :doc:`Mechanism2d </docs/software/dashboards/glass/mech2d-widget>` "
 "kullanımına dair basit bir örnek."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:105
 msgid ""
 "**UnitTest** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/unittest>`__,"
@@ -848,15 +828,15 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/test/cpp/examples/UnitTest/cpp>`__)"
 " olması gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:109
 msgid "Snippets"
 msgstr "Kod Parçacıkları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:111
 msgid "These examples demonstrate a single item."
 msgstr "Bu örnekler tek bir öğeyi gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:114
 msgid ""
 "**Addressable LED** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/addressableled>`__,"
@@ -876,47 +856,7 @@ msgstr ""
 " Robot süslemesi ve/veya sürücü geri bildirimi için RGB LED'leri kontrol "
 "etmek üzere ``AddressableLED`` sınıfının kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:110
-msgid ""
-"**AprilTagsVision** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/apriltagsvision>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/AprilTagsVision>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/AprilTagsVision>`__):"
-" Demonstrates on-roboRIO detection of AprilTags using an attached USB "
-"camera."
-msgstr ""
-"**AprilTagsVision** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/apriltagsvision>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/AprilTagsVision>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/AprilTagsVision>`__):"
-" Bağlı bir USB kamera kullanarak AprilTag'lerin roboRIO üzerinde tespitini "
-"gösterir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:111
-msgid ""
-"**Digital Communication** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/digitalcommunication>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/DigitalCommunication>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/DigitalCommunication>`__):"
-" This is a sample program demonstrating how to communicate to a light "
-"controller from the robot code using the roboRIO's DIO ports."
-msgstr ""
-"**Digital Communication** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/digitalcommunication>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/DigitalCommunication>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/DigitalCommunication>`__):"
-" roboRIO'nun DIO portlarını kullanarak robot kodundan bir ışık "
-"kontrolcüsüyle nasıl iletişim kurulacağını gösteren örnek bir programdır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:112
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:117
 msgid ""
 "**DutyCycleInput** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/dutycycleinput>`__,"
@@ -936,7 +876,7 @@ msgstr ""
 " Bir :term:`PWM` girişinin frekansını ve kesirli görev döngüsünü okumak için"
 " ``DutyCycleInput`` sınıfının kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:118
 msgid ""
 "**EventLoop** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/eventloop>`__,"
@@ -952,7 +892,7 @@ msgstr ""
 " Olay güdümlü programlama tarzında kodun bir boolean koşula göre "
 "çağrılmasını sağlayan ``EventLoop`` sınıfının kullanımını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:119
 msgid ""
 "**Flywheel Bang-Bang Controller** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/flywheelbangbangcontroller>`__,"
@@ -972,7 +912,7 @@ msgstr ""
 " )): Bir volanı basit ama etkili bir şekilde kontrol etmek için "
 "``BangBangController`` sınıfını kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:120
 msgid ""
 "**HTTP Camera** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/httpcamera>`__,"
@@ -989,27 +929,7 @@ msgstr ""
 "dashboard'a yayınlamak için OpenCV ve bir HTTP Kamerasının kullanımını "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:116
-msgid ""
-"**I2C Communication** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/i2ccommunication>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/I2CCommunication>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/I2CCommunication>`__):"
-" This is a sample program demonstrating how to communicate to a light "
-"controller from the robot code using the roboRIO's I2C port."
-msgstr ""
-"**I2C Communication** (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/i2ccommunication>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/snippets/I2CCommunication>`__,"
-" `Python "
-"<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/I2CCommunication>`__):"
-" roboRIO'nun I2C portunu kullanarak robot kodundan bir ışık kontrolcüsüyle "
-"nasıl iletişim kurulacağını gösteren örnek bir programdır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:117
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:122
 msgid ""
 "**Intermediate Vision** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/intermediatevision>`__,"
@@ -1030,7 +950,7 @@ msgstr ""
 "dashboard'a yayınlamak için OpenCV ve bir USB kameranın kullanımını "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:123
 msgid ""
 "**Motor Controller** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/motorcontrol>`__,"
@@ -1050,7 +970,7 @@ msgstr ""
 " Bir motorun çıkışının joystick ile nasıl kontrol edileceğini ve motor "
 "konumunun bir enkoderle nasıl okunacağını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:124
 msgid ""
 "**Power Distribution CAN Monitoring** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/canpdp>`__,"
@@ -1070,7 +990,7 @@ msgstr ""
 " ``PowerDistribution`` sınıfını kullanarak CAN üzerinden bir Güç Dağıtım "
 "modülünden sensör bilgisi almayı gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:125
 msgid ""
 "**Select Command Example** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/selectcommand>`__,"
@@ -1091,7 +1011,7 @@ msgstr ""
 "seçkisinden birini çalıştırmak için ``SelectCommand`` sınıfının kullanımını "
 "gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:126
 msgid ""
 "**Simple Vision** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/quickvision>`__,"
@@ -1109,7 +1029,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/snippets/robot/QuickVision>`__):"
 " Bir USB kameradan dashboard'a video yayınının nasıl yapılacağını gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/examples-tutorials/wpilib-examples.rst:127
 msgid ""
 "**Solenoids** (`Java "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/solenoid>`__,"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Javier Torres Castañeda, 2021\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -47,11 +47,11 @@ msgstr ""
 msgid "Using IR rangefinders"
 msgstr "Uso de los telémetros IR"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:22
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
 msgid "Caveats"
 msgstr "Advertencias"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:24
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
 msgid ""
 "IR rangefinders suffer similar drawbacks to 1D LIDAR sensors - they are very"
 " sensitive to the reflectivity of the target in the wavelength of the "
@@ -61,7 +61,7 @@ msgstr ""
 "son muy sensibles al reflejo del objetivo en la longitud de onda emitida por"
 " el láser."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:26
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/triangulating-rangefinders.rst:28
 msgid ""
 "Additionally, while IR rangefinders tend to offer better resolution than "
 "LIDAR sensors when measuring at short distances, they are also usually more "

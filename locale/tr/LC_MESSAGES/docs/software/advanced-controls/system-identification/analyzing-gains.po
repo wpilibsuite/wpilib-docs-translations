@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,15 +23,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:4
 msgid "Analyzing Data"
 msgstr "Verilerin Çözümlemesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:7
 msgid "Feedforward Analysis"
 msgstr "İleri Besleme Analizi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:9
 msgid ""
 "For information on what the calculated feedforward gains mean, see "
 ":ref:`docs/software/advanced-controls/introduction/introduction-to-"
@@ -47,11 +47,11 @@ msgstr ""
 ":ref:`feedforward control <docs/software/advanced-"
 "controls/controllers/feedforward:Feedforward Control in WPILib>`."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:11
 msgid "Click the dropdown arrow on the :guilabel:`Feedforward` Section."
 msgstr ":guilabel:`Feedforward` Bölümündeki açılır liste okuna tıklayınız."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:13
 msgid ""
 "If you would like to change units, you will have to press the "
 ":guilabel:`Override Units` button and fill out the information on the popup."
@@ -59,25 +59,25 @@ msgstr ""
 "Birim değiştirmek istiyorsanız, :guilabel:`Override Units` tuşuna basmanız "
 "ve açılır penceredeki gerekli bilgileri doldurmanız gerekecektir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:15
 msgid "Analyzing data for feedforward"
 msgstr "İleri besleme için veri çözümlemesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:18
 msgid "The computed mechanism system parameters will then be displayed."
 msgstr ""
 "Bilgileri doldurduktan sonra hesaplanmış düzenek sistemi parametreleri "
 "görüntülenecektir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:20
 msgid "Analysis coefficient results"
 msgstr "Çözümleme katsayı sonuçları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:24
 msgid "Feedback Analysis"
 msgstr "Geri Bildirim Çözümlemesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:26
 msgid ""
 "These gains are, in effect, \"educated guesses\" - they are not guaranteed "
 "to be perfect, and should be viewed as a \"starting point\" for further "
@@ -87,7 +87,7 @@ msgstr ""
 "olduklarının garantisi verilemez ve daha fazla ayarlama için bir \"başlangıç"
 " noktası - starting point\" olarak görülmelidirler."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:28
 msgid ""
 "To view the feedback constants, click on the dropdown arrow on the "
 ":guilabel:`Feedback` section."
@@ -95,11 +95,11 @@ msgstr ""
 "Geri bildirim sabitlerini görüntülemek için :guilabel:`Feedback` bölümündeki"
 " açılır liste okuna tıklayınız"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:30
 msgid "Feedback analysis pane"
 msgstr "Geri bildirim çözümlemesi bölmesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:33
 msgid ""
 "This view can be used to calculate optimal feedback gains for a PD or P "
 "controller for your mechanism (via :term:`LQR`)."
@@ -108,11 +108,11 @@ msgstr ""
 "ve P - Orantısal denetleyiciler için en uygun geri bildirim kazançlarının "
 "hesaplanması için kullanılabilmektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:36
 msgid "Enter Controller Parameters"
 msgstr "Denetleyici Parametrelerini Girin"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:38
 msgid ""
 "The \"Spark Max\" preset assumes that the user has configured the controller"
 " to operate in the units of analysis with the SPARK MAX API's "
@@ -122,7 +122,7 @@ msgstr ""
 "konum/hız ölçekleme katsayısı özelliği ile çözümleme birimlerinde çalışacak "
 "şekilde yapılandırdığını varsaymaktadır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:40
 msgid ""
 "The calculated feedforward gains are *dimensioned quantities*. "
 "Unfortunately, not much attention is often paid to the units of PID gains in"
@@ -137,7 +137,7 @@ msgstr ""
 "ölçüm birimlerinde (genellikle kullanıcıya açıkça belirtilmeyen bir şekilde)"
 " farklılık göstermektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:42
 msgid ""
 "To specify the correct settings for your PID controller, use the following "
 "options."
@@ -145,11 +145,11 @@ msgstr ""
 "PID denetleyicinizde doğru ayarları belirlemek için aşağıdaki seçenekleri "
 "kullanınız."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:44
 msgid "Picture of the controller settings"
 msgstr "Denetleyici ayarlarının resmi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:47
 msgid ""
 ":guilabel:`Gain Settings Preset` This drop-down menu will auto-populate the "
 "remaining fields with likely settings for one of a number of common FRC "
@@ -166,20 +166,7 @@ msgstr ""
 "diğer ayarların kullanıcının kurulumuna göre varsayılan ayarlardan farklı "
 "olabileceği göz önünde bulundurulmalıdır.  "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:48
-msgid ""
-":guilabel:`Controller Period` This is the execution period of the control "
-"loop, in seconds. The default RIO loop rate is 50Hz, corresponding to a "
-"period of 0.02s. The onboard controllers on most \"smart controllers\" run "
-"at 1Khz, or a period of 0.001s."
-msgstr ""
-":guilabel:`Controller Period`, Bu ayar denetleme döngüsünün saniye cinsinden"
-" yürütülme süresidir. Varsayılan RIO döngüsünün hızı 0.02 saniyelik bir "
-"aralığa karşılık gelen 50 Hz’dir. Çoğu \"akıllı denetleyiciler\"in "
-"üzerindeki tümleşik denetleyiciler 1 Khz'de, veya 0.001 saniyelik bir "
-"aralıkla, çalışmaktadır."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:49
 msgid ""
 ":guilabel:`Max Controller Output` This is the maximum value of the "
 "controller output, with respect to the PID calculation. Most controllers "
@@ -191,7 +178,7 @@ msgstr ""
 "değerlerini en büyük değer 1 olacak şekilde hesaplar, fakat Talon "
 "denetleyicilerinin en yüksek değeri 1023'dür."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:50
 msgid ""
 ":guilabel:`Time-Normalized Controller` This specifies whether the PID "
 "calculation is normalized to the period of execution, which affects the "
@@ -201,17 +188,7 @@ msgstr ""
 "ölçeklendirilmesini etkileyen PID hesaplamasının yürütülme aralığına göre "
 "normalize edilip edilmediğini belirlemektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:51
-msgid ""
-":guilabel:`Controller Type` This specifies whether the controller is an "
-"onboard RIO loop, or is running on a smart motor controller such as a Talon "
-"or a SPARK MAX."
-msgstr ""
-":guilabel:`Controller Type` Bu ayar, kontrolörün tümleşik bir RIO döngüsü mü"
-" yoksa Talon veya SPARK MAX gibi akıllı bir motor sürücüsü ile çalışıp "
-"çalışmadığını belirlemektedir."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:52
 msgid ""
 ":guilabel:`Post-Encoder Gearing` This specifies the gearing between the "
 "encoder and the mechanism itself. This is necessary for control loops that "
@@ -224,7 +201,7 @@ msgstr ""
 "denetleyici döngüleri (örneğin, Talons ile çalışanlar) için gereklidir. Eğer"
 " kendisiyle ilgili bir durum yoksa bu ayar devre dışı bırakılacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:53
 msgid ""
 ":guilabel:`Encoder EPR` This specifies the edges-per-revolution (not cycles "
 "per revolution) of the encoder used, which is needed in the same cases as "
@@ -234,7 +211,7 @@ msgstr ""
 " Düzeni ile aynı durumlarda ihtiyaç duyulan, devir başına kenarını "
 "belirlemektedir (devir başına döngüyü belirlemez). "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:54
 msgid ""
 ":guilabel:`Has Follower` Whether there is a motor controller following the "
 "controller running the control loop, if the control loop is being run on a "
@@ -245,7 +222,7 @@ msgstr ""
 "motor sürücüsünün olup olmadığını belirlemektedir. Bu ayar geçerli döngü "
 "süresini değiştirmektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:55
 msgid ""
 ":guilabel:`Follower Update Period` The rate at which the follower (if "
 "present) is updated. By default, this is 100Hz (every 0.01s) for the Talon "
@@ -255,7 +232,7 @@ msgstr ""
 "belirlemektedir. Talon SRX, Talon FX ve SPARK MAX için varsayılan ayarı "
 "100Hz (her 0.01 saniyede bir) şeklindedir, ancak bu ayar değiştirilebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:57
 msgid ""
 "If you select a smart motor controller as the preset (e.g. TalonSRX, SPARK "
 "MAX, etc.) the :guilabel:`Convert Gains` checkbox will be automatically "
@@ -270,11 +247,11 @@ msgstr ""
 "nedenle, WPILib'in PID Döngülerini kullanmak istiyorsanız, bu kutunun "
 "işaretini kaldırmalısınız."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:60
 msgid "Measurement Delays"
 msgstr "Ölçüm Gecikmeleri"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:62
 msgid ""
 "If you are using default smart motor controller settings or WPILib PID "
 "Control without additional filtering, SysId handles this for you."
@@ -283,7 +260,7 @@ msgstr ""
 "PID Denetlemesini kullanıyorsanız, Sysld bu durumu sizin için idare "
 "etmektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:64
 msgid ""
 "Many \"smart motor controllers\" (such as the ``Talon SRX``, ``Venom``, "
 "``Talon FX``, and ``SPARK MAX``) apply substantial :ref:`low-pass filtering "
@@ -302,7 +279,7 @@ msgstr ""
 "olabilmektedir. Bu dengesizlik :guilabel:`Measurement Delay` (Ölçüm "
 "Gecikmesi) kutucuğuyla hesaba katılabilmektedir. "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:66
 msgid ""
 "However, the measurement delays have already been calculated for the default"
 " settings of the previously mentioned motor controllers so for most users "
@@ -314,7 +291,7 @@ msgstr ""
 " :guilabel:`Gain Settings Preset`'de doğru ön ayarların seçilmesiyle "
 "çözümlenmektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:68
 msgid ""
 "The following only applies if the user decides to implement their own custom"
 " filtering settings (e.g. adding a moving average filter to a WPILib PID "
@@ -331,7 +308,7 @@ msgstr ""
 "(örn. medyan filtre + hareketli ortalama filtresi) için kullanılabilecek "
 "genel formül şöyledir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:70
 msgid ""
 "d = \\frac{T(n - 1)}{2}\n"
 "\n"
@@ -339,19 +316,11 @@ msgstr ""
 "d = \\frac{T(n - 1)}{2}\n"
 "\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:72
-msgid ""
-"Where ``T`` is the period at which measurements are sampled (RIO default is "
-"20 ms) and ``n`` is the size of the moving window used."
-msgstr ""
-"Burada ``T`` ölçümlerin örneklendiği periyot (RIO varsayılanı 20 ms), ``n`` "
-"ise kullanılan hareketli pencerenin boyutudur."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:75
 msgid "Specify Optimality Criteria"
 msgstr "Optimallik Kriterlerini Belirtin"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:77
 msgid ""
 "Finally, the user must specify what will be considered an \"optimal\" "
 "controller.  This takes the form of desired tolerances for the system error "
@@ -363,11 +332,11 @@ msgstr ""
 "biçimindedir; sistemin bu toleranslara her zaman uyacağının *garanti "
 "edilmediğini* unutmayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:79
 msgid "Entering optimality criteria for the feedback controller"
 msgstr "Geri besleme kontrolcüsü için optimallik kriterlerinin girilmesi"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:82
 msgid ""
 "As a rule, smaller values for the :guilabel:`Max Acceptable Error` and "
 "larger values for the :guilabel:`Max Acceptable Control Effort` will result "
@@ -382,7 +351,7 @@ msgstr ""
 "daha fazla aşınmaya neden olabilecek daha büyük denetleme çabaları ile "
 "sonuçlanacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:84
 msgid ""
 "The :guilabel:`Max Acceptable Control Effort` should never exceed 12V, as "
 "that corresponds to full battery voltage, and ideally should be somewhat "
@@ -392,11 +361,11 @@ msgstr ""
 "geldiğinden asla 12V'yi aşmamalıdır ve ideal olarak bundan biraz daha düşük "
 "olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:87
 msgid "Select Loop Type"
 msgstr "Döngü Türünü Seçin"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:89
 msgid ""
 "It is typical to control mechanisms with both position and velocity PIDs, "
 "depending on application. Either can be selected using the drop-down "
@@ -406,6 +375,6 @@ msgstr ""
 "kontrol etmek yaygındır. İkisinden biri :guilabel:`Loop Type` açılır "
 "menüsünden seçilebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:91
 msgid "Specifying loop type"
 msgstr "Döngü türünün belirlenmesi"

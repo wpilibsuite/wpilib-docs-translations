@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:2
 msgid "Running the Identification Routine"
 msgstr "Tanılama Rutinini Çalıştırma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:4
 msgid ""
 "Once the code has been deployed, we can now run the system identification "
 "routine, and record the resulting data for analysis."
@@ -33,7 +33,7 @@ msgstr ""
 "Kod yüklendikten sonra artık sistem tanılama rutinini çalıştırabilir ve elde"
 " edilen verileri analiz için kaydedebiliriz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:6
 msgid ""
 "Ensure you have sufficient space around the robot before running any "
 "identification routine! The drive identification requires at least 10' of "
@@ -45,30 +45,16 @@ msgstr ""
 "ideal olarak 20 feet'e (yaklaşık 6 m) yakın alan gerektirir. Robot sürüşü "
 "bloklar üzerindeyken doğru şekilde karakterize edilemez."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:8
-msgid ""
-"Only log files with a single routine in them are usable for analysis. "
-"Multiple motors can be run in one routine, but they must be run at the same "
-"time. If you run a routine on one motor and then run a routine on another "
-"motor without extracting the log or power-cycling the roboRIO in between, "
-"analysis will fail."
-msgstr ""
-"Analiz için yalnızca içinde tek bir rutin bulunan kayıt dosyaları "
-"kullanılabilir. Bir rutinde birden fazla motor çalıştırılabilir, ancak aynı "
-"anda çalıştırılmaları gerekir. Bir motorda bir rutin çalıştırıp ardından "
-"arada kaydı çıkarmadan veya roboRIO'yu kapatıp açmadan başka bir motorda "
-"rutin çalıştırırsanız analiz başarısız olur."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:11
 msgid "Running Tests"
 msgstr "Testleri Çalıştırma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:12
 msgid ""
 "Perform the tests using the bindings you created in the previous section."
 msgstr "Testleri önceki bölümde oluşturduğunuz bağlamaları kullanarak yapın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:14
 msgid ""
 "Watch out for your mechanism and stop the test early if it exceeds safe "
 "limits! The routine only creates voltage commands for you to connect to your"
@@ -80,22 +66,14 @@ msgstr ""
 "yaralanma veya hasarı önlemek için donanımsal veya yazılımsal sınırlar "
 "kurmak size kalmıştır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:16
 msgid "The entire routine should look something like this:"
 msgstr "Tüm rutin şuna benzer şekilde görünmelidir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:18
 msgid ""
 "A drivetrain routine is shown below, but the same motions will occur on any "
 "mechanism."
 msgstr ""
 "Aşağıda bir drivetrain rutini gösterilmiştir, ancak aynı hareketler her "
 "mekanizmada gerçekleşir."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/running-routine.rst:24
-msgid ""
-"After all four tests have been completed, use the ``DataLogTool`` to "
-"retrieve the log file from the roboRIO."
-msgstr ""
-"Dört testin tamamı tamamlandıktan sonra kayıt dosyasını roboRIO'dan almak "
-"için ``DataLogTool``'u kullanın."

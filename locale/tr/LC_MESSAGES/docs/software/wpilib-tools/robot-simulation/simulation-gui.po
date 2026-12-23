@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:4
 msgid "Simulation Specific User Interface Elements"
 msgstr "Simülasyona Özgü Kullanıcı Arayüzü Öğeleri"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:6
 msgid ""
 "WPILib has extended robot simulation to introduce a graphical user interface"
 " (GUI) component. This allows teams to easily visualize their robot's inputs"
@@ -37,7 +37,7 @@ msgstr ""
 "genişletilmiş robot simülasyonuna sahiptir. Bu, ekiplerin robotlarının "
 "girdilerini ve çıktılarını kolayca görselleştirmesine olanak tanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:8
 msgid ""
 "The Simulation GUI is very similar in many ways to :ref:`Glass "
 "<docs/software/dashboards/glass/introduction:Introduction to Glass>`.  Some "
@@ -49,15 +49,15 @@ msgstr ""
 "benzer. Aşağıdaki sayfalardan bazıları her iki GUI'de ortak olan öğeleri "
 "anlatan Glass bölümlerine bağlantı verecektir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:11
 msgid "Running the GUI"
 msgstr "GUI'yi çalıştırma"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:13
 msgid "Running simulation via VS Code"
 msgstr "Simülasyonu VS Code üzerinden çalıştırma"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:16
 msgid ""
 "You can simply launch the GUI via the :guilabel:`Simulate Robot Code` "
 "command palette option."
@@ -65,11 +65,11 @@ msgstr ""
 "GUI'yi :guilabel:`Simulate Robot Code` komut paleti seçeneğiyle kolayca "
 "başlatabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:18
 msgid "Picking Sim GUI simulation extension"
 msgstr "Sim GUI simülasyon uzantısını seçme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:21
 msgid ""
 "And the :guilabel:`Sim GUI` option should popup in a new dialog and will be "
 "selected by default. Press :guilabel:`Ok`. This will now launch the "
@@ -79,11 +79,11 @@ msgstr ""
 "varsayılan olarak seçili olmalıdır. :guilabel:`Ok`'a basın. Bu, Simulation "
 "GUI'yi başlatacaktır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:23
 msgid "The simulation graphical user interface"
 msgstr "Simülasyon grafik kullanıcı arayüzü"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:26
 msgid ""
 "You may see a run button next to the WPILib button. This button does not set"
 " up simulation appropriately and should not be used. Instead, the menu item "
@@ -94,27 +94,27 @@ msgstr ""
 " gösterilen :guilabel:`WPILib: Simulate Robot Code` menü öğesi "
 "kullanılmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:28
 msgid "Run button to the left of the WPIlib Button"
 msgstr "WPILib Düğmesinin solundaki çalıştır düğmesi"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:32
 msgid "Using the GUI"
 msgstr "GUI'yi kullanma"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:35
 msgid "Learning the Layout"
 msgstr "Düzeni Öğrenmek"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:37
 msgid "Simulation graphical user interface but with labels"
 msgstr "Etiketli simülasyon grafik kullanıcı arayüzü"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:40
 msgid "The following items are shown on the simulation GUI by default:"
 msgstr "Aşağıdaki öğeler simülasyon GUI'sinde varsayılan olarak gösterilir:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:42
 msgid ""
 "**Robot State** - This is the robot's current state or \"mode\". You can "
 "click on the labels to change mode as you would on the normal Driver "
@@ -124,7 +124,7 @@ msgstr ""
 "Station'da yaptığınız gibi modu değiştirmek için etiketlere "
 "tıklayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:43
 msgid ""
 "**Timing** - Shows the values of the Robot's timers and allows the timing to"
 " be manipulated."
@@ -132,7 +132,7 @@ msgstr ""
 "**Timing-Zamanlama** - Robotun zamanlayıcılarının değerlerini gösterir ve "
 "zamanlamanın değiştirilmesine izin verir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:44
 msgid ""
 "**System Joysticks** - This is a list of joysticks connected to your system "
 "currently."
@@ -140,39 +140,21 @@ msgstr ""
 "**System Joysticks** - Bu, şu anda sisteminize bağlı kumanda çubuklarının "
 "bir listesidir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:45
-msgid ""
-"**FMS** - This is used for simulating many of the common :term:`FMS` "
-"systems."
-msgstr ""
-"**FMS** - Yaygın :term:`FMS` sistemlerinin çoğunu simüle etmek için "
-"kullanılır."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:46
 msgid ""
 "**NetworkTables** - This shows the data that has been published to "
 "NetworkTables."
 msgstr ""
 "**NetworkTables** - Bu, NetworkTables'da yayınlanan verileri gösterir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:47
 msgid ""
 "**Joysticks** - This is joysticks that the robot code can directly pull "
 "from."
 msgstr ""
 "**Joysticks** - Bu, robot kodunun doğrudan çekebileceği joysticklerdir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:48
-msgid ""
-"**Other Devices** - This includes devices that do not fall into any of the "
-"other categories, such as the ADXRS450 gyro that is included in the Kit of "
-"Parts or third party devices that support simulation."
-msgstr ""
-"**Other Devices-Diğer Cihazlar** - Bu, Parça Kitine dahil olan ADXRS450 "
-"cayro veya simülasyonu destekleyen üçüncü taraf cihazlar gibi diğer "
-"kategorilerin hiçbirine girmeyen cihazları içerir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:51
 msgid ""
 "The following items can be added from the Hardware menu, but are not shown "
 "by default."
@@ -180,7 +162,7 @@ msgstr ""
 "Aşağıdaki öğeler Donanım menüsünden eklenebilir ancak varsayılan olarak "
 "gösterilmez."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:53
 msgid ""
 "**Addressable LEDs** - This shows LEDs controlled by the ``AddressableLED`` "
 "Class."
@@ -188,35 +170,7 @@ msgstr ""
 "**Addressable LEDs-Adreslenebilir LED'ler ** - Bu, ``AddressableLED``  "
 "Sınıfı tarafından kontrol edilen LED'leri gösterir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:53
-msgid ""
-"**Analog Inputs** - This includes any devices that would normally use the "
-"**ANALOG IN** connector on the roboRIO, such as any Analog based gyros."
-msgstr ""
-"**Analog Inputs** - Bu, Analog tabanlı jiroskoplar gibi normalde roboRIO'da "
-"**ANALOG IN** konektörünü kullanan tüm cihazları içerir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:54
-msgid ""
-"**DIO** - (Digital Input Output) This includes any devices that use the "
-"**DIO** connector on the roboRIO."
-msgstr ""
-"**DIO** - (Dijital Giriş Çıkışı) Bu, roboRIO'da **DIO** konektörünü kullanan"
-" tüm cihazları içerir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:55
-msgid ""
-"**Encoders** - This will show any instantiated devices that extend or use "
-"the ``Encoder`` class."
-msgstr ""
-"**Encoders** - Bu, ``Encoder`` sınıfını genişleten veya kullanan tüm "
-"somutlaştırılmış cihazları gösterecektir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:56
-msgid "**PDPs** - This shows the Power Distribution Panel object."
-msgstr "**PDPs-PDP'ler** - Bu, Power Distribution Panel nesnesini gösterir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:58
 msgid ""
 "**PWM Outputs** - This is a list of instantiated :term:`PWM` devices. This "
 "will appear as many devices as you instantiate in robot code, as well as "
@@ -226,7 +180,7 @@ msgstr ""
 "Robot kodunda oluşturduğunuz kadar cihaz ve bunların çıkışları burada "
 "görünür."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:59
 msgid ""
 "**Solenoids** - This is a list of \"connected\" solenoids. When you create a"
 " solenoid object and push outputs, these are shown here."
@@ -234,11 +188,11 @@ msgstr ""
 "**Solenoids** - Bu, \"connected\" solenoidlerin bir listesidir. Bir solenoid"
 " nesne oluşturduğunuzda ve çıkışları ittiğinizde, bunlar burada gösterilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:62
 msgid "Adding a System Joystick to Joysticks"
 msgstr "Kumanda Çubuklarına System Kumanda Çubuğu Ekleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:64
 msgid ""
 "To add a joystick from the list of system joysticks, simply click and drag a"
 " shown joystick under the \"System Joysticks\" menu to the \"Joysticks\" "
@@ -248,27 +202,15 @@ msgstr ""
 "Joysticks\" menüsü altında gösterilen bir joystick'i tıklayıp \"Joysticks\" "
 "menüsüne sürüklemeniz yeterlidir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:66
 msgid "Dragging a joystick from System Joysticks to Joysticks"
 msgstr "Bir joystick'i System Joysticks'ten Joysticks'e sürükleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:68
-msgid ""
-"The FRC\\ |reg| Driver Station does special mapping to gamepads connected "
-"and the WPILib simulator does not \"map\" these by default. You can turn on "
-"this behavior by pressing the \"Map gamepad\" toggle underneath the "
-"\"Joysticks\" menu."
-msgstr ""
-"FRC \\ |reg| Driver Station, bağlı oyun kumandalarına özel eşleme yapar ve "
-"WPILib simülatörü bunları varsayılan olarak \"eşleme\" yapmaz. Bu davranışı,"
-" \"Joysticks\" menüsünün altındaki \"Map gamepad-Harita oyun kumandası\" "
-"geçiş düğmesine basarak etkinleştirebilirsiniz."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:72
 msgid "Using the Keyboard as a Joystick"
 msgstr "Klavyeyi Joystick olarak kullanma"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:74
 msgid ""
 "You add a keyboard to the list of system joysticks by clicking and dragging "
 "one of the keyboard items (e.g. Keyboard 0) just like a joystick above.  To "
@@ -286,36 +228,18 @@ msgstr ""
 "klavyeyi bir Xbox kumandasındaki bölünmüş çubuklu arcade sürüşüne (eksen 1 "
 "ve 4'ü kullanır) benzer hâle getirmenin yaygın bir örneği verilmiştir:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:76
 msgid ""
 "How to configure the keyboard so it acts similar to an Xbox controller."
 msgstr ""
 "Klavyenin bir Xbox kumandasına benzer davranması için nasıl "
 "yapılandırılacağı."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:79
-msgid "Modifying ADXRS450 Inputs"
-msgstr "ADXRS450 Girişlerini Değiştirme"
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:81
-msgid ""
-"Using the ADXRS450 object is a fantastic way to test gyro based outputs. "
-"This will show up in the \"Other Devices\" menu. A drop down menu is then "
-"exposed that shows various options such as \"Connected\", \"Angle\", and "
-"\"Rate\". All of these values are values that you can change, and that your "
-"robot code can use on-the-fly."
-msgstr ""
-"ADXRS450 nesnesini kullanmak, jiroskop tabanlı çıkışları test etmenin harika"
-" bir yoludur. Bu, \"Other Devices\" menüsünde görünür. Ardından "
-"\"Connected\", \"Angle\" ve \"Rate\" gibi çeşitli seçenekleri gösteren bir "
-"açılır menü görüntülenir. Bu değerlerin hepsi değiştirebileceğiniz ve robot "
-"kodunuzun anında kullanabileceği değerlerdir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:85
 msgid "Determining Simulation from Robot Code"
 msgstr "Robot Kodundan Simülasyonu Belirleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:87
 msgid ""
 "In cases where vendor libraries do not compile when running the robot "
 "simulation, you can wrap their content with ``RobotBase.isReal()`` which "
@@ -325,7 +249,7 @@ msgstr ""
 "içeriklerini ``boolean`` döndüren ``RobotBase.isReal()`` ile "
 "sarmalayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:103
 msgid ""
 "Reassigning value types in C++ requires move or copy assignment; vendors "
 "classes that both do not support the SIM and lack a move or copy assignment "
@@ -337,11 +261,11 @@ msgstr ""
 "operatörü olmayan üretici sınıfları, bir değer türü yerine bir işaretçi "
 "kullanılmadıkça koşullu tahsis ile çalışılamaz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:106
 msgid "Changing View Settings"
 msgstr "Görünüm Ayarlarını Değiştirme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:108
 msgid ""
 "The :guilabel:`View` menu item contains :guilabel:`Zoom` and "
 ":guilabel:`Style` settings that can be customized. The :guilabel:`Zoom` "
@@ -354,30 +278,10 @@ msgstr ""
 "uygulamadaki metnin boyutunu belirler, oysa :guilabel:`Style` seçeneği, "
 "``Classic``, ``Light`` ve ``Dark`` modlar arasında seçim yapmanızı sağlar ."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:110
 msgid "An example of the ``Dark`` style setting is below:"
 msgstr "``Dark`` stil ayarının bir örneği aşağıdadır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:115
 msgid "Clearing Application Data"
 msgstr "Uygulama Verilerini Temizleme"
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:118
-msgid ""
-"Application data for the Simulation GUI, including widget sizes and "
-"positions as well as other custom information for widgets is stored in a "
-"``imgui.ini`` file. This file is stored in the root of the project directory"
-" that the simulation is run from."
-msgstr ""
-"Simulation GUI'nin uygulama verileri, widget boyutları ve konumları ile "
-"widget'lara ilişkin diğer özel bilgiler dahil, bir ``imgui.ini`` dosyasında "
-"saklanır. Bu dosya simülasyonun çalıştırıldığı proje dizininin kökünde "
-"saklanır."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:120
-msgid ""
-"The ``imgui.ini`` configuration file can simply be deleted to restore the "
-"Simulation GUI to a \"clean slate\"."
-msgstr ""
-"Simulation GUI'yi \"temiz bir sayfaya\" döndürmek için ``imgui.ini`` "
-"yapılandırma dosyasını silmeniz yeterlidir."

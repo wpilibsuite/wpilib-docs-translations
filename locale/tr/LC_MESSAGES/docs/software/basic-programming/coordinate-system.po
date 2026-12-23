@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-28 04:04+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -301,28 +301,6 @@ msgstr ""
 "``DifferentialDrive`` yukarıda tanımlanan robot koordinat sistemini, "
 "``Joystick`` ise joystick koordinat sistemini kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:102
-msgid ""
-"The code calls the ``DifferentialDrive.arcadeDrive(xSpeed, zRotation)`` "
-"method, with values it gets from the ``Joystick`` class:"
-msgstr ""
-"Kod, ``Joystick`` sınıfından aldığı değerlerle "
-"``DifferentialDrive.arcadeDrive(xSpeed, zRotation)`` metodunu çağırır:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:104
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:146
-msgid "The first argument is ``xSpeed``"
-msgstr "İlk argüman ``xSpeed``'dir"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:105
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:147
-msgid ""
-"Robot: ``xSpeed`` is the speed along the robot's X axis, which is "
-"forward/backward."
-msgstr ""
-"Robot: ``xSpeed``, robotun X ekseni boyunca, yani ileri/geri yöndeki "
-"hızıdır."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:106
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:148
 msgid ""
@@ -397,14 +375,6 @@ msgstr ""
 "sola/sağa ittiği ve robotu döndürmek için joystick'i çevirdiği, tek joystick"
 " kullanan yaygın bir arcade sürüş düzenini düşünün."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:144
-msgid ""
-"The code calls the ``MecanumDrive.driveCartesian(xSpeed, ySpeed, "
-"zRotation)`` method, with values it gets from the ``Joystick`` class:"
-msgstr ""
-"Kod, ``Joystick`` sınıfından aldığı değerlerle "
-"``MecanumDrive.driveCartesian(xSpeed, ySpeed, zRotation)`` metodunu çağırır:"
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:149
 msgid ""
 "Code: Moving the joystick forward is negative Y rotation, whereas robot "
@@ -415,17 +385,6 @@ msgstr ""
 "ileri yönü pozitif X ekseni boyuncadır. Bu, değerin önüne bir - (eksi "
 "işareti) konularak joystick değerinin ters çevrilmesi gerektiği anlamına "
 "gelir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:152
-msgid "The second argument is ``ySpeed``"
-msgstr "İkinci argüman ``ySpeed``'dir"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:153
-msgid ""
-"Robot: ``ySpeed`` is the speed along the robot's Y axis, which is "
-"left/right."
-msgstr ""
-"Robot: ``ySpeed``, robotun Y ekseni boyunca, yani sola/sağa yöndeki hızıdır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:154
 msgid ""
@@ -471,46 +430,11 @@ msgstr ""
 msgid "Swerve drivetrain example"
 msgstr "Swerve drivetrain örneği"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:165
-msgid ""
-"Like mecanum drivetrains, swerve drivetrains are holonomic and have the "
-"ability to move side-to-side. Joystick control can be handled the same way "
-"for all holonomic drivetrains, but WPILib doesn't have a built-in robot "
-"drive class for swerve. Swerve coding is described in other sections of this"
-" documentation, but an example of using joystick input to set "
-"``ChassisSpeeds`` values is included below. Consider the same common arcade "
-"drive scheme described in the mecanum section above. The scheme uses a "
-"single joystick where the driver pushes the joystick forward/backward for "
-"forward/backward robot movement, pushes the joystick left/right to move "
-"side-to-side, and twists the joystick to rotate the robot."
-msgstr ""
-"Mecanum drivetrain'ler gibi swerve drivetrain'ler de holonomiktir ve yana "
-"doğru hareket edebilir. Joystick kontrolü tüm holonomik drivetrain'ler için "
-"aynı şekilde ele alınabilir, ancak WPILib'de swerve için yerleşik bir robot "
-"sürüş sınıfı yoktur. Swerve kodlaması bu dokümantasyonun diğer bölümlerinde "
-"açıklanmıştır; ancak ``ChassisSpeeds`` değerlerini ayarlamak için joystick "
-"girişinin kullanıldığı bir örnek aşağıda yer almaktadır. Yukarıdaki mecanum "
-"bölümünde açıklanan aynı yaygın arcade sürüş düzenini düşünün. Bu düzen, "
-"sürücünün robotu ileri/geri hareket ettirmek için joystick'i ileri/geri "
-"ittiği, yana hareket için joystick'i sola/sağa ittiği ve robotu döndürmek "
-"için joystick'i çevirdiği tek bir joystick kullanır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:187
-msgid ""
-"The three arguments to the ``ChassisSpeeds`` constructor are the same as "
-"``driveCartesian`` in the mecanum section above; ``xSpeed``, ``ySpeed``, and"
-" ``zRotation``. See the description of the arguments, and their joystick "
-"input in the section above."
-msgstr ""
-"``ChassisSpeeds`` yapıcısının üç argümanı, yukarıdaki mecanum bölümündeki "
-"``driveCartesian`` ile aynıdır: ``xSpeed``, ``ySpeed`` ve ``zRotation``. "
-"Argümanların açıklamasına ve joystick girişlerine yukarıdaki bölümden bakın."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:190
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:193
 msgid "Robot drive kinematics"
 msgstr "Robot sürüş kinematiği"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:192
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:195
 msgid ""
 ":doc:`Kinematics is a topic that is covered in a different section "
 "</docs/software/kinematics-and-odometry/intro-and-chassis-velocities>`, but "
@@ -529,7 +453,7 @@ msgstr ""
 "drivetrain kontrolüne, sahaya göre (field oriented) sürüşe, pose tahminine "
 "ve yol planlamaya zincirleme olarak yayılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:197
 msgid ""
 "When you construct a ``SwerveDriveKinematics`` or ``MecanumDriveKinematics``"
 " object, you specify a translation from the center of your robot to each "
@@ -541,12 +465,12 @@ msgstr ""
 "belirtirsiniz. Bu ötelemeler, orijini robotunuzun merkezinde olan yukarıdaki"
 " koordinat sistemini kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:196
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:202
 msgid "Kinematics with translation signs"
 msgstr "Öteleme işaretleriyle kinematik"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:204
 msgid ""
 "For the robot in the diagram above, let's assume the distance between the "
 "front and rear wheels (wheelbase) is 2'. Let's also assume the distance "
@@ -558,23 +482,23 @@ msgstr ""
 "arasındaki mesafenin (iz genişliği) de 2' olduğunu varsayalım. "
 "Ötelemelerimiz (x, y) şu şekilde olur:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:206
 msgid "Front left: (1', 1')"
 msgstr "Sol ön: (1', 1')"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:204
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:207
 msgid "Front right: (1', -1')"
 msgstr "Sağ ön: (1', -1')"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:208
 msgid "Rear left: (-1', 1')"
 msgstr "Sol arka: (-1', 1')"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:209
 msgid "Rear right: (-1', -1')"
 msgstr "Sağ arka: (-1', -1')"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:208
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:211
 msgid ""
 "A common error is to use an incorrect coordinate system where the positive Y"
 " axis points forward on the robot. The correct coordinate system has the "
@@ -584,11 +508,11 @@ msgstr ""
 "koordinat sistemi kullanmaktır. Doğru koordinat sisteminde robotun önünü "
 "pozitif X ekseni gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:211
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:214
 msgid "Field coordinate systems"
 msgstr "Saha koordinat sistemleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:216
 msgid ""
 "The field coordinate system (or global coordinate system) is an absolute "
 "coordinate system where a point on the field is designated as the origin. "
@@ -599,7 +523,7 @@ msgstr ""
 "noktanın orijin olarak belirlendiği mutlak bir koordinat sistemidir. Bu "
 "dokümanda saha koordinat sisteminin iki yaygın kullanımı incelenecektir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:215
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:218
 msgid ""
 "Field oriented driving is a drive scheme for holonomic drivetrains, where "
 "the driver moves the controls relative to their perspective of the field, "
@@ -615,7 +539,7 @@ msgstr ""
 "ittiğinde, robotun önü sürücüye dönük olsa bile robot sahada mavi ittifak "
 "duvarına doğru ilerler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:219
 msgid ""
 "Pose estimation with odometry and/or AprilTags are used to estimate the "
 "robot's pose on the field."
@@ -623,11 +547,11 @@ msgstr ""
 "Odometri ve/veya AprilTag'lerle pose tahmini, robotun sahadaki pose'unu "
 "tahmin etmek için kullanılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:219
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:222
 msgid "Field-centered origin"
 msgstr "Saha merkezli orijin"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:221
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:224
 msgid ""
 "Starting with 2027, WPILib uses a single field coordinate system for all "
 "field-relative poses (``Pose2d`` and ``Pose3d``) in both FIRST Robotics "
@@ -639,23 +563,23 @@ msgstr ""
 "göre tüm pose'larda (``Pose2d`` ve ``Pose3d``) tek bir saha koordinat "
 "sistemi kullanır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:223
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:226
 msgid "The origin is at the center of the field, on the floor."
 msgstr "Orijin, sahanın merkezinde, zemin üzerindedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:224
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:227
 msgid "The positive X axis points toward the blue alliance wall."
 msgstr "Pozitif X ekseni mavi ittifak duvarına doğrudur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:225
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:228
 msgid "The positive Y axis points left when facing positive X."
 msgstr "Pozitif Y ekseni, pozitif X'e bakarken sola doğrudur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:226
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:229
 msgid "The positive Z axis points up."
 msgstr "Pozitif Z ekseni yukarı doğrudur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:227
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:230
 msgid ""
 "A rotation of 0° faces positive X, and positive rotation is counter-"
 "clockwise (CCW) when viewed from above."
@@ -663,7 +587,7 @@ msgstr ""
 "0°'lik dönüş pozitif X'e bakar ve yukarıdan bakıldığında pozitif dönüş saat "
 "yönünün tersinedir (CCW)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:232
 msgid ""
 "For a field of length L (alliance wall to alliance wall) and width W, X "
 "ranges from -L/2 to L/2, and Y ranges from -W/2 to W/2. Field images in "
@@ -679,7 +603,7 @@ msgstr ""
 "Y yukarıya doğrudur. Aşağıdaki şekiller aynı koordinat sistemini bir FRC "
 "sahasında ve bir FTC sahasında gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:234
 msgid ""
 "REBUILT field with the origin at the center, +X toward the blue alliance "
 "wall, and +Y toward the top"
@@ -687,12 +611,12 @@ msgstr ""
 "Orijini merkezde, +X'i mavi ittifak duvarına doğru ve +Y'si yukarıya doğru "
 "olan REBUILT sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:235
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:238
 msgid "WPILib field coordinate system, shown on the FRC 2026 REBUILT field"
 msgstr ""
 "FRC 2026 REBUILT sahası üzerinde gösterilen WPILib saha koordinat sistemi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:237
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:240
 msgid ""
 "BIOBUZZ field with the origin at the center, +X toward the blue alliance "
 "wall, and +Y toward the top"
@@ -700,14 +624,14 @@ msgstr ""
 "Orijini merkezde, +X'i mavi ittifak duvarına doğru ve +Y'si yukarıya doğru "
 "olan BIOBUZZ sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:241
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:244
 msgid ""
 "WPILib field coordinate system, shown on the FTC 2026-2027 BIOBUZZ field"
 msgstr ""
 "FTC 2026-2027 BIOBUZZ sahası üzerinde gösterilen WPILib saha koordinat "
 "sistemi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:243
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:246
 msgid ""
 "The built-in field and AprilTag layouts provided by WPILib, for both FRC and"
 " FTC, use this coordinate system. This includes the layouts from prior "
@@ -723,7 +647,7 @@ msgstr ""
 "düzenlenmiştir. Bu nedenle bunları dönüştürmeden mevcut sezonun "
 "yerleşimleriyle aynı şekilde kullanabilirsiniz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:245
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:248
 msgid ""
 "Only the copies of the layouts that ship with WPILib were adjusted. AprilTag"
 " layouts, field dimensions, and coordinates from other sources, such as "
@@ -738,7 +662,7 @@ msgstr ""
 " kendi sezonlarının kuralını kullanır ve aşağıda açıklandığı gibi "
 "dönüştürülmeleri gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:247
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:250
 msgid ""
 "This is a change from earlier conventions in both programs. Poses published "
 "to NetworkTables or logged to a DataLog do not record which coordinate "
@@ -750,7 +674,7 @@ msgstr ""
 "koordinat sistemini kullandıklarını kaydetmez; bu nedenle önceki sezonlar "
 "için yazılmış dashboard'ların, araçların ve kodların güncellenmesi gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:249
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:252
 msgid ""
 "**FRC (2026 and prior seasons):** The origin was at the right-hand corner of"
 " the blue alliance wall (when facing the field) and the positive X axis "
@@ -762,7 +686,7 @@ msgstr ""
 "uzağa doğruydu. Sahaya göre X ve Y değerleri ile yönelimler, yeni kurala "
 "göre 180° döndürülmüş durumdadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:250
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:253
 msgid ""
 "**FTC (2026-2027 and prior seasons):** The origin was already at the center "
 "of the field, but the axes were defined relative to the Red Wall. Positive Y"
@@ -778,7 +702,7 @@ msgstr ""
 " artıyordu. Sahaya göre değerler, yeni kurala göre 90° döndürülmüş "
 "durumdadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:252
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:255
 msgid ""
 "When initializing a pose estimator or odometry, the initial pose must be in "
 "this coordinate system. This is especially important when using AprilTag "
@@ -789,17 +713,17 @@ msgstr ""
 "kullandığından, bu durum özellikle AprilTag görüntü tabanlı pose "
 "tahmincileri kullanılırken önemlidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:255
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:258
 msgid "Converting from the previous convention"
 msgstr "Önceki kuraldan dönüştürme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:257
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:260
 msgid ""
 "To convert a field-relative pose from the previous convention to the new "
 "convention:"
 msgstr "Sahaya göre bir pose'u önceki kuraldan yeni kurala dönüştürmek için:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:259
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:262
 msgid ""
 "**FRC**, with field length L and field width W: ``x = L/2 - oldX``, ``y = "
 "W/2 - oldY``, and ``heading = oldHeading + 180°``."
@@ -807,13 +731,13 @@ msgstr ""
 "**FRC**, saha uzunluğu L ve saha genişliği W olmak üzere: ``x = L/2 - "
 "oldX``, ``y = W/2 - oldY`` ve ``heading = oldHeading + 180°``."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:260
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:263
 msgid ""
 "**FTC**: ``x = oldY``, ``y = -oldX``, and ``heading = oldHeading - 90°``."
 msgstr ""
 "**FTC**: ``x = oldY``, ``y = -oldX`` ve ``heading = oldHeading - 90°``."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:262
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:265
 msgid ""
 "Field-relative velocities and accelerations are converted the same way as "
 "positions (without the offsets), and angular velocity is unchanged. Robot-"
@@ -825,11 +749,11 @@ msgstr ""
 "ötelemeler veya robottan bir kameraya olan dönüşüm gibi robota göre geometri"
 " değişmez."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:265
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:268
 msgid "Mirrored field vs. rotated field"
 msgstr "Ayna simetrili saha ve döndürülmüş saha"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:267
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:270
 msgid ""
 "Historically, FRC and FTC have used two types of field layouts in relation "
 "to the red and blue alliance."
@@ -837,7 +761,7 @@ msgstr ""
 "FRC ve FTC tarihsel olarak kırmızı ve mavi ittifaka göre iki tür saha "
 "yerleşimi kullanmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:269
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:272
 msgid ""
 "Games such as FRC Rapid React in 2022 and FTC Into The Deep in 2024-2025 "
 "used a rotated layout. A rotated layout means that, from your perspective "
@@ -854,15 +778,15 @@ msgstr ""
 "olun, insan oyuncu istasyonunuzun sağınızda, hangar'ınızın ise solunuzda "
 "olduğuna dikkat edin."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:271
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:274
 msgid "Rotated Rapid React field from 2022"
 msgstr "2022'deki döndürülmüş Rapid React sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:274
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:277
 msgid "Rotated field from FRC RAPID REACT in 2022"
 msgstr "2022 FRC RAPID REACT oyunundaki döndürülmüş saha"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:276
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:279
 msgid ""
 "The FTC INTO THE DEEP field below is also rotated. Rotating the field 180° "
 "about its center swaps the red and blue alliance elements."
@@ -871,11 +795,11 @@ msgstr ""
 "etrafında 180° döndürmek kırmızı ve mavi ittifak elemanlarının yerini "
 "değiştirir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:278
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:281
 msgid "Rotated Into The Deep field from 2024-2025"
 msgstr "2024-2025'teki döndürülmüş Into The Deep sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:282
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:285
 msgid ""
 "Rotated field from FTC INTO THE DEEP in 2024-2025. This image was rotated "
 "180° from the original, as it is in WPILib, so the blue alliance area is on "
@@ -887,7 +811,7 @@ msgstr ""
 "ittifak alanı sağdadır. INTO THE DEEP sezonunda sahaya seyirci tarafından "
 "bakıldığında kırmızı ittifak alanı sağdaydı."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:284
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:287
 msgid ""
 "Games such as FRC CHARGED UP in 2023 and CRESCENDO in 2024 and FTC DECODE in"
 " 2025-2026 used a mirrored layout. A mirrored layout means that the red and "
@@ -906,15 +830,15 @@ msgstr ""
 "ittifak duvarının arkasında durduğunuzda, charge station sizin "
 "perspektifinizden sahanın sol tarafındadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:286
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:289
 msgid "Mirrored CHARGED UP field from 2023"
 msgstr "2023'teki ayna simetrili CHARGED UP sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:289
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:292
 msgid "Mirrored field from FRC CHARGED UP in 2023"
 msgstr "2023 FRC CHARGED UP oyunundaki ayna simetrili saha"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:291
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:294
 msgid ""
 "The FTC DECODE field below is also mirrored. The red and blue alliance goals"
 " and zones are reflections of each other across the center line of the "
@@ -923,19 +847,19 @@ msgstr ""
 "Aşağıdaki FTC DECODE sahası da ayna simetrilidir. Kırmızı ve mavi ittifak "
 "kaleleri ve bölgeleri, sahanın orta çizgisine göre birbirinin yansımasıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:293
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:296
 msgid "Mirrored DECODE field from 2025-2026"
 msgstr "2025-2026'daki ayna simetrili DECODE sahası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:297
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:300
 msgid "Mirrored field from FTC DECODE in 2025-2026"
 msgstr "2025-2026 FTC DECODE oyunundaki ayna simetrili saha"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:300
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:303
 msgid "Dealing with red or blue alliance"
 msgstr "Kırmızı veya mavi ittifakla başa çıkma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:302
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:305
 msgid ""
 "Because the field coordinate system doesn't change with your alliance, "
 "AprilTags and other field elements are always at the same coordinates, and "
@@ -948,7 +872,7 @@ msgstr ""
 "ittifakınız için özel bir mantık gerektirmez. Glass ve Field2d widget'ı gibi"
 " FRC'de kullanılan araç ve kütüphanelerin çoğu aynı kuralı kullanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:304
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:307
 msgid ""
 "There are cases where your alliance may change (or appear to change) after "
 "the code is initialized. When you are not connected to the :term:`FMS` at an"
@@ -964,7 +888,7 @@ msgstr ""
 "FMS'ye bağlanmadan önce başlatılır; bu nedenle ittifak durumu FMS bağlanana "
 "kadar yüklenmez."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:306
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:309
 msgid ""
 "At FRC competition events, the FMS will automatically report your Team "
 "Station and alliance color. When you are not connected to an FMS, you can "
@@ -977,7 +901,7 @@ msgstr ""
 " Driver Station :ref:`docs/software/firstdriverstation/first-driver-station-"
 "introduction:Settings Tab` üzerinden seçebilirsiniz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:308
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:311
 msgid ""
 "Field oriented driving needs to consider the alliance color, because the "
 "driver's perspective changes. The blue alliance wall is at positive X. When "
@@ -994,7 +918,7 @@ msgstr ""
 "ister. Ancak ittifakınız maviyken sürücü, robotun sahanın ilerisine, yani "
 "negatif X yönünde kırmızı ittifak duvarına doğru gitmesini ister."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:310
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:313
 msgid ""
 "A simple way to deal with field oriented driving is to check the alliance "
 "color reported by the ``MatchState`` class, and invert the driver's controls"
@@ -1006,7 +930,7 @@ msgstr ""
 "kontrollerini ters çevirmektir. Yukarıda belirtildiği gibi ittifak renginiz "
 "değişebilir, bu nedenle her robot döngüsünde kontrol edilmesi gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:312
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:315
 msgid ""
 "Similarly, the robot's starting orientation depends on the alliance. A robot"
 " that starts a match facing the opposing alliance wall faces positive X (0°)"
@@ -1018,7 +942,7 @@ msgstr ""
 "(0°), mavi ittifakta ise negatif X'e (180°) bakar; bu nedenle başlangıç "
 "pose'u ve jiroskop sıfırlaması bunu hesaba katmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:314
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:317
 msgid ""
 "The examples below expect ``xSpeed``, ``ySpeed``, and ``zRotation`` to "
 "already be mapped from joystick input to field-relative translation and "
@@ -1046,19 +970,19 @@ msgstr ""
 "pose'unuzdan başlatın (veya bir ofset ekleyin) ya da pose tahmincinizdeki "
 "yönelimi kullanın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:316
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:319
 msgid "Swerve:"
 msgstr "Swerve:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:365
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:368
 msgid "Mecanum:"
 msgstr "Mecanum:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:407
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:410
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:407
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:410
 msgid ""
 "Change to RLIs when https://github.com/wpilibsuite/allwpilib/pull/9501 is "
 "merged"
@@ -1066,11 +990,11 @@ msgstr ""
 "https://github.com/wpilibsuite/allwpilib/pull/9501 birleştirildiğinde "
 "RLI'lara geçilecek"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:410
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:413
 msgid "Alliance-relative origins"
 msgstr "İttifaka göre orijinler"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:412
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:415
 msgid ""
 "Some teams choose to define the origin of the field based on their alliance,"
 " so the positive X axis always points away from their alliance wall. This is"
@@ -1082,7 +1006,7 @@ msgstr ""
 "doğrudur. Bu önerilmez, çünkü özellikle saha yerleşiminin ittifaklar "
 "arasında ayna simetrili olduğu yıllarda işleri karmaşıklaştırır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:414
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:417
 msgid ""
 "Your alliance color can change after initialization. If your robot has seen "
 "a tag and used it for pose estimation, you will need to adjust your origin "
@@ -1092,7 +1016,7 @@ msgstr ""
 " pose tahmini için kullandıysa, orijininizi ayarlamanız ve tahmini "
 "pose'unuzu sıfırlamanız gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:415
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:418
 msgid ""
 "AprilTag layouts, the Glass and Field2d widgets, and other tools use the "
 "field-centered origin described above. Special handling is needed to convert"
@@ -1104,11 +1028,11 @@ msgstr ""
 "kullanmadan veya pose'u bir dashboard'a göndermeden önce pose'unuzu saha "
 "merkezli koordinat sistemine dönüştürmek için özel işlem gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:418
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:421
 msgid "Image sources"
 msgstr "Görsel kaynakları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:420
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:423
 msgid ""
 "REBUILT field image based on the field image from Juniormunk on Chiefdelphi "
 "`<https://www.chiefdelphi.com/t/2026-rebuilt-high-resolution-field-"
@@ -1118,7 +1042,7 @@ msgstr ""
 "`<https://www.chiefdelphi.com/t/2026-rebuilt-high-resolution-field-"
 "image/510611>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:421
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:424
 msgid ""
 "BIOBUZZ field image based on the field images from u/kidsonfilms on Reddit "
 "`<https://www.reddit.com/r/FTC/comments/1weleaj/biobuzz_custom_field_images_meepmeep_compatible/>`__"
@@ -1126,7 +1050,7 @@ msgstr ""
 "Reddit'te u/kidsonfilms'in saha görüntülerine dayalı BIOBUZZ saha görüntüsü "
 "`<https://www.reddit.com/r/FTC/comments/1weleaj/biobuzz_custom_field_images_meepmeep_compatible/>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:422
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:425
 msgid ""
 "Rapid React field image from MikLast on Chiefdelphi "
 "`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
@@ -1134,7 +1058,7 @@ msgstr ""
 "Chiefdelphi'den MikLast'a ait Rapid React saha görüntüsü "
 "`<https://www.chiefdelphi.com/t/2022-top-down-field-renders/399031>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:423
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:426
 msgid ""
 "INTO THE DEEP field image based on the field images from u/kidsonfilms on "
 "Reddit "
@@ -1144,7 +1068,7 @@ msgstr ""
 "görüntüsü "
 "`<https://www.reddit.com/r/FTC/comments/1fbhxka/into_the_deep_meepmeep_custom_field_images/>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:424
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:427
 msgid ""
 "CHARGED UP field image from MikLast on Chiefdelphi "
 "`<https://www.chiefdelphi.com/t/2023-top-down-field-renders/421365>`__"
@@ -1152,7 +1076,7 @@ msgstr ""
 "Chiefdelphi'den MikLast'a ait CHARGED UP saha görüntüsü "
 "`<https://www.chiefdelphi.com/t/2023-top-down-field-renders/421365>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:425
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:428
 msgid ""
 "DECODE field image based on the field images from u/kidsonfilms on Reddit "
 "`<https://www.reddit.com/r/FTC/comments/1nalob0/decode_custom_field_images_meepmeep_compatible/>`__"

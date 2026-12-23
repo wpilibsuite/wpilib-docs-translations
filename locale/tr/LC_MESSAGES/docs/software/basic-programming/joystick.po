@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-12-15 16:09+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,36 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:4
 msgid "Joysticks"
 msgstr "Kumanda kolları"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:6
-msgid ""
-"A joystick can be used with the Driver Station program to control the robot."
-"  Almost any \"controller\" that can be recognized by Windows can be used as"
-" a joystick.  Joysticks are accessed using the ``GenericHID`` class.  This "
-"class has three relevant subclasses for preconfigured joysticks.  You may "
-"also implement your own for other controllers by extending ``GenericHID``.  "
-"The first is ``Joystick`` which is useful for standard flight joysticks.  "
-"The second is ``XboxController`` which works for the Xbox 360, Xbox One, or "
-"Logitech F310 (in XInput mode).  Finally, the ``PS4Controller`` class is "
-"ideal for using that controller.  Each axis of the controller ranges from -1"
-" to 1."
-msgstr ""
-"Oyun konsolları Driver Station - Sürücü İstasyonu programları ile birlikte "
-"robotu kontrol etmek için kullanılabilmektedir. Windows tarafından ttanınan "
-"neredeyse tüm \"kumandalar\" kumanda kolu olarak kullanılabilmektedir. "
-"Kumanda kollarına ``GenericHID`` sınıfı kullanılarak erişilebilmektedir. Bu "
-"sınıf, önceden yapılandırılmış kumandalar ilgili üç alt sınıfa sahiptir. "
-"``GenericHID``'nin etki alanını genişleterek farklı kumandalar için kendi "
-"sınıflarınızı da ekleyebilirsiniz. İlk alt sınıf, standart uçuş kolları için"
-" kullanışlı ``Joystick`` sınıfıdır. İkincisi Xbox 360, Xbox One veya (XInput"
-" modundaki) Logitech F310 kumandaları için çalışan ``XboxController`` "
-"sınıfıdır. Sonuncusuysa DualShock4 kumandaları için ideal ``PS4Controller`` "
-"sınıfıdır. Kumandaların her ekseni -1 ile 1 değerleri arasındadır."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:8
 msgid ""
 "The command based way to use these classes is detailed in "
 ":ref:`docs/software/commandbased/commands-v2/binding-commands-to-"
@@ -66,15 +41,15 @@ msgstr ""
 ":ref:`docs/software/commandbased/commands-v3/triggers:Game Controller "
 "Triggers` (Commands v3 için) bölümlerinde ayrıntılı olarak anlatılmıştır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:11
 msgid "Driver Station Joysticks"
 msgstr "Driver Station Kumanda Kolları"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:13
 msgid "The 2nd tab down on the left hand side is the gamepad tab."
 msgstr "Sol taraftan aşağı doğru 2. sekme gamepad sekmesidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:16
 msgid ""
 "The :ref:`Gamepad Tab <docs/software/firstdriverstation/first-driver-"
 "station-introduction:Gamepad Tab>` of the Driver Station is used to setup "
@@ -91,7 +66,7 @@ msgstr ""
 "ile ad ve eksen ya da düğme numaraları arasındaki eşleşmeyi belirlemek için "
 "kullanılabilecek eksenlerin, düğmelerin ve POV'un bir gösterimini gösterir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:18
 msgid ""
 "On the gamepad tab the indicators light up to show what is currently being "
 "pressed."
@@ -99,7 +74,7 @@ msgstr ""
 "Gamepad sekmesinde göstergeler o anda nelere basıldığını göstermek için "
 "yanar."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:21
 msgid ""
 "The :ref:`Gamepad Tab <docs/software/firstdriverstation/first-driver-"
 "station-introduction:Gamepad Tab>` also assigns a joystick index to each "
@@ -116,7 +91,7 @@ msgstr ""
 "ve Driver Station yazılımını her başlattığınızda doğru olup olmadıklarını "
 "kontrol etmek iyi bir fikirdir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:23
 msgid ""
 "When the Driver Station is in disabled mode, it is routinely looking for "
 "status changes on the joystick devices.  Unplugged devices are removed from "
@@ -139,7 +114,7 @@ msgstr ""
 "alıcı bir süreçtir ve bağlı cihazlardan gelen sinyallerin zamanlı "
 "güncellemeleri önceliklidir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:25
 msgid ""
 "For some joysticks the startup routine will read whatever position the "
 "joysticks are in as the center position, therefore, when the computer is "
@@ -151,7 +126,7 @@ msgstr ""
 "kumandalar bilgisayara bağlanmışken) kumanda kolunun istediğiniz orta "
 "konumda olması gerekmektedir."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:27
 msgid ""
 "When the robot is connected to the Field Management System at competition, "
 "the Driver Station mode is dictated by the :term:`FMS`. This means that you "
@@ -170,16 +145,16 @@ msgstr ""
 "açacağını, bu yüzden tüm cihazların yukarıda bahsi geçen orta konumda olması"
 " gerektiğiniz unutmayınız."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:30
 msgid "``Joystick`` Class"
 msgstr "``Joystick`` Sınıfı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:32
 msgid ""
 "A Logitech flight stick with an explanation of the axis values and buttons."
 msgstr "Eksen değerleri ve tuşları açıklanan bir Logitech uçuş kolu."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:53
 msgid ""
 "The ``Joystick`` class is designed to make using a flight joystick to "
 "operate the robot significantly easier.  Depending on the flight joystick, "
@@ -193,9 +168,10 @@ msgstr ""
 "kanalları belirlemesi gerekebilmektedir. Bu sınıf uçuş kanalının açısı ve "
 "şiddetine erişimi sağlayan özel metodlar sunmaktadır"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:55
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:82
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:134
 msgid ""
 "Due to differences in coordinate systems, teams usually negate the values "
 "when reading joystick axes. See the :ref:`docs/software/basic-"
@@ -207,88 +183,27 @@ msgstr ""
 "için bkz. :ref:`docs/software/basic-programming/coordinate-system:Joystick "
 "and controller coordinate system`."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:82
 msgid "``XboxController`` Class"
 msgstr "``XboxController`` Sınıfı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:84
 msgid "Original Xbox Controller."
 msgstr "Orijinal Xbox Kumandası"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:80
-msgid ""
-"The ``XboxController`` class provides named methods (e.g. ``getXButton``, "
-"``getXButtonPressed``, ``getXButtonReleased``) for each of the buttons, and "
-"the indices can be accessed with ``XboxController.Button.kX.value``.  The "
-"rumble feature of the controller can be controlled by using "
-"``XboxController.setRumble(GenericHID.RumbleType.kRightRumble, value)``.  "
-"Many users do a split stick arcade drive that uses the left stick for just "
-"forwards / backwards and the right stick for left / right turning."
-msgstr ""
-" ``XboxController`` sınıfı, her bir tuş için ( ``getXButton``, "
-"``getXButtonPressed``, ``getXButtonReleased`` gibi) isimli metodlar sunmakta"
-" ve indekslere ``XboxController.Button.kX.value`` ile erişilebilmektedir. "
-"Kumandanın titreşim özelliği "
-"``XboxController.setRumble(GenericHID.RumbleType.kRightRumble, value)`` "
-"kullanılarak ayarlanabilmektedir. Birçok kullanıcı sol kolun adece ileri / "
-"geri, sağ kolunsa sadece sağ / sol dönüşlerin için kullanıldığı \"split "
-"stick arcade drive\"ı tercih etmektedir."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:85
-msgid "``PS4Controller`` Class"
-msgstr "``PS4Controller`` Sınıfı"
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:111
 msgid "PlayStation 4 controller."
 msgstr "PlayStation 4, DualShock 4, kumandası."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:108
-msgid ""
-"The ``PS4Controller`` class provides named methods (e.g. "
-"``getSquareButton``, ``getSquareButtonPressed``, "
-"``getSquareButtonReleased``) for each of the buttons, and the indices can be"
-" accessed with  ``PS4Controller.Button.kSquare.value``.  The rumble feature "
-"of the controller can be controlled by using "
-"``PS4Controller.setRumble(GenericHID.RumbleType.kRightRumble, value)``."
-msgstr ""
-" ``PS4Controller`` sınıfı, her bir tuş için ( ``getSquareButton``, "
-"``getSquareButtonPressed``, ``getSquareButtonReleased`` gibi) isimli "
-"metodlar sunmakta ve indekslere ``PS4Controller.Button.kSquare.value`` ile "
-"erişilebilmektedir. Kumandanın titreşim özelliği "
-"``PS4Controller.setRumble(GenericHID.RumbleType.kRightRumble, value)`` "
-"kullanılarak ayarlanabilmektedir. "
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:137
 msgid "POV"
 msgstr "POV"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:115
-msgid ""
-"The angles used by the code of the POV/D-pad with 0 at the top and "
-"continuing clockwise."
-msgstr ""
-"0 en yukarda ve diğer açıların saat yönünde devam ettiği, POV/D-pad'in kodu "
-"tarafından kullanılan açılar."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:119
-msgid ""
-"On joysticks, the POV is a directional hat that can select one of 8 "
-"different angles or read -1 for unpressed.  The XboxController/PS4Controller"
-" D-pad works the same as a POV.  Be careful when using a POV with exact "
-"angle requirements as it is hard for the user to ensure they select exactly "
-"the angle desired."
-msgstr ""
-"Joystick'lerde POV, 8 farklı açıdan birini seçebilen veya basılmadığında -1 "
-"okuyan yönlü bir şapka düğmesidir (hat). XboxController/PS4Controller'daki "
-"D-pad de POV ile aynı şekilde çalışır. Kullanıcının tam olarak istenen açıyı"
-" seçtiğinden emin olması zor olduğu için, kesin açı gerektiren durumlarda "
-"POV kullanırken dikkatli olun."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:146
 msgid "``GenericHID`` Usage"
 msgstr "``GenericHID`` Kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:148
 msgid ""
 "An axis can be used with ``.getRawAxis(int index)`` (if not using any of the"
 " classes above) that returns the current value.  Zero and one in this "
@@ -300,11 +215,11 @@ msgstr ""
 " sıfır ve bir yukarıda bahsi geçen Driver Station'da bulunan eksenlerden her"
 " birinin bir indeksidir. "
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:181
 msgid "Button Usage"
 msgstr "Tuş Kullanımı"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:183
 msgid ""
 "Usage such as the following is for code not using a command-based framework."
 " For button usage in a command-based framework, see "
@@ -320,7 +235,7 @@ msgstr ""
 ":ref:`docs/software/commandbased/commands-v3/triggers:Game Controller "
 "Triggers` (Commands v3 kütüphanesi için) bölümüne bakın."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:185
 msgid ""
 "Unlike an axis, you will usually want to use the ``pressed`` and "
 "``released`` methods to respond to button input.  These will return true if "
@@ -334,7 +249,7 @@ msgstr ""
 "gerçekleştiğinde bir eylemi bir kez yapmak, ancak düğme basılı tutulduğu "
 "sürece sürekli tekrarlamamak için kullanışlıdır."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/joystick.rst:210
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/joystick.rst:234
 msgid ""
 "A common request is to toggle something on and off with the press of a "
 "button.  Toggles should be used with caution, as they require the user to "

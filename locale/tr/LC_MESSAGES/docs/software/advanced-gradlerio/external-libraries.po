@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-03-16 04:19+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:2
 msgid "Using External Libraries with Robot Code"
 msgstr "Robot Koduyla Harici Kitaplıklar Kullanma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:4
 msgid ""
 "Using external libraries may have unintended behavior with your robot code! "
 "It is not recommended unless you are aware of what you are doing!"
@@ -34,7 +34,7 @@ msgstr ""
 "Harici kitaplıkları kullanmak, robot kodunuzla istenmeyen davranışlara neden"
 " olabilir! Ne yaptığınızın farkında değilseniz tavsiye edilmez!"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:6
 msgid ""
 "Often a team might want to add external Java or C++ libraries for usage with"
 " their robot code. This article highlights adding Java libraries to your "
@@ -45,11 +45,11 @@ msgstr ""
 "kitaplıkları eklemeyi veya C++ ekiplerinin sahip olduğu seçenekleri "
 "vurgulamaktadır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:9
 msgid "Java"
 msgstr "Java"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:11
 msgid ""
 "Any external dependencies that rely on native libraries (JNI) are likely not"
 " going to work."
@@ -57,7 +57,7 @@ msgstr ""
 "Yerel kitaplıklara (JNI) dayanan herhangi bir dış bağımlılık muhtemelen "
 "çalışmayacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:13
 msgid ""
 "Java is quite simple to add external dependencies. You simply add the "
 "required ``repositories`` and ``dependencies``."
@@ -65,7 +65,7 @@ msgstr ""
 "Java'da harici bağımlılık eklemek oldukça basittir. Gerekli ``repositories``"
 " ve ``dependencies`` girdilerini eklemeniz yeterlidir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:15
 msgid ""
 "Robot projects by default do not have a ``repositories {}`` block in the "
 "``build.gradle`` file. You will have to add this yourself. Above the "
@@ -76,7 +76,7 @@ msgstr ""
 "kalacaksınız. ``dependencies {}`` bloğunun üstüne lütfen aşağıdakileri "
 "ekleyin:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:24
 msgid ""
 "``mavenCentral()`` can be replaced with whatever repository the library you "
 "want to import is using. Now you have to add the dependency on the library "
@@ -90,7 +90,7 @@ msgstr ""
 "yapılır. Aşağıdaki örnek, Gradle projenize Apache Commons eklemeyi "
 "göstermektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:33
 msgid ""
 "Now you run a build and ensure the dependencies are downloaded. Intellisense"
 " may not work properly until a build is run!"
@@ -98,23 +98,15 @@ msgstr ""
 "Şimdi bir derleme çalıştırın ve bağımlılıkların indirildiğinden emin olun. "
 "Bir derleme çalıştırılana kadar Intellisense düzgün çalışmayabilir!"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:36
 msgid "C++"
 msgstr "C ++"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:38
-msgid ""
-"Adding C++ dependencies to your robot project is non-trivial due to needing "
-"to compile for the roboRIO. You have a couple of options."
-msgstr ""
-"Robot projenize C++ bağımlılıkları eklemek, roboRIO için derlemeye ihtiyaç "
-"duyması nedeniyle önemsiz değildir. Birkaç seçeneğin var."
-
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:40
 msgid "Copy the source code of the wanted library into your robot project."
 msgstr "İstediğiniz kitaplığın kaynak kodunu robot projenize kopyalayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:41
 msgid ""
 "Use the `vendordep template <https://github.com/wpilibsuite/vendor-"
 "template>`__ as an example and create a vendordep."
@@ -122,11 +114,11 @@ msgstr ""
 "Örnek olarak `vendordep şablonunu <https://github.com/wpilibsuite/vendor-"
 "template>`__ kullanın ve bir vendordep oluşturun."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:44
 msgid "Copying Source Code"
 msgstr "Kaynak Kodu Kopyalama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:46
 msgid ""
 "Simply copy the necessary source and/or headers into your robot project. You"
 " can then configure any necessary platform args like below:"
@@ -135,11 +127,11 @@ msgstr ""
 "Daha sonra aşağıdaki gibi gerekli platform argümanlarını "
 "yapılandırabilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:55
 msgid "Creating a Vendordep"
 msgstr "Bir Satıcı Departmanı Oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/external-libraries.rst:57
 msgid ""
 "Please follow the instructions in the `vendordep repository "
 "<https://github.com/wpilibsuite/vendor-template>`__."

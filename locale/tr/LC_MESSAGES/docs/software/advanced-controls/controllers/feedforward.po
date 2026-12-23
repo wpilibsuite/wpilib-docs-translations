@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -194,8 +194,8 @@ msgstr ""
 ":ref:`docs/software/basic-programming/cpp-units:The C++ Units Library`."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:30
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:95
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:164
 msgid ""
 "The Java feedforward components will calculate outputs in units determined "
 "by the units of the user-provided feedforward gains.  Users *must* take care"
@@ -207,8 +207,8 @@ msgstr ""
 "özen göstermelidir*."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:32
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:97
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:166
 msgid ""
 "The API documentation for Python feedforward components indicate which unit "
 "is being used as ``wpimath.units.NAME``. Users *must* take care to use "
@@ -238,8 +238,8 @@ msgstr ""
 "kullanın:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:38
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:103
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:169
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:172
 msgid ""
 "The ``kA`` gain can be omitted, and if it is, will default to a value of "
 "zero.  For many mechanisms, especially those with little inertia, it is not "
@@ -249,32 +249,11 @@ msgstr ""
 "değerine ayarlanır. Bu pek çok mekanizma için, özellikle az eylemsizliği "
 "olanlar için gerekli değildir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:63
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:194
-msgid ""
-"To calculate the feedforward, simply call the ``calculate()`` method with "
-"the desired motor velocity and acceleration:"
-msgstr ""
-"Feedforward hesaplamak için, istenen motor hızı ve ivmesiyle ``calculate()``"
-"  yöntemini çağırmanız yeterlidir:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:65
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:128
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:196
-msgid ""
-"The acceleration argument may be omitted from the ``calculate()`` call, and "
-"if it is, will default to a value of zero.  This should be done whenever "
-"there is not a clearly-defined acceleration setpoint."
-msgstr ""
-"İvme argümanı ``calculate()`` çağrısından çıkarılabilir ve eğer öyleyse, "
-"varsayılan olarak sıfır değerine ayarlanır. Bu, açıkça tanımlanmış bir "
-"ivmelenme ayar noktası olmadığında yapılmalıdır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:94
 msgid "ArmFeedforward"
 msgstr "ArmFeedforward"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:96
 msgid ""
 "In C++, the ``ArmFeedforward`` class assumes distances are angular, not "
 "linear.  The passed-in gains *must* have units consistent with the angular "
@@ -292,7 +271,7 @@ msgstr ""
 "daha fazla bilgi için bkz. :ref:`docs/software/basic-programming/cpp-"
 "units:The C++ Units Library`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:102
 msgid ""
 "The ``ArmFeedforward`` class calculates feedforwards for arms that are "
 "controlled directly by a permanent-magnet DC motor, with external loading of"
@@ -304,7 +283,7 @@ msgstr ""
 "harici yüklemesi ile ileri beslemeyi hesaplar. Bu, FRC'deki çoğu kol için "
 "doğru bir modelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:104
 msgid ""
 "To create an ``ArmFeedforward``, simply construct it with the required "
 "gains:"
@@ -312,19 +291,11 @@ msgstr ""
 "Bir ``ArmFeedforward`` oluşturmak için, onu gerekli kazançlarla ayarlamanız "
 "yeterlidir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:126
-msgid ""
-"To calculate the feedforward, simply call the ``calculate()`` method with "
-"the desired arm position, velocity, and acceleration:"
-msgstr ""
-"Feedforward hesaplamak için, istenen kol konumu, hızı ve ivmeyle "
-"``calculate()``  yöntemini çağırmanız yeterlidir:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:160
 msgid "ElevatorFeedforward"
 msgstr "ElevatorFeedforward"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:162
 msgid ""
 "In C++, the passed-in gains *must* have units consistent with the distance "
 "units, or a compile-time error will be thrown.  ``kS`` and ``kG`` should "
@@ -340,7 +311,7 @@ msgstr ""
 "daha fazla bilgi için bkz. :ref:`docs/software/basic-programming/cpp-"
 "units:The C++ Units Library`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:165
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:168
 msgid ""
 "The ``ElevatorFeedforward`` class calculates feedforwards for elevators that"
 " consist of permanent-magnet DC motors loaded by friction, inertia, and the "
@@ -350,7 +321,7 @@ msgstr ""
 "yüklenen sabit mıknatıslı DC motorlardan oluşan asansörler için feedforward "
 "hesaplar. Bu, FRC'deki çoğu asansörün uygun bir modelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:167
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:170
 msgid ""
 "To create an ``ElevatorFeedforward``, simply construct it with the required "
 "gains:"
@@ -358,11 +329,11 @@ msgstr ""
 "Bir ``ElevatorFeedforward`` oluşturmak için onu gerekli kazançlarla "
 "oluşturmanız yeterlidir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:225
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:228
 msgid "Using Feedforward to Control Mechanisms"
 msgstr "Kontrol Mekanizmaları için Feedforward Kullanma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:227
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:230
 msgid ""
 "Since feedforward voltages are physically meaningful, it is best to use the "
 "``setVoltage()`` (`Java "
@@ -382,7 +353,7 @@ msgstr ""
 " :external:py:meth:`Python <wpilib.MotorController.set_voltage>`) yöntemini "
 "kullanmak en iyisidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/feedforward.rst:232
 msgid ""
 "Feedforward control can be used entirely on its own, without a feedback "
 "controller.  This is known as \"open-loop\" control, and for many mechanisms"

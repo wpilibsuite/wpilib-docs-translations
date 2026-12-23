@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:4
 msgid "Hardware APIs"
 msgstr "Donanım API'ları"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:6
 msgid ""
 "This section discusses control of motors and pneumatics using motor "
 "controllers and solenoids, and their interface with Java and C++ WPILib."
@@ -35,11 +35,11 @@ msgstr ""
 "pnömatiklerin kontrolünü ve bunların Java ve C++ WPILib ile arayüzünü ele "
 "alır."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:17
 msgid "Motor Controllers"
 msgstr "Motor Sürücüleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:19
 msgid ""
 "A motor controller is responsible for making motors move on your robot. For "
 "brushed DC motors such as the :term:`CIM` or 775, the motor controller "
@@ -53,11 +53,11 @@ msgstr ""
 "fırçasız motor sürücülerinde ise sürücü motorun her \"fazına\" iletilen gücü"
 " düzenler."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:21
 msgid "Another name for a motor controller is a speed controller."
 msgstr "Bir motor sürücüsünün diğer bir adı da hız kontrolörüdür."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:23
 msgid ""
 "One can make a quick, non-competition-legal motor controller by removing the"
 " motor from a cordless BRUSHED drill and attaching PowerPoles or equivalents"
@@ -70,7 +70,7 @@ msgstr ""
 " vermeyeceğinden emin olunuz, ancak 775'in 24 volta kadar sorun "
 "çıkarmayacağını unutmayınız."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:25
 msgid ""
 "Connecting a BRUSHLESS motor controller straight to power, such as to a "
 "conventional brushed motor controller, will destroy the motor!"
@@ -78,35 +78,27 @@ msgstr ""
 "Geleneksel fırçalı bir motor sürücüsü gibi FIRÇASIZ bir motor sürücüsünü "
 "doğrudan güç kaynağına bağlamak, motoru mahvedecektir!"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:28
 msgid "FRC Legal Motor Controllers"
 msgstr "FRC'de Kullanıma Uygun Motor Sürücüleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:30
-msgid ""
-"Motor controllers come in lots of shapes, sizes, and feature sets. This is "
-"the full list of FRC\\ |reg| Legal motor controllers as of 2026:"
-msgstr ""
-"Motor sürücüleri birçok şekil, boyut ve özellik kümesinde gelir. 2026 "
-"itibarıyla FRC\\ |reg| için Yasal motor sürücülerinin tam listesi şöyledir:"
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:32
 msgid "Koors40 Motor Controller (P/N am-5600)"
 msgstr "Koors40 Motor Sürücülü (P/N am-5600)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:34
 msgid "Spark Flex Motor Controller (P/N REV-11-2159, am-5276)"
 msgstr "Spark Flex Motor Sürücüsü (P/N REV-11-2159, am-5276)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:35
 msgid "Spark Motor Controller (P/N: REV-11-1200, am-4260)"
 msgstr "Spark Motor Sürücüsü (P/N: REV-11-1200, am-4260)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:36
 msgid "Spark MAX Motor Controller (P/N: REV-11-2158, am-4261)"
 msgstr "Spark MAX Motor Sürücüsü (P/N: REV-11-2158, am-4261)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:38
 msgid ""
 "Talon FX Motor Controller (P/N 217-6515, 19-708850, am-6515, am-6515_Short, "
 "WCP-0940) for controlling integral Falcon 500, Kraken X60, or Kraken X44 "
@@ -116,23 +108,19 @@ msgstr ""
 " Talon FX Motor Sürücüsü (P/N 217-6515, 19-708850, am-6515, am-6515_Short, "
 "WCP-0940)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:39
 msgid "Talon FXS Motor Controller (P/N 24-708883, WCP-1692)"
 msgstr "Talon FXS Motor Sürücüsü (P/N 24-708883, WCP-1692)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:38
-msgid "Talon Motor Controller (P/N: CTRE_Talon, CTRE_Talon_SR, and am-2195)"
-msgstr "Talon Motor Sürücüsü (P/N: CTRE_Talon, CTRE_Talon_SR, and am-2195)"
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:40
 msgid "Talon SRX Motor Controller (P/N: 217-8080, am-2854, 14-838288)"
 msgstr "Talon SRX Motor Sürücüsü (P/N: 217-8080, am-2854, 14-838288)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:41
 msgid "Thrifty Nova (P/N TTB-0100)"
 msgstr "Thrifty Nova (P/N TTB-0100)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:42
 msgid ""
 "Venom Motor with Controller (P/N BDC-10001) for controlling integral motor "
 "only​"
@@ -140,19 +128,15 @@ msgstr ""
 "Sadece gömülü motorunu kontrol eden Kontrolörlü Venom Motoru (P / N "
 "BDC-10001)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:42
-msgid "Victor SP Motor Controller (P/N: 217-9090, am-2855, 14-868380)"
-msgstr "Victor SP Motor Sürücüsü (P/N: 217-9090, am-2855, 14-868380)"
-
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:43
 msgid "Victor SPX Motor Controller (P/N: 217-9191, 17-868388, am-3748)"
 msgstr "Victor SPX Motor Sürücüsü (P/N: 217-9191, 17-868388, am-3748)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:47
 msgid "Pneumatics"
 msgstr "Pnömatikler"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:49
 msgid ""
 "Pneumatics are a quick and easy way to make something that's in one state or"
 " another using compressed air. For information on operating pneumatics, see "
@@ -162,14 +146,14 @@ msgstr ""
 "yapan bir bileşen yapmanın çabuk ve kolay bir yoludur. Pnömatiklerin "
 "yönetimine dair daha fazla bilgi için bkz. :doc:`pneumatics/index`."
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:52
 msgid "FRC Legal Pneumatics controllers"
 msgstr "FRC'de Kullanıma Uygun Pnömatik kontrolörleri"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:54
 msgid "Pneumatics Control Module (P/N: am-2858, 217-4243)"
 msgstr "Pneumatics Kontrol Modülü (P/N: am-2858, 217-4243)"
 
-#: ../../wpilib-docs/source/docs/software/hardware-apis/index.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/index.rst:55
 msgid "Pneumatic Hub (P/N REV-11-1852)"
 msgstr "Pnömatik Hub (P/N REV-11-1852)"

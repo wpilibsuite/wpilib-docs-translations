@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,15 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:4
 msgid "Introduction to System Identification"
 msgstr "Sistem Tanılamaya Giriş"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:7
 msgid "What is \"System Identification?\""
 msgstr "“Sistem Tanılama” Nedir?"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:9
 msgid ""
 "In Control Theory, :term:`system identification` is the process of "
 "determining a mathematical model for the behavior of a system through "
@@ -40,7 +40,7 @@ msgstr ""
 "sistemin girişlerinin ve çıkışlarının istatistiksel analizi yoluyla "
 "davranışı için matematiksel bir model belirleme sürecidir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:11
 msgid ""
 "This model is a rule describing how input voltage affects the way our "
 "measurements (typically encoder data) evolve in time.  A \"system "
@@ -70,11 +70,11 @@ msgstr ""
 "<docs/software/advanced-controls/controllers/pidcontroller:PID Control in "
 "WPILib>` için en uygun kazançları tahmin etmek için \"yeterince iyidir\"."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:14
 msgid "Assumed Behavioral Model"
 msgstr "Varsayılan Davranış Modeli"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:16
 msgid ""
 "If you haven't yet, read the full explanation of the feedforward equations "
 "used by the WPILib toolsuite in :ref:`docs/software/advanced-"
@@ -86,7 +86,7 @@ msgstr ""
 "controls/introduction/introduction-to-feedforward:The Permanent-Magnet DC "
 "Motor Feedforward Equation` bölümünde okuyun."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:18
 msgid ""
 "The process of System Identification is to determine concrete values for the"
 " coefficients in the model that best-reflect the behavior of *your "
@@ -95,7 +95,7 @@ msgstr ""
 "Sistem Tanılama süreci, modeldeki katsayılar için *sizin özel* gerçek dünya "
 "sisteminizin davranışını en iyi yansıtan somut değerleri belirlemektir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:20
 msgid ""
 "To determine numeric values for each coefficient in our model, a curve-"
 "fitting technique (such as :term:`least-squares regression`) is applied to "
@@ -108,7 +108,7 @@ msgstr ""
 "deneylerin dikkatli seçimi eğri uydurmanın doğruluğunu artırmaya yardımcı "
 "olur."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:22
 msgid ""
 "Once these coefficients have been determined, we can then take a given "
 "desired velocity and acceleration for the motor and calculate the voltage "
@@ -124,7 +124,7 @@ msgstr ""
 "getirmek için de; çünkü joystick girişleriniz gerçek mekanizma hareketiyle "
 "daha yakından eşleşir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:24
 msgid ""
 "Some of the tools in this toolsuite introduce additional terms into the "
 "above equation to account for known differences from the simple case "
@@ -134,35 +134,15 @@ msgstr ""
 "bilinen farklılıkları hesaba katmak için yukarıdaki denkleme ek terimler "
 "sunar - her bir aracın ayrıntıları aşağıda bulunabilir:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:27
 msgid "The WPILib System Identification Tool (SysId)"
 msgstr "WPILib Sistem Tanılama Aracı (SysId)"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:29
-msgid ""
-"The WPILib system identification tool consists of the SysId application that"
-" runs on the user's PC and a routine that lives in the code running on the "
-"user's robot. The routine will generate control signals which user-defined "
-"callbacks will send to the motors being characterized, while the robot "
-"records data into a log file. After the routine completes, the user will "
-"retrieve this file from the roboRIO and load it into SysId. SysId then "
-"processes the data and determines model parameters for the user's robot "
-"mechanism, as well as producing diagnostic plots."
-msgstr ""
-"WPILib sistem tanılama aracı, kullanıcının bilgisayarında çalışan SysId "
-"uygulamasından ve kullanıcının robotunda çalışan kodun içinde yer alan bir "
-"rutinden oluşur. Rutin, kullanıcı tanımlı geri çağırmaların karakterize "
-"edilen motorlara göndereceği kontrol sinyallerini üretirken robot verileri "
-"bir kayıt dosyasına yazar. Rutin tamamlandıktan sonra kullanıcı bu dosyayı "
-"roboRIO'dan alır ve SysId'ye yükler. SysId ardından verileri işler, "
-"kullanıcının robot mekanizması için model parametrelerini belirler ve "
-"tanılama grafikleri üretir."
-
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:32
 msgid "Included Tools"
 msgstr "Dahil Edilen Araçlar"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:34
 msgid ""
 "With a bit of ingenuity, these tools can be used to accurately characterize "
 "a surprisingly large variety of robot mechanisms.  Even if your mechanism "
@@ -175,23 +155,23 @@ msgstr ""
 "sistem denklemlerini anlamak çoğu zaman dahil edilen rutinlerden birinin işe"
 " yarayacağını ortaya koyar."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:36
 msgid "The System Identification toolsuite currently supports:"
 msgstr "Sistem Tanılama araç takımı şu anda şunları destekler:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:38
 msgid "Simple Motor Setups"
 msgstr "Basit Motor Kurulumları"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:39
 msgid "Elevators"
 msgstr "Asansörler"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:40
 msgid "Arms"
 msgstr "Kollar"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:42
 msgid ""
 "Several of these options use nearly identical robot-side code, and differ "
 "only in the analysis used by SysId to interpret the data."
@@ -199,11 +179,11 @@ msgstr ""
 "Bu seçeneklerin birçoğu neredeyse aynı robot tarafı kodu kullanır ve "
 "yalnızca SysId'nin verileri yorumlamak için kullandığı analizde farklılaşır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:45
 msgid "Simple Motor Identification"
 msgstr "Basit Motor Tanılama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:47
 msgid ""
 "The simple motor identification tool determines the best-fit parameters for "
 "the equation:"
@@ -211,13 +191,13 @@ msgstr ""
 "Basit motor tanılama aracı şu denklem için en iyi uyan parametreleri "
 "belirler:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:49
 msgid ""
 "V = K_s \\cdot sgn(\\dot{d}) + K_v \\cdot \\dot{d} + K_a \\cdot \\ddot{d}\n"
 "\n"
 msgstr "V = K_s \\cdot sgn(\\dot{d}) + K_v \\cdot \\dot{d} + K_a \\cdot \\ddot{d}  "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:51
 msgid ""
 "where :math:`V` is the applied voltage, :math:`d` is the displacement "
 "(position) of the drive, :math:`\\dot{d}` is its velocity, and "
@@ -232,24 +212,24 @@ msgstr ""
 "mıknatıslı bir DC motorun modelidir ve volanlar, taretler ve yatay doğrusal "
 "kızaklar için doğru bir modeldir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:54
 msgid "Elevator Identification"
 msgstr "Asansör Tanılama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:56
 msgid ""
 "The elevator identification tool determines the best-fit parameters for the "
 "equation:"
 msgstr ""
 "Asansör tanılama aracı, şu denklem için en iyi uyan parametreleri belirler:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:58
 msgid ""
 "V = K_g + K_s \\cdot sgn(\\dot{d}) + K_v \\cdot \\dot{d} + K_a \\cdot \\ddot{d}\n"
 "\n"
 msgstr "V = K_g + K_s \\cdot sgn(\\dot{d}) + K_v \\cdot \\dot{d} + K_a \\cdot \\ddot{d}  "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:60
 msgid ""
 "where :math:`V` is the applied voltage, :math:`d` is the displacement "
 "(position) of the elevator, :math:`\\dot{d}` is its velocity, and "
@@ -261,18 +241,18 @@ msgstr ""
 "(:math:`K_g`), yerçekiminin etkisini doğru şekilde hesaba katmak için "
 "eklenmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:63
 msgid "Arm Identification"
 msgstr "Kol Tanılama"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:65
 msgid ""
 "The arm identification tool determines the best-fit parameters for the "
 "equation:"
 msgstr ""
 "Kol tanılama aracı, şu denklem için en iyi uyan parametreleri belirler:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:67
 msgid ""
 "V = K_g \\cdot cos(\\theta) + K_s \\cdot sgn(\\dot{\\theta}) + K_v \\cdot \\dot{\\theta} + K_a \\cdot \\ddot{\\theta}\n"
 "\n"
@@ -280,7 +260,7 @@ msgstr ""
 "V = K_g \\cdot cos(\\theta) + K_s \\cdot sgn(\\dot{\\theta}) + K_v \\cdot "
 "\\dot{\\theta} + K_a \\cdot \\ddot{\\theta}  "
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:69
 msgid ""
 "where :math:`V` is the applied voltage, :math:`\\theta` is the angular "
 "displacement (position) of the arm, :math:`\\dot{\\theta}` is its angular "
@@ -293,15 +273,15 @@ msgstr ""
 ":math:`\\ddot{\\theta}` açısal ivmesidir. Kosinüs terimi (:math:`K_g`), "
 "yerçekiminin etkisini doğru şekilde hesaba katmak için eklenmiştir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:72
 msgid "Installing SysId"
 msgstr "SysId'yi Yükleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:74
 msgid "SysId is included with the WPILib Installer."
 msgstr "SysId, WPILib Yükleyicisi ile birlikte gelir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:76
 msgid ""
 "The old Python characterization tool from previous years is no longer "
 "supported."
@@ -309,11 +289,11 @@ msgstr ""
 "Önceki yıllardaki eski Python karakterizasyon aracı artık "
 "desteklenmemektedir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:79
 msgid "Launching the SysId Tool"
 msgstr "SysId Aracını Başlatma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:81
 msgid ""
 "The system identification tool can be opened from the ``Start Tool`` option "
 "in VS Code or by using the shortcut inside the WPILib Tools desktop folder "

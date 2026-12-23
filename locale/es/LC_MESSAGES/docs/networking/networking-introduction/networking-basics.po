@@ -4,20 +4,20 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
+# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2020
 # Emiliano Vargas <joseemilianohernandezvargas04@gmail.com>, 2021
 # Óscar Ariel Gutiérrez, 2022
 # Diana Ramos <dianaracasas@gmail.com>, 2024
 # Isabella Rodriguez, 2025
-# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
+"Last-Translator: Isabella Rodriguez, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,15 +25,15 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:4
 msgid "Networking Basics"
 msgstr "Conceptos Básicos de Redes"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:7
 msgid "What is an IP Address?"
 msgstr "¿Qué es una Dirección IP?"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:9
 msgid ""
 "An IP address is a unique string of numbers, separated by periods that "
 "identifies each device on a network. Each IP address is divided up into 4 "
@@ -43,7 +43,7 @@ msgstr ""
 "identifican cada dispositivo en la red. Cada dirección IP está dividida en 4"
 " secciones (octetos) desde 0-255."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:14
 msgid ""
 "As shown above, this means that each IP address is a 32-bit address meaning "
 "there are 2\\ :sup:`32` addresses, or nearly 4,300,000,000 addresses "
@@ -55,7 +55,7 @@ msgstr ""
 " cerca de 4,300,000,000 direcciones posibles. Como sea, la mayoría de éstas "
 "son usadas públicamente para cosas como servidores web."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:16
 msgid ""
 "This brings up our **first key point** of IP Addressing: Each device on the "
 "network must have a unique IP address. No two devices can have the same IP "
@@ -66,11 +66,11 @@ msgstr ""
 "dispositivos no pueden tener la misma dirección IP, de otra  manera pueden "
 "ocurrir colisiones."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:21
 msgid "Public vs Private IP Addresses"
 msgstr "Direcciones Públicas vs Privadas"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:23
 msgid ""
 "To be efficient with using IP Addresses, the idea of \"Reserved IP Ranges\" "
 "was implemented. In short, this means that there are ranges of IP Addresses "
@@ -82,95 +82,95 @@ msgstr ""
 " de direcciones IP que no serán asignados a servidores web, y serán "
 "solamente usados por redes locales, como las de su casa."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
 msgid "Class"
 msgstr "Clase"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
 msgid "Bits"
 msgstr "Bits"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
 msgid "Start Address"
 msgstr "Inicio de Dirección"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
 msgid "End Address"
 msgstr "Fin de Dirección"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:28
 msgid "Number of Addresses"
 msgstr "Cantidad de Direcciones"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
 msgid "A"
 msgstr "A"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
 msgid "24"
 msgstr "24"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
 msgid "10.0.0.0"
 msgstr "10.0.0.0"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
 msgid "10.255.255.255"
 msgstr "10.255.255.255"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:30
 msgid "16,777,216"
 msgstr "16,777,216"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
 msgid "B"
 msgstr "B"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
 msgid "20"
 msgstr "20"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
 msgid "172.16.0.0"
 msgstr "172.16.0.0"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
 msgid "172.31.255.255"
 msgstr "172.31.255.255"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:32
 msgid "1,048,576"
 msgstr "1,048,576"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
 msgid "C"
 msgstr "C"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
 msgid "16"
 msgstr "16"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
 msgid "192.168.0.0"
 msgstr "192.168.0.0"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
 msgid "192.168.255.255"
 msgstr "192.168.255.255"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:34
 msgid "65,536"
 msgstr "65,536"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:47
 msgid "How are these addresses assigned?"
 msgstr "¿Cómo se asignan éstas direcciones?"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:52
 msgid "Dynamically"
 msgstr "Dinámicamente"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:54
 msgid ""
 "Dynamically assigning IP addresses means that we are letting a device on the"
 " network manage the IP address assignments. This is done through the Dynamic"
@@ -193,11 +193,11 @@ msgstr ""
 "que se comunique el dispositivo. Esto puede significar que hay veces que no "
 "sabemos la IP exacta de cada dispositivo."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:57
 msgid "What is a DHCP server?"
 msgstr "¿Qué es un servidor DHCP?"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:61
 msgid ""
 "This means that if you ever run into a situation where you need to have a "
 "DHCP server assigning IP addresses to your network devices, it’s as simple "
@@ -207,11 +207,11 @@ msgstr ""
 "un servidor DHCP asignando direcciones IP a sus dispositivos de red, es "
 "simple como encontrar el enrutador doméstico más cercano, y conectarlo."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:64
 msgid "Statically"
 msgstr "Estáticamente"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:66
 msgid ""
 "Statically assigning IP addresses means that we are manually telling each "
 "device on the network which IP address we want it to have. This "
@@ -237,26 +237,26 @@ msgstr ""
 "que estamos estableciendo otro ajuste de red (como mascara de subconjunto y "
 "puerta de enlace predeterminada) correctamente en cada dispositivo."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:69
 msgid "What is link-local?"
 msgstr "¿Qué es un enlace local?"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:76
 msgid "IP Addressing for FRC"
 msgstr "Direccionando IP para FRC"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:78
 msgid ""
 "See the :doc:`IP Networking Article <ip-configurations>` for more "
 "information."
 msgstr ""
 "Vea :doc:`IP Networking Article <ip-configurations>` para más información"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:81
 msgid "Mixing Dynamic and Static Configurations"
 msgstr "Combinando Configuraciones Dinámicas y Estáticas"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:83
 msgid ""
 "While on the field, the team should not notice any issues with having "
 "devices set statically in the ``10.TE.AM.xx`` range, and having the field "
@@ -268,11 +268,11 @@ msgstr ""
 "cancha tener que asignar direcciones IP mientras que no existan conflictos "
 "de direcciones IP referentes a la sección de arriba."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:98
 msgid "mDNS"
 msgstr "mDNS"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:100
 msgid ""
 "mDNS, or multicast Domain Name System is a protocol that allows us to "
 "benefit from the features of DNS, without having a DNS server on the "
@@ -284,11 +284,11 @@ msgstr ""
 "servidor DNS en la red. Para hacer esto más claro, vamos a dar un paso para "
 "atrás y hablar que es un DNS."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:103
 msgid "What is DNS?"
 msgstr "¿Qué es un DNS?"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:111
 msgid ""
 "Example 2: On your home network, you have a server named ``MYCOMPUTER`` that"
 " you want to connect to from your laptop. Your network uses DHCP so you "
@@ -308,11 +308,11 @@ msgstr ""
 " vez de una dirección IP específica, el registro del DNS fue actualizado y "
 "esta disponible aún para conectar."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:116
 msgid "DNS for FRC"
 msgstr "DNS para FRC"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:125
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:123
 msgid ""
 "If a device used for FRC does not support mDNS, then it will be assigned an "
 "IP Address in the 10.TE.AM.20 - 10.TE.AM.255 range, but we won’t know the "
@@ -325,15 +325,15 @@ msgstr ""
 "amigable como antes. En este caso, el dispositivo tendrá que tener ins "
 "dirección IP estática."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:126
 msgid "mDNS - Principles"
 msgstr "mDNS - Principios"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:133
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:131
 msgid "mDNS - Providers"
 msgstr "mDNS - Proveedores"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:133
 msgid ""
 "To use mDNS, an mDNS implementation is required to be installed on your PC. "
 "Here are some common mDNS implementations for each major platform:"
@@ -342,27 +342,27 @@ msgstr ""
 " su PC. Aquí hay algunas implementaciones comunes de mDNS para cada "
 "plataforma:"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:135
 msgid "Windows:"
 msgstr "Windows:"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:139
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:137
 msgid "**Apple Bonjour:** Installed with iTunes"
 msgstr "**Apple Bonjour:** Instalado con iTunes"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:142
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:140
 msgid "OSX:"
 msgstr "OSX:"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:144
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:142
 msgid "**Apple Bonjour:** Installed by default"
 msgstr "**Apple Bonjour:** Instalado por defecto"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:146
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:144
 msgid "Linux:"
 msgstr "Linux:"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:146
 msgid ""
 "**nss-mDNS/Avahi/Zeroconf:** Installed and enabled by default on some Linux "
 "variants (such as Ubuntu or Mint). May need to be installed or enabled on "
@@ -372,11 +372,11 @@ msgstr ""
 "variaciones de Linux (como Ubuntu o Mint). Puede necesitar que se instale o "
 "habilitada en otras (como Arch)"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:151
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:149
 msgid "mDNS - Firewalls"
 msgstr "mDNS - Firewalls"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:153
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:151
 msgid ""
 "Depending on your PC configuration, no changes may be required, this section"
 " is provided to assist with troubleshooting."
@@ -384,43 +384,43 @@ msgstr ""
 "Dependiendo en la configuración de la PC, no se requieren cambios, esta "
 "sección está para ayudar con la solución de problemas."
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:155
 msgid "``10.0.0.0 - 10.255.255.255``"
 msgstr "``10.0.0.0 - 10.255.255.255``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:156
 msgid "``172.16.0.0 - 172.31.255.255``"
 msgstr "``172.16.0.0 - 172.31.255.255``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:157
 msgid "``192.168.0.0 - 192.168.255.255``"
 msgstr "``192.168.0.0 - 192.168.255.255``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:158
 msgid "``169.254.0.0 - 169.254.255.255``"
 msgstr "``169.254.0.0 - 169.254.255.255``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:159
 msgid "``224.0.0.251``"
 msgstr "``224.0.0.251``"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:162
 msgid "mDNS - Browser support"
 msgstr "mDNS - Ayuda de Navegador"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:169
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:167
 msgid "USB"
 msgstr "USB"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:172
 msgid "Ethernet/Wireless"
 msgstr "Ethernet/Inalámbrica"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:177
 msgid "Summary"
 msgstr "Resumen"
 
-#: ../../wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:185
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/networking-basics.rst:183
 msgid ""
 "If all devices are set to use DHCP or Static IP assignments (with correct "
 "static settings), the communication should work in both the pit and on the "

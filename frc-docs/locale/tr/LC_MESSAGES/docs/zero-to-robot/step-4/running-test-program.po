@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Doruk Akdoğan, 2023
-# Deniz Şentürk, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2023-04-28 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -50,24 +49,6 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:14
 msgid "Tethered Operation"
 msgstr "Kablolu Çalışma (Tethered)"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:16
-msgid ""
-"Running your test program while tethered to the Driver Station via ethernet "
-"or USB cable will confirm the program was successfully deployed and that the"
-" driver station and roboRIO are properly configured."
-msgstr ""
-"Test programınızı Driver Station'a Ethernet veya USB kablosuyla bağlıyken "
-"çalıştırmak, programın başarıyla yüklendiğini ve sürücü istasyonu ile "
-"roboRIO'nun doğru yapılandırıldığını doğrular."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:18
-msgid ""
-"The roboRIO should be powered on and connected to the PC over Ethernet or "
-"USB."
-msgstr ""
-"roboRIO'nun gücü açık olmalı ve bilgisayara Ethernet veya USB üzerinden "
-"bağlı olmalıdır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:21
 msgid "Starting the FIRST Driver Station"
@@ -109,89 +90,41 @@ msgstr ""
 "numaranızı girin. Ayarın etkili olması için Enter tuşuna basın veya kutunun "
 "dışını tıklayın."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:36
-msgid ""
-"PCs will typically have the correct network settings for the DS to connect "
-"to the robot already, but if not, make sure your Network adapter is set to "
-"`DHCP <https://docs.wpilib.org/en/stable/docs/software/frc-"
-"glossary.html#term-DHCP>`__."
-msgstr ""
-"Bilgisayarlarda genellikle DS'nin robota bağlanması için gereken ağ ayarları"
-" zaten doğrudur; değilse ağ adaptörünüzün `DHCP "
-"<https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-"
-"DHCP>`__ olarak ayarlandığından emin olun."
-
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:40
 msgid "Confirm Connectivity"
 msgstr "Bağlantıyı Onaylayın"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:42
-msgid "Todo"
-msgstr "Yapılacaklar"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:42
-msgid "Update screenshots to show the new Driver Station UI"
-msgstr ""
-"Ekran görüntülerini yeni Driver Station arayüzünü gösterecek şekilde "
-"güncelle"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:46
-msgid "Tethered"
-msgstr "Kablolu"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:50
-msgid "Wireless"
-msgstr "Kablosuz"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:52
-msgid ""
-"Using the Driver Station software, click Diagnostics and confirm that the "
-"Enet Link (or Robot Radio led, if operating wirelessly) and Robot leds are "
-"green."
-msgstr ""
-"Driver Station yazılımını kullanarak Diagnostics'e tıklayın ve Enet Link'in "
-"(veya kablosuz çalışıyorsa Robot Radyo ledinin) ve Robot ledlerinin yeşil "
-"olduğunu onaylayın."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:48
 msgid "Operate the Robot"
 msgstr "Robotu Çalıştırın"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
-msgid "Highlights the different sections of the Drive Tab (1st)"
-msgstr "Drive sekmesinin (1.) farklı bölümlerini vurgular"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:60
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:53
 msgid "Click the Operation Tab"
 msgstr "Operation sekmesine tıklayın"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:62
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
 msgid "Confirm that battery voltage is displayed"
 msgstr "Akü voltajının görüntülendiğini onaylayın"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:63
-msgid "Communications, Robot Code, and Joysticks indicators are green."
-msgstr "Communications, Robot Code ve Joysticks göstergeleri yeşildir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:64
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
 msgid "Put the robot in Teleop Mode"
 msgstr "Robotu Teleop Moduna getirin"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:65
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:58
 msgid "Click Enable. Move the joysticks and observe how the robot responds."
 msgstr ""
 "Enable düğmesine tıklayın. Joystick'leri hareket ettirin ve robotun nasıl "
 "tepki verdiğini gözlemleyin."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:66
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:59
 msgid "Click Disable"
 msgstr "Disable düğmesine tıklayın"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:69
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:62
 msgid "Wireless Operation"
 msgstr "Kablosuz Çalışma"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:71
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:64
 msgid ""
 "Before attempting wireless operation, tethered operation should have been "
 "confirmed as described in `Tethered Operation`_. Running your test program "
@@ -203,11 +136,11 @@ msgstr ""
 " Driver Station'a WiFi ile bağlıyken çalıştırmak, erişim noktasının doğru "
 "yapılandırıldığını doğrular."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:74
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:67
 msgid "Configuring the Access Point"
 msgstr "Erişim Noktasını Yapılandırma"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:76
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:69
 msgid ""
 "See the article :ref:`Programming your radio <docs/zero-to-"
 "robot/step-3/radio-programming:Programming your Radio>` for details on "
@@ -217,7 +150,7 @@ msgstr ""
 " ilgili ayrıntılar için :ref:`Telsizinizi programlama <docs/zero-to-"
 "robot/step-3/radio-programming:Programming your Radio>` makalesine bakın."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:78
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:71
 msgid ""
 "After configuring the access point, connect the driver station via Ethernet "
 "to the VH-109 AP radio."
@@ -225,7 +158,7 @@ msgstr ""
 "Erişim noktasını yapılandırdıktan sonra sürücü istasyonunu Ethernet ile "
 "VH-109 AP telsizine bağlayın."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:80
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:73
 msgid ""
 "You can now confirm wireless operation using the same steps in **Confirm "
 "Connectivity** and **Operate the Robot** above."

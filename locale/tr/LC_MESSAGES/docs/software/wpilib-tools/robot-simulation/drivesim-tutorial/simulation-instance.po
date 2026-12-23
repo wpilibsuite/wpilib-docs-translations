@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
 msgid "Step 1: Creating Simulated Instances of Hardware"
 msgstr "1. Adım: Simüle Edilmiş Donanım Örneklerinin Oluşturulması"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
 msgid ""
 "The WPILib simulation framework contains several ``XXXSim`` classes, where "
 "``XXX`` represents physical hardware such as encoders or gyroscopes. These "
@@ -45,48 +45,11 @@ msgstr ""
 "yazısı<docs/software/wpilib-tools/robot-simulation/device-sim:Device "
 "Simulation>`."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:5
-msgid ""
-"Simulation objects associated with a particular subsystem should live in "
-"that subsystem. An example of this is in the ``StateSpaceDriveSimulation`` "
-"(`Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/statespacedifferentialdrivesimulation/subsystems/DriveSubsystem.java>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibcExamples/src/main/cpp/examples/StateSpaceDifferentialDriveSimulation/cpp/subsystems/DriveSubsystem.cpp>`__)"
-" example."
-msgstr ""
-"Belirli bir alt sistemle ilişkili simülasyon nesneleri, o alt sistem "
-"içerisinde bulunmalıdır. Bu durumun bir örneği ``StateSpaceDriveSimulation``"
-" (`Java "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/statespacedifferentialdrivesimulation/subsystems/DriveSubsystem.java>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/wpilibcExamples/src/main/cpp/examples/StateSpaceDifferentialDriveSimulation/cpp/subsystems/DriveSubsystem.cpp>`__)"
-" örneğinde görülmektedir. "
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
 msgid "Simulating Encoders"
 msgstr "Enkoderlerin Simüle Edilmesi"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
-msgid ""
-"The ``EncoderSim`` class allows users to set encoder positions and "
-"velocities on a given ``Encoder`` object. When running on real hardware, the"
-" ``Encoder`` class interacts with real sensors to count revolutions (and "
-"convert them to distance units automatically if configured to do so); "
-"however, in simulation there are no such measurements to make. The "
-"``EncoderSim`` class can accept these simulated readings from a model of "
-"your drivetrain."
-msgstr ""
-"``EncoderSim`` sınıfı, kullanıcıların belirli bir ``Encoder`` nesnesinde "
-"enkoder konumlarını ve hızlarını ayarlamasına olanak tanımaktadır. Gerçek "
-"bir donanım üzerinde çalışırken, ``Encoder`` sınıfı, devirleri saymak için "
-"gerçek sensörlerle etkileşime girmekte (ve bunu yapacak şekilde "
-"yapılandırılmışsa bunları otomatik olarak mesafe birimlerine dönüştürmekte),"
-" ancak simülasyonda yapılacak böyle bir ölçüm bulunmamaktadır. "
-"``EncoderSim`` sınıfı, drivetrain'inizin bir modelinden simüle edilmiş bu "
-"okumaları kabul edebilmektedir."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
 msgid ""
 "It is not possible to simulate encoders that are directly connected to CAN "
 "motor controllers using WPILib classes. For more information about your "
@@ -96,11 +59,11 @@ msgstr ""
 "enkoderlerin simüle edilmesi mümkün değildir. Özel motor sürücüleri hakkında"
 " daha fazla bilgi için lütfen satıcı dokümantasyonuna başvurunuz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:44
 msgid "Simulating OnboardIMU"
 msgstr "OnboardIMU Simülasyonu"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:46
 msgid ""
 "``OnboardIMU`` is the Systemcore's onboard :term:`IMU` — a real hardware "
 "class, used the same way on a real robot. In simulation, the values that an "
@@ -116,7 +79,7 @@ msgstr ""
 "olarak simülasyon sınıfı donanım nesnesinden oluşturulmaz: değerler statik "
 "yöntemlerle (Java) veya bağımsız bir örnek üzerinde (C++) ayarlanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:48
 msgid ""
 "It is not possible to simulate certain vendor :term:`IMU` (i.e. Pigeon and "
 "NavX) using WPILib classes. Please read the respective vendors' "

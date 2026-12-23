@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Daniel Núñez <daniel1_nunez@hotmail.com>, 2024\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -25,11 +25,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
 msgid "Debugging a Robot Program"
 msgstr "Depurar un Programa de Robot"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
 msgid ""
 "Inevitably, a program will not behave in the way we expect it to behave.  "
 "When this occurs, it becomes necessary to figure out why the program is "
@@ -43,7 +43,7 @@ msgstr ""
 "queremos que haga, en su lugar. Este comportamiento de programa no deseado "
 "se denomina \"error\", y este proceso se denomina \"depuración\"."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
 msgid ""
 "A debugger is a tool used to control program flow and monitor variables in "
 "order to assist in debugging a program. This section will describe how to "
@@ -54,7 +54,7 @@ msgstr ""
 "sección describirá cómo configurar una sesión de depuración para un FRC\\ "
 "|reg| programa de robot."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
 msgid ""
 "For beginning users who need to debug their programs but do not know/have "
 "time to learn how to use a debugger, it is often possible to debug a program"
@@ -67,28 +67,15 @@ msgstr ""
 " en la consola. Sin embargo, se recomienda encarecidamente que los alumnos "
 "finalmente aprendan a usar un depurador."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
 msgid "Running the Debugger"
 msgstr "Ejecución del depurador"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:18
-msgid ""
-"Press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or click on the "
-":guilabel:`WPILib Menu Item` to open the Command palette with WPILib pre-"
-"populated. Type Debug and select the Debug Robot Code menu item to start "
-"debugging. The code will download to the roboRIO and begin debugging."
-msgstr ""
-"Presione :kbd:`Ctrl+Mayús+P` y escriba ``WPILib`` o haga clic en el elemento"
-"  :guilabel:`Menú WPILib` para abrir la paleta Comandos con WPILib rellenado"
-" previamente. Escriba Depurar y seleccione el elemento de menú Depurar "
-"código robot para iniciar la depuración. El código se descargará en la "
-"roboRIO y comenzará la depuración."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
 msgid "Breakpoints"
 msgstr "Breakpoints"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
 msgid ""
 "A \"breakpoint\" is a line of code at which the debugger will pause the "
 "program execution so that the user can examine the program state.  This is "
@@ -103,18 +90,18 @@ msgstr ""
 "para determinar dónde exactamente el programa se está desviando del "
 "comportamiento esperado."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
 msgid ""
 "The debugger will automatically pause at the first breakpoint it encounters."
 msgstr ""
 "El depurador se detendrá automáticamente en el primer breakpoint que "
 "encuentre."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
 msgid "Setting a Breakpoint"
 msgstr "Estableciendo un Breakpoint"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
 msgid ""
 "Click in the left margin of the source code window (to the left of the line "
 "number) to set a breakpoint in your user program: A small red circle "
@@ -125,15 +112,15 @@ msgstr ""
 "programa: un pequeño círculo rojo indicará que el breakpoint se ha "
 "establecido en la línea correspondiente. "
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
 msgid "Debugging with Print Statements"
 msgstr "Depurar con declaraciones impresas"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
 msgid "Learn More"
 msgstr "Aprender más"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
 msgid ""
 "One of the best ways to prevent having to debug so many issues is to do Unit"
 " Testing."
@@ -141,7 +128,7 @@ msgstr ""
 "Una de las mejores maneras para prevenir el tener que depurar tantos "
 "problemas es hacer una prueba de la unidad."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
 msgid ""
 "Verifying that your robot works in :doc:`Simulation </docs/software/wpilib-"
 "tools/robot-simulation/introduction>` is also a great way to prevent having "

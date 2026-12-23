@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-03-17 04:18+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,11 +24,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:2
 msgid "Setting up CI for Robot Code using GitHub Actions"
 msgstr "GitHub Eylemlerini Kullanarak Robot Kodu için CI kurmak"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:4
 msgid ""
 "An important aspect of working in a team environment is being able to test "
 "code that is pushed to a central repository such as GitHub. For example, a "
@@ -42,7 +42,7 @@ msgstr ""
 "bir veri havuzunun ana dalındaki tüm kodların çalışır durumda olduğundan "
 "emin olmak isteyebilir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:6
 msgid ""
 "`GitHub Actions <https://github.com/features/actions>`__ is a service that "
 "allows for teams and individuals to build and run unit tests on code on "
@@ -57,7 +57,7 @@ msgstr ""
 "Bu eğitim, robot kodu projelerinde GitHub Actions'ın nasıl kurulacağını "
 "gösterecektir."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:8
 msgid ""
 "This tutorial assumes that your team's robot code is being hosted on GitHub."
 " For an introduction to Git and GitHub, please see this :doc:`introduction "
@@ -67,11 +67,11 @@ msgstr ""
 "Git ve GitHub'a giriş için :doc:`giriş kılavuzuna </docs/software/basic-"
 "programming/git-getting-started>` bakın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:11
 msgid "Creating the Action"
 msgstr "Eylem oluşturma"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:12
 msgid ""
 "The instructions for carrying out the CI process are stored in a YAML file. "
 "To create this, click on the \"Actions\" tab at the top of your repository. "
@@ -82,11 +82,11 @@ msgstr ""
 "Eylemler\" sekmesine tıklayınınız. Ardından \"set up a workflow yourself -  "
 "iş akışı oluştur\" bağlantısına tıklayınız."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:14
 msgid "Setup a workflow yourself."
 msgstr "Setup a workflow yourself (iş akışını kendiniz oluşturun)."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:17
 msgid ""
 "You will now be greeted with a text editor. Replace all the default text "
 "with the following:"
@@ -94,7 +94,7 @@ msgstr ""
 "Şimdi bir metin editörü ile karşılanacaksınız. Tüm varsayılan metni "
 "aşağıdakilerle değiştirin:"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:52
 msgid ""
 "Then, save changes by clicking the \"Start commit\" button on the top-right "
 "corner of the screen. You can amend the default commit message if you wish "
@@ -105,11 +105,11 @@ msgstr ""
 "mesajını düzenleyebilirsiniz. Sonrasında, \"Commit new file-yeni dosya "
 "işle\" yeşil butonuna tıklayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:54
 msgid "Committing a new file."
 msgstr "Yeni bir dosyanın commit edilmesi."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:58
 msgid ""
 "GitHub will now automatically run a build whenever a commit is pushed to "
 "main or a pull request is opened. To monitor the status of any build, you "
@@ -119,15 +119,15 @@ msgstr ""
 " olarak  çalıştıracaktır. Herhangi bir yapının durumunu izlemek için ekranın"
 " üst kısmındaki \" Actions -eylemler\" sekmesine tıklayabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:60
 msgid "View of the actions tab"
 msgstr "Actions sekmesinin görünümü"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:64
 msgid "A Breakdown of the Actions YAML File"
 msgstr "Eylemler YAML Dosyasının Dökümü"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:65
 msgid ""
 "Here is a breakdown of the YAML file above. Although a strict understanding "
 "of each line is not required, some level of understanding will help you add "
@@ -137,7 +137,7 @@ msgstr ""
 "anlaşılması gerekmese de, bir miktar anlayış, daha fazla özellik eklemenize "
 "ve ortaya çıkabilecek olası sorunları gidermenize yardımcı olacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:77
 msgid ""
 "This block of code dictates when the Action will run. Currently, the action "
 "will run when commits are pushed to main or when pull requests are opened "
@@ -146,7 +146,7 @@ msgstr ""
 "Bu kod bloğu, eylemin ne zaman çalışacağını belirler. Şu anda eylem, işlem "
 "yürütüldüğünde yada istendiğinde çalışacaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:90
 msgid ""
 "Each Action workflow is made of one or more jobs that run either "
 "sequentially (one after another) or in parallel (at the same time). In our "
@@ -156,18 +156,7 @@ msgstr ""
 "çalışan bir veya daha fazla işten (job) oluşur. Bizim iş akışımızda yalnızca"
 " bir \"build\" işi vardır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:92
-msgid ""
-"We specify that we want the job to run on an Ubuntu virtual machine and in a"
-" virtualized `Docker container  <https://www.docker.com/resources/what-"
-"container>`__ that contains the JDK, C++ compiler and roboRIO toolchains."
-msgstr ""
-"Bu noktada, işin JDK, C++ derleyicisi ve roboRIO araç dizisini içeren Ubuntu"
-" sanal makine ve sanallaştırılmış bir `Docker container "
-"<https://www.docker.com/resources/what-container>`__'da çalışmasını "
-"istediğimizi belirtiyoruz."
-
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:110
 msgid ""
 "Each job has certain steps that will be executed. This job has four steps. "
 "The first step involves checking out the repository to access the robot "
@@ -185,11 +174,11 @@ msgstr ""
 "yetkisi vermektir. Son adımsa robot kodunu derlemek ve herhangi bir birim "
 "testi yapmak için ``./gradlew build``'ı çalıştırmaktır."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:113
 msgid "Adding a Build Status Badge to a README.md File"
 msgstr "README.md Dosyasına Yapı Durum İşareti Ekleme"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:114
 msgid ""
 "It is helpful to add a CI status badge to the top of your repository's "
 "README file to quickly check the status of the latest build on main. To do "
@@ -205,11 +194,11 @@ msgstr ""
 "Ardından, sağ üstteki \"Create status badge-durum işareti oluştur\" "
 "düğmesini tıklayın ve durum işareti Markdown kodunu kopyalayın."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:116
 msgid "Where to click on \"Copy status badge Markdown\""
 msgstr "\"Copy status badge Markdown\" seçeneğine tıklanacak yer"
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:119
 msgid ""
 "Finally, paste the Markdown code you copied at the top of your README file, "
 "commit, and push your changes. Now, you should see the GitHub Actions status"
@@ -219,6 +208,6 @@ msgstr ""
 "yapıştırın, uygulayın ve değişikliklerinizi gönderin. Şimdi, ana depo "
 "sayfanızda GitHub Aksiyonları durum rozetini görmelisiniz."
 
-#: ../../wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/robot-code-ci.rst:121
 msgid "A picture of the repository with the badge created."
 msgstr "Rozet eklenmiş deponun resmi."

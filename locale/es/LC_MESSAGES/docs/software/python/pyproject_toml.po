@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2024-01-08 16:05+0000\n"
 "Last-Translator: Román Hernandez sosa, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -21,11 +21,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/pyproject_toml.rst:2
 msgid "pyproject.toml usage"
 msgstr "Utilización de pyproject.toml "
 
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/pyproject_toml.rst:4
 msgid ""
 "RobotPy projects are not required to have a ``pyproject.toml``, but when you"
 " run ``robotpy sync`` one will automatically be created for you."
@@ -33,7 +33,7 @@ msgstr ""
 "Proyectos de RobotPy no necesitan tener un ``pyproject.toml``, pero cuando "
 "corres ``robotpy sync`` uno será creado automáticamente para usted."
 
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/pyproject_toml.rst:8
 msgid ""
 "Currently RobotPy only stores deployment related information in "
 "``pyproject.toml``, in the ``[tool.robotpy]`` section. Users can customize "
@@ -44,39 +44,14 @@ msgstr ""
 " usuarios pueden personalizar las otras secciones como ellos quieran, y "
 "``robotpy`` las ignoraran."
 
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/pyproject_toml.rst:10
 msgid "The ``pyproject.toml`` file looks something like this:"
 msgstr "El archivo ``pyproject.toml`` debería de verse algo asi:"
 
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:35
-msgid ""
-"Each of the following will instruct the deploy process to install packages "
-"to the roboRIO:"
-msgstr ""
-"Cada uno de los siguientes indicará el proceso de implementación para "
-"instalar paquetes en la roboRIO:"
-
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/pyproject_toml.rst:38
 msgid ""
 "``robotpy_version`` is the version of the ``robotpy`` PyPI package that this"
 " robot code depends on."
 msgstr ""
 "``robotpy_version`` es la versión del paquete ``robotpy`` PyPI  el cual el "
 "código del robot depende de."
-
-#: ../../wpilib-docs/source/docs/software/python/pyproject_toml.rst:43
-msgid ""
-"``requires`` is a list of strings, and each item is equivalent to a line of "
-"a `requirements.txt <https://pip.pypa.io/en/stable/reference/requirements-"
-"file-format/>`__ file. You can install any pure python packages on the "
-"roboRIO and they will likely work, but any packages that have binary "
-"dependencies must be cross-compiled for the roboRIO. For example, if you "
-"needed to use ``numpy`` in your robot code:"
-msgstr ""
-"``requires`` es una lista de strings, y cada objeto equivale a una lineal de"
-" archivos de `requirements.txt "
-"<https://pip.pypa.io/en/stable/reference/requirements-file-format/>`__. Tu "
-"puedes instalar cualquier paquete de python puro en la roboRIO y estos "
-"probablemente funcionaran, pero cualquier paquete que tenga dependencias "
-"binarias debe ser compilado cruzado para la roboRIO. Por ejemplo, si de ser "
-"necesario usar ``numpy`` en su código del robot:"

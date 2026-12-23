@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-07-17 04:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,33 +25,25 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:2
 msgid "Romi Hardware Support"
 msgstr "Romi Donanım Desteği"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:4
-msgid ""
-"The Romi robot, having a different hardware architecture than a roboRIO, is "
-"compatible with a subset of commonly used FRC control system components."
-msgstr ""
-"RoboRIO'dan farklı bir donanım mimarisine sahip olan Romi robotu, yaygın "
-"olarak kullanılan FRC kontrol sistemi bileşenlerinin birkaçıyla uyumludur."
-
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:7
 msgid "Compatible Hardware"
 msgstr "Uyumlu Donanımlar"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:9
 msgid "In general, the Romi is compatible with the following:"
 msgstr "Genel olarak, Romi aşağıdakilerle uyumludur:"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:11
 msgid ""
 "Simple Digital Input/Output devices (e.g. bumper switches, single LEDs)"
 msgstr ""
 "Basit Dijital Giriş/Çıkış cihazları (örn. tampon anahtarları, tek LED'ler)"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:12
 msgid ""
 "Standard RC-style :term:`PWM` output devices (e.g. servos, PWM based motor "
 "controllers)"
@@ -59,7 +51,7 @@ msgstr ""
 "Standart RC tarzı :term:`PWM` çıkış cihazları (örn. servolar, PWM tabanlı "
 "motor sürücüleri)"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:13
 msgid ""
 "Analog Input sensors (e.g. distance sensors that report distance as a "
 "voltage)"
@@ -67,42 +59,42 @@ msgstr ""
 "Analog Giriş sensörleri (ör. mesafeyi gerilim olarak bildiren mesafe "
 "sensörleri)"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:16
 msgid "Incompatible Hardware"
 msgstr "Uyumsuz Donanımlar"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:18
 msgid ""
 "Due to hardware limitations, the Romi Robot is not compatible with the "
 "following:"
 msgstr ""
 "Donanım sınırlamaları nedeniyle, Romi Robot aşağıdakilerle uyumlu değildir:"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:20
 msgid "Encoders other than the Romi-integrated encoders"
 msgstr "Romi'ye entegre edilmiş enkoderler dışındaki enkoderler"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:21
 msgid "\"Ping\" style ultrasonic sensors (which require 2 DIO channels)"
 msgstr "\"Ping\" tarzı ultrasonik sensörler (2 DIO kanalı gerektirmektedir)"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:22
 msgid "Timing based sensors"
 msgstr "Zamanlama temelli sensörler"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:23
 msgid "CAN based devices"
 msgstr "CAN temelli cihazlar"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:24
 msgid "Romi built-in buzzer"
 msgstr "Romi dahili buzzer"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:27
 msgid "Compatible Classes"
 msgstr "Uyumlu Sınıflar"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:29
 msgid ""
 "All classes listed here are supported by the Romi Robot. If a class is not "
 "listed here, assume that it is not supported and *will not* work."
@@ -111,35 +103,35 @@ msgstr ""
 "sınıf burada listelenmemişse, desteklenmediğini ve *çalışamayacağını* "
 "varsayınız."
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:31
 msgid "PWM Motor Controllers (i.e. ``Spark``)"
 msgstr "PWM Motor Sürücüleri (yani ``Spark``)"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:32
 msgid "``Encoder``"
 msgstr "``Encoder``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:33
 msgid "``AnalogInput``"
 msgstr "``AnalogInput``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:34
 msgid "``DigitalInput``"
 msgstr "``DigitalInput``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:35
 msgid "``DigitalOutput``"
 msgstr "``DigitalOutput``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:36
 msgid "``Servo``"
 msgstr "``Servo``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:37
 msgid "``BuiltInAccelerometer``"
 msgstr "``BuiltInAccelerometer``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:39
 msgid ""
 "The following classes are provided by the `Romi Vendordep "
 "<https://raw.githubusercontent.com/wpilibsuite/romi-"
@@ -149,14 +141,14 @@ msgstr ""
 "<https://raw.githubusercontent.com/wpilibsuite/romi-"
 "vendordep/main/RomiVendordep.json>`__ tarafından sağlanır."
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:41
 msgid "``RomiGyro``"
 msgstr "``RomiGyro``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:42
 msgid "``RomiMotor``"
 msgstr "``RomiMotor``"
 
-#: ../../wpilib-docs/source/docs/romi-robot/hardware-support.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/hardware-support.rst:43
 msgid "``OnboardIO``"
 msgstr "``OnboardIO``"

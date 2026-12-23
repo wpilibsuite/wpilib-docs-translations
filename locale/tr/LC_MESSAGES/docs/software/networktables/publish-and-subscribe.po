@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2022
 # Lal Serdaroğlu, 2023
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 16:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -81,22 +80,6 @@ msgstr ""
 "tanıtıcısı vardır; publisher'ın türünü takip etmek ve türe özgü doğru set "
 "yöntemlerini kullanmak kullanıcının sorumluluğundadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:13
-msgid ""
-"Publishing values is done via a ``set()`` operation. By default, this "
-"operation uses the current time, but a timestamp may optionally be "
-"specified. Specifying a timestamp can be useful when multiple values should "
-"have the same update timestamp. The timestamp units are integer microseconds"
-" (see example code for how to get a current timestamp that is consistent "
-"with the library)."
-msgstr ""
-"Değer yayınlama bir ``set()`` işlemiyle yapılır. Varsayılan olarak bu işlem "
-"mevcut zamanı kullanır, ancak isteğe bağlı olarak bir zaman damgası "
-"belirtilebilir. Birden fazla değerin aynı güncelleme zaman damgasına sahip "
-"olması gerektiğinde zaman damgası belirtmek yararlı olabilir. Zaman damgası "
-"birimi tamsayı mikrosaniyedir (kütüphaneyle tutarlı mevcut bir zaman "
-"damgasının nasıl alınacağı için örnek koda bakın)."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:0
 msgid "Java"
 msgstr "Java"
@@ -110,18 +93,14 @@ msgid "C++ (Handle-based)"
 msgstr "C++ (Handle tabanlı)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:0
-msgid "C"
-msgstr "C"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:0
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:170
 msgid "Subscribing to a Topic"
 msgstr "Bir Topic'e Abone Olma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:207
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:172
 msgid ""
 "A :term:`subscriber` receives value updates made to a topic. Similar to "
 "publishers, NetworkTable subscribers are represented as type-specific "
@@ -141,7 +120,7 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_boolean_subscriber.html>`__,"
 " :external:py:class:`Python <ntcore.BooleanSubscriber>`) temsil edilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:209
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:174
 msgid ""
 "Subscribers have a range of different ways to read received values. It's "
 "possible to just read the most recent value using ``get()``, read the most "
@@ -155,11 +134,11 @@ msgstr ""
 "``readQueueValues()`` ile son çağrıdan bu yana tüm değer değişikliklerinin "
 "bir dizisini almak mümkündür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:406
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:336
 msgid "Using Entry to Both Subscribe and Publish"
 msgstr "Hem Abone Olmak Hem de Yayınlamak için Entry Kullanma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:408
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:338
 msgid ""
 "An :term:`entry` is a combined publisher and subscriber. The subscriber is "
 "always active, but the publisher is not created until a publish operation is"
@@ -185,11 +164,11 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_boolean_entry.html>`__,"
 " :external:py:class:`Python <ntcore.BooleanEntry>`) temsil edilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:635
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:523
 msgid "Using GenericEntry, GenericPublisher, and GenericSubscriber"
 msgstr "GenericEntry, GenericPublisher ve GenericSubscriber Kullanma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:637
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:525
 msgid ""
 "For the most robust code, using the type-specific Publisher, Subscriber, and"
 " Entry classes is recommended, but in some cases it may be easier to write "
@@ -233,11 +212,11 @@ msgstr ""
 " :external:py:class:`Python <ntcore.GenericEntry>`) sınıfları bu yaklaşımı "
 "mümkün kılar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:830
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:718
 msgid "Subscribing to Multiple Topics"
 msgstr "Birden Fazla Topic'e Abone Olma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:832
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:720
 msgid ""
 "While in most cases it's only necessary to subscribe to individual topics, "
 "it is sometimes useful (e.g. in dashboard applications) to subscribe and get"
@@ -261,11 +240,11 @@ msgstr ""
 " oluşturmak abonelik seçeneklerini belirtmeye ve aynı subscriber'ı birden "
 "fazla dinleyici için yeniden kullanmaya olanak tanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1018
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:869
 msgid "Publish/Subscribe Options"
 msgstr "Publish/Subscribe Seçenekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1020
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:871
 msgid ""
 "Publishers and subscribers have various options that affect their behavior. "
 "Options can only be set at the creation of the publisher, subscriber, or "
@@ -280,11 +259,11 @@ msgstr ""
 "örnekler bir publisher veya subscriber oluştururken seçeneklerin nasıl "
 "ayarlanabileceğini gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1022
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:873
 msgid "Subscriber options:"
 msgstr "Subscriber seçenekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1024
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:875
 msgid ""
 "``pollStorage``: Polling storage size for a subscription. Specifies the "
 "maximum number of updates NetworkTables should store between calls to the "
@@ -296,7 +275,7 @@ msgstr ""
 "saklaması gereken maksimum güncelleme sayısını belirtir. Sıfırsa, sendAll "
 "false ise varsayılan 1, sendAll true ise 20'dir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1026
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:877
 msgid ""
 "``topicsOnly``: Don't send value changes, only topic announcements. Defaults"
 " to false. As a client doesn't get topic announcements for topics it is not "
@@ -310,7 +289,7 @@ msgstr ""
 "almadan belirli bir topic adı ön eki için topic duyurularını almak üzere "
 "``MultiSubscriber`` ile kullanılabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1028
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:879
 msgid ""
 "``excludePublisher``: Used to exclude a single publisher's updates from "
 "being queued to the subscriber's ``readQueue()`` function. This is primarily"
@@ -325,7 +304,7 @@ msgstr ""
 "Bu ayardan bağımsız olarak topic değeri güncellenir--bu yalnızca bu "
 "subscriber'daki ``readQueue()``'yu etkiler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1030
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:881
 msgid ""
 "``disableRemote``: If true, remote value updates are not queued for "
 "``readQueue()``. Defaults to false. Regardless of this setting, the topic "
@@ -336,7 +315,7 @@ msgstr ""
 "değeri güncellenir--bu yalnızca bu subscriber'daki ``readQueue()``'yu "
 "etkiler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1032
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:883
 msgid ""
 "``disableLocal``: If true, local value updates are not queued for "
 "``readQueue()``. Defaults to false. Regardless of this setting, the topic "
@@ -347,11 +326,11 @@ msgstr ""
 "değeri güncellenir--bu yalnızca bu subscriber'daki ``readQueue()``'yu "
 "etkiler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1034
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:885
 msgid "Subscriber and publisher options:"
 msgstr "Subscriber ve publisher seçenekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1036
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:887
 msgid ""
 "``periodic``: How frequently changes will be sent over the network, in "
 "seconds. NetworkTables may send more frequently than this (e.g. use a "
@@ -372,7 +351,7 @@ msgstr ""
 "``keepDuplicates`` seçeneği ayarlanmadıkça yalnızca değer değişikliklerinin "
 "gönderildiğini unutmayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1038
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:889
 msgid ""
 "``sendAll``: If true, send all value changes over the network. Defaults to "
 "false. As with ``periodic``, this is a request to the server for subscribers"
@@ -382,7 +361,7 @@ msgstr ""
 "Varsayılan false'tur. ``periodic``'te olduğu gibi bu, subscriber'lar için "
 "sunucuya bir istek, publisher'lar için ise bir davranış değişikliğidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1040
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:891
 msgid ""
 "``keepDuplicates``: If true, preserves duplicate value changes (rather than "
 "ignoring them). Defaults to false. As with ``periodic``, this is a request "
@@ -393,11 +372,11 @@ msgstr ""
 "subscriber'lar için sunucuya bir istek, publisher'lar için ise bir davranış "
 "değişikliğidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1042
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:893
 msgid "Entry options:"
 msgstr "Entry seçenekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1044
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:895
 msgid ""
 "``excludeSelf``: Provides the same behavior as ``excludePublisher`` for the "
 "entry's internal publisher. Defaults to false."
@@ -405,11 +384,11 @@ msgstr ""
 "``excludeSelf``: Entry'nin dahili publisher'ı için ``excludePublisher`` ile "
 "aynı davranışı sağlar. Varsayılan false'tur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1047
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:898
 msgid "NetworkTableEntry"
 msgstr "NetworkTableEntry"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1049
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:900
 msgid ""
 "``NetworkTableEntry`` (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableEntry.html>`__,"
@@ -429,7 +408,7 @@ msgstr ""
 "Subscriber sınıflarını ya da türe özgü olmayan erişim gerekiyorsa "
 "GenericEntry'yi tercih etmelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:1051
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/publish-and-subscribe.rst:902
 msgid ""
 "It is similar to ``GenericEntry`` in that it supports both publishing and "
 "subscribing in a single object. However, unlike ``GenericEntry``, "

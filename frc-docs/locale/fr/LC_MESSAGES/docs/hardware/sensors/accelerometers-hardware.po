@@ -5,17 +5,15 @@
 # 
 # Translators:
 # Andre Theberge <atheberge2@videotron.ca>, 2020
-# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021
-# Marc Lalonde, 2023
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:46+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Marc Lalonde, 2023\n"
+"Last-Translator: Andre Theberge <atheberge2@videotron.ca>, 2020\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -49,51 +47,10 @@ msgstr ""
 msgid "Single-axis accelerometers"
 msgstr "Accéléromètres à axe unique"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:21
-msgid ""
-"The three wire connection from the Accelerometer to the Analog In port of "
-"the roboRIO."
-msgstr ""
-"La connexion à trois fils de l’accéléromètre au port Analog In du roboRIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:27
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:29
 msgid "Multi-axis accelerometers"
 msgstr "Accéléromètres multi-axes"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:29
-msgid ""
-"The triple axis accelerometer hooked up to three different Analog In "
-"channels."
-msgstr ""
-"L’accéléromètre à trois axes raccordé à trois canaux analogiques différents."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:37
-msgid "roboRIO built-in accelerometer"
-msgstr "L'accéléromètre intégré du roboRIO"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:39
-msgid ""
-"The details of this accelerometer are printed on the roboRIO to the right of"
-" the NI logo."
-msgstr ""
-"Les détails de cet accéléromètre sont imprimés sur le roboRIO à droite du "
-"logo NI."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:45
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:44
 msgid "IMUs (Inertial Measurement Units)"
 msgstr "IMU (unités de mesure inertielle)"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:47
-msgid "Show the NavX plugged in to the MXP port on the roboRIO."
-msgstr "Affichez le NavX branché sur le port MXP sur le roboRIO."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:52
-msgid ""
-"`CTRE Pigeon IMU <https://store.ctr-electronics.com/gadgeteer-pigeon-"
-"imu/>`__"
-msgstr ""
-"`IMU CTRE Pigeon<https://store.ctr-electronics.com/gadgeteer-pigeon-imu/>`__"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:53
-msgid "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"
-msgstr "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"

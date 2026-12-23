@@ -4,18 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2021
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-09-13 04:13+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Deniz Şentürk, 2025\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,52 +27,9 @@ msgstr ""
 msgid "Power Distribution Module"
 msgstr "Güç Dağıtım Modülü - Power Distribution Module"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:4
-msgid ""
-"The CTRE Power Distribution Panel (:term:`PDP`) and Rev Power Distribution "
-"Hub (:term:`PDH`) can use their :term:`CAN` connectivity to communicate a "
-"wealth of status information regarding the robot's power use to the roboRIO,"
-" for use in user code.  This has the capability to report current "
-"temperature, the bus voltage, the total robot current draw, the total robot "
-"energy use, and the individual current draw of each device power channel.  "
-"This data can be used for a number of advanced control techniques, such as "
-"motor  :term:`torque` limiting and brownout avoidance."
-msgstr ""
-"CTRE Power Distribution Panel (:term:`PDP`) ve REV Power Distribution Hub "
-"(:term:`PDH`) :term:`CAN` bağlanabilirlikleri sayesinde robotun güç "
-"kullanımına dair bol miktarda durum bilgisini kullanıcı kodunda kullanım "
-"için roboRIO'ya iletebilmektedir. Bu durum, anlık sıcaklık, veri yolu "
-"voltajı, robotun çektiği toplam akım, toplam robot enerji tüketimi ve her "
-"bir cihaz güç kanalından çekilen akıma dair bilgilendirmeye olanak "
-"tanımaktadır. Bu veriler, motor :term:`tork <torque>` sınırlama ve voltaj "
-"düşmesinden (brownout) kaçınma gibi birçok gelişmiş kontrol yöntemi için "
-"kullanılabilmektedir."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:7
 msgid "Creating a Power Distribution Object"
 msgstr "Güç Dağıtım Nesnesi Oluşturmak"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:9
-msgid ""
-"To use either Power Distribution module, create an instance of the "
-":code:`PowerDistribution` class (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/power/PowerDistribution.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_power_distribution.html>`__,"
-" :external:py:class:`Python <wpilib.PowerDistribution>`). With no arguments,"
-" the Power Distribution object will be detected, and must use CAN ID of 0 "
-"for CTRE or 1 for REV. If the CAN ID is non-default, additional constructors"
-" are available to specify the CAN ID and type."
-msgstr ""
-"Herhangi bir Güç Dağıtım modülünü kullanmak için :code:`PowerDistribution` "
-"sınıfının (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/power/PowerDistribution.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_power_distribution.html>`__,"
-" :external:py:class:`Python <wpilib.PowerDistribution>`) bir örneğini "
-"oluşturun. Argüman verilmezse Güç Dağıtım nesnesi algılanır ve CTRE için CAN"
-" kimliği 0, REV için 1 kullanılmalıdır. CAN kimliği varsayılan değilse CAN "
-"kimliğini ve türünü belirtmek için ek yapıcılar mevcuttur."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:35
 msgid ""
@@ -87,20 +44,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:38
 msgid "Reading the Bus Voltage"
 msgstr "Veriyolu Voltajının Okunması"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:56
-msgid ""
-"Monitoring the bus voltage can be useful for (among other things) detecting "
-"when the robot is near a brownout, so that action can be taken to avoid "
-"brownout in a controlled manner. See the :doc:`roboRIO Brownouts "
-"document</docs/software/systemcore-info/roborio-brownouts>` for more "
-"information."
-msgstr ""
-"Bara gerilimini izlemek, (diğer şeylerin yanı sıra) robotun brownout'a "
-"yaklaştığını tespit etmek ve böylece brownout'tan kontrollü bir şekilde "
-"kaçınmak için önlem alabilmek açısından yararlı olabilir. Daha fazla bilgi "
-"için :doc:`roboRIO Brownouts document</docs/software/systemcore-"
-"info/roborio-brownouts>`'a bakın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/power-distribution-module.rst:59
 msgid "Reading the Temperature"

@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Deniz Şentürk, 2025
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -12,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,51 +24,3 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/index.rst:2
 msgid "Drivetrain Simulation Tutorial"
 msgstr "Drivetrain Simülasyon Rehberi"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/index.rst:3
-msgid ""
-"This is a tutorial for implementing a simulation model of your differential "
-"drivetrain using the simulation classes. Although the code that we will "
-"cover in this tutorial is framework-agnostic, there are two full examples "
-"available -- one for each framework."
-msgstr ""
-"Bu yazı simülasyon sınıfları aracılığıyla diferansiyel drivetrain'inizde "
-"simülasyon modelinin uygulanması için bir rehberdir. Bu rehberde ele "
-"alınacak kod tüm çerçevelerle uyumlu olsa da, her biri bir çerçeveye "
-"karşılık gelen, iki tam örnek bulunmaktadır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/index.rst:5
-msgid ""
-"``StateSpaceDifferentialDriveSimulation`` (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2024.3.2/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/statespacedifferentialdrivesimulation>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2024.3.2/wpilibcExamples/src/main/cpp/examples/StateSpaceDifferentialDriveSimulation>`__)"
-" uses the Commands v2 framework."
-msgstr ""
-"``StateSpaceDifferentialDriveSimulation`` (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2024.3.2/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/statespacedifferentialdrivesimulation>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2024.3.2/wpilibcExamples/src/main/cpp/examples/StateSpaceDifferentialDriveSimulation>`__)"
-" Commands v2 çerçevesini kullanır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/index.rst:6
-msgid ""
-"``SimpleDifferentialDriveSimulation`` (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/simpledifferentialdrivesimulation>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SimpleDifferentialDriveSimulation>`__)"
-" uses a more traditional approach to data flow."
-msgstr ""
-"``SimpleDifferentialDriveSimulation`` (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/simpledifferentialdrivesimulation>`__,"
-" `C++ "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SimpleDifferentialDriveSimulation>`__)"
-" veri akışına daha geleneksel bir yaklaşım kullanır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/index.rst:8
-msgid ""
-"Both of these examples are also available in the VS Code :guilabel:`New "
-"Project` window."
-msgstr ""
-"Bu örneklerin her ikisi de VS Code :guilabel:`New Project` - Yeni Proje "
-"penceresinde bulunmaktadır."

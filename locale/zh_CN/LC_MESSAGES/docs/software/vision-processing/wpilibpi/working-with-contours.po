@@ -3,16 +3,77 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Michael Zhao <haitong1110@126.com>, 2021
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2020-12-18 04:25+0000\n"
+"Last-Translator: Michael Zhao <haitong1110@126.com>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:2
+msgid "Working with Contours"
+msgstr "使用轮廓"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:4
+msgid ""
+"After thresholding and removing noise with morphological operations, you are"
+" now ready to use OpenCV's ``findContours`` method. This method allows you "
+"to generate contours based on your binary image."
+msgstr ""
+"在使用形态学操作对阈值进行处理并消除了噪声之后，您现在就可以使用OpenCV的“ "
+"findContours”方法了。此方法使您可以根据二进制图像生成轮廓。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:7
+msgid "Finding and Filtering Contours"
+msgstr "查找和过滤轮廓"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:32
+msgid ""
+"If you draw the contour you just found, it should look something like this:"
+msgstr "如果绘制刚发现的轮廓，则外观应如下所示："
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:38
+msgid "Extracting Information from Contours"
+msgstr "从轮廓提取信息"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:40
+msgid ""
+"Now that you've found the contour(s) that you want, you now want to get "
+"information about it, such as the center, corners, and rotation."
+msgstr "现在，您已经找到了所需的轮廓，现在想要获取有关轮廓的信息，例如中心，角和旋转。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:43
+msgid "Center"
+msgstr "中心"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:55
+msgid "Corners"
+msgstr "角"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:66
+msgid "Rotation"
+msgstr "旋转"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:75
+msgid ""
+"For more information on how you can use these values, see "
+":ref:`docs/software/vision-processing/introduction/identifying-and-"
+"processing-the-targets:Measurements`"
+msgstr ""
+"有关如何使用这些值的更多信息，请参阅：docs / software / vision-processing / introduction / "
+"identification-and-processing-the-targets：Measurements"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/working-with-contours.rst:78
+msgid "Publishing to NetworkTables"
+msgstr "发布到NetworkTables"

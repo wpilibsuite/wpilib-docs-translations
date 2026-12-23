@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2024\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:4
 msgid "Debugging a Robot Program"
 msgstr "Débogage d’un programme de robot"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:6
 msgid ""
 "Inevitably, a program will not behave in the way we expect it to behave.  "
 "When this occurs, it becomes necessary to figure out why the program is "
@@ -42,7 +42,7 @@ msgstr ""
 "Un tel comportement indésirable du programme est appelé \"bogue\", et ce "
 "processus est appelé \"débogage\"."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:8
 msgid ""
 "A debugger is a tool used to control program flow and monitor variables in "
 "order to assist in debugging a program. This section will describe how to "
@@ -53,7 +53,7 @@ msgstr ""
 "section décrit comment configurer une session de débogage pour un programme "
 "de robot FRC\\ |reg|."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:10
 msgid ""
 "For beginning users who need to debug their programs but do not know/have "
 "time to learn how to use a debugger, it is often possible to debug a program"
@@ -66,32 +66,19 @@ msgstr ""
 "l’état du programme pertinent à la console. Cependant, il est fortement "
 "recommandé que les élèves finissent par apprendre à utiliser un débogueur."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:13
 msgid "Running the Debugger"
 msgstr "Exécution du Débogueur"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
 msgid "Running the debugger via the Command Palette."
 msgstr "Exécution du débogueur via la palette de commandes."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:18
-msgid ""
-"Press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or click on the "
-":guilabel:`WPILib Menu Item` to open the Command palette with WPILib pre-"
-"populated. Type Debug and select the Debug Robot Code menu item to start "
-"debugging. The code will download to the roboRIO and begin debugging."
-msgstr ""
-"Appuyez sur :kbd:`Ctrl+Shift+P` et tapez ``WPILib`` ou cliquez sur "
-":guilabel:`WPILib Menu Item` pour ouvrir la palette de commandes avec WPILib"
-" pré-rempli. Tapez Debug et sélectionnez l'élément de menu Debug Robot Code "
-"pour démarrer le débogage. Le code sera téléchargé sur le roboRIO et "
-"commencera le débogage."
-
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
 msgid "Breakpoints"
 msgstr "Points d'interruption"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:23
 msgid ""
 "A \"breakpoint\" is a line of code at which the debugger will pause the "
 "program execution so that the user can examine the program state.  This is "
@@ -106,22 +93,22 @@ msgstr ""
 "programme à des points spécifiques du code problématique pour déterminer où "
 "exactement le programme s'écarte du comportement attendu."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:25
 msgid ""
 "The debugger will automatically pause at the first breakpoint it encounters."
 msgstr ""
 "Le débogueur s'arrêtera automatiquement au premier point d'arrêt qu'il "
 "rencontre."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:28
 msgid "Setting a Breakpoint"
 msgstr "Configuration d'un point d'interruption"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:30
 msgid "Where to place the cursor to create a breakpoint."
 msgstr "Où placer le curseur pour créer un point d’arrêt."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:33
 msgid ""
 "Click in the left margin of the source code window (to the left of the line "
 "number) to set a breakpoint in your user program: A small red circle "
@@ -132,19 +119,19 @@ msgstr ""
 "utilisateur : un petit cercle rouge indique que le point d'arrêt a été "
 "défini sur la ligne correspondante."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:36
 msgid "Debugging with Print Statements"
 msgstr "Débogage avec des instructions d'impression"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:53
 msgid "Debugging with NetworkTables"
 msgstr "Débogage avec NetworkTables"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:58
 msgid "Learn More"
 msgstr "Apprendre encore plus"
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:62
 msgid ""
 "One of the best ways to prevent having to debug so many issues is to do Unit"
 " Testing."
@@ -152,7 +139,7 @@ msgstr ""
 "L'un des meilleurs moyens d'éviter d'avoir à déboguer autant de problèmes "
 "est de faire des tests unitaires."
 
-#: ../../wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:63
 msgid ""
 "Verifying that your robot works in :doc:`Simulation </docs/software/wpilib-"
 "tools/robot-simulation/introduction>` is also a great way to prevent having "

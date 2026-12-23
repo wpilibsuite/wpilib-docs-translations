@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-06-12 20:56+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:4
 msgid "What is Vision?"
 msgstr "Vision nedir?"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:6
 msgid ""
 "Vision in FRC\\ |reg| uses a camera connected to the robot in order to help "
 "teams score and drive, during both the autonomous and teleoperated periods."
@@ -36,21 +36,21 @@ msgstr ""
 "dönemlerinde gol atmasına ve sürüş yapmasına yardımcı olmak için robota "
 "bağlı bir kamera kullanır."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:9
 msgid "Vision Methods"
 msgstr "Görme Yöntemleri"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:11
 msgid "There are two main methods that most teams use for vision in FRC."
 msgstr ""
 "Takımların çoğunun FRC'de görüntü işleme için kullandığı iki ana yöntem "
 "vardır."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:14
 msgid "Streaming"
 msgstr "Yayın Akışı"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:16
 msgid ""
 "This method involves streaming the camera to the Driver Station so that the "
 "driver and manipulator can get visual information from the robot's point of "
@@ -62,41 +62,11 @@ msgstr ""
 " Bu yöntem basittir ve uygulanması çok az zaman alır, bu da görme işleme "
 "özelliklerine ihtiyacınız yoksa iyi bir seçenektir."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:18
-msgid ""
-":ref:`Streaming using the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Using the "
-"CameraServer on the roboRIO>`"
-msgstr ""
-":ref:`roboRIO ile yayın yapma <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Using the "
-"CameraServer on the roboRIO>`"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:21
 msgid "Processing"
 msgstr "İşleme"
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:23
-msgid ""
-"Instead of only streaming the camera to the Driver Station, this method "
-"involves using the frames captured by the camera to compute information, "
-"such as a game piece's or target's angle and distance from the camera. This "
-"method requires more technical knowledge and time in order to implement, as "
-"well as being more computationally expensive. However, this method can help "
-"improve autonomous performance and assist in \"auto-scoring\" operations "
-"during the teleoperated period. This method can be done using the roboRIO or"
-" a coprocessor such as the Raspberry Pi using OpenCV."
-msgstr ""
-"Bu yöntem kamerayı yalnızca Driver Station'a yayınlamak yerine, kameranın "
-"yakaladığı kareleri bir oyun parçasının veya hedefin kameraya göre açısı ve "
-"mesafesi gibi bilgileri hesaplamak için kullanmayı içerir. Bu yöntemin "
-"uygulanması daha fazla teknik bilgi ve zaman gerektirir ve hesaplama "
-"açısından daha maliyetlidir. Ancak bu yöntem otonom performansı "
-"iyileştirmeye ve teleoperated dönemde \"otomatik puanlama\" işlemlerine "
-"yardımcı olabilir. Bu yöntem OpenCV kullanılarak roboRIO veya Raspberry Pi "
-"gibi bir yardımcı işlemciyle yapılabilir."
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:25
 msgid ""
 ":ref:`Vision Processing with Raspberry Pi <docs/software/vision-"
 "processing/wpilibpi/index:Vision with WPILibPi>`"
@@ -104,17 +74,7 @@ msgstr ""
 "Raspberry Pi ile Görüntü İşleme :ref:`Vision Processing with Raspberry Pi "
 "<docs/software/vision-processing/wpilibpi/index:Vision with WPILibPi>`."
 
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:26
-msgid ""
-":ref:`Vision Processing with the roboRIO <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Advanced Camera "
-"Server Program>`"
-msgstr ""
-":ref:`roboRIO ile Görüntü İşleme <docs/software/vision-"
-"processing/roborio/using-the-cameraserver-on-the-roborio:Advanced Camera "
-"Server Program>`"
-
-#: ../../wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/what-is-vision.rst:28
 msgid ""
 "For additional information on the pros and cons of using a coprocessor for "
 "vision processing, see the next page, :ref:`docs/software/vision-"

@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Deniz Şentürk, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -12,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 16:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2026-12-21 04:47+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -87,44 +86,21 @@ msgstr "Systemcore ana sayfanıza gidin (robot.local)."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:26
 msgid ""
-"If the current image of your Systemcore is **below** alpha/beta version 11, "
-"you will need to update your Systemcore using Limelight Hardware Client, "
-"following `these instructions "
-"<https://github.com/wpilibsuite/SystemcoreTesting/blob/main/README.md#flash-"
-"mode>`__."
-msgstr ""
-"Systemcore'unuzun mevcut imajı alpha/beta 11 sürümünün **altındaysa**, `bu "
-"talimatları "
-"<https://github.com/wpilibsuite/SystemcoreTesting/blob/main/README.md#flash-"
-"mode>`__ izleyerek Systemcore'unuzu Limelight Hardware Client ile "
-"güncellemeniz gerekir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:28
-msgid "Todo"
-msgstr "Yapılacaklar"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:28
-msgid "Remove the above note once units are shipped with the minimum version."
-msgstr ""
-"Birimler en düşük sürümle gönderilmeye başladığında yukarıdaki notu kaldır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:30
-msgid ""
 "Image of Systemcore home page with a box around the settings wheel tab that "
 "leads to the configure & update tab."
 msgstr ""
 "Configure & update sekmesine götüren ayarlar çarkı sekmesinin etrafında kutu"
 " bulunan Systemcore ana sayfası görseli."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:29
 msgid "Navigate to the configure and update tab as shown above."
 msgstr "Yukarıda gösterildiği gibi configure and update sekmesine gidin."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:35
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:31
 msgid "Image of Systemcore configuration page at the OS Update section."
 msgstr "OS Update bölümündeki Systemcore yapılandırma sayfası görseli."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:34
 msgid ""
 "Scroll down to the OS Update section, click :guilabel:`Select File`, and "
 "select the ``.llupdate`` file you just downloaded. Then, click the "
@@ -138,12 +114,12 @@ msgstr ""
 "sürecektir. Systemcore'unuza USB üzerinden bağlıysanız işlem bittiğinde bir "
 "başarı mesajı görmelisiniz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:38
 msgid ""
 "Image of finished OS Update page with all processes marked with a check mark"
 msgstr "Tüm işlemleri onay işaretiyle tamamlanmış OS Update sayfası görseli"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/zero-to-motion/imaging-your-systemcore.rst:42
 msgid ""
 "If you are connected to your Systemcore using Wi-Fi, you will need to "
 "reconnect to your Systemcore and refresh the page after it reboots (the last"

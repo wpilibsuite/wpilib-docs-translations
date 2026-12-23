@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2022-06-14 04:31+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:2
 msgid "Event-Based Programming With EventLoop"
 msgstr "EventLoop ile Olay Temelli Programlama"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:4
 msgid ""
 "Many operations in robot code are driven by certain conditions; buttons are "
 "one common example. Conditions can be polled with an :term:`imperative "
@@ -41,24 +41,11 @@ msgstr ""
 "sınıfları biçiminde :term:`olay güdümlü programlama <event-driven "
 "programming>` tarzında bir API sunar."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:6
-msgid ""
-"The example code here is taken from the EventLoop example project (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2023.2.1/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/eventloop/Robot.java>`__/`C++"
-" "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2023.2.1/wpilibcExamples/src/main/cpp/examples/EventLoop/cpp/Robot.cpp>`__)."
-msgstr ""
-"Bu yazıda kullanılan örnek kod EventLoop örnek projesinden (`Java "
-"<https://github.com/wpilibsuite/allwpilib/tree/v2023.2.1/wpilibjExamples/src/main/java/edu/wpi/first/wpilibj/examples/eventloop/Robot.java>`__/`C++"
-" "
-"<https://github.com/wpilibsuite/allwpilib/blob/v2023.2.1/wpilibcExamples/src/main/cpp/examples/EventLoop/cpp/Robot.cpp>`__)"
-" alınmıştır."
-
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:9
 msgid "EventLoop"
 msgstr "EventLoop"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:11
 msgid ""
 "The ``EventLoop`` class is a \"container\" for pairs of conditions and "
 "actions, which can be polled using the ``poll()``/``Poll()`` method. When "
@@ -69,7 +56,7 @@ msgstr ""
 "ve eylem çiftleri için bir \"kap\"tır. Sorgulandığında her koşul kontrol "
 "edilir ve ``true`` döndürürse, koşulla ilişkili eylem yürütülür."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:23
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:23
 msgid ""
 "The ``EventLoop``'s ``poll()`` method should be called consistently in a "
 "``*Periodic()`` method. Failure to do this will result in unintended loop "
@@ -79,11 +66,11 @@ msgstr ""
 "olarak çağrılmalıdır. Bunun yapılmaması istenmeyen döngü davranışlarına yol "
 "açar."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:26
 msgid "BooleanEvent"
 msgstr "BooleanEvent"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:28
 msgid ""
 "The ``BooleanEvent`` class represents a boolean condition: a "
 "``BooleanSupplier`` (`Java "
@@ -95,14 +82,14 @@ msgstr ""
 "<https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html>`__)"
 " / ``std::function<bool()>`` (C++)."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:30
 msgid ""
 "To bind a callback action to the condition, use ``ifHigh()``/``IfHigh()``:"
 msgstr ""
 "Geri çağırma eylemini bir koşula bağlamak için ``ifHigh()``/``IfHigh()`` "
 "kullanınız:"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:42
 msgid ""
 "Remember that button binding is *declarative*: bindings only need to be "
 "declared once, ideally some time during robot initialization. The library "
@@ -112,11 +99,11 @@ msgstr ""
 "robotun başlatıldığı bir anda, yalnızca bir kez bildirilmesi gerektiğini "
 "unutmayınız. Kütüphane geriye kalan işlemleri halletmektedir."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:45
 msgid "Composing Conditions"
 msgstr "Koşulların Birleştirilmesi"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:47
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:47
 msgid ""
 "``BooleanEvent`` objects can be composed to create composite conditions. In "
 "C++ this is done using operators when applicable, other cases and all "
@@ -126,11 +113,11 @@ msgstr ""
 " C++'ta bu, uygun olduğunda operatörlerle yapılır; diğer durumlarda ve "
 "Java'daki tüm birleştirmelerde metotlar kullanılır."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:50
 msgid "and() / &&"
 msgstr "and() / &&"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:52
 msgid ""
 "The ``and()``/``&&`` composes two ``BooleanEvent`` conditions into a third "
 "condition that returns ``true`` only when **both** of the conditions return "
@@ -140,11 +127,11 @@ msgstr ""
 " de** ``true`` döndürdüğünde ``true`` döndüren üçüncü bir koşulda "
 "birleştirir."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:65
 msgid "or() / ||"
 msgstr "or() / ||"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:67
 msgid ""
 "The ``or()``/``||`` composes two ``BooleanEvent`` conditions into a third "
 "condition that returns ``true`` only when **either** of the conditions "
@@ -154,11 +141,11 @@ msgstr ""
 "biri** ``true`` döndürdüğünde ``true`` döndüren üçüncü bir koşulda "
 "birleştirir."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:80
 msgid "negate() / !"
 msgstr "negate() / !"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:82
 msgid ""
 "The ``negate()``/``!`` composes one ``BooleanEvent`` condition into another "
 "condition that returns the opposite of what the original conditional did."
@@ -166,11 +153,11 @@ msgstr ""
 "``negate()``/``!``, bir ``BooleanEvent`` koşulunu, orijinal koşulun "
 "döndürdüğünün tersini döndüren başka bir koşula dönüştürür."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:95
 msgid "debounce() / Debounce()"
 msgstr "debounce() / Debounce()"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:97
 msgid ""
 "To avoid rapid repeated activation, conditions (especially those originating"
 " from digital inputs) can be debounced with the :ref:`WPILib Debouncer class"
@@ -182,11 +169,11 @@ msgstr ""
 " sınıfıyla <docs/software/advanced-controls/filters/debouncer:Debouncer>` "
 "debounce edilebilir:"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:111
 msgid "rising(), falling()"
 msgstr "rising(), falling()"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:113
 msgid ""
 "Often times it is desired to bind an action not to the *current* state of a "
 "condition, but instead to when that state *changes*. For example, binding an"
@@ -205,7 +192,7 @@ msgstr ""
 " ``true`` olan bir koşul döndürür; ``falling()`` ise yalnızca ``true``'dan "
 "``false``'a geçişte ``true`` döndüren bir koşul döndürür."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:115
 msgid ""
 "Due to the \"memory\" these conditions have, do not use the same instance in"
 " multiple places."
@@ -213,11 +200,11 @@ msgstr ""
 "Bu koşulların sahip olduğu \"bellek\" nedeniyle aynı örneği birden fazla "
 "yerde kullanmayın."
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:128
 msgid "Downcasting ``BooleanEvent`` Objects"
 msgstr "``BooleanEvent`` Nesnelerini Alt Türe Dönüştürme (Downcasting)"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:130
 msgid ""
 "To convert ``BooleanEvent`` objects to other types, most commonly the "
 "``Trigger`` subclass used for :ref:`binding commands to conditions "
@@ -231,7 +218,7 @@ msgstr ""
 "``Trigger`` alt sınıfına dönüştürmek için genel ``castTo()``/``CastTo()`` "
 "dekoratörü vardır:"
 
-#: ../../wpilib-docs/source/docs/software/convenience-features/event-based.rst:144
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/convenience-features/event-based.rst:144
 msgid ""
 "In Java, the parameter expects a method reference to a constructor accepting"
 " an ``EventLoop`` instance and a ``BooleanSupplier``. Due to the lack of "

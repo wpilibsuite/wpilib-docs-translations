@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Yasemin Ates, 2023
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:03+0000\n"
+"POT-Creation-Date: 2026-12-23 04:03+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -47,19 +46,6 @@ msgstr ""
 "yeterince doğru değildir. Yine de ivmeölçerler FRC'de birçok görev için "
 "yararlıdır."
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:10
-msgid ""
-"The roboRIO comes with a `built-in three-axis accelerometer "
-"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/accelerometers-software.html>`__ that all teams can use, "
-"however teams seeking more-precise measurements may purchase and use a "
-"peripheral accelerometer, as well."
-msgstr ""
-"roboRIO, tüm takımların kullanabileceği `yerleşik üç eksenli bir ivmeölçer "
-"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/accelerometers-software.html>`__ ile gelir; ancak daha hassas "
-"ölçüm isteyen takımlar harici bir ivmeölçer de satın alıp kullanabilir."
-
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:14
 msgid "Types of accelerometers"
 msgstr "İvme ölçer türleri"
@@ -76,92 +62,15 @@ msgstr ""
 msgid "Single-axis accelerometers"
 msgstr "Tek eksenli-single axis ivmeölçerler"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:21
-msgid ""
-"The three wire connection from the Accelerometer to the Analog In port of "
-"the roboRIO."
-msgstr "İvmeölçerden roboRIO'nun Analog In portuna üç kablolu bağlantı."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:24
-msgid ""
-"As per their name, single-axis accelerometers measure acceleration along a "
-"single axis.  This axis is generally specified on the physical device, and "
-"mounting the device in the proper orientation so that the desired axis is "
-"measured is highly important.  Single-axis accelerometers generally output "
-"an analog voltage corresponding to the measured acceleration, and so connect"
-" to the roboRIO's analog input ports."
-msgstr ""
-"Adlarından da anlaşılacağı gibi, tek eksenli ivmeölçerler tek bir eksen "
-"boyunca ivmeyi ölçer. Bu eksen genellikle fiziksel cihaz üzerinde belirtilir"
-" ve istenen eksenin ölçülebilmesi için cihazın doğru yönde monte edilmesi "
-"çok önemlidir. Tek eksenli ivmeölçerler genellikle ölçülen ivmeye karşılık "
-"gelen bir analog gerilim üretir ve bu nedenle roboRIO'nun analog giriş "
-"portlarına bağlanır."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:27
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:29
 msgid "Multi-axis accelerometers"
 msgstr "Çok eksenli-multi axis ivmeölçerler"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:29
-msgid ""
-"The triple axis accelerometer hooked up to three different Analog In "
-"channels."
-msgstr "Üç farklı Analog In kanalına bağlanmış üç eksenli ivmeölçer."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:32
-msgid ""
-"Multi-axis accelerometers measure acceleration along multiple spatial axes."
-"  The roboRIO's built-in accelerometer is a three-axis accelerometer."
-msgstr ""
-"Çok eksenli ivmeölçerler ivmeyi birden fazla uzaysal eksen boyunca ölçer. "
-"roboRIO'nun yerleşik ivmeölçeri üç eksenli bir ivmeölçerdir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:34
-msgid ""
-"Peripheral multi-axis accelerometers may simply output multiple analog "
-"voltages (and thus connect to the analog input ports), or (more commonly) "
-"they may communicate with one of the roboRIO's :doc:`serial buses <serial-"
-"buses>`."
-msgstr ""
-"Harici çok eksenli ivmeölçerler basitçe birden fazla analog gerilim çıkışı "
-"verebilir (ve dolayısıyla analog giriş portlarına bağlanabilir) ya da (daha "
-"yaygın olarak) roboRIO'nun :doc:`seri hatlarından <serial-buses>` biriyle "
-"iletişim kurabilir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:37
-msgid "roboRIO built-in accelerometer"
-msgstr "roboRIO yerleşik ivme ölçer"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:39
-msgid ""
-"The details of this accelerometer are printed on the roboRIO to the right of"
-" the NI logo."
-msgstr ""
-"Bu ivmeölçerin detayları roboRIO'nun üzerine, NI logosunun sağ tarafına "
-"basılmıştır."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:42
-msgid ""
-"The roboRIO has a built-in accelerometer, which does not need any external "
-"connections. You can find more details about how to use it in the `Built-in "
-"Accelerometer section "
-"<https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/accelerometers-software.html>`__ of the software documentation."
-msgstr ""
-"roboRIO, harici bağlantı gerektirmeyen dahili bir ivmeölçere sahiptir. "
-"Kullanımıyla ilgili ayrıntıları yazılım dokümantasyonunun `Dahili İvmeölçer "
-"bölümünde <https://docs.wpilib.org/en/stable/docs/software/hardware-"
-"apis/sensors/accelerometers-software.html>`__ bulabilirsiniz."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:45
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:44
 msgid "IMUs (Inertial Measurement Units)"
 msgstr "IMU'lar (Atalet Ölçüm Cihazları)"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:47
-msgid "Show the NavX plugged in to the MXP port on the roboRIO."
-msgstr "roboRIO'nun MXP portuna takılı NavX'i gösterir."
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:50
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:46
 msgid ""
 "Several popular FRC devices (known as \"inertial measurement units,\" or "
 "\"IMUs\") combine both an accelerometer and a gyroscope.  Popular FRC IMUs "
@@ -170,15 +79,3 @@ msgstr ""
 "Birkaç popüler FRC cihazı (\"eylemsizlik ölçüm birimleri\" veya \"IMU\" "
 "olarak bilinir) hem bir ivmeölçeri hem de bir jiroskopu birleştirir. Popüler"
 " FRC IMU'ları şunlardır:"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:52
-msgid ""
-"`CTRE Pigeon IMU <https://store.ctr-electronics.com/gadgeteer-pigeon-"
-"imu/>`__"
-msgstr ""
-"`CTRE Pigeon IMU <https://store.ctr-electronics.com/gadgeteer-pigeon-"
-"imu/>`__"
-
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:53
-msgid "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"
-msgstr "`Kauai Labs NavX <https://pdocs.kauailabs.com/navx-mxp/>`__"

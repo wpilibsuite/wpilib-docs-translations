@@ -3,16 +3,130 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Team 5308 <team5308@163.com>, 2021
+# zetian chen <CHENZETIAN.OK@GMAIL.COM>, 2021
+# 怡静 陆 <2238710874@qq.com>, 2021
+# Yitong Zhao <lucius300er@outlook.com>, 2021
+# 楚涵 张 <zhangchuhan1210@126.com>, 2022
+# Yuhao Li <yuhao_li@hotmail.com>, 2023
+# Nathan zhou, 2024
+# Shawphy, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2021-04-02 04:11+0000\n"
+"Last-Translator: Shawphy, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:4
+msgid "FRC Glossary"
+msgstr "FRC词汇表"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:7
+msgid "accelerometer"
+msgstr "加速度计"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:9
+msgid "A common sensor used to measure acceleration in one or more axis."
+msgstr "一种用于测量一个或多个轴上加速度的通用传感器。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:16
+msgid "auto"
+msgstr "自动阶段"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:52
+msgid "COTS"
+msgstr "COTS"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:67
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:76
+msgid "deprecated"
+msgstr "不推荐使用"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:82
+msgid "DHCP"
+msgstr "DHCP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:112
+msgid "FMS"
+msgstr "场地管理系统"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:130
+msgid "GradleRIO"
+msgstr "GradleRIO"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:133
+msgid "gyroscope"
+msgstr "陀螺仪"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:135
+msgid ""
+"A device that measures rate of rotation.  It can add up the rotation "
+"measurements to determine :term:`heading` of the robot. (“gyro”, for short)"
+msgstr "一种测量转速的设备。它可以将旋转测量值相加以确定机器人的航向。 （简称“陀螺仪”）"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:136
+msgid "heading"
+msgstr "指向"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:138
+msgid ""
+"The direction the robot is pointed, usually expressed as an angle in "
+"degrees."
+msgstr "机器人指向的方向，通常以度数表示。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:142
+msgid "IMU"
+msgstr "国际货币联盟"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:148
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:154
+msgid "KOP"
+msgstr "OP"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:157
+msgid "KOP chassis"
+msgstr "KOP机箱"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:178
+msgid "NetworkTables"
+msgstr "NetworkTables"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:253
+msgid "simulation"
+msgstr "模拟"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:255
+msgid ""
+"A way for teams to test their code without having an actual robot available."
+msgstr "团队在没有可用实际机器人的情况下测试其代码的一种方法。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:277
+msgid "teleop"
+msgstr "手动阶段"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:279
+msgid ""
+"The second phase of each match is called the Teleoperated Period (teleop) "
+"and consists of drivers controlling their robots."
+msgstr "每次比赛的第二阶段称为“远程操作时段”（“遥控”），由控制机器人的驱动程序组成。"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:286
+msgid "trajectory"
+msgstr "弹道"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:45+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -34,15 +34,6 @@ msgstr ""
 ":term:`CAN`'ın, robot kontrolcüsü ile çevre birimleri arasındaki diğer "
 "bağlantı yöntemlerine göre birçok avantajı vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:6
-msgid ""
-"CAN connections are daisy-chained from device to device, which often results"
-" in much shorter wire runs than having to wire each device to the RIO "
-"itself."
-msgstr ""
-"CAN bağlantıları, cihazdan cihaza papatya dizimlidir, bu da genellikle her "
-"cihazı RIO'nun kendisine bağlamaktan çok daha kısa kablolarla sonuçlanır."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:8
 msgid ""
 "Much more data can be sent over a CAN connection than over a :term:`PWM` "
@@ -52,16 +43,6 @@ msgstr ""
 "Bir CAN bağlantısı üzerinden bir :term:`PWM` bağlantısına göre çok daha "
 "fazla veri gönderilebilir - bu yüzden CAN motor sürücüleri PWM motor "
 "sürücülerine göre çok daha kapsamlı bir özellik kümesine sahip olabilir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:10
-msgid ""
-"CAN is bi-directional, so CAN motor controllers can send data back to the "
-"RIO, again facilitating a more expansive feature-set than can be offered by "
-"PWM Controllers."
-msgstr ""
-"CAN çift yönlüdür, bu nedenle CAN motor sürücüleri verileri RIO'ya geri "
-"gönderebilir, bu da yine PWM sürücülerinin sunabileceğinden daha kapsamlı "
-"bir özellik seti olduğunu gösterir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:12
 msgid ""

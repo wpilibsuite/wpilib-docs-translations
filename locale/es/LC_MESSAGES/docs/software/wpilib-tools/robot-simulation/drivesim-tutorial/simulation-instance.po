@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Pierre Cote <persini24@outlook.com>, 2021
-# Diana Ramos <dianaracasas@gmail.com>, 2021
 # Román Hernandez sosa, 2023
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Román Hernandez sosa, 2023\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -23,33 +22,15 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
 msgid "Step 1: Creating Simulated Instances of Hardware"
 msgstr "Paso 1: creación de instancias simuladas de hardware"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
 msgid "Simulating Encoders"
 msgstr "Simulación de codificadores"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
-msgid ""
-"The ``EncoderSim`` class allows users to set encoder positions and "
-"velocities on a given ``Encoder`` object. When running on real hardware, the"
-" ``Encoder`` class interacts with real sensors to count revolutions (and "
-"convert them to distance units automatically if configured to do so); "
-"however, in simulation there are no such measurements to make. The "
-"``EncoderSim`` class can accept these simulated readings from a model of "
-"your drivetrain."
-msgstr ""
-"La clase ``EncoderSim`` permite a los usuarios establecer las posiciones y "
-"velocidades del codificador en un objeto ``Codificador`` dado. Cuando se "
-"ejecuta en hardware real, la clase ``Encoder`` interactúa con sensores "
-"reales para contar las revoluciones (y convertirlas en unidades de distancia"
-" automáticamente si está configurado para hacerlo); sin embargo, en la "
-"simulación no existen tales medidas para realizar. La clase ``EncoderSim`` "
-"puede aceptar estas lecturas simuladas de un modelo de su transmisión."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
 msgid ""
 "It is not possible to simulate encoders that are directly connected to CAN "
 "motor controllers using WPILib classes. For more information about your "

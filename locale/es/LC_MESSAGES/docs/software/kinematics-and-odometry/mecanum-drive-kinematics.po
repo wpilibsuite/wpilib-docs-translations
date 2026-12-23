@@ -3,16 +3,56 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Gibrán Verástegui <Gibranbasket1526@gmail.com>, 2020
+# Diana Ramos <dianaracasas@gmail.com>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"PO-Revision-Date: 2020-04-25 02:03+0000\n"
+"Last-Translator: Diana Ramos <dianaracasas@gmail.com>, 2020\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:2
+msgid "Mecanum Drive Kinematics"
+msgstr "Cinemática de accionamiento Mecanum"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:8
+msgid "Constructing the Kinematics Object"
+msgstr "Construyendo el objeto cinemático"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:9
+msgid ""
+"The ``MecanumDriveKinematics`` class accepts four constructor arguments, "
+"with each argument being the location of a wheel relative to the robot "
+"center (as a ``Translation2d``). The order for the arguments is front left, "
+"front right, back left, and back right. The locations for the wheels must be"
+" relative to the center of the robot. Positive x values represent moving "
+"toward the front of the robot whereas positive y values represent moving "
+"toward the left of the robot."
+msgstr ""
+"La clase ``MecanumDriveKinematics`` acepta cuatro argumentos de constructor,"
+" y cada argumento es la ubicación de una rueda en relación con el centro del"
+" robot (como un ``Translation2d``). El orden de los argumentos es frontal "
+"izquierdo, frontal derecho, posterior izquierdo y posterior derecho. Las "
+"ubicaciones de las ruedas deben ser relativas al centro del robot. Los "
+"valores x positivos representan un movimiento hacia la parte delantera del "
+"robot, mientras que los valores y positivos representan un movimiento hacia "
+"la izquierda del robot."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:103
+msgid "Field-oriented drive"
+msgstr "Accionamiento orientado al campo"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/mecanum-drive-kinematics.rst:152
+msgid "Using custom centers of rotation"
+msgstr "Usar centros de rotación personalizados"
