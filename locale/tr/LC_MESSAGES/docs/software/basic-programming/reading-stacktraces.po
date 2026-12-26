@@ -8,17 +8,17 @@
 # Emre Bora KAYNAR, 2022
 # Çağan Uslu, 2022
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:04+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -164,6 +164,34 @@ msgstr "Bu hata ``Unhandled exception``'dan kaynaklanır"
 msgid "The exception was a ``java.lang.NullPointerException``"
 msgstr "Oluşan istisna ``java.lang.NullPointerException`` türündeydi"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:60
+msgid "The error happened while running line ``14`` inside of ``Robot.java``"
+msgstr "Hata, ``Robot.java`` içinde ``14``. satır çalıştırılırken oluştu"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:61
+msgid ""
+"``<init>`` means the ``Robot`` constructor was executing when the error "
+"happened."
+msgstr ""
+"``<init>``, hata oluştuğunda ``Robot`` yapıcısının çalışmakta olduğu "
+"anlamına gelir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:63
+msgid ""
+"The ``Robot`` constructor is in the ``first.robot.Robot`` class (AKA, your "
+"team's code)"
+msgstr ""
+"``Robot`` yapıcısı ``first.robot.Robot`` sınıfındadır (yani takımınızın "
+"kodunda)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:65
+msgid ""
+"The ``Robot`` constructor was called from a number of functions from the "
+"``org.wpilib.framework`` package (AKA, the WPILib libraries)"
+msgstr ""
+"``Robot`` yapıcısı ``org.wpilib.framework`` paketindeki (yani WPILib "
+"kütüphanelerindeki) bir dizi fonksiyondan çağrıldı"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:67
 msgid ""
 "The list of indented lines starting with the word ``at`` represent the state"
@@ -181,6 +209,16 @@ msgid ""
 msgstr ""
 "Örnek olarak, eğer hata kod tabanınızın derinlerinde gerçekleştiyse kod "
 "yığınında daha fazla girdi görebilirsiniz:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:83
+msgid ""
+"In this case: the ``Robot`` constructor called ``fooInit``, which in turn "
+"called ``barInit``, which in turn called ``buggyMethod``. Then, during the "
+"execution of ``buggyMethod``, the ``NullPointerException`` occurred."
+msgstr ""
+"Bu durumda: ``Robot`` yapıcısı ``fooInit``'i, o ``barInit``'i, o da "
+"``buggyMethod``'u çağırdı. Ardından ``buggyMethod`` yürütülürken "
+"``NullPointerException`` oluştu."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:0
 msgid "C++"
@@ -230,6 +268,23 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:106
 msgid "The error happened while running line ``20`` inside of ``Robot.cpp``"
 msgstr "Hata, ``Robot.cpp`` içindeki ``20``. satır çalıştırılırken oluştu"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:107
+msgid "The ``Robot`` constructor was executing when the error happened."
+msgstr "Hata oluştuğunda ``Robot`` yapıcısı çalışıyordu."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:109
+msgid ""
+"The ``Robot`` constructor is in the ``Robot`` class (AKA, your team's code)"
+msgstr "``Robot`` yapıcısı ``Robot`` sınıfındadır (yani takımınızın kodunda)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:111
+msgid ""
+"The ``Robot`` constructor was called from a number of functions from the "
+"``wpi::`` namespace (AKA, the WPILib libraries)"
+msgstr ""
+"``Robot`` yapıcısı ``wpi::`` isim alanındaki (yani WPILib "
+"kütüphanelerindeki) bir dizi fonksiyondan çağrıldı"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:114
 msgid ""
@@ -408,6 +463,36 @@ msgstr "Örneğin aşağıdaki kodu ele alalım:"
 msgid "When run, you'll see output that looks like this:"
 msgstr "Çalıştırdığınızda çıktının şöyle göründüğünü göreceksiniz:"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:224
+msgid ""
+"Reading the stack trace, you can see that the issue happened inside of the "
+"``Robot`` constructor (``<init>``), on line 14, and the exception involved "
+"\"Null Pointer\"."
+msgstr ""
+"Stack trace'i okuduğunuzda sorunun ``Robot`` yapıcısı (``<init>``) içinde, "
+"14. satırda oluştuğunu ve istisnanın \"Null Pointer\" ile ilgili olduğunu "
+"görebilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:226
+msgid ""
+"By going to line 14, you can see there is only one thing which could be null"
+" - ``armMotorCtrl``. Looking further up, you can see that the "
+"``armMotorCtrl`` object is declared, but never instantiated."
+msgstr ""
+"14. satıra gittiğinizde null olabilecek tek bir şey olduğunu görürsünüz: "
+"``armMotorCtrl``. Yukarıya baktığınızda ``armMotorCtrl`` nesnesinin "
+"bildirildiğini ancak hiç örneklenmediğini görebilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:228
+msgid ""
+"Alternatively, you can step through lines of code with the single step "
+"debugger, and stop when you hit line 14. Inspecting the ``armMotorCtrl`` "
+"object at that point would show that it is null."
+msgstr ""
+"Alternatif olarak tek adımlı hata ayıklayıcıyla kod satırlarında ilerleyip "
+"14. satıra geldiğinizde durabilirsiniz. O noktada ``armMotorCtrl`` nesnesini"
+" incelemek null olduğunu gösterir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:240
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:367
 msgid ""
@@ -464,6 +549,43 @@ msgstr "İşlevsel bir uygulama şöyle görünecektir:"
 msgid "Divide by Zero"
 msgstr "Sıfıra Bölme"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:290
+msgid ""
+"It is not generally possible to divide an integer by zero, and expect "
+"reasonable results. Most processors (including Systemcore's) will raise an "
+"Unhandled Exception."
+msgstr ""
+"Genel olarak bir tam sayıyı sıfıra bölüp makul sonuçlar beklemek mümkün "
+"değildir. Çoğu işlemci (Systemcore'unki dahil) bir Unhandled Exception "
+"fırlatır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:354
+msgid ""
+"Looking at the stack trace, we can see a ``java.lang.ArithmeticException: / "
+"by zero`` exception has occurred on line 15. If you look at the two "
+"variables which are used on the right-hand side of the ``=`` operator, you "
+"might notice one of them has been initialized to zero. Looks like someone "
+"forgot to update it! Furthermore, the zero-value variable is used in the "
+"denominator of a division operation. Hence, the divide by zero error "
+"happens."
+msgstr ""
+"Stack trace'e baktığımızda 15. satırda bir ``java.lang.ArithmeticException: "
+"/ by zero`` istisnasının oluştuğunu görüyoruz. ``=`` operatörünün sağ "
+"tarafında kullanılan iki değişkene bakarsanız birinin sıfır olarak "
+"başlatıldığını fark edebilirsiniz. Görünüşe göre biri onu güncellemeyi "
+"unutmuş! Üstelik sıfır değerli değişken bir bölme işleminin paydasında "
+"kullanılıyor. Bu yüzden sıfıra bölme hatası oluşuyor."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:356
+msgid ""
+"Alternatively, by running the single-step debugger and stopping on line 15, "
+"you could inspect the value of all variables to discover "
+"``shoulderToElbow_in`` has a value of ``0``."
+msgstr ""
+"Alternatif olarak tek adımlı hata ayıklayıcıyı çalıştırıp 15. satırda "
+"durarak tüm değişkenlerin değerini inceleyebilir ve ``shoulderToElbow_in`` "
+"değişkeninin değerinin ``0`` olduğunu keşfedebilirsiniz."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:371
 msgid "Stack Trace associated with a divide by zero error"
 msgstr "Sıfıra bölme hatasıyla ilişkili stack trace"
@@ -483,6 +605,14 @@ msgstr ""
 "fark edebilirsiniz. Görünüşe göre birisi onu güncellemeyi unutmuş! Ayrıca "
 "sıfır değerli değişken bir bölme işleminin paydasında kullanılıyor. Bu "
 "yüzden sıfıra bölme hatası oluşur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:376
+msgid ""
+"Note that the error messages might look slightly different on Systemcore, or"
+" on an operating system other than Windows."
+msgstr ""
+"Hata mesajlarının Systemcore'da veya Windows dışındaki bir işletim "
+"sisteminde biraz farklı görünebileceğini unutmayın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:381
 msgid "Fixing Divide By Zero Issues"
@@ -530,6 +660,59 @@ msgstr ""
 msgid "HAL Resource Already Allocated"
 msgstr "HAL Kaynağı Zaten Ayrılmış"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:426
+msgid ""
+"A very common FRC-specific error occurs when the code attempts to put two "
+"hardware-related entities on the same HAL resource (usually, a Smart I/O "
+"port)."
+msgstr ""
+"FRC'ye özgü çok yaygın bir hata, kodun donanımla ilgili iki varlığı aynı HAL"
+" kaynağına (genellikle bir Smart I/O portuna) yerleştirmeye çalışmasıyla "
+"oluşur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:506
+msgid ""
+"This stack trace shows that an "
+"``org.wpilib.hardware.hal.util.AllocationException`` has occurred. It also "
+"gives the helpful message: ``PWM 0 previously allocated.``."
+msgstr ""
+"Bu stack trace bir ``org.wpilib.hardware.hal.util.AllocationException`` "
+"oluştuğunu gösteriyor. Ayrıca şu yararlı mesajı verir: ``PWM 0 previously "
+"allocated.``."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:508
+msgid ""
+"Looking at our stack trace, we see two stack traces. The first stack trace "
+"shows that the first allocation occurred in ``Robot.java:15``. The second "
+"stack trace shows that the error *actually* happened deep within WPILib. "
+"However, we should start by looking in our own code. Halfway through the "
+"stack trace, you can find a reference to the last line of the team's robot "
+"code that called into WPILib: ``Robot.java:16``."
+msgstr ""
+"Stack trace'imize baktığımızda iki stack trace görüyoruz. İlki, ilk "
+"ayırmanın ``Robot.java:15`` konumunda yapıldığını gösterir. İkincisi ise "
+"hatanın *aslında* WPILib'in derinliklerinde oluştuğunu gösterir. Ancak önce "
+"kendi kodumuza bakarak başlamalıyız. Stack trace'in ortalarında, takımın "
+"robot kodunda WPILib'e çağrı yapan son satıra bir referans bulabilirsiniz: "
+"``Robot.java:16``."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:510
+msgid ""
+"Taking a peek at the code, we see line 15 is where the first motor "
+"controller is declared and line 16 is where the second motor controller is "
+"declared. We can also note that *both* motor controllers are assigned to PWM"
+" output ``0``. This doesn't make logical sense, and isn't physically "
+"possible. Therefore, WPILib purposely generates a custom error message and "
+"exception to alert the software developers of a non-achievable hardware "
+"configuration."
+msgstr ""
+"Koda göz attığımızda 15. satırda ilk motor sürücüsünün, 16. satırda ise "
+"ikinci motor sürücüsünün bildirildiğini görüyoruz. *Her iki* motor "
+"sürücüsünün de ``0`` numaralı PWM çıkışına atandığını da fark edebiliriz. Bu"
+" mantıklı değildir ve fiziksel olarak mümkün değildir. Bu nedenle WPILib, "
+"yazılım geliştiricilerini gerçekleştirilemez bir donanım yapılandırması "
+"konusunda uyarmak için bilerek özel bir hata mesajı ve istisna üretir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:515
 msgid ""
 "In C++, you won't specifically see a stacktrace from this issue. Instead, "
@@ -537,6 +720,24 @@ msgid ""
 msgstr ""
 "C++'ta bu sorun için özel olarak bir stack trace görmezsiniz. Bunun yerine "
 "aşağıdakine benzer mesajlar alırsınız:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:560
+msgid ""
+"The key thing to notice here is the string, ``PWM 0 previously allocated.``."
+" That string is your primary clue that something in code has incorrectly "
+"\"doubled up\" on pin 0 usage."
+msgstr ""
+"Burada dikkat edilmesi gereken en önemli şey ``PWM 0 previously allocated.``"
+" dizgesidir. Bu dizge, koddaki bir şeyin 0 numaralı pini yanlışlıkla \"iki "
+"kez\" kullandığına dair birincil ipucunuzdur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:562
+msgid ""
+"The message example above was generated in simulation on Windows. On "
+"Systemcore, it might look different."
+msgstr ""
+"Yukarıdaki mesaj örneği Windows'ta simülasyonda üretilmiştir. Systemcore'da "
+"farklı görünebilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/reading-stacktraces.rst:566
 msgid "Fixing HAL Resource Already Allocated Issues"

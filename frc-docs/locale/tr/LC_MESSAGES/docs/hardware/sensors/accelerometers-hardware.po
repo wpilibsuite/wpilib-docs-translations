@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -47,6 +47,18 @@ msgstr ""
 "yeterince doğru değildir. Yine de ivmeölçerler FRC'de birçok görev için "
 "yararlıdır."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:10
+msgid ""
+"Systemcore's :external+wpilib:doc:`onboard IMU <docs/software/hardware-"
+"apis/sensors/accelerometers-software>` includes a three-axis accelerometer "
+"that all teams can use, however teams seeking more-precise measurements may "
+"purchase and use a peripheral accelerometer, as well."
+msgstr ""
+"Systemcore'un :external+wpilib:doc:`yerleşik IMU'su <docs/software/hardware-"
+"apis/sensors/accelerometers-software>`, tüm takımların kullanabileceği üç "
+"eksenli bir ivmeölçer içerir; ancak daha hassas ölçüm isteyen takımlar "
+"harici bir ivmeölçer de satın alıp kullanabilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:14
 msgid "Types of accelerometers"
 msgstr "İvme ölçer türleri"
@@ -63,9 +75,87 @@ msgstr ""
 msgid "Single-axis accelerometers"
 msgstr "Tek eksenli-single axis ivmeölçerler"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:21
+msgid ""
+"The three wire connection from the Accelerometer to a Smart I/O port of "
+"Systemcore."
+msgstr ""
+"İvmeölçerden Systemcore'un bir Smart I/O portuna yapılan üç kablolu "
+"bağlantı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:24
+msgid ""
+"The Systemcore drawing in the wiring diagrams on this page is courtesy of "
+"FRC\\ |reg| Team 3161 and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki kablolama şemalarında yer alan Systemcore çizimi FRC\\ |reg| "
+"Team 3161 ve Stefen Acepcion izniyle kullanılmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:26
+msgid ""
+"As per their name, single-axis accelerometers measure acceleration along a "
+"single axis.  This axis is generally specified on the physical device, and "
+"mounting the device in the proper orientation so that the desired axis is "
+"measured is highly important.  Single-axis accelerometers generally output "
+"an analog voltage corresponding to the measured acceleration, and so connect"
+" to Systemcore's :external+wpilib:doc:`analog input "
+"<docs/hardware/sensors/analog-inputs-hardware>` ports, which measure up to "
+"3.3V."
+msgstr ""
+"Adından da anlaşılacağı gibi tek eksenli ivmeölçerler tek bir eksen boyunca "
+"ivme ölçer.  Bu eksen genellikle fiziksel cihazın üzerinde belirtilir ve "
+"istenen eksenin ölçülmesi için cihazı doğru yönde monte etmek son derece "
+"önemlidir.  Tek eksenli ivmeölçerler genellikle ölçülen ivmeye karşılık "
+"gelen bir analog voltaj çıkışı verir ve bu nedenle Systemcore'un 3.3V'a "
+"kadar ölçüm yapan :external+wpilib:doc:`analog giriş "
+"<docs/hardware/sensors/analog-inputs-hardware>` portlarına bağlanır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:29
 msgid "Multi-axis accelerometers"
 msgstr "Çok eksenli-multi axis ivmeölçerler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:31
+msgid ""
+"The triple axis accelerometer hooked up to three different Smart I/O ports."
+msgstr "Üç farklı Smart I/O portuna bağlanmış üç eksenli ivmeölçer."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:34
+msgid ""
+"Multi-axis accelerometers measure acceleration along multiple spatial axes."
+"  Systemcore's onboard IMU includes a three-axis accelerometer."
+msgstr ""
+"Çok eksenli ivmeölçerler, birden fazla uzamsal eksen boyunca ivme ölçer.  "
+"Systemcore'un yerleşik IMU'su üç eksenli bir ivmeölçer içerir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:36
+msgid ""
+"Peripheral multi-axis accelerometers may simply output multiple analog "
+"voltages (and thus connect to the :external+wpilib:doc:`analog input ports "
+"<docs/hardware/sensors/analog-inputs-hardware>`), or (more commonly) they "
+"may communicate with one of Systemcore's :doc:`serial buses <serial-buses>`."
+msgstr ""
+"Harici çok eksenli ivmeölçerler yalnızca birden fazla analog voltaj çıkışı "
+"verebilir (ve böylece :external+wpilib:doc:`analog giriş portlarına "
+"<docs/hardware/sensors/analog-inputs-hardware>` bağlanır) ya da (daha yaygın"
+" olarak) Systemcore'un :doc:`seri hatlarından <serial-buses>` biriyle "
+"haberleşebilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:39
+msgid "Systemcore onboard IMU"
+msgstr "Systemcore yerleşik IMU'su"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:41
+msgid ""
+"Systemcore has an onboard IMU that includes an accelerometer and does not "
+"need any external connections. You can find more details about how to use it"
+" in the :external+wpilib:doc:`Onboard IMU section <docs/software/hardware-"
+"apis/sensors/accelerometers-software>` of the software documentation."
+msgstr ""
+"Systemcore'da ivmeölçer içeren ve harici bağlantı gerektirmeyen yerleşik bir"
+" IMU vardır. Nasıl kullanılacağına dair daha fazla ayrıntıyı yazılım "
+"belgelerinin :external+wpilib:doc:`Yerleşik IMU bölümünde "
+"<docs/software/hardware-apis/sensors/accelerometers-software>` "
+"bulabilirsiniz."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:44
 msgid "IMUs (Inertial Measurement Units)"
@@ -80,3 +170,23 @@ msgstr ""
 "Birkaç popüler FRC cihazı (\"eylemsizlik ölçüm birimleri\" veya \"IMU\" "
 "olarak bilinir) hem bir ivmeölçeri hem de bir jiroskopu birleştirir. Popüler"
 " FRC IMU'ları şunlardır:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:48
+msgid ""
+"`CTR Electronics Pigeon IMUs <https://v6.docs.ctr-"
+"electronics.com/en/stable/index.html>`__"
+msgstr ""
+"`CTR Electronics Pigeon IMUs <https://v6.docs.ctr-"
+"electronics.com/en/stable/index.html>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:49
+msgid "`Studica navX <https://learn.studica.com/docs/frc/intro>`__"
+msgstr "`Studica navX <https://learn.studica.com/docs/frc/intro>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/accelerometers-hardware.rst:50
+msgid ""
+"`Redux Robotics Boron Canandgyro "
+"<https://docs.reduxrobotics.com/canandgyro/>`__"
+msgstr ""
+"`Redux Robotics Boron Canandgyro "
+"<https://docs.reduxrobotics.com/canandgyro/>`__"

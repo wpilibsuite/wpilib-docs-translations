@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2024
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-08-14 04:06+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -46,6 +46,46 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:7
 msgid "Bind the logger to the robot in the constructor to start logging"
 msgstr "Kayda başlamak için yapıcıda logger'ı robota bağlayın"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:9
+msgid ""
+"This is enough to start logging data to NetworkTables for display and "
+"capture on a desktop application like a dashboard or AdvantageScope. "
+"Optionally, you can start the data log manager to capture the NetworkTables-"
+"logged data and save it to a log file on Systemcore."
+msgstr ""
+"Bu, bir dashboard veya AdvantageScope gibi bir masaüstü uygulamasında "
+"görüntülemek ve yakalamak üzere NetworkTables'a veri loglamaya başlamak için"
+" yeterlidir. İsteğe bağlı olarak, NetworkTables'a loglanan veriyi yakalayıp "
+"Systemcore üzerinde bir log dosyasına kaydetmek için data log manager'ı "
+"başlatabilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:39
+msgid ""
+"The ``@Logged`` annotation, when placed on a class, tells the Java compiler "
+"to run WPILib's code generator to write custom logging code that will log "
+"everything it can in your class. The generated code will exist in the "
+"``build/generated/sources/annotationProcessor`` folder in your robot "
+"project, and your code can reference and use that generated code. The "
+"``Epilogue`` class is the entry point for configuring and starting automatic"
+" logging; at runtime, it finds the logger generated for your robot class. "
+"Placing the ``@Logged`` annotation on individual fields and methods will let"
+" you control how they appear in log files or networktables; placing "
+"``@NotLogged`` on a field or method will explicitly exclude it from being "
+"logged, regardless of how its enclosing class is configured."
+msgstr ""
+"``@Logged`` anotasyonu bir sınıfa yerleştirildiğinde Java derleyicisine, "
+"sınıfınızda loglayabildiği her şeyi loglayacak özel loglama kodu yazması "
+"için WPILib'in kod üreticisini çalıştırmasını söyler. Üretilen kod robot "
+"projenizdeki ``build/generated/sources/annotationProcessor`` klasöründe "
+"bulunur ve kodunuz bu üretilen koda başvurup onu kullanabilir. ``Epilogue`` "
+"sınıfı otomatik loglamayı yapılandırmak ve başlatmak için giriş noktasıdır; "
+"çalışma zamanında robot sınıfınız için üretilen logger'ı bulur. ``@Logged`` "
+"anotasyonunu tek tek alan ve metotlara yerleştirmek, bunların log "
+"dosyalarında veya networktables'ta nasıl görüneceğini kontrol etmenizi "
+"sağlar; bir alan veya metoda ``@NotLogged`` koymak ise onu, kendisini "
+"çevreleyen sınıf nasıl yapılandırılmış olursa olsun, loglanmaktan açıkça "
+"hariç tutar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:41
 msgid ""
@@ -106,6 +146,14 @@ msgstr ""
 "WPILib matematik türleri veya kullanıcı tanımlı özel türler gibi "
 "``StructSerializable``'dan türeyen herhangi bir tür"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:50
+msgid ""
+"Any ``org.wpilib.units.Measure`` (logged as a double in terms of the base "
+"unit)"
+msgstr ""
+"Herhangi bir ``org.wpilib.units.Measure`` (temel birim cinsinden double "
+"olarak loglanır)"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:51
 msgid ""
 "``byte[]``, ``int[]``, ``long[]``, ``float[]``, ``double[]``, and "
@@ -117,6 +165,31 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:52
 msgid "``String[]`` arrays"
 msgstr "``String[]`` dizileri"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:53
+msgid ""
+"Arrays of anything that inherits from ``StructSerializable``, such as "
+"``Rotation2d[]`` or ``SwerveModuleVelocity[]``"
+msgstr ""
+"``Rotation2d[]`` veya ``SwerveModuleVelocity[]`` gibi ``StructSerializable``"
+" sınıfından türeyen herhangi bir şeyin dizileri"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:54
+msgid ""
+"Java collections, like ``List`` and ``Set``, of ``String`` or "
+"``StructSerializable`` objects, such as ``Set<String>`` or "
+"``List<SwerveModuleVelocity>``"
+msgstr ""
+"``Set<String>`` veya ``List<SwerveModuleVelocity>`` gibi, ``String`` ya da "
+"``StructSerializable`` nesnelerinden oluşan ``List`` ve ``Set`` türü Java "
+"koleksiyonları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:55
+msgid ""
+"Any ``TelemetryLoggable`` object, like a ``DigitalInput`` or ``Mechanism2d``"
+msgstr ""
+"``DigitalInput`` veya ``Mechanism2d`` gibi herhangi bir "
+"``TelemetryLoggable`` nesnesi"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:56
 msgid ""
@@ -276,6 +349,50 @@ msgstr ""
 msgid "The Epilogue Class"
 msgstr "Epilogue Sınıfı"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:203
+msgid ""
+"``Epilogue`` is the main entry point for configuring and starting automatic "
+"data logging. At runtime, it finds the logger that the code generator "
+"created for your robot class."
+msgstr ""
+"``Epilogue``, otomatik veri loglamayı yapılandırmak ve başlatmak için ana "
+"giriş noktasıdır. Çalışma zamanında, kod üreticisinin robot sınıfınız için "
+"oluşturduğu logger'ı bulur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:205
+msgid ""
+"If your main robot class inherits from ``TimedRobot``, ``Epilogue`` has a "
+"``bind()`` method that can be used to add a periodic logging call to the "
+"robot. The logging call will run at the same frequency as the main robot "
+"loop (typically 50Hz), but offset by half a phase to avoid extra CPU "
+"overhead while control loops are running. Keep in mind that, depending on "
+"your code structure, this means that logged data may be slightly out of sync"
+" with the data that the control loops operate on."
+msgstr ""
+"Ana robot sınıfınız ``TimedRobot`` sınıfından türüyorsa, ``Epilogue`` robota"
+" periyodik bir loglama çağrısı eklemek için kullanılabilecek bir ``bind()`` "
+"metoduna sahiptir. Loglama çağrısı ana robot döngüsüyle aynı frekansta "
+"(genellikle 50Hz) çalışır, ancak kontrol döngüleri çalışırken ek CPU yükünü "
+"önlemek için yarım faz kaydırılmıştır. Kod yapınıza bağlı olarak bunun, "
+"loglanan verinin kontrol döngülerinin üzerinde çalıştığı veriyle biraz "
+"eşzamansız olabileceği anlamına geldiğini unutmayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:207
+msgid ""
+"Instead of ``bind()``, you can call ``Epilogue.update()`` yourself in a "
+"periodic method like ``robotPeriodic()``. This gives you control over when "
+"data is logged, with no phase offset. ``update()`` works with any robot "
+"class, so it is also how to use Epilogue with the :doc:`OpMode framework "
+"</docs/software/basic-programming/opmodes>`, which does not support "
+"``bind()``."
+msgstr ""
+"``bind()`` yerine, ``robotPeriodic()`` gibi periyodik bir metotta "
+"``Epilogue.update()`` çağrısını kendiniz yapabilirsiniz. Bu, verinin ne "
+"zaman loglanacağını faz kayması olmadan kontrol etmenizi sağlar. "
+"``update()`` her robot sınıfıyla çalışır; dolayısıyla Epilogue'u, ``bind()``"
+" desteklemeyen :doc:`OpMode framework </docs/software/basic-"
+"programming/opmodes>` ile kullanmanın yolu da budur."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:222
 msgid "Logging Configurations"
 msgstr "Kayıt Yapılandırmaları"
@@ -288,9 +405,33 @@ msgstr "Yapılandırma"
 msgid "Default Value"
 msgstr "Varsayılan Değer"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:228
+msgid "Telemetry Table"
+msgstr "Telemetry Table"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:229
+msgid "The telemetry table that logged data is sent to."
+msgstr "Loglanan verinin gönderildiği telemetry tablosu."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:230
+msgid ""
+"The root telemetry table, which is published to NetworkTables under "
+"``/Telemetry`` (the DataLogManager can read and save it to a file on disk)"
+msgstr ""
+"NetworkTables'a ``/Telemetry`` altında yayımlanan kök telemetry tablosu "
+"(DataLogManager bunu okuyup diskte bir dosyaya kaydedebilir)"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:231
 msgid "Root Data Entry"
 msgstr "Kök Veri Girdisi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:232
+msgid ""
+"The root entry, within the telemetry table, that logged data will appear "
+"under. Can be set to any string."
+msgstr ""
+"Telemetry tablosu içinde, loglanan verinin altında görüneceği kök entry. "
+"Herhangi bir dizgeye ayarlanabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:233
 msgid "``\"Robot\"``"
@@ -329,6 +470,25 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:239
 msgid "Errors are caught and printed to the console"
 msgstr "Hatalar yakalanır ve konsola yazdırılır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:241
+msgid ""
+"The telemetry table controls where logged data is sent. By default, all "
+"telemetry data is sent to NetworkTables. If you register a different backend"
+" for a name like ``/FileOnly``, then anything logged under ``/FileOnly`` "
+"goes to that backend instead, while everything else still goes to "
+"NetworkTables. To log only to disk, register a ``DataLogTelemetryBackend`` "
+"for a new prefix with ``TelemetryRegistry.registerBackend()``, then set "
+"``config.table`` to the table at that prefix, as shown below."
+msgstr ""
+"Telemetry tablosu, loglanan verinin nereye gönderileceğini kontrol eder. "
+"Varsayılan olarak tüm telemetry verisi NetworkTables'a gönderilir. "
+"``/FileOnly`` gibi bir ad için farklı bir backend kaydederseniz "
+"``/FileOnly`` altında loglanan her şey o backend'e gider, geri kalan her şey"
+" ise yine NetworkTables'a gider. Yalnızca diske loglamak için "
+"``TelemetryRegistry.registerBackend()`` ile yeni bir ön ek için bir "
+"``DataLogTelemetryBackend`` kaydedin, ardından aşağıda gösterildiği gibi "
+"``config.table`` değerini o ön ekteki tabloya ayarlayın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:277
 msgid "Logging Third-Party Data"
@@ -416,3 +576,34 @@ msgstr ""
 "Kaydedilen bir alan ``null`` olarak ayarlanırsa veya başlatılmamışsa ya da "
 "kaydedilen bir yöntem ``null`` döndürürse, kayıt kodu yapılandırılan hata "
 "işleyici tarafından ele alınacak bir ``NullPointerException`` fırlatır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:321
+msgid ""
+"Data logging adds some CPU load, but this is generally not a problem on "
+"Systemcore. Its processor is more powerful than the roboRIO's, and many CAN "
+"device vendors now cache readings so that reading data doesn't block your "
+"code. If you do see loop overruns caused by logging, the cause is usually an"
+" expensive method being called to read the data, not the logging itself. "
+"Consider reducing the number of logged fields or restructure your code to "
+"periodically read and cache data from connected devices and log the cached "
+"data instead of logging methods that needlessly re-query it."
+msgstr ""
+"Veri loglama CPU'ya bir miktar yük bindirir, ancak bu Systemcore'da "
+"genellikle sorun olmaz. İşlemcisi roboRIO'nunkinden daha güçlüdür ve birçok "
+"CAN cihazı üreticisi artık okumaları önbelleğe aldığından veri okumak "
+"kodunuzu engellemez. Loglama kaynaklı döngü aşımları görüyorsanız neden "
+"genellikle loglamanın kendisi değil, veriyi okumak için çağrılan pahalı bir "
+"metottur. Loglanan alan sayısını azaltmayı veya kodunuzu, bağlı cihazlardan "
+"veriyi periyodik olarak okuyup önbelleğe alacak ve veriyi gereksiz yere "
+"yeniden sorgulayan metotları loglamak yerine önbellekteki veriyi loglayacak "
+"şekilde yeniden yapılandırmayı düşünün."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:323
+msgid ""
+"Time spent on logging in each loop will be logged to "
+"``/Telemetry/Epilogue/Stats/Last Run`` in NetworkTables and can be analyzed "
+"in a tool like AdvantageScope."
+msgstr ""
+"Her döngüde loglamaya harcanan süre NetworkTables'ta "
+"``/Telemetry/Epilogue/Stats/Last Run`` altına loglanır ve AdvantageScope "
+"gibi bir araçta analiz edilebilir."

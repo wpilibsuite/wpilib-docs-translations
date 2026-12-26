@@ -6,17 +6,17 @@
 # Translators:
 # Lal Serdaroğlu, 2023
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2022-02-08 04:10+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,6 +27,52 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:2
 msgid "Setting Robot Preferences"
 msgstr "Robot Tercihlerinin Ayarlanması"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:4
+msgid ""
+"The Robot Preferences (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/preferences/Preferences.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_preferences.html>`__)"
+" class is used to store values in the flash memory on Systemcore. The values"
+" might be for remembering preferences on the robot such as calibration "
+"settings for potentiometers, PID values, setpoints, etc. that you would like"
+" to change without having to rebuild the program. The values can be viewed "
+"on a :doc:`dashboard </docs/software/dashboards/dashboard-intro>` and read "
+"and written by the robot program."
+msgstr ""
+"Robot Preferences (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/preferences/Preferences.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_preferences.html>`__)"
+" sınıfı, değerleri Systemcore'daki flash bellekte saklamak için kullanılır. "
+"Bu değerler, programı yeniden derlemek zorunda kalmadan değiştirmek "
+"istediğiniz potansiyometre kalibrasyon ayarları, PID değerleri, setpoint'ler"
+" gibi tercihleri robotta hatırlamak için olabilir. Değerler bir "
+":doc:`dashboard </docs/software/dashboards/dashboard-intro>` üzerinde "
+"görüntülenebilir ve robot programı tarafından okunup yazılabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:6
+msgid ""
+"This example shows how to utilize Preferences to change the setpoint of a "
+"PID controller and the P constant. The code examples are adapted from the "
+"Arm Simulation example (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__)."
+" You can run the Arm Simulation example in the Robot Simulator to see how to"
+" use the preference class and interact with it using the dashboards without "
+"needing a robot."
+msgstr ""
+"Bu örnek, bir PID kontrolcüsünün ayar noktasını ve P sabitini değiştirmek "
+"için Preferences'ın nasıl kullanılacağını gösterir. Kod örnekleri Arm "
+"Simulation örneğinden (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__)"
+" uyarlanmıştır. Preference sınıfının nasıl kullanılacağını ve dashboard'lar "
+"aracılığıyla onunla nasıl etkileşileceğini robota ihtiyaç duymadan görmek "
+"için Arm Simulation örneğini Robot Simülatöründe çalıştırabilirsiniz."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:10
 msgid "Initializing Preferences"
@@ -43,6 +89,33 @@ msgstr "C ++"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:0
 msgid "Python"
 msgstr "Python"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:47
+msgid ""
+"Preferences are stored using a name, the key. It's helpful to store the key "
+"in a constant, like ``ARM_POSITION_KEY`` and ``ARM_P_KEY`` in the code above"
+" to avoid typing it multiple times and avoid typos. We also declare "
+"variables, ``armKp`` and ``armSetpointDegrees`` to hold the data retrieved "
+"from preferences."
+msgstr ""
+"Preferences, bir ad yani anahtar kullanılarak saklanır. Anahtarı birden çok "
+"kez yazmaktan ve yazım hatalarından kaçınmak için yukarıdaki koddaki "
+"``ARM_POSITION_KEY`` ve ``ARM_P_KEY`` gibi bir sabitte tutmak faydalıdır. "
+"Ayrıca preferences'tan alınan verileri tutmak için ``armKp`` ve "
+"``armSetpointDegrees`` değişkenlerini bildiriyoruz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:49
+msgid ""
+"In ``Arm`` constructor, each key is initialized with the ``initDouble`` "
+"method, which takes two parameters, the key to write and the default value. "
+"The default value is only written if the key doesn't already exist in the "
+"preferences database. There are similar methods for other data types like "
+"booleans, ints, and strings."
+msgstr ""
+"``Arm`` yapıcısında her anahtar, iki parametre alan (yazılacak anahtar ve "
+"varsayılan değer) ``initDouble`` yöntemiyle başlatılır. Varsayılan değer "
+"yalnızca anahtar preferences veritabanında henüz yoksa yazılır. Boolean, int"
+" ve string gibi diğer veri türleri için de benzer yöntemler vardır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/robot-preferences.rst:51
 msgid ""

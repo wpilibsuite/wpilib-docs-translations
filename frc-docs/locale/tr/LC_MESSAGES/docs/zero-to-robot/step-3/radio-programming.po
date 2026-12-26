@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-11-20 04:22+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -42,6 +42,16 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:9
 msgid "Prerequisites"
 msgstr "Gereksinimler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:11
+msgid ""
+"The recommended setup requires: 2 VH-109 radios, 1 VH-117 "
+":external+wpilib:term:`PoE` Wall Adapter, and 1 Radio Heatsink.  Available "
+"`here <https://wcproducts.com/products/frc-radio>`__."
+msgstr ""
+"Önerilen kurulum şunları gerektirir: 2 VH-109 radyosu, 1 VH-117 "
+":external+wpilib:term:`PoE` Duvar Adaptörü ve 1 Radyo Soğutucusu. `Buradan "
+"<https://wcproducts.com/products/frc-radio>`__ temin edilebilir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:13
 msgid ""
@@ -72,6 +82,14 @@ msgid ""
 msgstr ""
 "Telsizi bir Ethernet kablosuyla :guilabel:`DS` portundan doğrudan "
 "bilgisayarınıza bağlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:24
+msgid ""
+"Ensure the radio has power either through the Weidmuller connectors or "
+":external+wpilib:term:`PoE`."
+msgstr ""
+"Radyonun Weidmuller konnektörleri veya :external+wpilib:term:`PoE` üzerinden"
+" güç aldığından emin olun."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:26
 msgid ""
@@ -197,6 +215,26 @@ msgstr ""
 "6 GHz WPA/SAE anahtarını girin. Bu anahtarın, yapılandıracağınız Erişim "
 "Noktasındaki anahtarla aynı olması gerekir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:66
+msgid ""
+"Optionally, enable the 2.4 GHz network and enter the 2.4 GHz WPA/SAE key.  "
+"This is the password team members will type in when connecting to the 2.4 "
+"GHz network."
+msgstr ""
+"İsteğe bağlı olarak 2.4 GHz ağını etkinleştirin ve 2.4 GHz WPA/SAE "
+"anahtarını girin. Bu, takım üyelerinin 2.4 GHz ağına bağlanırken yazacağı "
+"paroladır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:68
+msgid ""
+"On the VH-109 V2, optionally enable the 5 GHz network and enter the 5 GHz "
+"WPA/SAE key.  This is the password team members will type in when connecting"
+" to the 5 GHz network."
+msgstr ""
+"VH-109 V2'de isteğe bağlı olarak 5 GHz ağını etkinleştirin ve 5 GHz WPA/SAE "
+"anahtarını girin. Bu, takım üyelerinin 5 GHz ağına bağlanırken yazacağı "
+"paroladır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:71
 msgid "Access Point Radio Configuration"
 msgstr "Erişim Noktası Telsizi Yapılandırması"
@@ -261,15 +299,82 @@ msgstr ""
 "yarışmaya hazırlanmaya devam etmek için yine de uygulanabilir seçenekler "
 "vardır. Ancak bu kurulumlar ek hususlar gerektirir:"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:91
+msgid "Use Systemcore's Built-in Wi-Fi"
+msgstr "Systemcore'un Yerleşik Wi-Fi'ını Kullanma"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:93
+msgid ""
+"Systemcore has built-in 5 GHz Wi-Fi and hosts its own access point. For "
+"testing, you can connect the driver station laptop directly to Systemcore's "
+"Wi-Fi network instead of going through a radio. On this network, "
+"Systemcore's IP address is ``172.30.0.1``. The default network name is "
+"``Systemcore-XXXX``, where the suffix comes from the Systemcore serial "
+"number. Until a password has been set, the Wi-Fi password is shown on the "
+"Systemcore screen. The network name and password can be changed on the "
+":external+wpilib:ref:`Systemcore web dashboard <docs/software/systemcore-"
+"info/systemcore-web-dashboard:Configure & Update>`."
+msgstr ""
+"Systemcore'da yerleşik 5 GHz Wi-Fi vardır ve kendi erişim noktasını "
+"barındırır. Test için driver station dizüstü bilgisayarını bir radyo "
+"üzerinden geçmek yerine doğrudan Systemcore'un Wi-Fi ağına "
+"bağlayabilirsiniz. Bu ağda Systemcore'un IP adresi ``172.30.0.1``'dir. "
+"Varsayılan ağ adı ``Systemcore-XXXX`` olup son ek Systemcore seri "
+"numarasından gelir. Bir parola belirlenene kadar Wi-Fi parolası Systemcore "
+"ekranında gösterilir. Ağ adı ve parolası :external+wpilib:ref:`Systemcore "
+"web dashboard <docs/software/systemcore-info/systemcore-web-"
+"dashboard:Configure & Update>` üzerinden değiştirilebilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:95
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:112
 msgid "Advantages:"
 msgstr "Avantajları:"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:97
+msgid ""
+"No additional hardware is needed, and the VH-109 can stay on the robot."
+msgstr "Ek donanım gerekmez ve VH-109 robotta kalabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:98
+msgid "The 5 GHz band is less congested than 2.4 GHz."
+msgstr "5 GHz bandı 2.4 GHz'e göre daha az kalabalıktır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:100
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:117
 msgid "Disadvantages:"
 msgstr "Dezavantajları:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:102
+msgid "Does not test the VH-109 link used at competition."
+msgstr "Yarışmada kullanılan VH-109 bağlantısını test etmez."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:103
+msgid ""
+"Range and performance are lower than the VH-109 V2's 5 GHz network and the 6"
+" GHz band."
+msgstr ""
+"Menzil ve performans, VH-109 V2'nin 5 GHz ağına ve 6 GHz bandına göre daha "
+"düşüktür."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:106
+msgid "Enable 2.4 GHz or 5 GHz Wi-Fi on the VH-109"
+msgstr "VH-109'da 2.4 GHz veya 5 GHz Wi-Fi'ı etkinleştirme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:108
+msgid ""
+"The VH-109 can host its own 2.4 GHz network, and the VH-109 V2 can also host"
+" a 5 GHz network. These networks run alongside the 6 GHz connection and are "
+"enabled on the configuration page (see :ref:`docs/zero-to-"
+"robot/step-3/radio-programming:Robot Radio Configuration (All Teams)`). "
+"Connect devices to the network using the matching WPA/SAE key from "
+"configuration."
+msgstr ""
+"VH-109 kendi 2.4 GHz ağını barındırabilir; VH-109 V2 ayrıca bir 5 GHz ağı da"
+" barındırabilir. Bu ağlar 6 GHz bağlantısıyla birlikte çalışır ve "
+"yapılandırma sayfasından etkinleştirilir (bkz. :ref:`docs/zero-to-"
+"robot/step-3/radio-programming:Robot Radio Configuration (All Teams)`). "
+"Cihazları, yapılandırmadaki ilgili WPA/SAE anahtarını kullanarak ağa "
+"bağlayın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:110
 msgid ""
@@ -291,9 +396,21 @@ msgstr "Ek donanım gerektirmeyen basit kurulum."
 msgid "Allows immediate use of the VH-109 without extra configuration."
 msgstr "VH-109'un ek yapılandırma olmadan hemen kullanılmasını sağlar."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:119
+msgid ""
+"The 2.4 GHz and 5 GHz bands are more prone to congestion and interference "
+"than 6 GHz, especially 2.4 GHz in crowded environments."
+msgstr ""
+"2.4 GHz ve 5 GHz bantları, 6 GHz'e göre kalabalıklaşmaya ve parazite daha "
+"yatkındır; özellikle kalabalık ortamlarda 2.4 GHz."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:120
 msgid "Range and accessibility may be limited compared to the 6GHz band."
 msgstr "Menzil ve erişilebilirlik 6 GHz bandına göre sınırlı olabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:123
+msgid "No VH-117 :external+wpilib:term:`PoE` Wall Adapter"
+msgstr "VH-117 :external+wpilib:term:`PoE` Duvar Adaptörü yok"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:125
 msgid ""
@@ -345,6 +462,23 @@ msgstr ""
 "hosting.net/miscellaneous/network-assistant-tool>`__ aracını indirip "
 "kullanın. Nasıl kullanılacağı için indirme bağlantısının altındaki "
 "talimatlara bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:142
+msgid ""
+"Disable :external+wpilib:doc:`firewalls <docs/networking/networking-"
+"introduction/windows-firewall-configuration>`."
+msgstr ""
+":external+wpilib:doc:`Güvenlik duvarlarını <docs/networking/networking-"
+"introduction/windows-firewall-configuration>` devre dışı bırakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:144
+msgid ""
+"Ensure an :external+wpilib:ref:`mDNS responder <docs/networking/networking-"
+"introduction/networking-basics:mDNS - Providers>` is installed."
+msgstr ""
+"Bir :external+wpilib:ref:`mDNS yanıtlayıcısının <docs/networking/networking-"
+"introduction/networking-basics:mDNS - Providers>` kurulu olduğundan emin "
+"olun."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:146
 msgid ""

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -83,6 +83,17 @@ msgstr ""
 msgid "Connecting to Systemcore analog input ports"
 msgstr "Systemcore Analog Giriş Portlarına Bağlanma"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:19
+msgid ""
+"Always consult the technical specifications of the sensor you are using "
+"*before* wiring the sensor, to ensure that the correct wire is being "
+"connected to each pin.  Failure to do so can result in damage to the sensor "
+"or Systemcore."
+msgstr ""
+"Doğru kablonun her pine bağlandığından emin olmak için, sensörü kablolamadan"
+" *önce* her zaman kullandığınız sensörün teknik özelliklerine bakın.  Aksi "
+"takdirde sensör veya Systemcore hasar görebilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:21
 msgid ""
 "**Never** directly connect the power pin to the ground pin on any port on "
@@ -96,6 +107,31 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:23
 msgid "The Systemcore, with the location of the Smart I/O ports highlighted."
 msgstr "Smart I/O portlarının konumu vurgulanmış Systemcore."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:26
+msgid ""
+"The Systemcore drawings on this page are courtesy of FRC\\ |reg| Team 3161 "
+"and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki Systemcore çizimleri FRC\\ |reg| Team 3161 ve Stefen Acepcion "
+"izniyle kullanılmıştır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:28
+msgid ""
+"The Systemcore has 6 Smart I/O ports (numbered 0-5), as seen in the image "
+"above.  Each port has three pins - signal (\"S\"), power (\"+\", 3.3V), and "
+"ground (\"-\").  The \"power\" and \"ground\" pins are used to power the "
+"peripheral sensors that connect to the analog input ports - there is a "
+"constant 3.3V potential difference between the \"power\" and the \"ground\" "
+"pins [2]_.  The signal pin is the pin on which the signal is actually "
+"measured."
+msgstr ""
+"Yukarıdaki görselde görüldüğü gibi Systemcore'da 6 adet Smart I/O portu (0-5"
+" numaralı) vardır.  Her portun üç pini bulunur: sinyal (\"S\"), güç (\"+\", "
+"3.3V) ve toprak (\"-\").  \"Güç\" ve \"toprak\" pinleri, analog giriş "
+"portlarına bağlanan harici sensörleri beslemek için kullanılır; \"güç\" ve "
+"\"toprak\" pinleri arasında sabit 3.3V potansiyel farkı vardır [2]_.  Sinyal"
+" pini, sinyalin fiilen ölçüldüğü pindir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:31
 msgid "Connecting a sensor to a single analog input port"
@@ -119,6 +155,14 @@ msgstr ""
 "Smart I/O portlarının üç pinine tam olarak karşılık gelir. Buna göre "
 "bağlanmalıdırlar."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:37
+msgid ""
+"Hooking a ADXL193 single axis accelerometer to a Smart I/O port on "
+"Systemcore."
+msgstr ""
+"ADXL193 tek eksenli ivmeölçerin Systemcore'daki bir Smart I/O portuna "
+"bağlanması."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:41
 msgid "Connecting a sensor to multiple analog input ports"
 msgstr "Bir sensörü birden çok analog giriş bağlantı noktasına bağlama"
@@ -138,6 +182,14 @@ msgstr ""
 "Aşağıdaki görüntü üç analog giriş portu gerektiren bir analog ivmeölçeri "
 "gösterir, ancak benzer kablolama iki analog giriş portu gerektiren analog "
 "sensörler için de kullanılabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:45
+msgid ""
+"Hooking a triple axis accelerometer to three different Smart I/O ports of "
+"Systemcore."
+msgstr ""
+"Üç eksenli bir ivmeölçerin Systemcore'un üç farklı Smart I/O portuna "
+"bağlanması."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/analog-inputs-hardware.rst:49
 msgid "Footnotes"

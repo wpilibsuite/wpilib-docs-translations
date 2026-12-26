@@ -7,17 +7,17 @@
 # Deniz Şentürk, 2026
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -353,6 +353,38 @@ msgstr ""
 "Bu, yukarıda tanımladığımız vektör yapıcısına ek olarak "
 "``SequentialCommandGroup`` için ikincil bir yapıcıdır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:158
+msgid ""
+"However, when we make a templated function, its definition must be declared "
+"inline. This means that we will need to instantiate the "
+"``SequentialCommandGroup`` in the ``Command.hpp`` header, which poses a "
+"problem. ``SequentialCommandGroup.hpp`` includes ``Command.hpp``. If we "
+"include ``SequentialCommandGroup.hpp`` inside of ``Command.hpp``, we have a "
+"circular dependency. How do we do it now then?"
+msgstr ""
+"Ancak şablonlu bir fonksiyon yaptığımızda tanımının inline olarak "
+"bildirilmesi gerekir. Bu, ``SequentialCommandGroup``'u ``Command.hpp`` "
+"başlık dosyasında örneklememiz gerektiği anlamına gelir ve bu bir sorun "
+"yaratır. ``SequentialCommandGroup.hpp``, ``Command.hpp``'yi içerir. "
+"``SequentialCommandGroup.hpp``'yi ``Command.hpp`` içine dahil edersek "
+"döngüsel bir bağımlılık oluşur. O halde şimdi bunu nasıl yapacağız?"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:160
+msgid "We use a forward declaration at the top of ``Command.hpp``:"
+msgstr ""
+"``Command.hpp``'nin en üstünde bir ileri bildirim (forward declaration) "
+"kullanırız:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:167
+msgid ""
+"And then we include ``SequentialCommandGroup.hpp`` in ``Command.cpp``. If "
+"these decorator functions were templated however, we cannot write "
+"definitions in the ``.cpp`` files, resulting in a circular dependency."
+msgstr ""
+"Ardından ``SequentialCommandGroup.hpp``'yi ``Command.cpp`` içine dahil "
+"ederiz. Ancak bu dekoratör fonksiyonları şablonlu olsaydı tanımları ``.cpp``"
+" dosyalarına yazamazdık ve bu da döngüsel bir bağımlılığa yol açardı."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:170
 msgid "Java vs C++ Syntax"
 msgstr "Java ve C++ Sözdizimi"
@@ -495,6 +527,19 @@ msgstr ""
 msgid "There are multiple ways to get a ``CommandPtr`` instance:"
 msgstr "``CommandPtr`` örneği edinmenin birkaç farklı yolu vardır:"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:197
+msgid ""
+"``CommandPtr``-returning factories are present in the ``wpi::cmd::cmd`` "
+"namespace in the ``Commands.hpp`` header for almost all command types. For "
+"multi-command compositions, there is a vector-taking overload as well as a "
+"variadic-templated overload for multiple ``CommandPtr`` instances."
+msgstr ""
+"Neredeyse tüm komut türleri için ``Commands.hpp`` başlığındaki "
+"``wpi::cmd::cmd`` isim alanında ``CommandPtr`` döndüren fabrika "
+"fonksiyonları bulunur. Çok komutlu bileşimler için hem vektör alan bir aşırı"
+" yükleme hem de birden fazla ``CommandPtr`` örneği için variadic şablonlu "
+"bir aşırı yükleme vardır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:199
 msgid ""
 "All decorators, including those defined on ``Command``, return "
@@ -515,6 +560,16 @@ msgstr ""
 "CRTP'ye ``TransferOwnership``'e benzer bir ``ToPtr()`` metodu eklenmiştir. "
 "Bu metod özellikle kullanıcı tarafından tanımlanmış komut sınıflarının yanı "
 "sıra fabrikası olmayan diğer komut sınıfları için faydalıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:203
+msgid ""
+"For instance, consider the following from the `HatchbotInlined example "
+"project "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HatchbotInlined/>`__:"
+msgstr ""
+"Örneğin `HatchbotInlined örnek projesinden "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HatchbotInlined/>`__"
+" alınan aşağıdaki kodu ele alın:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/cpp-command-discussion.rst:210
 msgid ""

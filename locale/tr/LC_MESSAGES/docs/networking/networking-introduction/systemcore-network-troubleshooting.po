@@ -5,17 +5,17 @@
 # 
 # Translators:
 # nesrin serra köşkeroğlu <nsk-2004@hotmail.com>, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -133,6 +133,20 @@ msgstr ""
 msgid "USB Connection Troubleshooting"
 msgstr "USB Bağlantısı Sorunlarını Giderme"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:32
+msgid ""
+"If you are attempting to troubleshoot the USB connection, try pinging "
+"Systemcore's IP address. As long as there is only one Systemcore connected "
+"to the PC, it should be configured as 172.26.0.1 on Windows and 172.27.0.1 "
+"on Linux/Mac. If this ping fails, make sure you have the Systemcore "
+"connected and powered."
+msgstr ""
+"USB bağlantısında sorun gidermeye çalışıyorsanız Systemcore'un IP adresine "
+"ping atmayı deneyin. Bilgisayara yalnızca bir Systemcore bağlı olduğu sürece"
+" adres Windows'ta 172.26.0.1, Linux/Mac'te 172.27.0.1 olarak yapılandırılmış"
+" olmalıdır. Ping başarısız olursa Systemcore'un bağlı ve güç alıyor "
+"olduğundan emin olun."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:34
 msgid ""
 "If this ping succeeds, but the .local ping fails, it is likely that either "
@@ -155,6 +169,48 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:39
 msgid "Ethernet Connection"
 msgstr "Ethernet Bağlantısı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:41
+msgid ""
+"The Connectivity panel of the Systemcore web dashboard showing a self-"
+"assigned 169.254 Ethernet (eth0) address along with the Wi-Fi and USB "
+"addresses."
+msgstr ""
+"Systemcore web dashboard'unun Connectivity panelinde, Wi-Fi ve USB "
+"adresleriyle birlikte kendi kendine atanmış bir 169.254 Ethernet (eth0) "
+"adresi görülüyor."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:44
+msgid ""
+"If you are troubleshooting an Ethernet connection, the quickest check is "
+"Systemcore's built-in screen, which shows the Ethernet address as ``Eth:`` "
+"followed by the address, or ``Eth: ...`` if there is no Ethernet connection."
+" You can also make sure that you can connect to Systemcore using the USB "
+"connection. Using the USB connection, open the :ref:`Systemcore web "
+"dashboard <docs/software/systemcore-info/systemcore-web-dashboard:System>`, "
+"check the :guilabel:`Connectivity` panel on the :guilabel:`System` page and "
+"verify that Systemcore has an IP address on the Ethernet interface. If you "
+"are tethering to Systemcore directly this should be a self-assigned "
+"``169.*.*.*`` address, if you are connected to the VH-109 radio, it should "
+"be ``10.TE.AM.2`` where TEAM is your five-digit FRC team number (:ref:`TE.AM"
+" IP Notation <docs/networking/networking-introduction/ip-"
+"configurations:TE.AM IP Address Notation>`). If the only IP address here is "
+"the USB address, verify the physical Systemcore ethernet connection."
+msgstr ""
+"Ethernet bağlantısında sorun gideriyorsanız en hızlı kontrol, Systemcore'un "
+"yerleşik ekranıdır; ekran Ethernet adresini ``Eth:`` ve ardından adres "
+"şeklinde, Ethernet bağlantısı yoksa ``Eth: ...`` şeklinde gösterir. USB "
+"bağlantısını kullanarak Systemcore'a bağlanabildiğinizden de emin "
+"olabilirsiniz. USB bağlantısıyla :ref:`Systemcore web dashboard'unu "
+"<docs/software/systemcore-info/systemcore-web-dashboard:System>` açın, "
+":guilabel:`System` sayfasındaki :guilabel:`Connectivity` panelini kontrol "
+"edin ve Systemcore'un Ethernet arayüzünde bir IP adresi olduğunu doğrulayın."
+" Systemcore'a doğrudan tether ile bağlıysanız bu, kendi kendine atanmış bir "
+"``169.*.*.*`` adresi olmalıdır; VH-109 radyosuna bağlıysanız ``10.TE.AM.2`` "
+"olmalıdır; burada TEAM beş haneli FRC takım numaranızdır (:ref:`TE.AM IP "
+"Gösterimi <docs/networking/networking-introduction/ip-configurations:TE.AM "
+"IP Address Notation>`). Buradaki tek IP adresi USB adresiyse Systemcore'un "
+"fiziksel ethernet bağlantısını kontrol edin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/networking/networking-introduction/systemcore-network-troubleshooting.rst:47
 msgid "Disabling Network Adapters"

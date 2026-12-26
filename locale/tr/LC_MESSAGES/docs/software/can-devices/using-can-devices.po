@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -35,6 +35,15 @@ msgstr ""
 ":term:`CAN`'ın, robot kontrolcüsü ile çevre birimleri arasındaki diğer "
 "bağlantı yöntemlerine göre birçok avantajı vardır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:6
+msgid ""
+"CAN connections are daisy-chained from device to device, which often results"
+" in much shorter wire runs than having to wire each device to Systemcore "
+"itself."
+msgstr ""
+"CAN bağlantıları cihazdan cihaza zincirlenir; bu da çoğu zaman her cihazı "
+"tek tek Systemcore'a kablolamaya göre çok daha kısa kablo hatları sağlar."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:8
 msgid ""
 "Much more data can be sent over a CAN connection than over a :term:`PWM` "
@@ -44,6 +53,16 @@ msgstr ""
 "Bir CAN bağlantısı üzerinden bir :term:`PWM` bağlantısına göre çok daha "
 "fazla veri gönderilebilir - bu yüzden CAN motor sürücüleri PWM motor "
 "sürücülerine göre çok daha kapsamlı bir özellik kümesine sahip olabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:10
+msgid ""
+"CAN is bi-directional, so CAN motor controllers can send data back to "
+"Systemcore, again facilitating a more expansive feature-set than can be "
+"offered by PWM Controllers."
+msgstr ""
+"CAN çift yönlüdür; bu yüzden CAN motor sürücüleri Systemcore'a veri geri "
+"gönderebilir ve böylece PWM kontrolcülerinin sunabileceğinden daha geniş bir"
+" özellik kümesi sağlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:12
 msgid ""

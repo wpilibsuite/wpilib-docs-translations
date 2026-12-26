@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-09-29 04:10+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -76,6 +76,21 @@ msgstr ""
 "olmalıdır, ancak bunun dışında önemli değildir. ``x / y`` koordinat sistemi "
 "``Field2d`` ile aynı yönelimi izler - ``(0,0)`` sol alttır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:11
+msgid ""
+"In the examples below, an elevator is drawn, with a rotational wrist on top "
+"of the elevator. The full Mechanism2d example is available in `Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mechanism2d/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/Mechanism2d/cpp/Robot.cpp>`__"
+msgstr ""
+"Aşağıdaki örneklerde, asansörün üstünde dönen bir bilekle birlikte bir "
+"asansör çizilmiştir. Tam Mechanism2d örneği `Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/mechanism2d/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/Mechanism2d/cpp/Robot.cpp>`__"
+" dillerinde mevcuttur"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:30
 msgid ""
 "Each ``MechanismLigament2d`` object represents a stage of the mechanism. It "
@@ -104,6 +119,14 @@ msgstr ""
 "veya bağ düğümünde ``append()``/``Append()`` çağırın. Java'da eklemek için "
 "oluşturulmuş bir ``MechanismLigament2d`` nesnesi verin. C++'ta bir bağ "
 "oluşturup eklemek için oluşturma parametrelerini verin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:50
+msgid ""
+"Then, publish the ``Mechanism2d`` object to NetworkTables using the "
+"Telemetry API:"
+msgstr ""
+"Ardından ``Mechanism2d`` nesnesini Telemetry API kullanarak NetworkTables'a "
+"yayımlayın:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:69
 msgid ""
@@ -184,3 +207,43 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:109
 msgid "Next Steps"
 msgstr "Sonraki Adımlar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:111
+msgid ""
+"As mentioned above, the Mechanism2d visualization can be combined with "
+":doc:`Physics Simulation </docs/software/wpilib-tools/robot-"
+"simulation/physics-sim>` to help you program mechanisms before your robot is"
+" built. The ArmSimulation (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/blob/2027.1.0b1/examples/robot/ArmSimulation/robot.py>`__)"
+" and ElevatorSimulation (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorsimulation/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ElevatorSimulation/cpp/Robot.cpp>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/blob/2027.1.0b1/examples/robot/ElevatorSimulation/robot.py>`__)"
+" examples combine physics simulation and Mechanism2d visualization so that "
+"you can practice programming a single jointed arm and elevator without a "
+"robot."
+msgstr ""
+"Yukarıda belirtildiği gibi Mechanism2d görselleştirmesi, robotunuz "
+"yapılmadan önce mekanizmaları programlamanıza yardımcı olmak için "
+":doc:`Physics Simulation </docs/software/wpilib-tools/robot-"
+"simulation/physics-sim>` ile birleştirilebilir. ArmSimulation (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/armsimulation/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ArmSimulation/cpp/Robot.cpp>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/blob/2027.1.0b1/examples/robot/ArmSimulation/robot.py>`__)"
+" ve ElevatorSimulation (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/elevatorsimulation/Robot.java>`__"
+" / `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/ElevatorSimulation/cpp/Robot.cpp>`__"
+" / `Python "
+"<https://github.com/robotpy/mostrobotpy/blob/2027.1.0b1/examples/robot/ElevatorSimulation/robot.py>`__)"
+" örnekleri, robot olmadan tek eklemli bir kol ve asansör programlama pratiği"
+" yapabilmeniz için fizik simülasyonunu ve Mechanism2d görselleştirmesini "
+"birleştirir."

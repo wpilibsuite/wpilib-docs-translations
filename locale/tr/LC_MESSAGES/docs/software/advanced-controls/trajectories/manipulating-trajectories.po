@@ -6,17 +6,17 @@
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -42,13 +42,69 @@ msgstr ""
 msgid "Getting the total duration of the trajectory"
 msgstr "Yörüngenin Toplam Süresini Elde Etmek"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:7
+msgid ""
+"Because all trajectories have timestamps at each point, the amount of time "
+"it should take for a robot to traverse the entire trajectory is pre-"
+"determined. The ``Duration()`` (C++) / ``duration()`` (Java/Python) method "
+"can be used to determine the time it takes to traverse the trajectory."
+msgstr ""
+"Tüm trajectory'lerde her noktada zaman damgası bulunduğundan, bir robotun "
+"tüm trajectory'yi katetmesinin ne kadar süreceği önceden belirlidir. "
+"Trajectory'yi katetme süresini belirlemek için ``Duration()`` (C++) / "
+"``duration()`` (Java/Python) yöntemi kullanılabilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:31
 msgid "Sampling the trajectory"
 msgstr "Yörüngeyi Örnekleme"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:32
+msgid ""
+"The trajectory can be sampled at various timesteps to get the pose, "
+"velocity, and acceleration at that point. The "
+"``SampleAt(wpi::units::second_t time)`` (C++) / ``sampleAt(double time)`` "
+"(Java) / ``sample_at(time)`` (Python) method can be used to sample the "
+"trajectory at any timestep. The parameter refers to the amount of time "
+"passed since 0 seconds (the starting point of the trajectory). This method "
+"returns a ``Trajectory::Sample`` with information about that sample point."
+msgstr ""
+"Trajectory, ilgili noktadaki pose'u, hızı ve ivmeyi elde etmek için çeşitli "
+"zaman adımlarında örneklenebilir. Trajectory'yi herhangi bir zaman adımında "
+"örneklemek için ``SampleAt(wpi::units::second_t time)`` (C++) / "
+"``sampleAt(double time)`` (Java) / ``sample_at(time)`` (Python) yöntemi "
+"kullanılabilir. Parametre, 0. saniyeden (trajectory'nin başlangıç noktası) "
+"itibaren geçen süreyi ifade eder. Bu yöntem, o örnek noktasına ait bilgileri"
+" içeren bir ``Trajectory::Sample`` döndürür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:57
+msgid ""
+"The ``DrivetrainSplineSample`` class has several pieces of information about"
+" the sample point:"
+msgstr ""
+"``DrivetrainSplineSample`` sınıfı, örnek noktası hakkında çeşitli bilgiler "
+"içerir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:59
+msgid ""
+"``time``: The time elapsed from the beginning of the trajectory up to the "
+"sample point."
+msgstr "``time``: Trajectory'nin başından örnek noktasına kadar geçen süre."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:60
 msgid "``pose``: The pose (x, y, heading) at the sample point."
 msgstr "``pose``: Örnek noktadaki poz (x, y, başlık)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:61
+msgid ""
+"``velocity``: The chassis velocities (``vx``, ``vy``, and angular velocity "
+"``omega``) at the sample point."
+msgstr ""
+"``velocity``: Örnek noktasındaki şasi hızları (``vx``, ``vy`` ve açısal hız "
+"``omega``)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:62
+msgid "``acceleration``: The chassis accelerations at the sample point."
+msgstr "``acceleration``: Örnek noktasındaki şasi ivmeleri."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:63
 msgid ""
@@ -58,6 +114,38 @@ msgstr ""
 "``curvature``: Numune noktasındaki eğrilik (yörünge boyunca mesafeye göre "
 "yön değişim oranı)."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:65
+msgid ""
+"The ``forwardVelocity()`` (Java) / ``ForwardVelocity()`` (C++) / "
+"``forward_velocity()`` (Python) and matching ``forwardAcceleration()`` "
+"methods return the velocity and acceleration along the path."
+msgstr ""
+"``forwardVelocity()`` (Java) / ``ForwardVelocity()`` (C++) / "
+"``forward_velocity()`` (Python) ve karşılık gelen ``forwardAcceleration()`` "
+"yöntemleri yol boyunca hızı ve ivmeyi döndürür."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:68
 msgid "Getting all states of the trajectory (advanced)"
 msgstr "Yörüngenin Tüm Durumlarını Alma (Gelişmiş)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/manipulating-trajectories.rst:69
+msgid ""
+"A more advanced user can get a list of all samples of the trajectory by "
+"calling the ``Samples()`` (C++) / ``getSamples()`` (Java) / ``samples()`` "
+"(Python) method. Each sample represents a point on the trajectory. "
+":ref:`When the trajectory is created <docs/software/advanced-"
+"controls/trajectories/trajectory-generation:Generating the trajectory>` "
+"using the ``DrivetrainSplineTrajectoryGenerator::Generate(...)`` method, a "
+"list of trajectory samples is created. When the user samples the trajectory "
+"at a particular timestep, a new sample point is interpolated between two "
+"existing samples in the list."
+msgstr ""
+"Daha ileri düzey bir kullanıcı, ``Samples()`` (C++) / ``getSamples()`` "
+"(Java) / ``samples()`` (Python) yöntemini çağırarak trajectory'nin tüm "
+"örneklerinin listesini alabilir. Her örnek trajectory üzerindeki bir noktayı"
+" temsil eder. ``DrivetrainSplineTrajectoryGenerator::Generate(...)`` "
+"yöntemiyle :ref:`trajectory oluşturulduğunda <docs/software/advanced-"
+"controls/trajectories/trajectory-generation:Generating the trajectory>` bir "
+"trajectory örnekleri listesi oluşturulur. Kullanıcı trajectory'yi belirli "
+"bir zaman adımında örneklediğinde, listedeki mevcut iki örnek arasında "
+"interpolasyonla yeni bir örnek noktası elde edilir."

@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-04-02 04:11+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -651,6 +651,10 @@ msgstr ""
 msgid "GradleRIO"
 msgstr "GradleRIO"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:132
+msgid "The mechanism that powers the deployment of robot code to Systemcore."
+msgstr "Robot kodunun Systemcore'a yüklenmesini sağlayan mekanizma."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:133
 msgid "gyroscope"
 msgstr "jiroskop - gyroscope"
@@ -952,6 +956,18 @@ msgstr ""
 msgid "PDP"
 msgstr "PDP"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:198
+msgid ""
+"CTRE Power Distribution Panel - power distribution module with 8 high-"
+"current (40A max), 8 lower current (20A / 30A), 1 20A protected channel (for"
+" :term:`PCM` and :term:`VRM`), and 1 10A protected channel (for the robot "
+"controller)."
+msgstr ""
+"CTRE Power Distribution Panel - 8 yüksek akımlı (azami 40A), 8 daha düşük "
+"akımlı (20A / 30A), 1 adet 20A korumalı kanal (:term:`PCM` ve :term:`VRM` "
+"için) ve 1 adet 10A korumalı kanala (robot kontrolcüsü için) sahip güç "
+"dağıtım modülü."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:199
 msgid "permanent-magnet DC motor"
 msgstr "sabit mıknatıslı DC motor - permanent-magnet DC motor"
@@ -1196,6 +1212,14 @@ msgstr ""
 msgid "RPM"
 msgstr "RPM"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:246
+msgid ""
+"Revolutions Per Minute - a unit of rotational speed often used when "
+"describing motors."
+msgstr ""
+"Dakikadaki devir sayısı - motorlar tanımlanırken sıkça kullanılan bir dönme "
+"hızı birimi."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:247
 msgid "RSL"
 msgstr "RSL"
@@ -1406,6 +1430,18 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:292
 msgid "VRM"
 msgstr "VRM"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:294
+msgid ""
+"Voltage Regulator Module - provides access to different constant voltages "
+"for custom sensors, cameras, or other unique applications. 12V DC Input "
+"Directly fed power from the Power Distribution Panel Designed to work with "
+"the FRC control system."
+msgstr ""
+"Voltage Regulator Module - özel sensörler, kameralar veya diğer özgün "
+"uygulamalar için farklı sabit voltajlara erişim sağlar. Power Distribution "
+"Panel'den doğrudan beslenen 12V DC giriş gücü. FRC kontrol sistemiyle "
+"çalışacak şekilde tasarlanmıştır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/frc-glossary.rst:295
 msgid "WCP"

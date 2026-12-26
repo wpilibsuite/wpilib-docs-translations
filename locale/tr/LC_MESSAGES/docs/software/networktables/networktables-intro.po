@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:04+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -312,6 +312,16 @@ msgstr ""
 msgid "Timestamps"
 msgstr "Zaman Damgaları"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:52
+msgid ""
+"All NetworkTable value updates are timestamped at the time they are "
+"published. Timestamps in the NetworkTables API are measured in integer "
+"nanoseconds."
+msgstr ""
+"Tüm NetworkTable değer güncellemeleri yayımlandıkları anda zaman damgası "
+"alır. NetworkTables API'sindeki zaman damgaları tam sayı nanosaniye "
+"cinsinden ölçülür."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:54
 msgid ""
 "NetworkTables automatically synchronizes time between the server and "
@@ -331,6 +341,23 @@ msgstr ""
 " örneğin bir robot programının bir değerin yardımcı işlemcide ne zaman "
 "yayınlandığını mevcut zamana göre makul şekilde tahmin etmesini mümkün "
 "kılar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:56
+msgid ""
+"Because of this, two timestamps are visible through the API: a server "
+"timestamp indicating the time (estimated) on the server, and a local "
+"timestamp indicating the time on the client. When Systemcore is the "
+"NetworkTables server, the server timestamp uses the same monotonic time base"
+" as ``Timer.getMonotonicTimestamp()`` (except the units are different: "
+"NetworkTables uses nanoseconds, while ``getMonotonicTimestamp()`` returns "
+"seconds)."
+msgstr ""
+"Bu nedenle API üzerinden iki zaman damgası görülebilir: sunucudaki (tahmini)"
+" zamanı gösteren bir sunucu zaman damgası ve istemcideki zamanı gösteren bir"
+" yerel zaman damgası. Systemcore NetworkTables sunucusu olduğunda sunucu "
+"zaman damgası, ``Timer.getMonotonicTimestamp()`` ile aynı monoton zaman "
+"tabanını kullanır (tek fark birimlerdir: NetworkTables nanosaniye "
+"kullanırken ``getMonotonicTimestamp()`` saniye döndürür)."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:59
 msgid "NetworkTables Organization"
@@ -413,6 +440,45 @@ msgstr "Tablo ismi"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:68
 msgid "Use"
 msgstr "Kullanım"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
+msgid "/Telemetry"
+msgstr "/Telemetry"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
+msgid "Values logged with ``Telemetry.log()``."
+msgstr "``Telemetry.log()`` ile loglanan değerler."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:73
+msgid "/Tunables"
+msgstr "/Tunables"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:73
+msgid "Values that can be changed from a dashboard (Tunables)."
+msgstr "Bir dashboard'dan değiştirilebilen değerler (Tunables)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
+msgid "/Robot"
+msgstr "/Robot"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
+msgid ""
+"Robot program information, such as the WPILib version and program start "
+"time."
+msgstr ""
+"WPILib sürümü ve program başlangıç zamanı gibi robot programı bilgileri."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:82
+msgid "/DriverStation"
+msgstr "/DriverStation"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:82
+msgid ""
+"Information about the currently running match that comes from the Driver "
+"Station and the Field Management System."
+msgstr ""
+"Driver Station ve Field Management System'den gelen, o an oynanan maça "
+"ilişkin bilgiler."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:90
 msgid "NetworkTables API Variants"

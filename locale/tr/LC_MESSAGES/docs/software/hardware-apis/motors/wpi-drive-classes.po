@@ -8,17 +8,17 @@
 # ceren oktemer <ceren.oktemer@gmail.com>, 2021
 # Lal Serdaroğlu, 2022
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -225,6 +225,20 @@ msgstr ""
 msgid "Motor Safety"
 msgstr "Motor Safety"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:82
+msgid ""
+"Motor Safety is a mechanism in WPILib that takes the concept of a watchdog "
+"and breaks it out into one watchdog (Motor Safety timer) for each individual"
+" actuator. Note that this protection mechanism is in addition to the system "
+"watchdog, which disables all actuator outputs if the robot stops receiving "
+"valid Driver Station packets."
+msgstr ""
+"Motor Safety, WPILib'de watchdog kavramını alıp her bir aktüatör için ayrı "
+"bir watchdog'a (Motor Safety zamanlayıcısı) bölen bir mekanizmadır. Bu "
+"koruma mekanizmasının, robot geçerli Driver Station paketleri almayı "
+"bırakırsa tüm aktüatör çıkışlarını devre dışı bırakan sistem watchdog'una ek"
+" olduğunu unutmayın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:84
 msgid ""
 "The purpose of the Motor Safety mechanism is the same as the purpose of a "
@@ -257,6 +271,24 @@ msgstr ""
 "Varsayılan olarak Motor Güvenliği DifferentialDrive ve MecanumDrive "
 "nesnelerinde etkin, diğer tüm motor sürücüleri ve servolar içinse devre "
 "dışıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:86
+msgid ""
+"The Motor Safety feature operates by maintaining a timer that tracks how "
+"long it has been since the feed() method has been called for that actuator. "
+"Code in the Driver Station class initiates a comparison of these timers to "
+"the timeout values for any actuator with safety enabled every 5 received "
+"packets (100ms nominal). The setThrottle() method of each motor controller "
+"class and the set() and setAngle() methods of the servo class call feed() to"
+" indicate that the output of the actuator has been updated."
+msgstr ""
+"Motor Safety özelliği, ilgili aktüatör için feed() yöntemi çağrıldığından "
+"beri ne kadar süre geçtiğini izleyen bir zamanlayıcı tutarak çalışır. Driver"
+" Station sınıfındaki kod, her 5 alınan pakette bir (nominal 100ms) güvenliği"
+" etkin olan aktüatörlerin zamanlayıcılarını zaman aşımı değerleriyle "
+"karşılaştırır. Her motor sürücüsü sınıfının setThrottle() yöntemi ile servo "
+"sınıfının set() ve setAngle() yöntemleri, aktüatör çıkışının güncellendiğini"
+" bildirmek için feed() çağırır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:88
 msgid ""
@@ -523,6 +555,14 @@ msgstr ""
 "MecanumDrive sınıfı, robotunuzun motorlarını sürmek için iki farklı "
 "varsayılan mod içerir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:254
+msgid ""
+"driveCartesian: Angles are measured counterclockwise from the positive X "
+"axis. The robot's speed is independent from its angle or rotation rate."
+msgstr ""
+"driveCartesian: Açılar pozitif X ekseninden saat yönünün tersine ölçülür. "
+"Robotun hızı, açısından veya dönme hızından bağımsızdır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:256
 msgid ""
 "drivePolar: Angles are measured counter-clockwise from straight ahead. The "
@@ -535,6 +575,27 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:280
 msgid "Field-Oriented Driving"
 msgstr "Sahaya Göre Sürüş (Field-Oriented Driving)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:282
+msgid ""
+"A 4th parameter can be supplied to the ``driveCartesian(double xVelocity, "
+"double yVelocity, double zRotation, Rotation2d gyroAngle)`` method, the "
+"heading returned from a gyro. This will adjust the rotation value supplied. "
+"This is particularly useful with mecanum drive since, for the purposes of "
+"steering, the robot really has no front, back, or sides. It can go in any "
+"direction. Adding the gyro heading will cause the robot to move away from "
+"the drivers when the joystick is pushed forwards, and towards the drivers "
+"when it is pulled towards them, regardless of what direction the robot is "
+"facing."
+msgstr ""
+"``driveCartesian(double xVelocity, double yVelocity, double zRotation, "
+"Rotation2d gyroAngle)`` yöntemine 4. bir parametre olarak jiroskoptan dönen "
+"yönelim verilebilir. Bu, verilen dönüş değerini ayarlar. Bu, özellikle "
+"mecanum sürüşte kullanışlıdır; çünkü yönlendirme açısından robotun aslında "
+"önü, arkası veya yanları yoktur. Her yöne gidebilir. Jiroskop yönelimini "
+"eklemek, robot hangi yöne bakıyor olursa olsun joystick ileri itildiğinde "
+"robotun sürücülerden uzaklaşmasını, kendilerine doğru çekildiğinde ise "
+"sürücülere yaklaşmasını sağlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:284
 msgid ""

@@ -6,17 +6,17 @@
 # Translators:
 # Arhan Ünay <arhanyo@gmail.com>, 2026
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -56,6 +56,25 @@ msgstr ""
 " bulunmaktadır. Bu bölüm kullanıcılara bu şablonun yapısını adım adım "
 "anlatacaktır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:8
+msgid "The root package/directory generally will contain three classes:"
+msgstr "Kök paket/dizin genellikle üç sınıf içerir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:10
+msgid ""
+"``Main``, which is the main robot application (Java only). New users *should"
+" not* touch this class. ``Robot``, which is responsible for the main control"
+" flow of the robot code. It also holds robot subsystems and commands, and is"
+" where most of the robot setup (e.g. button bindings) is performed. "
+"``Constants``, which holds globally-accessible constants to be used "
+"throughout the robot."
+msgstr ""
+"Ana robot uygulaması olan ``Main`` (yalnızca Java). Yeni kullanıcılar bu "
+"sınıfa *dokunmamalıdır*. Robot kodunun ana kontrol akışından sorumlu olan "
+"``Robot``. Ayrıca robot alt sistemlerini ve komutlarını barındırır ve robot "
+"kurulumunun çoğu (ör. düğme bağlamaları) burada yapılır. Robot genelinde "
+"kullanılacak, her yerden erişilebilen sabitleri tutan ``Constants``."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:12
 msgid ""
 "The root directory will also contain two sub-packages/sub-directories: "
@@ -70,6 +89,32 @@ msgstr ""
 msgid "Robot"
 msgstr "Robot"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:17
+msgid ""
+"As ``Robot`` (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Robot.java>`__,"
+" `C++ (Header) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/include/Robot.hpp>`__,"
+" `C++ (Source) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/cpp/Robot.cpp>`__)"
+" is responsible for the program’s control flow, and command-based is a "
+"declarative paradigm designed to minimize the amount of attention the user "
+"has to pay to explicit program control flow, the ``Robot`` class of a "
+"command-based project should be mostly empty. However, there are a few "
+"important things that must be included"
+msgstr ""
+"``Robot`` (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Robot.java>`__,"
+" `C++ (Header) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/include/Robot.hpp>`__,"
+" `C++ (Source) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/cpp/Robot.cpp>`__)"
+" programın kontrol akışından sorumlu olduğundan ve komut tabanlı yapı, "
+"kullanıcının açık program kontrol akışına göstermesi gereken dikkati en aza "
+"indirmek için tasarlanmış bildirimsel bir paradigma olduğundan, komut "
+"tabanlı bir projenin ``Robot`` sınıfı büyük ölçüde boş olmalıdır. Ancak "
+"dahil edilmesi gereken birkaç önemli şey vardır"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
 msgid "Java"
 msgstr "Java"
@@ -78,9 +123,36 @@ msgstr "Java"
 msgid "C++ (Header)"
 msgstr "C++ (Header)"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:37
+msgid ""
+"Subsystems are declared as private fields in ``Robot``, not as global "
+"variables. A global subsystem can be changed from anywhere in the code, "
+"which makes the program hard to follow and makes it easy to call subsystem "
+"methods outside of commands, bypassing the scheduler's requirement checks."
+msgstr ""
+"Alt sistemler global değişken olarak değil, ``Robot`` içinde private alanlar"
+" olarak bildirilir. Global bir alt sistem kodun her yerinden "
+"değiştirilebilir; bu da programın takibini zorlaştırır ve alt sistem "
+"yöntemlerini komutların dışından çağırarak zamanlayıcının gereksinim "
+"kontrollerini atlamayı kolaylaştırır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:0
 msgid "C++ (Source)"
 msgstr "C++ (Kaynak)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:57
+msgid ""
+"The ``Robot()`` constructor is where most of the setup for the robot should "
+"take place, including button bindings, configuring autonomous selectors, "
+"etc. If the constructor gets too \"busy,\" users are encouraged to migrate "
+"code into separate subroutines (such as the ``configureBindings()`` method "
+"included by default) which are called from the constructor."
+msgstr ""
+"``Robot()`` yapıcısı; düğme bağlamaları, otonom seçicilerin yapılandırılması"
+" vb. dahil robot kurulumunun çoğunun yapılması gereken yerdir. Yapıcı çok "
+"\"kalabalıklaşırsa\" kullanıcıların kodu yapıcıdan çağrılan ayrı alt "
+"programlara (varsayılan olarak bulunan ``configureBindings()`` yöntemi gibi)"
+" taşıması önerilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:59
 msgid ""
@@ -111,9 +183,63 @@ msgstr ""
 "frekansta çağrılır. Yeni kullanıcıların bu yöntemi kodlarının başka bir "
 "yerinden çağırmaları önerilmez."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:99
+msgid ""
+"The ``autonomousStart()`` method schedules an autonomous command. The "
+"template schedules the command returned by ``Autos.exampleAuto()``; the "
+"logic for selecting which autonomous command to run can be added here."
+msgstr ""
+"``autonomousStart()`` yöntemi bir otonom komut zamanlar. Şablon, "
+"``Autos.exampleAuto()`` tarafından döndürülen komutu zamanlar; hangi otonom "
+"komutun çalıştırılacağını seçme mantığı buraya eklenebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:119
+msgid ""
+"The ``autonomousEnd()`` method cancels any still-running autonomous commands"
+" when autonomous ends. This is generally good practice."
+msgstr ""
+"``autonomousEnd()`` yöntemi, otonom sona erdiğinde hâlâ çalışan otonom "
+"komutları iptal eder. Bu genellikle iyi bir uygulamadır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:121
+msgid ""
+"Advanced users can add code to the start and periodic methods as needed. "
+"However, most robot logic belongs in subsystems and commands. Putting a lot "
+"of it directly in ``Robot.java`` goes against the command-based design and "
+"makes the code harder to follow."
+msgstr ""
+"İleri düzey kullanıcılar gerektiğinde start ve periodic yöntemlerine kod "
+"ekleyebilir. Ancak robot mantığının çoğu alt sistemlere ve komutlara aittir."
+" Büyük bir kısmını doğrudan ``Robot.java`` içine koymak command-based "
+"tasarıma aykırıdır ve kodun takibini zorlaştırır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:124
 msgid "Constants"
 msgstr "Sabitler"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:126
+msgid ""
+"The ``Constants`` class (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Constants.java>`__,"
+" `C++ (Header) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/include/Constants.hpp>`__)"
+" (in C++ this is not a class, but simply a header file in which several "
+"namespaces are defined) is where globally-accessible robot constants (such "
+"as speeds, unit conversion factors, PID gains, and sensor/motor ports) can "
+"be stored. It is recommended that users separate these constants into "
+"individual inner classes corresponding to subsystems or robot modes, to keep"
+" variable names shorter."
+msgstr ""
+"``Constants`` sınıfı (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/templates/commandv2/Constants.java>`__,"
+" `C++ (Header) "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/templates/commandv2/include/Constants.hpp>`__)"
+" (C++'ta bu bir sınıf değil, içinde birkaç ad alanı tanımlanan bir başlık "
+"dosyasıdır), her yerden erişilebilen robot sabitlerinin (hızlar, birim "
+"dönüşüm katsayıları, PID kazançları ve sensör/motor portları gibi) "
+"saklanabileceği yerdir. Değişken adlarını kısa tutmak için kullanıcıların bu"
+" sabitleri alt sistemlere veya robot modlarına karşılık gelen ayrı iç "
+"sınıflara ayırmaları önerilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:128
 msgid ""
@@ -132,6 +258,30 @@ msgid ""
 msgstr ""
 "Bir ``constants`` sınıfının pratikte nasıl görünmesi gerektiğine dair daha "
 "açıklayıcı örnekler için çeşitli komut tabanlı örnek projelere bakın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:132
+msgid ""
+"Hatchbot (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbottraditional/Constants.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HatchbotTraditional/include/Constants.hpp>`__)"
+msgstr ""
+"Hatchbot (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbottraditional/Constants.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HatchbotTraditional/include/Constants.hpp>`__)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:133
+msgid ""
+"RapidReactCommandBot (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot/Constants.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/RapidReactCommandBot/include/Constants.hpp>`__)"
+msgstr ""
+"RapidReactCommandBot (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/examples/rapidreactcommandbot/Constants.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/RapidReactCommandBot/include/Constants.hpp>`__)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/structuring-command-based-project.rst:135
 msgid ""

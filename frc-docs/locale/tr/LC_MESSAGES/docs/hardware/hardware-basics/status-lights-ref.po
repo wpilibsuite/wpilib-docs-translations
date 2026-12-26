@@ -9,18 +9,18 @@
 # Deniz Kortan, 2022
 # Melis Uysal, 2022
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -31,6 +31,20 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
 msgid "Status Light Quick Reference"
 msgstr "Durum Işığı için Hızlı Referans"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:6
+msgid ""
+"Many of the components of the FRC\\ |reg| Control System have indicator "
+"lights that can be used to quickly diagnose problems with your robot. This "
+"guide shows each of the hardware components and describes the meaning of the"
+" indicators. Photos and information from various sources, including "
+"Limelight and Cross the Road Electronics."
+msgstr ""
+"FRC\\ |reg| Kontrol Sisteminin birçok bileşeninde, robotunuzdaki sorunları "
+"hızlıca teşhis etmek için kullanılabilecek gösterge ışıkları bulunur. Bu "
+"kılavuz donanım bileşenlerinin her birini gösterir ve göstergelerin anlamını"
+" açıklar. Fotoğraflar ve bilgiler Limelight ile Cross the Road Electronics "
+"dahil çeşitli kaynaklardan alınmıştır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:8
 msgid ""
@@ -76,6 +90,13 @@ msgstr "Robot On - Açık ve Enabled - Etkin"
 msgid "Off"
 msgstr "Off - Kapalı"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
+msgid ""
+"Robot Off, Systemcore booting or not powered, or RSL not wired properly"
+msgstr ""
+"Robot kapalı, Systemcore önyükleme yapıyor veya güç almıyor ya da RSL doğru "
+"bağlanmamış"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:26
 msgid "Systemcore"
 msgstr "Systemcore"
@@ -84,6 +105,18 @@ msgstr "Systemcore"
 msgid "Systemcore status lights highlighted."
 msgstr "Systemcore durum ışıkları vurgulanmış."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:32
+msgid ""
+"Systemcore has three status LEDs next to its display. The display shows "
+"Systemcore's IP addresses, IO status, and CAN status."
+msgstr ""
+"Systemcore'un ekranının yanında üç durum LED'i vardır. Ekran, Systemcore'un "
+"IP adreslerini, IO durumunu ve CAN durumunu gösterir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+msgid "**Power**"
+msgstr "**Power**"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:62
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:72
@@ -91,9 +124,25 @@ msgstr "Systemcore durum ışıkları vurgulanmış."
 msgid "Solid Green"
 msgstr "Sabit yeşil"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+msgid "Power is good"
+msgstr "Güç iyi durumda"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+msgid "No power or reverse polarity"
+msgstr "Güç yok veya ters polarite"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
 msgid "**Mode**"
 msgstr "**Mode**"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+msgid ""
+"Mode LED is same as RSL, see :ref:`RSL info <docs/hardware/hardware-"
+"basics/status-lights-ref:Robot Signal Light (RSL)>`"
+msgstr ""
+"Mod LED'i RSL ile aynıdır, bkz. :ref:`RSL bilgisi <docs/hardware/hardware-"
+"basics/status-lights-ref:Robot Signal Light (RSL)>`"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
 msgid "**Status**"
@@ -106,12 +155,28 @@ msgstr "**Status**"
 msgid "Solid Red"
 msgstr "Sabit Kırmızı"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+msgid "Uncleared hardware fault or display fault"
+msgstr "Temizlenmemiş donanım arızası veya ekran arızası"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:300
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:330
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
 msgid "Blinking Red"
 msgstr "Yanıp Sönen Kırmızı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+msgid ""
+"Brownout protection tripped (outputs disabled), or CAN bus fault (check CAN "
+"bus health on the display)"
+msgstr ""
+"Brownout koruması devreye girdi (çıkışlar devre dışı) veya CAN hattı arızası"
+" (ekrandan CAN hattı durumunu kontrol edin)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+msgid "No faults"
+msgstr "Arıza yok"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
 msgid "Vivid-Hosting VH-109 Radio"
@@ -294,6 +359,14 @@ msgstr ""
 "tablosuna bakın. PDP hatalarının çözümü hakkında daha fazla bilgi için PDP "
 "Kullanıcı Kılavuzuna bakın."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:105
+msgid ""
+"Note that the No :external+wpilib:term:`CAN` Comm fault will occur if the "
+"PDP cannot communicate with Systemcore via CAN Bus."
+msgstr ""
+"PDP, CAN hattı üzerinden Systemcore ile iletişim kuramazsa No "
+":external+wpilib:term:`CAN` Comm arızasının oluşacağını unutmayın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:108
 msgid "PDP Special States"
 msgstr "PDP Özel Durumları"
@@ -398,6 +471,10 @@ msgstr "Cihaz açık ancak iletişim kurulamadı"
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:580
 msgid "Green Solid"
 msgstr "Yeşil Sabit"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
+msgid "Main Communication with Systemcore established"
+msgstr "Systemcore ile ana iletişim kuruldu"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:244
@@ -564,6 +641,16 @@ msgstr ""
 "Bir PCM LED'i birden fazla renk gösteriyorsa, aşağıdaki PCM LED özel durum "
 "tablosuna bakın. PCM hatalarının çözümü hakkında daha fazla bilgi için PCM "
 "Kullanıcı Kılavuzuna bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:200
+msgid ""
+"Note that the No CAN Comm fault will occur if the device cannot communicate "
+"with any other device, if the PCM and PDP can communicate with each other, "
+"but not Systemcore."
+msgstr ""
+"Cihaz başka hiçbir cihazla iletişim kuramazsa No CAN Comm arızasının "
+"oluşacağını unutmayın; PCM ve PDP birbiriyle iletişim kurabiliyor ancak "
+"Systemcore ile kuramıyorsa da bu durum geçerlidir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:203
 msgid "PCM LED Special States Table"
@@ -834,6 +921,32 @@ msgstr "Fren Modu"
 msgid "Coast Mode"
 msgstr "Boşta Modu"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:345
+msgid "Talon FX and Talon FXS Motor Controllers"
+msgstr "Talon FX ve Talon FXS Motor Sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:347
+msgid ""
+"The Talon FX and Talon FXS use Phoenix 6 and share the same status LEDs, "
+"except where noted. For the most up-to-date information, see the CTRE "
+"Phoenix 6 Documentation for the `Talon FX <https://v6.docs.ctr-"
+"electronics.com/en/stable/docs/hardware-reference/talonfx/index.html#status-"
+"light-reference>`__ and `Talon FXS <https://v6.docs.ctr-"
+"electronics.com/en/stable/docs/hardware-"
+"reference/talonfxs/index.html#status-light-reference>`__."
+msgstr ""
+"Talon FX ve Talon FXS, Phoenix 6 kullanır ve belirtilen durumlar dışında "
+"aynı durum LED'lerine sahiptir. En güncel bilgiler için `Talon FX "
+"<https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-"
+"reference/talonfx/index.html#status-light-reference>`__ ve `Talon FXS "
+"<https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-"
+"reference/talonfxs/index.html#status-light-reference>`__ için CTRE Phoenix 6"
+" belgelerine bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:351
+msgid "Talon FX/FXS Status LEDs"
+msgstr "Talon FX/FXS Durum LED'leri"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:354
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:486
 msgid "LED State"
@@ -921,6 +1034,14 @@ msgstr "Dönüşümlü Kırmızı/Yeşil"
 msgid "Pro-only command while unlicensed"
 msgstr "Lisans yokken yalnızca Pro'ya özel komut"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
+msgid "Alternate Orange/Green"
+msgstr "Dönüşümlü Turuncu/Yeşil"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
+msgid "No motor selected in motor arrangement (Talon FXS only)"
+msgstr "Motor arrangement ayarında motor seçilmemiş (yalnızca Talon FXS)"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:378
 msgid "Alternate Red/Orange"
 msgstr "Dönüşümlü Kırmızı/Turuncu"
@@ -946,10 +1067,198 @@ msgstr "SPARK-MAX Motor Sürücüsü"
 msgid "Table listing the SPARKMAX blink codes."
 msgstr "SPARKMAX yanıp sönme kodlarını listeleyen tablo."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:402
+msgid "SPARK Flex Motor Controller"
+msgstr "SPARK MAX Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:404
+msgid ""
+"The SPARK Flex status LED is visible through the frosted plastic near the "
+"USB port. For the most up-to-date information, see the `SPARK Flex Status "
+"LED Patterns <https://docs.revrobotics.com/brushless/spark-flex/status-"
+"led>`__."
+msgstr ""
+"SPARK Flex durum LED'i, USB portunun yanındaki buzlu plastiğin arkasından "
+"görülebilir. En güncel bilgiler için `SPARK Flex Status LED Patterns "
+"<https://docs.revrobotics.com/brushless/spark-flex/status-led>`__ sayfasına "
+"bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:407
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:549
 msgid "State"
 msgstr "Durum"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:407
+msgid "Color/Pattern"
+msgstr "Renk/Desen"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:409
+msgid "Brushed, Brake, No Signal"
+msgstr "Brushed, Brake, Sinyal Yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:409
+msgid "Blue Blink"
+msgstr "Mavi Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:411
+msgid "Brushed, Brake, Valid Signal"
+msgstr "Brushed, Brake, Geçerli Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:413
+msgid "Brushed, Coast, No Signal"
+msgstr "Brushed, Coast, Sinyal Yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:413
+msgid "Yellow Blink"
+msgstr "Sarı Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:415
+msgid "Brushed, Coast, Valid Signal"
+msgstr "Brushed, Coast, Geçerli Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:415
+msgid "Yellow Solid"
+msgstr "Sabit Sarı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:417
+msgid "Brushless, Brake, No Signal"
+msgstr "Brushless, Brake, Sinyal Yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:417
+msgid "Cyan Blink"
+msgstr "Camgöbeği Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:419
+msgid "Brushless, Brake, Valid Signal"
+msgstr "Brushless, Brake, Geçerli Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:419
+msgid "Cyan Solid"
+msgstr "Sabit Camgöbeği"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:421
+msgid "Brushless, Coast, No Signal"
+msgstr "Brushless, Coast, Sinyal Yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:421
+msgid "Magenta Blink"
+msgstr "Macenta Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:423
+msgid "Brushless, Coast, Valid Signal"
+msgstr "Brushless, Coast, Geçerli Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:423
+msgid "Magenta Solid"
+msgstr "Sabit Macenta"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:425
+msgid "Partial Forward"
+msgstr "Kısmi İleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:425
+msgid "Green Blink"
+msgstr "Yeşil Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:427
+msgid "Full Forward"
+msgstr "Tam İleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:429
+msgid "Partial Reverse"
+msgstr "Kısmi Geri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:429
+msgid "Red Blink"
+msgstr "Kırmızı Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:431
+msgid "Full Reverse"
+msgstr "Tam Geri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:433
+msgid "Forward Limit"
+msgstr "İleri Limit"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:433
+msgid "Green/White Blink"
+msgstr "Yeşil/Beyaz Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:435
+msgid "Reverse Limit"
+msgstr "Geri Limit"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:435
+msgid "Red/White Blink"
+msgstr "Kırmızı/Beyaz Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:437
+msgid "Device Identify"
+msgstr "Cihaz Tanımlama"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:437
+msgid "White/Magenta Fast Blink"
+msgstr "Beyaz/Macenta Hızlı Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:439
+msgid "CAN Bootloader Firmware Updating"
+msgstr "CAN Bootloader Firmware Güncelleniyor"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:439
+msgid "White/Yellow Blink"
+msgstr "Beyaz/Sarı Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:441
+msgid "CAN Bootloader Firmware Retry"
+msgstr "CAN Bootloader Firmware Yeniden Deneniyor"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:441
+msgid "White/Blue Blink"
+msgstr "Beyaz/Mavi Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:443
+msgid "USB DFU, Recovery Mode or Corrupt Firmware"
+msgstr "USB DFU, Kurtarma Modu veya Bozuk Firmware"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:443
+msgid "Dark (LED off)"
+msgstr "Karanlık (LED kapalı)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:445
+msgid "12V Missing (powered only by USB)"
+msgstr "12V Yok (yalnızca USB ile besleniyor)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:445
+msgid "Orange/Blue Slow Blink"
+msgstr "Turuncu/Mavi Yavaş Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:447
+msgid "Sensor Fault"
+msgstr "Sensör Arızası"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:447
+msgid "Orange/Magenta Slow Blink"
+msgstr "Turuncu/Macenta Yavaş Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:449
+msgid "Gate Driver Fault"
+msgstr "Gate Driver Arızası"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:449
+msgid "Orange/Cyan Slow Blink"
+msgstr "Turuncu/Camgöbeği Yavaş Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
+msgid "Orange/Yellow Slow Blink"
+msgstr "Turuncu/Sarı Yavaş Yanıp Sönme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:453
+msgid "Temperature Cutoff Fault"
+msgstr "Sıcaklık Kesme Arızası"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:453
+msgid "Orange/Green Slow Blink"
+msgstr "Turuncu/Yeşil Yavaş Yanıp Sönme"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:457
 msgid "REV Robotics SPARK"
@@ -959,6 +1268,27 @@ msgstr "REV Robotics SPARK"
 msgid "Table of the SPARK blink codes."
 msgstr "SPARK yanıp sönme kodlarının tablosu."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:463
+msgid "SPARK Lite Motor Controller"
+msgstr "SPARK Lite Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:465
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:481
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:465
+msgid "Verify the SPARK Lite status LED patterns once REV publishes them."
+msgstr "REV yayımladığında SPARK Lite durum LED desenlerini doğrulayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:467
+msgid ""
+"The SPARK Lite is expected to use the same status LED patterns as the SPARK "
+"MAX."
+msgstr ""
+"SPARK Lite'ın SPARK MAX ile aynı durum LED desenlerini kullanması "
+"beklenmektedir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:473
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Sürücüsü"
@@ -967,14 +1297,200 @@ msgstr "Venom Motor Sürücüsü"
 msgid "The LED blink codes for the Venom."
 msgstr "Venom'un LED yanıp sönme kodları."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:479
+msgid "Koors40 Motor Controller"
+msgstr "Koors40 Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:481
+msgid "Verify the Koors40 CAN status LEDs once AndyMark documents them."
+msgstr "AndyMark belgelediğinde Koors40 CAN durum LED'lerini doğrulayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:483
+msgid ""
+"The table below is for the PWM-only Koors40. The Koors40 CAN is expected to "
+"use the same status LEDs. For the most up-to-date information, see the LED "
+"Status Indicators section of the `Koors40 documentation "
+"<https://docs.andymark.com/frc-electronics/koors40-brushed-speed-"
+"controller/pwm-only-am-5600>`__."
+msgstr ""
+"Aşağıdaki tablo yalnızca PWM destekli Koors40 içindir. Koors40 CAN'in aynı "
+"durum LED'lerini kullanması beklenmektedir. En güncel bilgiler için `Koors40"
+" documentation <https://docs.andymark.com/frc-electronics/koors40-brushed-"
+"speed-controller/pwm-only-am-5600>`__ sayfasının LED Status Indicators "
+"bölümüne bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
+msgid "Blinking Blue"
+msgstr "Yanıp Sönen Mavi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
+msgid "Brake mode, no valid signal"
+msgstr "Brake modu, geçerli sinyal yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:490
+msgid "Brake mode, valid neutral signal"
+msgstr "Brake modu, geçerli nötr sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:492
+msgid "Blinking Yellow"
+msgstr "Yanıp Sönen Sarı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:492
+msgid "Coast mode, no valid signal"
+msgstr "Coast modu, geçerli sinyal yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:494
+msgid "Solid Yellow"
+msgstr "Sabit Sarı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:494
+msgid "Coast mode, valid neutral signal"
+msgstr "Coast modu, geçerli nötr sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:496
+msgid "Partial forward"
+msgstr "Kısmi ileri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:498
+msgid "Fast Blinking Green"
+msgstr "Hızlı Yanıp Sönen Yeşil"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:498
+msgid "Full forward"
+msgstr "Tam ileri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
+msgid "Partial reverse"
+msgstr "Kısmi geri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+msgid "Fast Blinking Red"
+msgstr "Hızlı Yanıp Sönen Kırmızı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+msgid "Full reverse"
+msgstr "Tam geri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
+msgid "Slow Blinking Orange/Cyan"
+msgstr "Yavaş Yanıp Sönen Turuncu/Camgöbeği"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
+msgid "Gate driver fault, no power, or thermal shutdown (100 °C)"
+msgstr "Gate driver arızası, güç yok veya termal kapanma (100 °C)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
+msgid "Blinking Red/Orange"
+msgstr "Yanıp Sönen Kırmızı/Turuncu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
+msgid "Overcurrent fault (over 65 A for 3 s)"
+msgstr "Aşırı akım arızası (3 sn boyunca 65 A üzeri)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:510
+msgid "Thrifty Nova and Thrifty Power Hub"
+msgstr "Thrifty Nova ve Thrifty Power Hub"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:512
+msgid ""
+"The Thrifty Nova and Thrifty Power Hub use the same status LEDs. For the "
+"most up-to-date information, see the `Thrifty Nova LED Color Codes "
+"<https://docs.thethriftybot.com/thrifty-nova/electrical-resources/led-color-"
+"codes>`__."
+msgstr ""
+"Thrifty Nova ve Thrifty Power Hub aynı durum LED'lerini kullanır. En güncel "
+"bilgiler için `Thrifty Nova LED Color Codes "
+"<https://docs.thethriftybot.com/thrifty-nova/electrical-resources/led-color-"
+"codes>`__ sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:515
+msgid "Color"
+msgstr "Renk"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:515
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:549
 msgid "Pattern"
 msgstr "Desen"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:517
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:521
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:525
+msgid "Alternating sides, 1 Hz"
+msgstr "Dönüşümlü taraflar, 1 Hz"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:517
+msgid "Fatal fault: hardware fault detected"
+msgstr "Ölümcül arıza: donanım arızası algılandı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:519
+msgid "Blue"
+msgstr "Mavi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:519
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
+msgid "Synchronous flashing, 5 Hz"
+msgstr "Eşzamanlı yanıp sönme, 5 Hz"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:519
+msgid "Safety fault: missing or disconnected encoder"
+msgstr "Güvenlik arızası: eksik veya bağlantısı kopmuş enkoder"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:521
+msgid "Red/Yellow"
+msgstr "Kırmızı/Sarı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:521
+msgid "Comms fault: no CAN data detected"
+msgstr "İletişim arızası: CAN verisi algılanmadı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:523
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:525
+msgid "Yellow"
+msgstr "Sarı"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:523
 msgid "Solid"
 msgstr "Sabit"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:523
+msgid "Idle: CAN detected but no active control"
+msgstr "Boşta: CAN algılandı ancak etkin kontrol yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:525
+msgid "Idle: active control but 0% power, or invalid control type"
+msgstr "Boşta: etkin kontrol var ama güç %0 veya kontrol türü geçersiz"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:529
+msgid "Synchronous flashing, variable"
+msgstr "Eşzamanlı yanıp sönme, değişken"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+msgid ""
+"Running forward (flashes faster as power increases; solid near full speed)"
+msgstr ""
+"İleri yönde çalışıyor (güç arttıkça daha hızlı yanıp söner; tam hıza yakın "
+"sabit yanar)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:529
+msgid ""
+"Running in reverse (flashes faster as power increases; solid near full "
+"speed)"
+msgstr ""
+"Geri yönde çalışıyor (güç arttıkça daha hızlı yanıp söner; tam hıza yakın "
+"sabit yanar)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
+msgid "Severe over-temperature: above 90 °C"
+msgstr "Ciddi aşırı sıcaklık: 90 °C üzeri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
+msgid "Synchronous flashing, 20 Hz"
+msgstr "Eşzamanlı yanıp sönme, 20 Hz"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
+msgid "Moderate over-temperature: above 75 °C"
+msgstr "Orta düzey aşırı sıcaklık: 75 °C üzeri"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
 msgid "REV Robotics Servo Power Module"
@@ -989,6 +1505,16 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:544
 msgid "Status LEDs"
 msgstr "Durum LED'leri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:546
+msgid ""
+"Each channel has a corresponding status LED that will indicate the sensed "
+"state of the connected :external+wpilib:term:`PWM` signal. The table below "
+"describes each state's corresponding LED pattern."
+msgstr ""
+"Her kanalın, bağlı :external+wpilib:term:`PWM` sinyalinin algılanan durumunu"
+" gösteren karşılık gelen bir durum LED'i vardır. Aşağıdaki tablo her duruma "
+"karşılık gelen LED desenini açıklar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:551
 msgid "No Signal"
@@ -1046,6 +1572,10 @@ msgstr "Açık ancak bir kontrolcüye veya REV Hardware Client'a bağlı değil"
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:576
 msgid "Connected to REV Hardware Client"
 msgstr "REV Hardware Client'a bağlı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:578
+msgid "Connected to Systemcore or CAN controller"
+msgstr "Systemcore'a veya CAN kontrolcüsüne bağlı"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:580
 msgid "Connected to a Control Hub or RS-485 controller"

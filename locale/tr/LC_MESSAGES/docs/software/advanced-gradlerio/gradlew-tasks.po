@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-30 04:07+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -43,6 +43,14 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:7
 msgid "Build tasks"
 msgstr "Derleme görevleri"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:9
+msgid ""
+"``./gradlew build`` - Assembles and tests this project. Useful for "
+"prebuilding your project without deploying to Systemcore."
+msgstr ""
+"``./gradlew build`` - Bu projeyi derleyip test eder. Projenizi Systemcore'a "
+"yüklemeden önceden derlemek için kullanışlıdır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:11
 msgid "``./gradlew clean`` - Deletes the build directory."
@@ -84,6 +92,22 @@ msgstr ""
 msgid "DeployUtils tasks"
 msgstr "DeployUtils görevleri"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:24
+msgid ""
+"``./gradlew deploy`` - Deploy all artifacts on all targets. This will deploy"
+" your robot project to the available targets (IE, Systemcore)."
+msgstr ""
+"``./gradlew deploy`` - Tüm artifact'ları tüm hedeflere yükler. Robot "
+"projenizi kullanılabilir hedeflere (yani Systemcore'a) yükler."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:26
+msgid ""
+"``./gradlew discoverSystemcore`` - Determine the address(es) of target "
+"Systemcore. This will print out the IP address of a connected Systemcore."
+msgstr ""
+"``./gradlew discoverSystemcore`` - Hedef Systemcore'un adresini "
+"(adreslerini) belirler. Bağlı bir Systemcore'un IP adresini yazdırır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:29
 msgid "GradleRIO tasks"
 msgstr "GradleRIO görevleri"
@@ -116,6 +140,23 @@ msgstr ""
 "``./gradlew simulateExternalNativeRelease`` - Yerel (native) "
 "çalıştırılabilir dosya için harici simülasyon görevi. Editörler / araçlar "
 "tarafından kullanılmak üzere bir JSON dosyası dışa aktarır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:37
+msgid ""
+"``./gradlew simulateExternalJava`` - Simulate External Task for "
+"Java/Kotlin/JVM. Exports a JSON file for use by editors / tools"
+msgstr ""
+"``./gradlew simulateExternalJava`` - Java/Kotlin/JVM için External Task "
+"simülasyonu. Editörlerin / araçların kullanacağı bir JSON dosyası dışa "
+"aktarır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:39
+msgid ""
+"``./gradlew run`` - Launches simulation for Java projects (replaces "
+"``simulateJava``, which was removed)"
+msgstr ""
+"``./gradlew run`` - Java projeleri için simülasyonu başlatır (kaldırılan "
+"``simulateJava`` yerine geçer)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-gradlerio/gradlew-tasks.rst:41
 msgid "``./gradlew simulateNative`` - Launches simulation for C++ projects"

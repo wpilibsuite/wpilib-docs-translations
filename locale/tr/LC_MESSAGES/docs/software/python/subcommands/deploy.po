@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-01-08 16:05+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,6 +22,10 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:2
+msgid "Deploy Python program to Systemcore"
+msgstr "Python programını Systemcore'a yükleme"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:4
 msgid ""
 "Before deploying the code to your robot, you must start by installing "
@@ -29,6 +33,14 @@ msgid ""
 msgstr ""
 "Kodu robotunuza yüklemeden önce RobotPy'yi bilgisayarınıza kurarak "
 "başlamanız gerekir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:6
+msgid ""
+"In particular, it is expected that you have run ``robotpy sync`` to download"
+" all of the Systemcore python dependencies."
+msgstr ""
+"Özellikle, tüm Systemcore python bağımlılıklarını indirmek için ``robotpy "
+"sync`` komutunu çalıştırmış olmanız beklenir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:0
 msgid "Windows"
@@ -54,12 +66,53 @@ msgstr ""
 "Kodunuz üzerinde ``pytest`` testlerini çalıştırır (başarısız olurlarsa "
 "çıkar)"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:37
+msgid "Install Python on Systemcore (if not already present)"
+msgstr "Systemcore'a Python kurar (henüz yoksa)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:38
+msgid ""
+"Install python packages on Systemcore as specified by your "
+"``pyproject.toml`` (if not already present)"
+msgstr ""
+"``pyproject.toml`` dosyanızda belirtilen python paketlerini Systemcore'a "
+"kurar (henüz yoksa)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:39
+msgid "Copy the entire robot project directory to Systemcore and execute it"
+msgstr "Robot proje dizininin tamamını Systemcore'a kopyalar ve çalıştırır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:41
+msgid ""
+"Avoid powering off the robot while deploying robot code. Interrupting the "
+"deployment process can corrupt the Systemcore filesystem and prevent your "
+"code from working until Systemcore is :doc:`re-imaged </docs/zero-to-"
+"motion/imaging-your-systemcore>`."
+msgstr ""
+"Robot kodunu yüklerken robotu kapatmaktan kaçının. Yükleme sürecini kesmek "
+"Systemcore dosya sistemini bozabilir ve Systemcore :doc:`yeniden imajlanana "
+"</docs/zero-to-motion/imaging-your-systemcore>` kadar kodunuzun çalışmasını "
+"engelleyebilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:43
 msgid ""
 "When successful, you will see a ``SUCCESS: Deploy was successful!`` message."
 msgstr ""
 "Başarılı olduğunda bir ``SUCCESS: Deploy was successful!`` mesajı "
 "görürsünüz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:45
+msgid ""
+"You can watch your robot code's output (and see any problems) with "
+"netconsole by using the Driver Station Logs tab or `pynetconsole "
+"<https://github.com/robotpy/pynetconsole>`__. You can use netconsole and the"
+" normal WPILib tools to interact with the running robot code."
+msgstr ""
+"Driver Station Logs sekmesini veya `pynetconsole "
+"<https://github.com/robotpy/pynetconsole>`__ aracını kullanarak netconsole "
+"ile robot kodunuzun çıktısını izleyebilir (ve sorunları görebilirsiniz). "
+"Çalışan robot koduyla etkileşmek için netconsole ve normal WPILib araçlarını"
+" kullanabilirsiniz."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:47
 msgid ":doc:`/docs/software/vscode-overview/viewing-console-output`"
@@ -68,6 +121,16 @@ msgstr ":doc:`/docs/software/vscode-overview/viewing-console-output`"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:49
 msgid "**Immediate feedback via Netconsole**"
 msgstr "**Netconsole ile anında geri bildirim**"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:51
+msgid ""
+"When deploying the code to Systemcore, you can have immediate feedback by "
+"adding the option :guilabel:`--nc`. This will cause the deploy command to "
+"show your program's console output, by launching a netconsole listener."
+msgstr ""
+"Kodu Systemcore'a yüklerken :guilabel:`--nc` seçeneğini ekleyerek anında "
+"geri bildirim alabilirsiniz. Bu, deploy komutunun bir netconsole dinleyicisi"
+" başlatarak programınızın konsol çıktısını göstermesini sağlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/python/subcommands/deploy.rst:79
 msgid ""

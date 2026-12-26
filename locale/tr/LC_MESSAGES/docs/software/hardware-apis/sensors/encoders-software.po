@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -38,6 +38,16 @@ msgid ""
 msgstr ""
 "Enkoderler hareket (genellikle bir milin rotasyon) ölçümünde kullanılan "
 "cihazlardır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:10
+msgid ""
+"The classes in this document are only used for encoders that are plugged "
+"directly into Systemcore! Please reference the appropriate vendors' "
+"documentation for using encoders plugged into motor controllers."
+msgstr ""
+"Bu belgedeki sınıflar yalnızca doğrudan Systemcore'a takılan enkoderler için"
+" kullanılır! Motor sürücülerine takılı enkoderlerin kullanımı için lütfen "
+"ilgili üreticinin belgelerine başvurun."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:13
 msgid "Quadrature Encoders - The :code:`QuadratureEncoder` Class"
@@ -83,6 +93,15 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:22
 msgid "A Quadrature Decoder analyzing the A, B, and Index signals."
 msgstr "A, B ve indeks sinyallerini çözümleyen bir Dördün Kodlayıcı."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:25
+msgid ""
+"Systemcore's Smart I/O supports up to 3 quadrature encoders. Encoder "
+"channels must be paired as 0/1, 2/3, or 4/5, with the lower channel as A."
+msgstr ""
+"Systemcore'un Smart I/O'su 3'e kadar quadrature enkoderi destekler. Enkoder "
+"kanalları, düşük numaralı kanal A olacak şekilde 0/1, 2/3 veya 4/5 olarak "
+"eşleştirilmelidir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:27
 msgid "Examples of quadrature encoders:"
@@ -148,6 +167,14 @@ msgstr "Dördün bir enkoder aşağıdaki şekilde örneklendirilebilmektedir:"
 msgid "Decoding Type"
 msgstr "Kod Çözme Türü"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:54
+msgid ""
+"The WPILib :code:`QuadratureEncoder` class can decode encoder signals in "
+"three different modes:"
+msgstr ""
+"WPILib :code:`QuadratureEncoder` sınıfı enkoder sinyallerini üç farklı modda"
+" çözebilir:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
 msgid ""
 "**1X Decoding**: Increments the distance for every complete period of the "
@@ -172,9 +199,35 @@ msgstr ""
 "** 4X Decoding **: Enkoder sinyalinin her kenarı için mesafeyi artırır "
 "(periyot başına dört kez)."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:60
+msgid ""
+"Systemcore always decodes encoders in full quadrature (4X) in hardware. 1X "
+"and 2X decoding are scaled in software, so they offer no rate measurement "
+"benefit over 4X.  To use a different decoding type, use the following "
+"constructor:"
+msgstr ""
+"Systemcore enkoderleri donanımda her zaman tam quadrature (4X) olarak çözer."
+" 1X ve 2X çözme yazılımda ölçeklenir, bu yüzden 4X'e göre hız ölçümünde bir "
+"fayda sağlamaz.  Farklı bir çözme türü kullanmak için aşağıdaki yapıcıyı "
+"kullanın:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:73
 msgid "Configuring Quadrature Encoder Parameters"
 msgstr "Dördün Enkoder Parametrelerinin Yapılandırılması"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:75
+msgid ""
+"The :code:`QuadratureEncoder` class does not make any assumptions about "
+"units of distance; it will return values in whatever units were used to "
+"calculate the distance-per-pulse value.  Users thus have complete control "
+"over the distance units used.  However, units of time are *always* in "
+"seconds."
+msgstr ""
+":code:`QuadratureEncoder` sınıfı mesafe birimleri hakkında herhangi bir "
+"varsayım yapmaz; darbe başına mesafe değerini hesaplamak için hangi birimler"
+" kullanıldıysa o birimlerde değer döndürür.  Böylece kullanıcılar kullanılan"
+" mesafe birimleri üzerinde tam kontrole sahiptir.  Ancak zaman birimi *her "
+"zaman* saniyedir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:77
 msgid ""
@@ -187,9 +240,24 @@ msgstr ""
 "<docs/software/hardware-apis/sensors/encoders-software:Decoding type>` bağlı"
 " *değildir*, her bir \"darbe\" tam bir döngü (dört kenarlı) sayılmalıdır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:79
+msgid ""
+"The :code:`QuadratureEncoder` class offers a number of configuration "
+"methods:"
+msgstr ""
+":code:`QuadratureEncoder` sınıfı çeşitli yapılandırma yöntemleri sunar:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:92
 msgid "Reading information from Quadrature Encoders"
 msgstr "Dördün Enkoderler Üzerinden Bilgi Okumak"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:94
+msgid ""
+"The :code:`QuadratureEncoder` class provides a wealth of information to the "
+"user about the motion of the encoder."
+msgstr ""
+":code:`QuadratureEncoder` sınıfı, kullanıcıya enkoderin hareketi hakkında "
+"zengin bilgi sağlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:97
 msgid "Distance"
@@ -221,6 +289,13 @@ msgstr ""
 msgid "Rate"
 msgstr "Rate (Hız)"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:116
+msgid ""
+"Units of time for the :code:`QuadratureEncoder` class are *always* in "
+"seconds."
+msgstr ""
+":code:`QuadratureEncoder` sınıfında zaman birimi *her zaman* saniyedir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:118
 msgid ""
 "Users can obtain the current rate of change of the encoder with the "
@@ -232,6 +307,15 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:130
 msgid "Todo"
 msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:130
+msgid ""
+"Document ``setRateWindow()``, which sets the time window used to calculate "
+"the encoder rate, once an upstream snippet or example uses it."
+msgstr ""
+"Enkoder hızını hesaplamak için kullanılan zaman penceresini ayarlayan "
+"``setRateWindow()`` yöntemini, upstream'de bir kod parçacığı veya örnek onu "
+"kullandığında belgeleyin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:133
 msgid "Stopped"
@@ -296,6 +380,10 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_duty_cycle_encoder.html>`__)"
 " aracılığıyla destek sağlar. Bu sınıf görev döngüsü enkoderlerini "
 "yapılandırmak ve onlardan veri okumak için basit bir API sunar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:182
+msgid "Systemcore handles duty cycle encoders automatically."
+msgstr "Systemcore duty cycle enkoderleri otomatik olarak işler."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:184
 msgid ""
@@ -369,6 +457,22 @@ msgstr ""
 "ve sıfır konumu üzerinde eksiksiz kontrol olanağı tanıyan başka constructor "
 "seçenekleri sağlamaktadır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:216
+msgid ""
+"The zero position is useful for ensuring that the measured rotation "
+"corresponds to the desired physical measurement. Unlike quadrature encoders,"
+" duty cycle encoders don't need to be homed. The desired rotation can be "
+"read and stored to be set when the program starts. The :doc:`Preferences "
+"class </docs/software/basic-programming/robot-preferences>` provides methods"
+" to save and retrieve these values on Systemcore."
+msgstr ""
+"Sıfır konumu, ölçülen dönüşün istenen fiziksel ölçüme karşılık gelmesini "
+"sağlamak için kullanışlıdır. Quadrature enkoderlerden farklı olarak duty "
+"cycle enkoderlerin home edilmesi gerekmez. İstenen dönüş okunup program "
+"başladığında ayarlanmak üzere saklanabilir. :doc:`Preferences sınıfı "
+"</docs/software/basic-programming/robot-preferences>`, bu değerleri "
+"Systemcore'a kaydetmek ve geri almak için yöntemler sunar."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:229
 msgid "Reading Rotation from Duty Cycle Encoders"
 msgstr "Görev Döngüsü Enkoderleri Üzerinden Rotasyonun Okunması"
@@ -423,6 +527,14 @@ msgstr ""
 " aracılığıyla destek sağlar. Bu sınıf analog enkoderleri yapılandırmak ve "
 "onlardan veri okumak için basit bir API sunar."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:265
+msgid ""
+"Systemcore's Smart I/O analog inputs only measure up to 3.3V. Check your "
+"encoder's output voltage range before connecting it."
+msgstr ""
+"Systemcore'un Smart I/O analog girişleri yalnızca 3.3V'a kadar ölçüm yapar. "
+"Bağlamadan önce enkoderinizin çıkış voltajı aralığını kontrol edin."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:267
 msgid "Examples of analog encoders:"
 msgstr "Analog enkoder örnekleri:"
@@ -468,6 +580,22 @@ msgstr ""
 ":code:`AnalogEncoder` sınıfı, kullanıcılara enkoderin tam hareket alanı ve "
 "sıfır konumu üzerinde eksiksiz kontrol olanağı tanıyan başka constructor "
 "seçenekleri sağlamaktadır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:295
+msgid ""
+"The zero position is useful for ensuring that the measured rotation "
+"corresponds to the desired physical measurement. Unlike quadrature encoders,"
+" analog encoders don't need to be homed. The desired rotation can be read "
+"and stored to be set when the program starts. The :doc:`Preferences class "
+"</docs/software/basic-programming/robot-preferences>` provides methods to "
+"save and retrieve these values on Systemcore."
+msgstr ""
+"Sıfır konumu, ölçülen dönüşün istenen fiziksel ölçüme karşılık gelmesini "
+"sağlamak için kullanışlıdır. Quadrature enkoderlerden farklı olarak analog "
+"enkoderlerin home edilmesi gerekmez. İstenen dönüş okunup program "
+"başladığında ayarlanmak üzere saklanabilir. :doc:`Preferences sınıfı "
+"</docs/software/basic-programming/robot-preferences>`, bu değerleri "
+"Systemcore'a kaydetmek ve geri almak için yöntemler sunar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:308
 msgid "Reading Rotation from Analog Encoders"

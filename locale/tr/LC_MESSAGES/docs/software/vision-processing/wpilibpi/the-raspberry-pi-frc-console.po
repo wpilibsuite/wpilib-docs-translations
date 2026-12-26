@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-12-18 04:25+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -135,6 +135,24 @@ msgstr ""
 msgid "Vision Status"
 msgstr "Vizyon Durumu"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:52
+msgid ""
+"Allows monitoring of the task which is running the camera code in the rPI, "
+"either one of the default programs or your own program in Java, C++, or "
+"Python. You can also enable and view the console output to see messages "
+"coming from the background camera service. In this case there are a number "
+"of messages about being unable to connect to :term:`NetworkTables` (NT: "
+"connect()) because in this example the rPI is simply connected to a laptop "
+"with no NetworkTables server running (usually Systemcore.)"
+msgstr ""
+"rPI'de kamera kodunu çalıştıran görevin (varsayılan programlardan biri ya da"
+" Java, C++ veya Python ile yazdığınız kendi programınız) izlenmesini sağlar."
+" Arka plandaki kamera servisinden gelen mesajları görmek için konsol "
+"çıktısını da etkinleştirip görüntüleyebilirsiniz. Buradaki durumda "
+":term:`NetworkTables`'a bağlanılamadığına dair (NT: connect()) birkaç mesaj "
+"vardır; çünkü bu örnekte rPI yalnızca, üzerinde NetworkTables sunucusu "
+"(genellikle Systemcore) çalışmayan bir dizüstü bilgisayara bağlıdır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:58
 msgid "Network Settings"
 msgstr "Ağ ayarları"
@@ -142,6 +160,14 @@ msgstr "Ağ ayarları"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:60
 msgid "The rPI network settings have options to connect to the PI:"
 msgstr "RPI ağ ayarlarının PI'ya bağlanma seçenekleri vardır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:62
+msgid ""
+":term:`DHCP` - the default name resolution usually used by Systemcore. The "
+"default name is wpilibpi.local."
+msgstr ""
+":term:`DHCP` - Systemcore'un genellikle kullandığı varsayılan ad çözümleme "
+"yöntemi. Varsayılan ad wpilibpi.local'dır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:63
 msgid ""
@@ -174,6 +200,24 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:73
 msgid "Vision Settings"
 msgstr "Görme Ayarları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:77
+msgid ""
+"The Vision Settings are to set the parameters for each camera and whether "
+"the rPI should be a NetworkTables client or server. There can only be one "
+"server on the network and Systemcore is always a server. Therefore when "
+"connected to Systemcore, the rPI should always be in client mode with the "
+"team number filled in. If testing on a desktop setup with no Systemcore or "
+"anything acting as a server then it should be set to Server (Client switch "
+"is off)."
+msgstr ""
+"Vision Settings, her kameranın parametrelerini ve rPI'nin NetworkTables "
+"istemcisi mi yoksa sunucusu mu olacağını ayarlamak içindir. Ağda yalnızca "
+"bir sunucu olabilir ve Systemcore her zaman sunucudur. Bu nedenle "
+"Systemcore'a bağlıyken rPI, takım numarası girilmiş şekilde her zaman "
+"istemci modunda olmalıdır. Systemcore'un veya sunucu görevi gören başka bir "
+"şeyin olmadığı bir masaüstü düzeneğinde test yapıyorsanız Server olarak "
+"ayarlanmalıdır (Client anahtarı kapalı)."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:82
 msgid ""
@@ -276,6 +320,14 @@ msgstr ""
 "OpenCV bulunur. Bunların tümü, sağlanan OpenCV örnek kodunu robot uygulaması"
 " için gereken kodla değiştirmek üzere genişletilecek şekilde ayarlanmıştır. "
 "RPi Uygulaması sekmesi bir dizi programlama iş akışını destekler:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:119
+msgid ""
+"Stream one or more cameras from the rPi for consumption on the driver "
+"station computer and displayed using Elastic"
+msgstr ""
+"Driver station bilgisayarında tüketilmek ve Elastic ile görüntülenmek üzere "
+"rPi'den bir veya daha fazla kamera yayını aktarın"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/wpilibpi/the-raspberry-pi-frc-console.rst:120
 msgid ""

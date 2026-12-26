@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,3 +25,321 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:2
 msgid "Systemcore Web Dashboard"
 msgstr "Systemcore Web Dashboard'u"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:4
+msgid ""
+"Systemcore hosts a web dashboard for checking its status and changing its "
+"settings. To open it, connect to Systemcore over USB or Wi-Fi and browse to "
+"``http://robot.local``. If that doesn't load, use Systemcore's IP address "
+"instead: ``172.26.0.1`` over USB on Windows, ``172.27.0.1`` over USB on Mac "
+"and Linux, or ``172.30.0.1`` over Systemcore's Wi-Fi."
+msgstr ""
+"Systemcore, durumunu kontrol etmek ve ayarlarını değiştirmek için bir web "
+"dashboard barındırır. Açmak için Systemcore'a USB veya Wi-Fi ile bağlanıp "
+"``http://robot.local`` adresine gidin. Yüklenmezse bunun yerine "
+"Systemcore'un IP adresini kullanın: Windows'ta USB üzerinden ``172.26.0.1``,"
+" Mac ve Linux'ta USB üzerinden ``172.27.0.1`` veya Systemcore'un Wi-Fi ağı "
+"üzerinden ``172.30.0.1``."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:6
+msgid ""
+"**FRC only:** You can also open the dashboard over Ethernet, either directly"
+" or through the robot radio. Through the radio, Systemcore's IP address is "
+"``10.TE.AM.2`` (:ref:`TE.AM IP Notation <docs/networking/networking-"
+"introduction/ip-configurations:TE.AM IP Address Notation>`)."
+msgstr ""
+"**Yalnızca FRC:** Dashboard'u doğrudan veya robot radyosu aracılığıyla "
+"Ethernet üzerinden de açabilirsiniz. Radyo üzerinden Systemcore'un IP adresi"
+" ``10.TE.AM.2``'dir (:ref:`TE.AM IP Gösterimi <docs/networking/networking-"
+"introduction/ip-configurations:TE.AM IP Address Notation>`)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:8
+msgid ""
+"The bar at the top of every page shows the battery voltage, CPU and RAM use,"
+" storage use and temperature. Use the icons on the left to switch pages."
+msgstr ""
+"Her sayfanın üstündeki çubuk akü voltajını, CPU ve RAM kullanımını, depolama"
+" kullanımını ve sıcaklığı gösterir. Sayfalar arasında geçiş yapmak için "
+"soldaki simgeleri kullanın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:11
+msgid "Home"
+msgstr "Home"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:13
+msgid ""
+"The Home page with tiles for Blocks, AdvantageScope Lite, Elastic, REV "
+"Hardware Client 2, Terminal and Add Package."
+msgstr ""
+"Blocks, AdvantageScope Lite, Elastic, REV Hardware Client 2, Terminal ve Add"
+" Package kutucuklarının bulunduğu Home sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:16
+msgid ""
+"The Home page has tiles that open the tools running on Systemcore, such as "
+"Blocks, AdvantageScope Lite and Elastic. :guilabel:`Add Package` installs "
+"additional tools packaged as IPKs, such as those provided by hardware "
+"vendors."
+msgstr ""
+"Home sayfasında Blocks, AdvantageScope Lite ve Elastic gibi Systemcore "
+"üzerinde çalışan araçları açan kutucuklar bulunur. :guilabel:`Add Package`, "
+"donanım üreticilerinin sağladıkları gibi IPK olarak paketlenmiş ek araçları "
+"kurar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:18
+msgid ""
+"The Terminal provides unrestricted access to the Systemcore file system, "
+"services, etc. Improper use of the Terminal may result in Systemcore "
+"requiring recovery imaging. To show the :guilabel:`Terminal` tile, which "
+"opens a command line on Systemcore in the browser, hold the :kbd:`D` key on "
+"the Home page."
+msgstr ""
+"Terminal, Systemcore dosya sistemine, servislere vb. sınırsız erişim sağlar."
+" Terminal'in yanlış kullanımı Systemcore'un kurtarma imajlaması "
+"gerektirmesine yol açabilir. Tarayıcıda Systemcore üzerinde bir komut satırı"
+" açan :guilabel:`Terminal` kutucuğunu göstermek için Home sayfasında "
+":kbd:`D` tuşunu basılı tutun."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:21
+msgid "System"
+msgstr "System"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:23
+msgid ""
+"The System page showing CAN bus utilization, the IMU, I/O, USB, PCIe and I2C"
+" devices, connectivity and the robot program log."
+msgstr ""
+"CAN hattı kullanımını, IMU'yu, I/O'yu, USB, PCIe ve I2C cihazlarını, "
+"bağlantıyı ve robot programı log'unu gösteren System sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:26
+msgid "The System page defaults to the System Snapshot view, which shows:"
+msgstr ""
+"System sayfası varsayılan olarak şunları gösteren System Snapshot "
+"görünümüyle açılır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:28
+msgid "**CAN Bus Utilization** for each CAN bus (S0-S4)"
+msgstr "Her CAN hattı (S0-S4) için **CAN Bus Utilization**"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:29
+msgid ""
+"**IMU** orientation from the built-in IMU, with a :guilabel:`Mount` setting"
+msgstr "Yerleşik IMU'dan gelen **IMU** yönelimi ve :guilabel:`Mount` ayarı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:30
+msgid ""
+"**I/O**: the current type and value of each Smart I/O port. :guilabel:`Edit "
+"I/O Types` changes the port types (Note: this temporarily halts robot code; "
+"it is intended for wiring validation or other quick tests only)."
+msgstr ""
+"**I/O**: her Smart I/O portunun mevcut türü ve değeri. :guilabel:`Edit I/O "
+"Types` port türlerini değiştirir (Not: bu işlem robot kodunu geçici olarak "
+"durdurur; yalnızca kablolama doğrulaması veya diğer hızlı testler içindir)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:31
+msgid ""
+"**USB Devices**, **PCIe Devices** and **I2C / QWIIC Devices** that "
+"Systemcore detects"
+msgstr ""
+"Systemcore'un algıladığı **USB Devices**, **PCIe Devices** ve **I2C / QWIIC "
+"Devices**"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:32
+msgid ""
+"**Connectivity**: the hostname and the IP address of each network interface"
+msgstr "**Connectivity**: hostname ve her ağ arayüzünün IP adresi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:33
+msgid ""
+"**Robot Program Log**: output from the robot program, including messages "
+"when it fails to start. Double-click the log to view it full screen."
+msgstr ""
+"**Robot Program Log**: robot programının başlatılamaması durumundaki "
+"mesajlar dahil robot programının çıktısı. Tam ekran görüntülemek için log'a "
+"çift tıklayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:35
+msgid ""
+"Additional System Information is available by using the dropdown at the top "
+"of the page. Most of this information is advanced detail likely only useful "
+"to those familiar with the internals of Linux."
+msgstr ""
+"Sayfanın üstündeki açılır menüden ek sistem bilgilerine (System Information)"
+" ulaşılabilir. Bu bilgilerin çoğu, muhtemelen yalnızca Linux'un iç yapısına "
+"aşina olanların işine yarayacak ileri düzey ayrıntılardır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:38
+msgid "Motioncore"
+msgstr "Motioncore"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:40
+msgid ""
+"The Motioncore page showing metrics, encoder values, D0-D19 ports, battery "
+"voltage and board temperature."
+msgstr ""
+"Metrikleri, enkoder değerlerini, D0-D19 portlarını, akü voltajını ve kart "
+"sıcaklığını gösteren Motioncore sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:43
+msgid ""
+"The Motioncore page shows Motioncore metrics (performance, CAN frame rates, "
+"latencies and faults), the state of each port and encoder, battery voltage "
+"and board temperature."
+msgstr ""
+"Motioncore sayfası Motioncore metriklerini (performans, CAN çerçeve hızları,"
+" gecikmeler ve arızalar), her port ve enkoderin durumunu, akü voltajını ve "
+"kart sıcaklığını gösterir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:46
+msgid "Cameras"
+msgstr "Cameras"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:48
+msgid ""
+"The Cameras page showing a camera stream and its USB port, pipeline and "
+"stream addresses."
+msgstr ""
+"Bir kamera yayınını ve kameranın USB portunu, pipeline'ını ve yayın "
+"adreslerini gösteren Cameras sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:51
+msgid ""
+"The Cameras page shows a live stream from each camera plugged into "
+"Systemcore and any reachable Limelight cameras, along with its location, the"
+" pipeline it's running and the addresses the stream is available at. "
+":guilabel:`Open Full-Screen Stream Viewer` shows the streams full screen. "
+"Clicking on any camera brings you to its detailed configuration page."
+msgstr ""
+"Cameras sayfası, Systemcore'a takılı her kameranın ve erişilebilen tüm "
+"Limelight kameralarının canlı yayınını; konumu, çalıştırdığı pipeline ve "
+"yayının sunulduğu adreslerle birlikte gösterir. :guilabel:`Open Full-Screen "
+"Stream Viewer` yayınları tam ekran gösterir. Herhangi bir kameraya tıklamak "
+"sizi o kameranın ayrıntılı yapılandırma sayfasına götürür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:54
+msgid "Configure & Update"
+msgstr "Configure & Update"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:56
+msgid "The Configure & Update page holds Systemcore's settings."
+msgstr "Configure & Update sayfası Systemcore'un ayarlarını içerir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:58
+msgid "Team number and Wi-Fi access point settings."
+msgstr "Takım numarası ve Wi-Fi erişim noktası ayarları."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:61
+msgid ""
+"**ID / Team Number**: set your team number, then click :guilabel:`Change "
+"Team Number`."
+msgstr ""
+"**ID / Team Number**: takım numaranızı girin, ardından :guilabel:`Change "
+"Team Number` düğmesine tıklayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:62
+msgid ""
+"**Wi-Fi AP**: the name (SSID), password, country code, frequency band and "
+"channel of Systemcore's Wi-Fi network. Click :guilabel:`Update Wi-Fi "
+"Settings` to save. The SSID suffix is not editable in order to ensure all "
+"Systemcore wireless networks remain unique to prevent accidental attempts to"
+" access the wrong network. The checkboxes show additional settings of the "
+"Systemcore Wi-Fi but are not currently configurable."
+msgstr ""
+"**Wi-Fi AP**: Systemcore'un Wi-Fi ağının adı (SSID), parolası, ülke kodu, "
+"frekans bandı ve kanalı. Kaydetmek için :guilabel:`Update Wi-Fi Settings` "
+"düğmesine tıklayın. Tüm Systemcore kablosuz ağlarının benzersiz kalmasını "
+"sağlamak ve yanlış ağa kazara bağlanma girişimlerini önlemek için SSID son "
+"eki düzenlenemez. Onay kutuları Systemcore Wi-Fi'ının ek ayarlarını "
+"gösterir, ancak şu anda yapılandırılamaz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:64
+msgid "Network interface settings for eth0 and the wlan0 access point."
+msgstr "eth0 ve wlan0 erişim noktası için ağ arayüzü ayarları."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:67
+msgid ""
+"**Network Interface Configuration**: DHCP or static addressing for Ethernet "
+"(``eth0``) and Systemcore's Wi-Fi access point (``wlan0``). The Wi-Fi access"
+" point can also be turned off here. For teams using Ethernet, it is "
+"generally recommended to leave the Ethernet addressing as DHCP with the IP "
+"provided by an external source such as a VH-109 radio. The Wi-Fi IP settings"
+" are shown here for awareness; they cannot currently be modified."
+msgstr ""
+"**Network Interface Configuration**: Ethernet (``eth0``) ve Systemcore'un "
+"Wi-Fi erişim noktası (``wlan0``) için DHCP veya statik adresleme. Wi-Fi "
+"erişim noktası buradan kapatılabilir de. Ethernet kullanan takımların, "
+"Ethernet adreslemesini DHCP olarak bırakıp IP'nin VH-109 radyosu gibi harici"
+" bir kaynaktan sağlanması genellikle önerilir. Wi-Fi IP ayarları burada "
+"bilgi amaçlı gösterilir; şu anda değiştirilemez."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:69
+msgid "The OS Update section with retain options and the active OS release."
+msgstr ""
+"Koruma seçeneklerini ve etkin işletim sistemi sürümünü içeren OS Update "
+"bölümü."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:72
+msgid ""
+"**OS Update**: flash a new Systemcore OS (see :doc:`/docs/zero-to-"
+"motion/imaging-your-systemcore`). Choose which settings, code and logs to "
+"keep. This section also shows the active OS release."
+msgstr ""
+"**OS Update**: yeni bir Systemcore işletim sistemi yükleyin (bkz. "
+":doc:`/docs/zero-to-motion/imaging-your-systemcore`). Hangi ayarların, kodun"
+" ve log'ların korunacağını seçin. Bu bölüm ayrıca etkin işletim sistemi "
+"sürümünü gösterir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:74
+msgid ""
+"Buttons to reset the vision pipelines and disable the vision instance for "
+"each USB port."
+msgstr ""
+"Her USB portu için görüntü işleme pipeline'larını sıfırlama ve görüntü "
+"işleme örneğini devre dışı bırakma düğmeleri."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:77
+msgid ""
+"**Reset Vision Pipelines** and **Enable / Disable Vision Instances** for "
+"each USB port. Disable the corresponding vision instance if you wish to "
+"interact with a camera with your own code such as with WPILib's cscore "
+"and/or OpenCV."
+msgstr ""
+"Her USB portu için **Reset Vision Pipelines** ve **Enable / Disable Vision "
+"Instances**. Bir kamerayla WPILib'in cscore'u ve/veya OpenCV gibi kendi "
+"kodunuzla etkileşmek istiyorsanız ilgili görüntü işleme örneğini devre dışı "
+"bırakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:80
+msgid "Support Bundle"
+msgstr "Support Bundle"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:82
+msgid ""
+"The Support Bundle page with a problem description, system log options and a"
+" list of robot logs to include."
+msgstr ""
+"Sorun açıklaması, sistem log seçenekleri ve pakete eklenecek robot "
+"log'larının listesini içeren Support Bundle sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/systemcore-info/systemcore-web-dashboard.rst:85
+msgid ""
+"If something goes wrong, the Support Bundle page builds a file with system "
+"logs, system state and up to five robot logs. Describe what happened, pick "
+"the logs to include, then click :guilabel:`Generate & Download Bundle`. Wi-"
+"Fi names and passwords are removed from the bundle. Your robot program, "
+"which likely includes your code, is included by default; select "
+":guilabel:`Do not include robot program` to leave it out. The downloaded "
+"bundle can be uploaded to the Ghost CSA tool at `tools.limelightvision.io "
+"<https://tools.limelightvision.io>`__ or sent to the Limelight support team "
+"via e-mail."
+msgstr ""
+"Bir şeyler ters giderse Support Bundle sayfası; sistem log'ları, sistem "
+"durumu ve en fazla beş robot log'u içeren bir dosya oluşturur. Ne olduğunu "
+"açıklayın, eklenecek log'ları seçin ve :guilabel:`Generate & Download "
+"Bundle` düğmesine tıklayın. Wi-Fi adları ve parolaları paketten çıkarılır. "
+"Büyük olasılıkla kodunuzu da içeren robot programınız varsayılan olarak "
+"eklenir; dışarıda bırakmak için :guilabel:`Do not include robot program` "
+"seçeneğini işaretleyin. İndirilen paket `tools.limelightvision.io "
+"<https://tools.limelightvision.io>`__ adresindeki Ghost CSA aracına "
+"yüklenebilir veya e-posta ile Limelight destek ekibine gönderilebilir."

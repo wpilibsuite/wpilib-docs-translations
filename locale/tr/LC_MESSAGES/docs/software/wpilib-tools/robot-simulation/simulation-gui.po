@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:07+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -141,6 +141,16 @@ msgstr ""
 "**System Joysticks** - Bu, şu anda sisteminize bağlı kumanda çubuklarının "
 "bir listesidir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:45
+msgid ""
+"**DS** - This is used for simulating information from the Driver Station and"
+" the :term:`FMS`, such as whether the FMS is attached, the alliance station,"
+" the match time, and game data."
+msgstr ""
+"**DS** - FMS'in bağlı olup olmadığı, ittifak istasyonu, maç süresi ve oyun "
+"verisi gibi, Driver Station'dan ve :term:`FMS`'ten gelen bilgileri simüle "
+"etmek için kullanılır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:46
 msgid ""
 "**NetworkTables** - This shows the data that has been published to "
@@ -154,6 +164,22 @@ msgid ""
 "from."
 msgstr ""
 "**Joysticks** - Bu, robot kodunun doğrudan çekebileceği joysticklerdir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:48
+msgid ""
+"**Other Devices** - This includes devices that do not fall into any of the "
+"other categories, such as third party devices that support simulation."
+msgstr ""
+"**Other Devices** - Simülasyonu destekleyen üçüncü taraf cihazlar gibi, "
+"diğer kategorilerin hiçbirine girmeyen cihazları içerir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:49
+msgid ""
+"**Display** - This shows the text that the robot program writes to the "
+"Driver Station display."
+msgstr ""
+"**Display** - Robot programının Driver Station ekranına yazdığı metni "
+"gösterir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:51
 msgid ""
@@ -170,6 +196,34 @@ msgid ""
 msgstr ""
 "**Addressable LEDs-Adreslenebilir LED'ler ** - Bu, ``AddressableLED``  "
 "Sınıfı tarafından kontrol edilen LED'leri gösterir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:54
+msgid ""
+"**Analog Inputs** - This includes any devices that use a Systemcore Smart "
+"I/O port as an analog input."
+msgstr ""
+"**Analog Inputs** - Bir Systemcore Smart I/O portunu analog giriş olarak "
+"kullanan tüm cihazları içerir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:55
+msgid ""
+"**DIO** - (Digital Input Output) This includes any devices that use a "
+"Systemcore Smart I/O port as a digital input or output."
+msgstr ""
+"**DIO** - (Digital Input Output - Dijital Giriş Çıkış) Bir Systemcore Smart "
+"I/O portunu dijital giriş veya çıkış olarak kullanan tüm cihazları içerir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:56
+msgid ""
+"**Quadrature Encoders** - This will show any instantiated devices that "
+"extend or use the ``QuadratureEncoder`` class."
+msgstr ""
+"**Quadrature Encoders** - ``QuadratureEncoder`` sınıfından türeyen veya onu "
+"kullanan, oluşturulmuş tüm cihazları gösterir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:57
+msgid "**PowerDistributions** - This shows Power Distribution objects."
+msgstr "**PowerDistributions** - Power Distribution nesnelerini gösterir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:58
 msgid ""
@@ -207,6 +261,20 @@ msgstr ""
 msgid "Dragging a joystick from System Joysticks to Joysticks"
 msgstr "Bir joystick'i System Joysticks'ten Joysticks'e sürükleme"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:69
+msgid ""
+"Like the FIRST Driver Station, the WPILib simulator automatically maps "
+"recognized gamepads to the standard gamepad layout, using the same mappings "
+"as the Driver Station, so a gamepad's buttons and axes match between "
+"simulation and the robot. Joysticks that were mapped show ``Gamepad: Yes`` "
+"in the \"Joysticks\" menu."
+msgstr ""
+"FIRST Driver Station gibi WPILib simülatörü de tanınan gamepad'leri Driver "
+"Station ile aynı eşlemeleri kullanarak standart gamepad düzenine otomatik "
+"eşler; böylece bir gamepad'in düğmeleri ve eksenleri simülasyon ile robot "
+"arasında örtüşür. Eşlenen joystick'ler \"Joysticks\" menüsünde ``Gamepad: "
+"Yes`` olarak gösterilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:72
 msgid "Using the Keyboard as a Joystick"
 msgstr "Klavyeyi Joystick olarak kullanma"
@@ -235,6 +303,22 @@ msgid ""
 msgstr ""
 "Klavyenin bir Xbox kumandasına benzer davranması için nasıl "
 "yapılandırılacağı."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:80
+msgid "Modifying Other Devices Inputs"
+msgstr "Diğer Cihazların Girişlerini Değiştirme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:82
+msgid ""
+"Devices that support simulation, such as many third party devices, show up "
+"in the \"Other Devices\" menu. A drop down menu is then exposed for each "
+"device that shows its simulated values. Many of these values can be changed,"
+" and your robot code can use them on-the-fly."
+msgstr ""
+"Birçok üçüncü taraf cihaz gibi simülasyonu destekleyen cihazlar \"Other "
+"Devices\" menüsünde görünür. Ardından her cihaz için simüle edilen "
+"değerlerini gösteren bir açılır menü sunulur. Bu değerlerin birçoğu "
+"değiştirilebilir ve robot kodunuz bunları anında kullanabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:85
 msgid "Determining Simulation from Robot Code"
@@ -286,3 +370,24 @@ msgstr "``Dark`` stil ayarının bir örneği aşağıdadır:"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:115
 msgid "Clearing Application Data"
 msgstr "Uygulama Verilerini Temizleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:117
+msgid ""
+"Application data for the Simulation GUI, including widget sizes and "
+"positions as well as other custom information for widgets is stored in the "
+"``simgui.json``, ``simgui-window.json``, and ``simgui-ds.json`` files. These"
+" files are stored in the root of the project directory that the simulation "
+"is run from."
+msgstr ""
+"Widget boyutları ve konumları ile widget'lara ait diğer özel bilgiler dahil "
+"Simulation GUI'nin uygulama verileri ``simgui.json``, ``simgui-window.json``"
+" ve ``simgui-ds.json`` dosyalarında saklanır. Bu dosyalar, simülasyonun "
+"çalıştırıldığı proje dizininin kökünde bulunur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/simulation-gui.rst:119
+msgid ""
+"These configuration files can simply be deleted to restore the Simulation "
+"GUI to a \"clean slate\"."
+msgstr ""
+"Simulation GUI'yi \"temiz bir sayfaya\" döndürmek için bu yapılandırma "
+"dosyaları doğrudan silinebilir."

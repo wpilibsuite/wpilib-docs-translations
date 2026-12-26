@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -207,6 +207,18 @@ msgstr ""
 "başlatıcı listesi (sınıf adı olmadan) parametre olarak gönderilebilir. Tam "
 "sınıf adları, netlik açısından aşağıdaki örnekte verilmiştir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:81
+msgid ""
+"Now that we know how to create a set of constraints and the desired "
+"start/end states, we are ready to create our motion profile.  The static "
+"``generate()`` method takes 3 parameters: the constraints, the current "
+"state, and the goal state."
+msgstr ""
+"Artık bir kısıt kümesinin ve istenen başlangıç/bitiş durumlarının nasıl "
+"oluşturulacağını bildiğimize göre motion profile'ımızı oluşturmaya hazırız."
+"  Statik ``generate()`` yöntemi 3 parametre alır: kısıtlar, mevcut durum ve "
+"hedef durum."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:130
 msgid "Using a ``TrapezoidProfile``"
 msgstr "Bir ``TrapezoidProfile`` Kullanmak"
@@ -214,6 +226,37 @@ msgstr "Bir ``TrapezoidProfile`` Kullanmak"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:133
 msgid "Sampling the Profile"
 msgstr "Profili Örnekleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:135
+msgid ""
+"Once we've created a ``TrapezoidProfile``, using it is very simple: to get "
+"the profile sample at the given time after the profile has started, call the"
+" ``sampleAt()`` method with that time. Sampling past the end of the profile "
+"returns the goal state, and ``duration()`` returns the total time of the "
+"profile:"
+msgstr ""
+"Bir ``TrapezoidProfile`` oluşturduktan sonra kullanmak çok basittir: profil "
+"başladıktan sonraki belirli bir andaki profil örneğini almak için o zaman "
+"değeriyle ``sampleAt()`` yöntemini çağırın. Profilin sonunun ötesinden örnek"
+" almak hedef durumu döndürür ve ``duration()`` profilin toplam süresini "
+"döndürür:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:160
+msgid "Using the Sample"
+msgstr "Örneği Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:162
+msgid ""
+"The ``sampleAt`` method returns a ``TrapezoidProfileSample``, which holds "
+"the time, position, velocity, and acceleration at that point in the profile."
+"  To use this for actual control, simply pass the contained position and "
+"velocity values to whatever controller you wish (for example, a "
+"PIDController):"
+msgstr ""
+"``sampleAt`` yöntemi, profilin o noktasındaki zamanı, konumu, hızı ve ivmeyi"
+" tutan bir ``TrapezoidProfileSample`` döndürür.  Bunu gerçek kontrol için "
+"kullanmak üzere içerdiği konum ve hız değerlerini istediğiniz kontrolcüye "
+"(örneğin bir PIDController'a) iletmeniz yeterlidir:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/controllers/trapezoidal-profiles.rst:187
 msgid "Complete Usage Example"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,6 +25,17 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:4
 msgid "Sensor Overview - Hardware"
 msgstr "Sensöre Genel Bakış - Donanım"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:6
+msgid ""
+"This section covers sensor hardware, not the use of sensors in code. For a "
+"software sensor guide, see :external+wpilib:doc:`Sensor Overview - Software "
+"<docs/software/hardware-apis/sensors/sensor-overview-software>`."
+msgstr ""
+"Bu bölüm sensörlerin kod içinde kullanımını değil, sensör donanımını kapsar."
+" Yazılım sensör kılavuzu için :external+wpilib:doc:`Sensörlere Genel Bakış -"
+" Yazılım <docs/software/hardware-apis/sensors/sensor-overview-software>` "
+"sayfasına bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:8
 msgid ""
@@ -140,6 +151,15 @@ msgstr ":doc:`Jiroskoplar <gyros-hardware>`"
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:42
 msgid "Sensors by Communication Protocol"
 msgstr "İletişim Protokolüne Göre Sensörler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:44
+msgid ""
+"In order for a sensor to be useful, it must be able to \"talk\" to "
+"Systemcore.  There are several main methods by which sensors can communicate"
+" their readings to Systemcore:"
+msgstr ""
+"Bir sensörün işe yaraması için Systemcore ile \"konuşabilmesi\" gerekir.  "
+"Sensörlerin okumalarını Systemcore'a iletebileceği birkaç ana yöntem vardır:"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/sensor-overview-hardware.rst:46
 msgid "Analog input"

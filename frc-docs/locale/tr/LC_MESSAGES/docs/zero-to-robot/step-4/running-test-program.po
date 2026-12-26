@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2023-04-28 04:06+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -50,6 +50,24 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:14
 msgid "Tethered Operation"
 msgstr "Kablolu Çalışma (Tethered)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:16
+msgid ""
+"Running your test program while tethered to the Driver Station via ethernet "
+"or USB cable will confirm the program was successfully deployed and that the"
+" driver station and Systemcore are properly configured."
+msgstr ""
+"Driver Station'a ethernet veya USB kablosuyla bağlıyken test programınızı "
+"çalıştırmak, programın başarıyla yüklendiğini ve driver station ile "
+"Systemcore'un doğru yapılandırıldığını doğrular."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:18
+msgid ""
+"Systemcore should be powered on and connected to the PC over Ethernet or "
+"USB."
+msgstr ""
+"Systemcore'a güç verilmiş olmalı ve PC'ye Ethernet veya USB üzerinden "
+"bağlanmalıdır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:21
 msgid "Starting the FIRST Driver Station"
@@ -91,13 +109,51 @@ msgstr ""
 "numaranızı girin. Ayarın etkili olması için Enter tuşuna basın veya kutunun "
 "dışını tıklayın."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:36
+msgid ""
+"PCs will typically have the correct network settings for the DS to connect "
+"to the robot already, but if not, make sure your Network adapter is set to "
+":external+wpilib:term:`DHCP`."
+msgstr ""
+"PC'lerde DS'in robota bağlanması için gereken ağ ayarları genellikle zaten "
+"doğrudur; değilse ağ bağdaştırıcınızın :external+wpilib:term:`DHCP` olarak "
+"ayarlandığından emin olun."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:40
 msgid "Confirm Connectivity"
 msgstr "Bağlantıyı Onaylayın"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:42
+msgid ""
+"The Driver Station status pane with the DS, Radio Ping, Robot Ping, "
+"Connection Status and Robot Code indicators green."
+msgstr ""
+"DS, Radio Ping, Robot Ping, Connection Status ve Robot Code göstergeleri "
+"yeşil olan Driver Station durum paneli."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:45
+msgid ""
+"In the :external+wpilib:doc:`Status Pane "
+"<docs/software/firstdriverstation/first-driver-station-introduction>` of the"
+" Driver Station, confirm that the Robot Ping and Connection Status "
+"indicators (and Radio Ping, if operating wirelessly) are green."
+msgstr ""
+"Driver Station'ın :external+wpilib:doc:`Status Pane "
+"<docs/software/firstdriverstation/first-driver-station-introduction>` "
+"bölümünde Robot Ping ve Connection Status göstergelerinin (kablosuz "
+"çalışıyorsanız Radio Ping'in de) yeşil olduğunu doğrulayın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:48
 msgid "Operate the Robot"
 msgstr "Robotu Çalıştırın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:50
+msgid ""
+"The Driver Station Operation tab with the battery voltage, status "
+"indicators, Tele mode, Enable and Disable buttons numbered 1 to 5."
+msgstr ""
+"Akü voltajı, durum göstergeleri, Tele modu ve 1'den 5'e numaralandırılmış "
+"Enable ve Disable düğmeleriyle Driver Station Operation sekmesi."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:53
 msgid "Click the Operation Tab"
@@ -106,6 +162,14 @@ msgstr "Operation sekmesine tıklayın"
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:55
 msgid "Confirm that battery voltage is displayed"
 msgstr "Akü voltajının görüntülendiğini onaylayın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:56
+msgid ""
+"Robot Ping, Connection Status, Robot Code, and Gamepad Connection Status "
+"indicators are green."
+msgstr ""
+"Robot Ping, Connection Status, Robot Code ve Gamepad Connection Status "
+"göstergeleri yeşildir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/running-test-program.rst:57
 msgid "Put the robot in Teleop Mode"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,6 +26,17 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:4
 msgid "Proximity Switches - Hardware"
 msgstr "Yakınlık-Proximity Anahtarları - Donanım"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:6
+msgid ""
+"This section covers proximity switch hardware.  For a guide to using "
+"proximity switches in software, see :external+wpilib:doc:`Digital Inputs - "
+"Software <docs/software/hardware-apis/sensors/digital-inputs-software>`."
+msgstr ""
+"Bu bölüm yakınlık anahtarı donanımını kapsar.  Yakınlık anahtarlarının "
+"yazılımda kullanımı için :external+wpilib:doc:`Dijital Girişler - Yazılım "
+"<docs/software/hardware-apis/sensors/digital-inputs-software>` sayfasına "
+"bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:8
 msgid ""
@@ -42,6 +53,22 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:11
 msgid "Proximity switch operation"
 msgstr "Yakınlık anahtarı çalışması"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:13
+msgid ""
+"Proximity switches are switches - they operate a circuit between an \"open\""
+" state (in which there *is not* connectivity across the circuit) and a "
+"\"closed\" one (in which there *is*).  Thus, proximity switches generate a "
+"digital signal, and accordingly, they are almost always connected to "
+"Systemcore's Smart I/O ports as :external+wpilib:doc:`digital inputs "
+"<docs/hardware/sensors/digital-inputs-hardware>`."
+msgstr ""
+"Yakınlık anahtarları birer anahtardır; bir devreyi \"açık\" durum (devrede "
+"bağlantının *olmadığı*) ile \"kapalı\" durum (bağlantının *olduğu*) arasında"
+" çalıştırırlar.  Dolayısıyla yakınlık anahtarları dijital sinyal üretir ve "
+"buna bağlı olarak neredeyse her zaman Systemcore'un Smart I/O portlarına "
+":external+wpilib:doc:`dijital giriş <docs/hardware/sensors/digital-inputs-"
+"hardware>` olarak bağlanır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:15
 msgid ""
@@ -67,6 +94,35 @@ msgstr ""
 "davranmasına neden olur - anahtarlar genellikle bir mekanizmanın kendisine "
 "zarar vermesini önlemek için kullanıldığından, bu durumda mekanizmanın zarar"
 " görme olasılığını azaltır. bir kablo arızası."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:17
+msgid ""
+"Systemcore's Smart I/O ports have pull-up resistors that will make the input"
+" be high (1 value) when the switch is open, but when the switch closes the "
+"value goes to 0 since the input is now connected to ground."
+msgstr ""
+"Systemcore'un Smart I/O portlarında pull-up dirençleri vardır; bunlar "
+"anahtar açıkken girişin high (1 değeri) olmasını sağlar, anahtar "
+"kapandığında ise giriş toprağa bağlandığı için değer 0 olur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:19
+msgid ""
+"Alpha Systemcore units had pull-down resistors instead of pull-up; take care"
+" when reading any team or vendor information related to alpha units."
+msgstr ""
+"Alpha Systemcore birimlerinde pull-up yerine pull-down dirençleri vardı; "
+"alpha birimleriyle ilgili takım veya üretici bilgilerini okurken dikkatli "
+"olun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:21
+msgid ""
+"The Smart I/O power pin supplies 3.3V. Mechanical limit switches and reed "
+"switches don't need power, but other proximity switches do, so check that "
+"they can run on 3.3V."
+msgstr ""
+"Smart I/O güç pini 3.3V sağlar. Mekanik limit switch'ler ve reed anahtarları"
+" güç gerektirmez, ancak diğer yakınlık anahtarları gerektirir; bu yüzden "
+"3.3V ile çalışabildiklerini kontrol edin."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:24
 msgid "Types of Proximity Switches"
@@ -100,6 +156,20 @@ msgstr "`Uçuş Süresi Yakınlık Anahtarları`_"
 msgid "Mechanical Proximity Switches (\"limit switches\")"
 msgstr "Mekanik Yakınlık Anahtarları (\"limit anahtarları\")"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:37
+msgid ""
+"A normally open limit switch connected to a Smart I/O port of Systemcore."
+msgstr ""
+"Systemcore'un Smart I/O portuna bağlanmış, normalde açık bir limit switch."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:40
+msgid ""
+"The Systemcore drawing in the wiring diagrams on this page is courtesy of "
+"FRC\\ |reg| Team 3161 and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki kablolama şemalarında yer alan Systemcore çizimi FRC\\ |reg| "
+"Team 3161 ve Stefen Acepcion izniyle kullanılmıştır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:42
 msgid ""
 "Mechanical proximity switches (more commonly known as \"limit switches\") "
@@ -132,9 +202,23 @@ msgstr ""
 "herhangi bir fiziksel nesne tarafından tetiklenebildikleri için son derece "
 "fazla kullanım alanı bulurlar."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:46
+msgid ""
+"See this :external+wpilib:doc:`article <docs/software/hardware-"
+"apis/sensors/limit-switch>` for writing the software for Limit Switches."
+msgstr ""
+"Limit switch'lerin yazılımını yazmak için bu :external+wpilib:doc:`makaleye "
+"<docs/software/hardware-apis/sensors/limit-switch>` bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:49
 msgid "Magnetic Proximity Switches"
 msgstr "Manyetik Yakınlık Anahtarları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:51
+msgid ""
+"A magnetic proximity switch hooked up to a Smart I/O port of Systemcore."
+msgstr ""
+"Systemcore'un Smart I/O portuna bağlanmış manyetik bir yakınlık anahtarı."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:54
 msgid ""
@@ -230,6 +314,10 @@ msgstr ""
 msgid "Photoelectric Proximity Switches"
 msgstr "Fotoelektrik-Photoelectric Yakınlık Anahtarları"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:75
+msgid "Connecting a photoelectric proximity switch to a Smart I/O port."
+msgstr "Fotoelektrik bir yakınlık anahtarının Smart I/O portuna bağlanması."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:78
 msgid ""
 "Photoelectric proximity switches are another type of no-contact proximity "
@@ -280,6 +368,51 @@ msgstr ""
 "Aşağıda `beam break sensor with an IR LED transmitter and IR receiver "
 "<https://www.adafruit.com/product/2167>`__ gösterilmiştir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:84
+msgid ""
+"Connecting a beam break receiver and transmitter each to one Smart I/O port "
+"on Systemcore."
+msgstr ""
+"Bir ışın kesme (beam break) alıcısı ile vericisinin her birinin "
+"Systemcore'daki bir Smart I/O portuna bağlanması."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:88
 msgid "Time-of-flight Proximity Switches"
 msgstr "Uçuş Süresi -Time-of-flight Yakınlık Anahtarları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:90
+msgid "VL53L0X time of flight sensor hooked up to I2C port 0 of Systemcore."
+msgstr ""
+"Systemcore'un I2C port 0'ına bağlanmış VL53L0X time-of-flight sensörü."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/proximity-switches.rst:93
+msgid ""
+"Time-of-flight Proximity Switches are newer to the market and are not "
+"commonly found in FRC. They use a concentrated light source, such as a small"
+" laser, and measure the time between the emission of light and when the "
+"receiver detects it. Using the speed of light, it can produce a very "
+"accurate distance measurement for a very small target area. Measuring range "
+"on this type of sensor can vary greatly, between 30mm to around 1000mm for "
+"the `VL53L0X sensor <https://www.adafruit.com/product/3317>`__ pictured "
+"above. There are also longer range versions available.  For the meaning of "
+"the I2C pin labels, see :ref:`docs/hardware/sensors/serial-buses:I2C`. More "
+"information about time of flight sensors can be found in `this article "
+"<https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-"
+"breakout>`__ and more about the circuitry can be found in `this article "
+"<https://www.allaboutcircuits.com/technical-articles/how-do-time-of-flight-"
+"sensors-work-pmdtechnologies-tof-3D-camera/>`__."
+msgstr ""
+"Time-of-flight Yakınlık Anahtarları piyasada daha yenidir ve FRC'de yaygın "
+"olarak görülmez. Küçük bir lazer gibi yoğunlaştırılmış bir ışık kaynağı "
+"kullanır ve ışığın yayılması ile alıcının onu algılaması arasındaki süreyi "
+"ölçerler. Işık hızını kullanarak çok küçük bir hedef alanı için son derece "
+"hassas bir mesafe ölçümü üretebilirler. Bu tür sensörlerin ölçüm aralığı "
+"büyük ölçüde değişebilir; yukarıda gösterilen `VL53L0X sensor "
+"<https://www.adafruit.com/product/3317>`__ için 30mm ile yaklaşık 1000mm "
+"arasındadır. Daha uzun menzilli sürümleri de mevcuttur.  I2C pin "
+"etiketlerinin anlamı için :ref:`docs/hardware/sensors/serial-buses:I2C` "
+"bölümüne bakın. Time of flight sensörleri hakkında daha fazla bilgi `bu "
+"makalede <https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-"
+"sensor-breakout>`__, devre yapısı hakkında daha fazlası ise `şu makalede "
+"<https://www.allaboutcircuits.com/technical-articles/how-do-time-of-flight-"
+"sensors-work-pmdtechnologies-tof-3D-camera/>`__ bulunabilir."

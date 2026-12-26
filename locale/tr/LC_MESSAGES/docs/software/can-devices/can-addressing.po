@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -780,6 +780,10 @@ msgstr "Etkin"
 msgid "Autonomous mode"
 msgstr "Otonom mod"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/can-addressing.rst:219
+msgid "Utility mode"
+msgstr "Utility modu"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/can-addressing.rst:220
 msgid "System watchdog"
 msgstr "Sistem watchdog'u"
@@ -845,6 +849,17 @@ msgstr ""
 "``System watchdog`` bayrağı ayarlıysa motor sürücüleri etkindir. Bu paket "
 "alındıktan sonra 100 ms geçmişse robot programının askıda kaldığı kabul "
 "edilebilir ve cihazlar robot devre dışı bırakılmış gibi davranmalıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/can-addressing.rst:252
+msgid ""
+"Note that all fields except ``Enabled``, ``Autonomous mode``, ``Utility "
+"mode``, ``FTC Motor Override`` and ``System watchdog`` will contain invalid "
+"values until an arbitrary time after the Driver Station connects."
+msgstr ""
+"``Enabled``, ``Autonomous mode``, ``Utility mode``, ``FTC Motor Override`` "
+"ve ``System watchdog`` dışındaki tüm alanların, Driver Station bağlandıktan "
+"sonra belirsiz bir süre geçene kadar geçersiz değerler içereceğini "
+"unutmayın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/can-addressing.rst:254
 msgid ""

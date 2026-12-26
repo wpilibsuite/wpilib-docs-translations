@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2023-11-03 16:06+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -152,6 +152,14 @@ msgstr ""
 msgid "Using the Units Library"
 msgstr "Birimler Kütüphanesini Kullanma"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:33
+msgid ""
+"The Java units library is available in the ``org.wpilib.units`` package. The"
+" most relevant classes are:"
+msgstr ""
+"Java birim kütüphanesi ``org.wpilib.units`` paketinde bulunur. En ilgili "
+"sınıflar şunlardır:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:35
 msgid ""
 "The various classes for predefined dimensions, such as `DistanceUnit "
@@ -197,6 +205,14 @@ msgstr ""
 " ile `Time "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.units/org/wpilib/units/measure/Time.html>`__"
 " gibi boyuta özgü uygulamaları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:39
+msgid ""
+"It is recommended to static import ``org.wpilib.units.Units.*`` to get full "
+"access to all the predefined units."
+msgstr ""
+"Önceden tanımlanmış tüm birimlere tam erişim için "
+"``org.wpilib.units.Units.*`` ifadesini static import etmeniz önerilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/java-units.rst:42
 msgid "Creating Measures"

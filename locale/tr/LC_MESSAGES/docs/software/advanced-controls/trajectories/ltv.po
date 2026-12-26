@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2025-01-24 04:05+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -55,6 +55,36 @@ msgstr ""
 msgid "Constructing the LTV Unicycle Controller Object"
 msgstr "LTV Unicycle Kontrolcüsü Nesnesini Oluşturma"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:11
+msgid ""
+"The LTV Unicycle controller should be initialized with three parameters. "
+"`qelems` is a vector of the maximum desired error tolerance in the X and Y "
+"directions and heading. `relems` is a vector of the desired control effort "
+"in linear velocity and angular velocity. `dt` represents the timestep used "
+"in calculations (the default loop rate of 20 ms is a reasonable value). See "
+":ref:`The State Space control LQR Tuning <docs/software/advanced-"
+"controls/state-space/state-space-intro:LQR: tuning>` for more information on"
+" the effect of `qelems` and `relems` on the controller."
+msgstr ""
+"LTV Unicycle kontrolcüsü üç parametreyle başlatılmalıdır. `qelems`, X ve Y "
+"yönlerinde ve yönelimde istenen azami hata toleransının vektörüdür. "
+"`relems`, doğrusal hız ve açısal hızda istenen kontrol eforunun vektörüdür. "
+"`dt`, hesaplamalarda kullanılan zaman adımını temsil eder (varsayılan 20 ms "
+"döngü süresi makul bir değerdir). `qelems` ve `relems` değerlerinin "
+"kontrolcü üzerindeki etkisi hakkında daha fazla bilgi için :ref:`The State "
+"Space control LQR Tuning <docs/software/advanced-controls/state-space/state-"
+"space-intro:LQR: tuning>` bölümüne bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:13
+msgid ""
+"The code example below initializes the LTV Unicycle Controller with `qelems`"
+" of 0.0625 m in X, 0.125 m in Y, and 2 radians in heading; `relems` of 1 m/s"
+" of linear velocity, and 2 rad/sec angular velocity; and `dt` of 20 ms."
+msgstr ""
+"Aşağıdaki kod örneği LTV Unicycle Kontrolcüsünü şu değerlerle başlatır: X'te"
+" 0.0625 m, Y'de 0.125 m ve yönelimde 2 radyan `qelems`; 1 m/s doğrusal hız "
+"ve 2 rad/sn açısal hız `relems`; ve 20 ms `dt`."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:15
 msgid ""
 "The maximum desired error of the heading is much larger than X and Y to "
@@ -88,6 +118,24 @@ msgstr ""
 "bulunması gereken konumu temsil eder. Hedef olan yörüngenin son uç noktasını"
 " temsil ETMEZ."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:39
+msgid ""
+"The controller can be updated using the ``Calculate`` (C++) / ``calculate`` "
+"(Java/Python) method. The first overload of this method accepts the current "
+"robot pose, desired robot pose, desired linear velocity, and desired angular"
+" velocity. The second overload accepts the current robot pose and desired "
+"pose, linear velocity, and angular velocity as a trajectory sample (such as "
+"a ``DrivetrainSplineSample``). This overload is ideal for those using the "
+"WPILib trajectory API."
+msgstr ""
+"Kontrolcü ``Calculate`` (C++) / ``calculate`` (Java/Python) yöntemiyle "
+"güncellenebilir. Bu yöntemin ilk aşırı yüklemesi mevcut robot pose'unu, "
+"istenen robot pose'unu, istenen doğrusal hızı ve istenen açısal hızı alır. "
+"İkinci aşırı yükleme ise mevcut robot pose'unu ve bir trajectory örneği "
+"(``DrivetrainSplineSample`` gibi) biçiminde istenen pose, doğrusal hız ve "
+"açısal hızı alır. Bu aşırı yükleme, WPILib trajectory API'sini kullananlar "
+"için idealdir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:61
 msgid ""
 "These calculations should be performed at every loop iteration, with an "
@@ -99,6 +147,17 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:64
 msgid "Using the Velocity Commands"
 msgstr "Hız Komutlarını Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:65
+msgid ""
+"The velocity commands are of type ``ChassisVelocities``, which contains a "
+"``vx`` (linear velocity in the forward direction), a ``vy`` (linear velocity"
+" in the sideways direction), and an ``omega`` (angular velocity around the "
+"center of the robot frame)."
+msgstr ""
+"Hız komutları ``ChassisVelocities`` türündedir; bu tür ``vx`` (ileri yöndeki"
+" doğrusal hız), ``vy`` (yana doğru doğrusal hız) ve ``omega`` (robot "
+"gövdesinin merkezi etrafındaki açısal hız) içerir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/trajectories/ltv.rst:67
 msgid ""

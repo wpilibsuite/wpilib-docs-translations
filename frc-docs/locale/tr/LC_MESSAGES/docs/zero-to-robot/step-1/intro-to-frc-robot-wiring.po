@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2023-04-28 04:06+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -49,6 +49,14 @@ msgstr ""
 msgid "Overview"
 msgstr "Genel Bakış"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:13
+msgid ""
+"Layout of the core components of the control system, including Systemcore, "
+"and introductory information for them."
+msgstr ""
+"Systemcore dahil olmak üzere kontrol sisteminin temel bileşenlerinin "
+"yerleşimi ve bunlara ilişkin tanıtıcı bilgiler."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:17
 msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
 msgstr ""
@@ -57,6 +65,14 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:19
 msgid "Todo"
 msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:19
+msgid ""
+"Add the full control system diagrams (formerly REV and CTRE versions) back "
+"if Systemcore versions are published. The roboRIO versions were removed."
+msgstr ""
+"Systemcore sürümleri yayımlanırsa tam kontrol sistemi şemalarını (eski REV "
+"ve CTRE sürümleri) geri ekleyin. roboRIO sürümleri kaldırıldı."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:22
 msgid "Gather Materials"
@@ -70,6 +86,10 @@ msgstr "Aşağıdaki kontrol sistemi bileşenlerini ve aletleri bulun"
 msgid "Kit Materials:"
 msgstr "Kit Malzemeleri:"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:28
+msgid "Power Distribution Hub (:external+wpilib:term:`PDH`)"
+msgstr "Power Distribution Hub (:external+wpilib:term:`PDH`)"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:29
 msgid "roboRIO"
 msgstr "roboRIO"
@@ -77,6 +97,14 @@ msgstr "roboRIO"
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:30
 msgid "Vivid Hosting VH-109 radio (may be already installed on Kitbot)"
 msgstr "Vivid Hosting VH-109 telsizi (Kitbot'a önceden takılmış olabilir)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:31
+msgid ""
+"Robot Signal Light (:external+wpilib:term:`RSL`) (may be already installed "
+"on Kitbot)"
+msgstr ""
+"Robot Signal Light (:external+wpilib:term:`RSL`) (Kitbot'ta zaten takılı "
+"olabilir)"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.rst:32
 msgid "5x SPARK MAX"

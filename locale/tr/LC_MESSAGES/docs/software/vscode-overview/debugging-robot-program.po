@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -74,6 +74,19 @@ msgstr "Hata Ayıklayıcının Çalıştırılması"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:15
 msgid "Running the debugger via the Command Palette."
 msgstr "Komut Paleti üzerinden hata ayıklayıcının çalıştırılması."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:18
+msgid ""
+"Press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or click on the "
+":guilabel:`WPILib Menu Item` to open the Command palette with WPILib pre-"
+"populated. Type Debug and select the Debug Robot Code menu item to start "
+"debugging. The code will download to Systemcore and begin debugging."
+msgstr ""
+"WPILib ile önceden doldurulmuş Command palette'i açmak için "
+":kbd:`Ctrl+Shift+P` tuşlarına basıp ``WPILib`` yazın veya :guilabel:`WPILib "
+"Menu Item` simgesine tıklayın. Hata ayıklamayı başlatmak için Debug yazıp "
+"Debug Robot Code menü öğesini seçin. Kod Systemcore'a indirilir ve hata "
+"ayıklama başlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/debugging-robot-program.rst:21
 msgid "Breakpoints"

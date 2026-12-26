@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -67,6 +67,16 @@ msgstr ""
 "**WPILib C++: Refresh C++ Intellisense** - C++ Intellisense yapılandırmasına"
 " yönelik bir güncellemeyi zorlamaktadır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:10
+msgid ""
+"**WPILib C++: Select Current C++ Toolchain** - Select the toolchain to use "
+"for Intellisense (i.e. desktop vs. Systemcore vs...). This is the same as "
+"clicking the current mode in the bottom right status bar."
+msgstr ""
+"**WPILib C++: Select Current C++ Toolchain** - Intellisense için "
+"kullanılacak toolchain'i seçin (örn. desktop, Systemcore, ...). Bu, sağ "
+"alttaki durum çubuğunda mevcut moda tıklamakla aynıdır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:11
 msgid ""
 "**WPILib C++: Select Enabled C++ Intellisense Binary Types** - Switch "
@@ -75,6 +85,14 @@ msgstr ""
 "**WPILib C++: Select Enabled C++ Intellisense Binary Types** - "
 "Intellisense'in statik, paylaşımlı ve yürütülebilir dosyalar arasında geçiş "
 "yapmasını sağlamaktadır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:12
+msgid ""
+"**WPILib: Create a new class/command** - Create a new class or command from "
+"a template"
+msgstr ""
+"**WPILib: Create a new class/command** - Bir şablondan yeni sınıf veya komut"
+" oluşturun"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:13
 msgid ""
@@ -104,6 +122,34 @@ msgstr ""
 "**WPILib: Change Language Setting** - Şu anda açık olan projenin C++ veya "
 "Java olup olmadığını değiştirir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:16
+msgid ""
+"**WPILib: Check for WPILib Updates** - Check for an update to the WPILib "
+"GradleRIO version for the project. This does not update the Visual Studio "
+"Code extension, tools, or offline dependencies. Users are strongly "
+"recommended to use the :doc:`offline wpilib installer </docs/zero-to-"
+"motion/wpilib-setup>`"
+msgstr ""
+"**WPILib: Check for WPILib Updates** - Projedeki WPILib GradleRIO sürümü "
+"için güncelleme olup olmadığını denetler. Visual Studio Code eklentisini, "
+"araçları veya çevrimdışı bağımlılıkları güncellemez. Kullanıcıların "
+":doc:`çevrimdışı wpilib yükleyicisini </docs/zero-to-motion/wpilib-setup>` "
+"kullanmaları önemle tavsiye edilir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:17
+msgid ""
+"**WPILib: Debug Robot Code** - Build and deploy robot code to Systemcore in "
+"debug mode and start debugging"
+msgstr ""
+"**WPILib: Debug Robot Code** - Robot kodunu derleyip hata ayıklama modunda "
+"Systemcore'a yükler ve hata ayıklamayı başlatır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:18
+msgid ""
+"**WPILib: Deploy Robot Code** - Build and deploy robot code to Systemcore"
+msgstr ""
+"**WPILib: Deploy Robot Code** - Robot kodunu derleyip Systemcore'a yükler"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:19
 msgid ""
 "**WPILib: Hardware Sim Robot Code** - This builds the current robot code "
@@ -115,6 +161,19 @@ msgstr ""
 "bilgisayarınızda derler ve saf yazılım simülasyonu yerine bilgisayara bağlı "
 "donanımı kullanarak simülasyonda çalıştırmaya başlar. Tedarikçi desteği "
 "gerektirir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:20
+msgid ""
+"**WPILib: Import a WPILib 2025-2026 Gradle project** - Open a wizard to help"
+" you create a new project from an existing VS Code Gradle project from "
+"2025-2026. Further documentation is at :doc:`importing gradle project "
+"</docs/software/vscode-overview/importing-last-years-robot-code>`"
+msgstr ""
+"**WPILib: Import a WPILib 2025-2026 Gradle project** - 2025-2026'dan kalan "
+"mevcut bir VS Code Gradle projesinden yeni proje oluşturmanıza yardımcı olan"
+" bir sihirbaz açar. Daha fazla belge için :doc:`gradle projesini içe aktarma"
+" </docs/software/vscode-overview/importing-last-years-robot-code>` sayfasına"
+" bakın"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:21
 msgid ""
@@ -204,6 +263,18 @@ msgstr ""
 "ilişkili takım numarasını değiştirmek için kullanılır. Bu, yalnızca proje "
 "oluştururken başlangıçta belirtilen takım numarasını değiştirmeniz "
 "gerektiğinde gereklidir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:31
+msgid ""
+"**WPILib: Set VS Code Java Home to WPILib Home** - Set the VS Code Java Home"
+" variable to point to the Java Home discovered by the WPILib extension. This"
+" is needed if not using the offline installer to make sure the intellisense "
+"settings are in sync with the WPILib build settings."
+msgstr ""
+"**WPILib: Set VS Code Java Home to WPILib Home** - VS Code Java Home "
+"değişkenini, WPILib eklentisinin bulduğu Java Home'u gösterecek şekilde "
+"ayarlar. Çevrimdışı yükleyici kullanılmıyorsa, intellisense ayarlarının "
+"WPILib derleme ayarlarıyla uyumlu olmasını sağlamak için bu gereklidir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/wpilib-commands-vscode.rst:32
 msgid ""

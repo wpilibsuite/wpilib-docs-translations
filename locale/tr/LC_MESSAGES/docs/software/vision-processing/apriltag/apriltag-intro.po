@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 04:05+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -173,6 +173,32 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:44
 msgid "Software Support"
 msgstr "Yazılım Desteği"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:46
+msgid ""
+"WPILib's AprilTag support is provided by the AprilTag vendordep, which is "
+"built from the `upstream AprilTag library "
+"<https://github.com/AprilRobotics/apriltag>`__. The vendordep adds:"
+msgstr ""
+"WPILib'in AprilTag desteği, `upstream AprilTag library "
+"<https://github.com/AprilRobotics/apriltag>`__ üzerinden derlenen AprilTag "
+"vendordep'i ile sağlanır. Vendordep şunları ekler:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:48
+msgid ""
+"Builds for common FRC targets, including Systemcore and coprocessors such as"
+" the Raspberry Pi."
+msgstr ""
+"Systemcore ve Raspberry Pi gibi yardımcı işlemciler dahil yaygın FRC "
+"hedefleri için derlemeler."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:49
+msgid ""
+"Java Native Interface (JNI) support to allow invoking its functionality from"
+" Java"
+msgstr ""
+"İşlevlerinin Java'dan çağrılmasını sağlayan Java Native Interface (JNI) "
+"desteği"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:50
 msgid "Gradle & Maven publishing support"
@@ -534,6 +560,16 @@ msgstr ""
 " tahmini hesaplanır. Mercek davranışıyla ilgili varsayımların doğru olması "
 "için iyi bir kamera kalibrasyonu gerekir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:169
+msgid ""
+"The tag's ID is also decoded from the image. Given each tag's ID, the "
+"position of the tag on the field can be looked up, for example with "
+"``getTagPose()`` on a field loaded from the ``Fields`` enum."
+msgstr ""
+"Etiketin ID'si de görüntüden çözülür. Her etiketin ID'si bilindiğinde "
+"etiketin sahadaki konumu, örneğin ``Fields`` enum'undan yüklenen bir sahada "
+"``getTagPose()`` ile sorgulanabilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:171
 msgid ""
 "Knowing the position of the tag on the field, and the position of the camera"
@@ -556,6 +592,22 @@ msgstr ""
 msgid ""
 "These estimates can be incorporated into the WPILib pose estimation classes."
 msgstr "Bu tahminler WPILib pose tahmin sınıflarına dahil edilebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:177
+msgid ""
+"WPILib's ``AprilTagPoseEstimator`` performs the first step: given the tag "
+"size and the camera's focal lengths and center point (from camera "
+"calibration), it estimates the tag's position relative to the camera from "
+"each detection. The `AprilTagsVision snippet "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/apriltagsvision>`__"
+" shows this in a full vision thread:"
+msgstr ""
+"WPILib'in ``AprilTagPoseEstimator`` sınıfı ilk adımı gerçekleştirir: etiket "
+"boyutu ile kameranın odak uzaklıkları ve merkez noktası (kamera "
+"kalibrasyonundan) verildiğinde, her tespitten etiketin kameraya göre "
+"konumunu tahmin eder. `AprilTagsVision snippet "
+"<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibjExamples/src/main/java/org/wpilib/snippets/apriltagsvision>`__"
+" bunu eksiksiz bir görüntü işleme thread'i içinde gösterir:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:194
 msgid "2D to 3D Ambiguity"

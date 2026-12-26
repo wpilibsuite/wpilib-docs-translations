@@ -5,18 +5,18 @@
 # 
 # Translators:
 # Tuna Özer, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,6 +27,19 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:4
 msgid "Serial Buses"
 msgstr "Seri Veri Yolları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:6
+msgid ""
+"In addition to the :external+wpilib:doc:`digital "
+"<docs/hardware/sensors/digital-inputs-hardware>` and "
+":external+wpilib:doc:`analog <docs/hardware/sensors/analog-inputs-hardware>`"
+" inputs, Systemcore also offers several methods of serial communication with"
+" peripheral devices."
+msgstr ""
+"Systemcore, :external+wpilib:doc:`dijital <docs/hardware/sensors/digital-"
+"inputs-hardware>` ve :external+wpilib:doc:`analog "
+"<docs/hardware/sensors/analog-inputs-hardware>` girişlere ek olarak harici "
+"cihazlarla çeşitli seri haberleşme yöntemleri de sunar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:8
 msgid ""
@@ -46,6 +59,10 @@ msgstr ""
 msgid "Types of supported serial buses"
 msgstr "Desteklenen seri veri yolu türleri"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:13
+msgid "Systemcore supports many basic types of serial communications:"
+msgstr "Systemcore birçok temel seri haberleşme türünü destekler:"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:15
 msgid "`I2C`_"
 msgstr "`I2C`_"
@@ -62,18 +79,170 @@ msgstr "`CAN Bus`_"
 msgid "I2C"
 msgstr "I2C"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:47
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:23
+msgid "The two I2C ports on Systemcore, highlighted."
+msgstr "Systemcore üzerindeki iki I2C portu, vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:26
+msgid ""
+"The Systemcore drawings on this page are courtesy of FRC\\ |reg| Team 3161 "
+"and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki Systemcore çizimleri FRC\\ |reg| Team 3161 ve Stefen Acepcion "
+"izniyle kullanılmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:28
+msgid ""
+"The Systemcore I2C pinout does not match the roboRIO; SCL and SDA are "
+"swapped relative to the roboRIO."
+msgstr ""
+"Systemcore'un I2C pin dizilimi roboRIO ile aynı değildir; SCL ve SDA, "
+"roboRIO'ya göre yer değiştirmiştir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:30
+msgid ""
+"Systemcore has two I2C ports.  To communicate to peripheral devices over "
+":external+wpilib:term:`I2C`, each pin should be wired to its corresponding "
+"pin on the device.  The pins of each port are labeled on Systemcore as "
+"follows, from top to bottom:"
+msgstr ""
+"Systemcore'da iki I2C portu vardır.  Harici cihazlarla "
+":external+wpilib:term:`I2C` üzerinden haberleşmek için her pin cihazdaki "
+"karşılık gelen pine bağlanmalıdır.  Her portun pinleri Systemcore üzerinde "
+"yukarıdan aşağıya şu şekilde etiketlenmiştir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:35
+msgid "Label"
+msgstr "Etiket"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:36
+msgid "Signal"
+msgstr "Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:37
+msgid "C"
+msgstr "C"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:38
+msgid "SCL (I2C clock)"
+msgstr "SCL (I2C saat)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:39
+msgid "D"
+msgstr "D"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:40
+msgid "SDA (I2C data)"
+msgstr "SDA (I2C veri)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:41
+msgid "\\+"
+msgstr "\\+"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:42
+msgid "3.3V power for the device"
+msgstr "Cihaz için 3.3V güç"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:43
+msgid "\\-"
+msgstr "\\-"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:44
+msgid "Ground"
+msgstr "Toprak"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:46
+msgid ""
+"I2C allows users to wire a \"chain\" of slave devices to a single port, so "
+"long as those devices have separate IDs set."
+msgstr ""
+"I2C, ayrı ID'leri ayarlanmış olmak koşuluyla slave cihazlardan oluşan bir "
+"\"zincirin\" tek bir porta bağlanmasına olanak tanır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:49
 msgid "USB Client"
 msgstr "USB İstemcisi"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:52
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:51
+msgid ""
+"One of the USB ports on Systemcore is a USB-C, or USB client port.  This can"
+" be connected to devices, such as a Driver Station computer, with a standard"
+" USB cable."
+msgstr ""
+"Systemcore'daki USB portlarından biri USB-C, yani USB istemci portudur.  Bu "
+"port, Driver Station bilgisayarı gibi cihazlara standart bir USB kablosuyla "
+"bağlanabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:54
 msgid "USB Host"
 msgstr "USB Host"
 
-#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:60
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:56
+msgid ""
+"Location of the four USB host ports on Systemcore, highlighted along the "
+"bottom edge."
+msgstr ""
+"Systemcore'un alt kenarı boyunca vurgulanmış dört USB host portunun konumu."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:59
+msgid ""
+"Four of the USB ports on Systemcore are USB-A, or USB host ports.  These can"
+" be connected to devices, such as cameras, sensors, or flash storage for "
+"logging, with a standard USB cable."
+msgstr ""
+"Systemcore'daki USB portlarının dördü USB-A, yani USB host portudur.  Bunlar"
+" kameralar, sensörler veya kayıt için flash depolama gibi cihazlara standart"
+" bir USB kablosuyla bağlanabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:62
 msgid "CAN Bus"
 msgstr "CAN Bus Veri Yolu"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:64
+msgid ""
+"Location of the five CAN bus connectors (S0-S4), highlighted along the top "
+"edge of Systemcore."
+msgstr ""
+"Systemcore'un üst kenarı boyunca vurgulanmış beş CAN hattı konnektörünün "
+"(S0-S4) konumu."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:67
+msgid ""
+"Systemcore has five CAN buses (S0-S4).  One of the advantages of using the "
+"CAN bus protocol is that devices can be daisy-chained, as shown below. If "
+"power is removed from any device in the chain, data signals will still be "
+"able to reach all devices in the chain."
+msgstr ""
+"Systemcore'da beş CAN hattı (S0-S4) vardır.  CAN hattı protokolünü "
+"kullanmanın avantajlarından biri, cihazların aşağıda gösterildiği gibi "
+"zincirleme bağlanabilmesidir. Zincirdeki herhangi bir cihazın gücü kesilse "
+"bile veri sinyalleri zincirdeki tüm cihazlara ulaşmaya devam eder."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:69
 msgid "A CAN bus topology between motor controllers."
 msgstr "Motor sürücüleri arasında bir CAN bus topolojisi."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:72
+msgid ""
+"Many sensors use the CAN bus, including IMUs, encoders, distance sensors, "
+"color sensors, and the power monitoring built into power distribution "
+"devices.  FIRST-compatible CAN sensors are available from many FIRST "
+"vendors; see :external+wpilib:doc:`Third-Party CAN Devices "
+"<docs/software/can-devices/third-party-devices>` for vendors that make CAN "
+"devices."
+msgstr ""
+"IMU'lar, enkoderler, mesafe sensörleri, renk sensörleri ve güç dağıtım "
+"cihazlarına yerleşik güç izleme dahil birçok sensör CAN hattını kullanır.  "
+"FIRST uyumlu CAN sensörleri birçok FIRST tedarikçisinden temin edilebilir; "
+"CAN cihazı üreten tedarikçiler için :external+wpilib:doc:`Üçüncü Taraf CAN "
+"Cihazları <docs/software/can-devices/third-party-devices>` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/serial-buses.rst:74
+msgid ""
+"More information about using devices connected to the CAN bus can be found "
+"in the article about :external+wpilib:doc:`using can devices "
+"<docs/software/can-devices/using-can-devices>`."
+msgstr ""
+"CAN hattına bağlı cihazların kullanımı hakkında daha fazla bilgi "
+":external+wpilib:doc:`CAN cihazlarını kullanma <docs/software/can-"
+"devices/using-can-devices>` makalesinde bulunabilir."

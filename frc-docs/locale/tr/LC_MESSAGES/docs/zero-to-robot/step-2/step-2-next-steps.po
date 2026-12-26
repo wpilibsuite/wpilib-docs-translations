@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-11-12 04:21+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,9 +27,65 @@ msgstr ""
 msgid "Next Steps"
 msgstr "Sonraki adımlar"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:4
+msgid ""
+"Congratulations! You have completed step 2 and should now have a working "
+"software development environment! Step 3 of this tutorial covers updating "
+"the hardware so that you can program it, while Step 4 showcases programming "
+"a robot in the VS Code Integrated Development Environment (IDE). For further"
+" information you can read through the :external+wpilib:doc:`VS Code section "
+"<docs/software/vscode-overview/index>` to familiarize yourself with the IDE."
+msgstr ""
+"Tebrikler! 2. adımı tamamladınız ve artık çalışan bir yazılım geliştirme "
+"ortamınız olmalı! Bu öğreticinin 3. adımı donanımı programlayabileceğiniz "
+"şekilde güncellemeyi ele alır, 4. adım ise VS Code Tümleşik Geliştirme "
+"Ortamında (IDE) bir robot programlamayı gösterir. Daha fazla bilgi için "
+"IDE'yi tanımak üzere :external+wpilib:doc:`VS Code bölümünü "
+"<docs/software/vscode-overview/index>` okuyabilirsiniz."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:6
 msgid "Specific articles that are advised to be read are:"
 msgstr "Okunması tavsiye edilen belirli makaleler şunlardır:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:8
+msgid ""
+":external+wpilib:doc:`Visual Studio Code Basics <docs/software/vscode-"
+"overview/vscode-basics>`"
+msgstr ""
+":external+wpilib:doc:`Visual Studio Code Temelleri <docs/software/vscode-"
+"overview/vscode-basics>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:9
+msgid ""
+":external+wpilib:doc:`WPILib Commands in Visual Studio Code "
+"<docs/software/vscode-overview/wpilib-commands-vscode>`"
+msgstr ""
+":external+wpilib:doc:`Visual Studio Code'da WPILib Komutları "
+"<docs/software/vscode-overview/wpilib-commands-vscode>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:10
+msgid ""
+":external+wpilib:doc:`Creating a Robot Program <docs/software/vscode-"
+"overview/creating-robot-program>`"
+msgstr ""
+":external+wpilib:doc:`Robot Programı Oluşturma <docs/software/vscode-"
+"overview/creating-robot-program>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:11
+msgid ""
+":external+wpilib:doc:`Building and Deploying Robot Code "
+"<docs/software/vscode-overview/deploying-robot-code>`"
+msgstr ""
+":external+wpilib:doc:`Robot Kodunu Derleme ve Yükleme <docs/software/vscode-"
+"overview/deploying-robot-code>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:12
+msgid ""
+":external+wpilib:doc:`Installing 3rd Party Libraries <docs/software/vscode-"
+"overview/3rd-party-libraries>`"
+msgstr ""
+":external+wpilib:doc:`Üçüncü Taraf Kütüphaneleri Kurma "
+"<docs/software/vscode-overview/3rd-party-libraries>`"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:14
 msgid ""
@@ -40,3 +96,15 @@ msgstr ""
 "Ek olarak, ekibinizin robotu için geçerli olan ekstra konfigürasyon yapmanız"
 " gerekebilir. Lütfen gerekli dokümantasyonu bulmak için arama özelliğini "
 "kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-2/step-2-next-steps.rst:16
+msgid ""
+"It's important that teams using 3rd-party CAN motor controllers look at the "
+":external+wpilib:doc:`Installing 3rd Party Libraries <docs/software/vscode-"
+"overview/3rd-party-libraries>` article as extra steps are required to code "
+"for these devices."
+msgstr ""
+"Üçüncü taraf CAN motor sürücüleri kullanan takımların "
+":external+wpilib:doc:`Üçüncü Taraf Kütüphaneleri Kurma "
+"<docs/software/vscode-overview/3rd-party-libraries>` makalesine bakması "
+"önemlidir; çünkü bu cihazlar için kod yazmak ek adımlar gerektirir."

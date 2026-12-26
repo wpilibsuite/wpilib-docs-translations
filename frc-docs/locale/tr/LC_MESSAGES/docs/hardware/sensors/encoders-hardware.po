@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -27,6 +27,16 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:4
 msgid "Encoders - Hardware"
 msgstr "Enkoderler-Donanım"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:6
+msgid ""
+"This section covers encoder hardware.  For a software guide to encoders, see"
+" :external+wpilib:doc:`Encoders - Software <docs/software/hardware-"
+"apis/sensors/encoders-software>`."
+msgstr ""
+"Bu bölüm enkoder donanımını kapsar.  Enkoderlerin yazılım kılavuzu için "
+":external+wpilib:doc:`Enkoderler - Yazılım <docs/software/hardware-"
+"apis/sensors/encoders-software>` sayfasına bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:8
 msgid ""
@@ -99,6 +109,18 @@ msgstr "`Analog encoders`_"
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:27
 msgid "Some encoders may support more than one communication method"
 msgstr "Bazı enkoderler birden fazla iletişim yöntemini destekleyebilir"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:29
+msgid ""
+"Systemcore's Smart I/O power pin supplies 3.3V. Some encoders listed on this"
+" page, such as the AndyMark Mag Encoder, Team 221 Lamprey2, US Digital E4T "
+"and US Digital MA3, need 5V power and won't run from Smart I/O. Check the "
+"encoder's datasheet before connecting it."
+msgstr ""
+"Systemcore'un Smart I/O güç pini 3.3V sağlar. Bu sayfada listelenen AndyMark"
+" Mag Encoder, Team 221 Lamprey2, US Digital E4T ve US Digital MA3 gibi bazı "
+"enkoderler 5V güç gerektirir ve Smart I/O'dan çalışmaz. Bağlamadan önce "
+"enkoderin veri sayfasını kontrol edin."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:32
 msgid "Shafted Encoders"
@@ -292,6 +314,16 @@ msgstr ""
 " yönünün, hangi darbenin diğerini \"yönlendirdiği\" net bir şekilde "
 "belirlenmesine izin verir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:87
+msgid ""
+"As each square wave pulse is a digital signal, quadrature encoders connect "
+"to Systemcore's Smart I/O ports as :external+wpilib:doc:`digital inputs "
+"<docs/hardware/sensors/digital-inputs-hardware>`."
+msgstr ""
+"Her kare dalga darbesi dijital bir sinyal olduğundan, quadrature enkoderler "
+"Systemcore'un Smart I/O portlarına :external+wpilib:doc:`dijital giriş "
+"<docs/hardware/sensors/digital-inputs-hardware>` olarak bağlanır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:89
 msgid "Examples of quadrature encoders:"
 msgstr "Dördün enkoder örnekleri:"
@@ -305,6 +337,32 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:99
 msgid "Quadrature Encoder Wiring"
 msgstr "Quadrature Enkoder Kablolaması"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:101
+msgid "Wiring the REV Through Bore Encoder to two Smart I/O ports."
+msgstr "REV Through Bore Encoder'ın iki Smart I/O portuna kablolanması."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:105
+msgid ""
+"The Systemcore drawing in the wiring diagrams on this page is courtesy of "
+"FRC\\ |reg| Team 3161 and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki kablolama şemalarında yer alan Systemcore çizimi FRC\\ |reg| "
+"Team 3161 ve Stefen Acepcion izniyle kullanılmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:107
+msgid ""
+"Quadrature Encoders, such as the `REV Through Bore Encoder "
+"<https://www.revrobotics.com/rev-11-1271/>`__, can be wired to two digital "
+"input ports as shown above.  On Systemcore, encoder channels must be paired "
+"as 0/1, 2/3, or 4/5, with the lower channel as A, so up to three quadrature "
+"encoders can be connected."
+msgstr ""
+"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__ gibi"
+" quadrature enkoderler, yukarıda gösterildiği gibi iki dijital giriş portuna"
+" kablolanabilir.  Systemcore'da enkoder kanalları, düşük numaralı kanal A "
+"olacak şekilde 0/1, 2/3 veya 4/5 olarak eşleştirilmelidir; böylece en fazla "
+"üç quadrature enkoder bağlanabilir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:110
 msgid "Index"
@@ -396,6 +454,16 @@ msgstr "Duty Cycle Encoders"
 msgid "The PWM signal pattern for minimum and maximum angles."
 msgstr "Minimum ve maksimum açılar için PWM sinyal deseni."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:135
+msgid ""
+"Duty cycle encoders connect to a single Smart I/O port on Systemcore. They "
+"output a pulse where the length of a pulse is proportional to the absolute "
+"position of the encoder."
+msgstr ""
+"Duty cycle enkoderler Systemcore'da tek bir Smart I/O portuna bağlanır. "
+"Darbe uzunluğu enkoderin mutlak konumuyla orantılı olan bir darbe çıkışı "
+"verirler."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:137
 msgid "Examples of duty cycle encoders:"
 msgstr "Görev döngüsü enkoderleri örnekleri:"
@@ -409,6 +477,32 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:146
 msgid "Analog Encoders"
 msgstr "Analog Encoders"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:148
+msgid ""
+"The connection of a Thrifty Absolute Magnetic Encoder to a Smart I/O port of"
+" Systemcore."
+msgstr ""
+"Bir Thrifty Absolute Magnetic Encoder'ın Systemcore'un Smart I/O portuna "
+"bağlantısı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:151
+msgid ""
+"Analog encoders connect to a Smart I/O port on Systemcore as an analog "
+"input. They output a voltage proportional to the absolute position of the "
+"encoder.  Systemcore's analog inputs measure up to 3.3V and the Smart I/O "
+"power pin supplies 3.3V, so check that the encoder runs on 3.3V and that its"
+" output stays within 3.3V before connecting it. The Thrifty Absolute "
+"Magnetic Encoder shown above runs on 3.3V once the J2 jumper on its board is"
+" soldered closed."
+msgstr ""
+"Analog enkoderler Systemcore'daki bir Smart I/O portuna analog giriş olarak "
+"bağlanır. Enkoderin mutlak konumuyla orantılı bir voltaj çıkışı verirler.  "
+"Systemcore'un analog girişleri 3.3V'a kadar ölçüm yapar ve Smart I/O güç "
+"pini 3.3V sağlar; bu yüzden bağlamadan önce enkoderin 3.3V ile çalıştığını "
+"ve çıkışının 3.3V'u aşmadığını kontrol edin. Yukarıda gösterilen Thrifty "
+"Absolute Magnetic Encoder, kartındaki J2 jumper'ı lehimlenerek "
+"kapatıldığında 3.3V ile çalışır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/sensors/encoders-hardware.rst:153
 msgid "Examples of analog encoders:"

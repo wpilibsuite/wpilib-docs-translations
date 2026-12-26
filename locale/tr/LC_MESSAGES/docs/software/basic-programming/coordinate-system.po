@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-01-28 04:04+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -302,6 +302,28 @@ msgstr ""
 "``DifferentialDrive`` yukarıda tanımlanan robot koordinat sistemini, "
 "``Joystick`` ise joystick koordinat sistemini kullanır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:102
+msgid ""
+"The code calls the ``DifferentialDrive.arcadeDrive(xVelocity, zRotation)`` "
+"method, with values it gets from the ``Joystick`` class:"
+msgstr ""
+"Kod, ``Joystick`` sınıfından aldığı değerlerle "
+"``DifferentialDrive.arcadeDrive(xVelocity, zRotation)`` yöntemini çağırır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:146
+msgid "The first argument is ``xVelocity``"
+msgstr "İlk argüman ``xVelocity``'dir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:147
+msgid ""
+"Robot: ``xVelocity`` is the velocity along the robot's X axis, which is "
+"forward/backward."
+msgstr ""
+"Robot: ``xVelocity``, robotun X ekseni boyunca, yani ileri/geri yöndeki "
+"hızdır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:106
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:148
 msgid ""
@@ -376,6 +398,15 @@ msgstr ""
 "sola/sağa ittiği ve robotu döndürmek için joystick'i çevirdiği, tek joystick"
 " kullanan yaygın bir arcade sürüş düzenini düşünün."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:144
+msgid ""
+"The code calls the ``MecanumDrive.driveCartesian(xVelocity, yVelocity, "
+"zRotation)`` method, with values it gets from the ``Joystick`` class:"
+msgstr ""
+"Kod, ``Joystick`` sınıfından aldığı değerlerle "
+"``MecanumDrive.driveCartesian(xVelocity, yVelocity, zRotation)`` yöntemini "
+"çağırır:"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:149
 msgid ""
 "Code: Moving the joystick forward is negative Y rotation, whereas robot "
@@ -386,6 +417,17 @@ msgstr ""
 "ileri yönü pozitif X ekseni boyuncadır. Bu, değerin önüne bir - (eksi "
 "işareti) konularak joystick değerinin ters çevrilmesi gerektiği anlamına "
 "gelir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:152
+msgid "The second argument is ``yVelocity``"
+msgstr "İkinci argüman ``yVelocity``'dir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:153
+msgid ""
+"Robot: ``yVelocity`` is the velocity along the robot's Y axis, which is "
+"left/right."
+msgstr ""
+"Robot: ``yVelocity``, robotun Y ekseni boyunca, yani sol/sağ yöndeki hızdır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:154
 msgid ""
@@ -430,6 +472,42 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:163
 msgid "Swerve drivetrain example"
 msgstr "Swerve drivetrain örneği"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:165
+msgid ""
+"Like mecanum drivetrains, swerve drivetrains are holonomic and have the "
+"ability to move side-to-side. Joystick control can be handled the same way "
+"for all holonomic drivetrains, but WPILib doesn't have a built-in robot "
+"drive class for swerve. Swerve coding is described in other sections of this"
+" documentation, but an example of using joystick input to set "
+"``ChassisVelocities`` values is included below. Consider the same common "
+"arcade drive scheme described in the mecanum section above. The scheme uses "
+"a single joystick where the driver pushes the joystick forward/backward for "
+"forward/backward robot movement, pushes the joystick left/right to move "
+"side-to-side, and twists the joystick to rotate the robot."
+msgstr ""
+"Mecanum drivetrain'ler gibi swerve drivetrain'ler de holonomiktir ve yana "
+"doğru hareket edebilir. Joystick kontrolü tüm holonomik drivetrain'ler için "
+"aynı şekilde ele alınabilir, ancak WPILib'de swerve için yerleşik bir robot "
+"sürüş sınıfı yoktur. Swerve kodlaması bu belgelerin diğer bölümlerinde "
+"anlatılmıştır; yine de ``ChassisVelocities`` değerlerini ayarlamak için "
+"joystick girdisinin kullanıldığı bir örnek aşağıda verilmiştir. Yukarıdaki "
+"mecanum bölümünde anlatılan aynı yaygın arcade drive düzenini düşünün. Bu "
+"düzende tek bir joystick kullanılır: sürücü, robotun ileri/geri hareketi "
+"için joystick'i ileri/geri iter, yana hareket için sola/sağa iter ve robotu "
+"döndürmek için joystick'i çevirir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:190
+msgid ""
+"The three arguments to the ``ChassisVelocities`` constructor are the same as"
+" ``driveCartesian`` in the mecanum section above; ``xVelocity``, "
+"``yVelocity``, and ``zRotation``. See the description of the arguments, and "
+"their joystick input in the section above."
+msgstr ""
+"``ChassisVelocities`` yapıcısının üç argümanı yukarıdaki mecanum bölümündeki"
+" ``driveCartesian`` ile aynıdır: ``xVelocity``, ``yVelocity`` ve "
+"``zRotation``. Argümanların açıklaması ve joystick girdileri için yukarıdaki"
+" bölüme bakın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/coordinate-system.rst:193
 msgid "Robot drive kinematics"

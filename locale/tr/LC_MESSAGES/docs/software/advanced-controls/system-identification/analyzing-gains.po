@@ -6,17 +6,17 @@
 # Translators:
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -167,6 +167,18 @@ msgstr ""
 "diğer ayarların kullanıcının kurulumuna göre varsayılan ayarlardan farklı "
 "olabileceği göz önünde bulundurulmalıdır.  "
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:48
+msgid ""
+":guilabel:`Controller Period` This is the execution period of the control "
+"loop, in seconds. The default Systemcore loop rate is 50Hz, corresponding to"
+" a period of 0.02s. The onboard controllers on most \"smart controllers\" "
+"run at 1Khz, or a period of 0.001s."
+msgstr ""
+":guilabel:`Controller Period` Kontrol döngüsünün saniye cinsinden çalışma "
+"periyodudur. Varsayılan Systemcore döngü hızı 50Hz'dir ve 0.02 sn'lik bir "
+"periyoda karşılık gelir. Çoğu \"akıllı kontrolcü\"deki yerleşik kontrolcüler"
+" 1Khz'de, yani 0.001 sn periyotla çalışır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:49
 msgid ""
 ":guilabel:`Max Controller Output` This is the maximum value of the "
@@ -188,6 +200,16 @@ msgstr ""
 ":guilabel:`Time-Normalized Controller` Bu ayar, D kazancının "
 "ölçeklendirilmesini etkileyen PID hesaplamasının yürütülme aralığına göre "
 "normalize edilip edilmediğini belirlemektedir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:51
+msgid ""
+":guilabel:`Controller Type` This specifies whether the controller is an "
+"onboard Systemcore loop, or is running on a smart motor controller such as a"
+" Talon or a SPARK MAX."
+msgstr ""
+":guilabel:`Controller Type` Kontrolcünün yerleşik bir Systemcore döngüsü mü "
+"olduğunu yoksa Talon veya SPARK MAX gibi bir akıllı motor sürücüsünde mi "
+"çalıştığını belirtir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:52
 msgid ""
@@ -316,6 +338,14 @@ msgid ""
 msgstr ""
 "d = \\frac{T(n - 1)}{2}\n"
 "\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:72
+msgid ""
+"Where ``T`` is the period at which measurements are sampled (Systemcore "
+"default is 20 ms) and ``n`` is the size of the moving window used."
+msgstr ""
+"Burada ``T`` ölçümlerin örneklendiği periyot (Systemcore varsayılanı 20 ms),"
+" ``n`` ise kullanılan hareketli pencerenin boyutudur."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/analyzing-gains.rst:75
 msgid "Specify Optimality Criteria"

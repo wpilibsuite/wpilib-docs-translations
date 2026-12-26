@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-12-23 04:03+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,3 +22,77 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:2
+msgid "CameraServer Web Interface"
+msgstr "CameraServer Web Arayüzü"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:4
+msgid ""
+"When CameraServer opens a camera, it creates a webpage that you can use to "
+"view the camera stream and view the effects of various camera settings. To "
+"connect to the web interface, use a web browser to navigate to "
+"``http://robot.local:1181``. There is no additional code needed other than "
+"the :ref:`docs/software/vision-processing/systemcore/using-the-cameraserver-"
+"on-systemcore:Simple CameraServer Program`."
+msgstr ""
+"CameraServer bir kamerayı açtığında, kamera akışını ve çeşitli kamera "
+"ayarlarının etkisini görüntüleyebileceğiniz bir web sayfası oluşturur. Web "
+"arayüzüne bağlanmak için bir web tarayıcısıyla ``http://robot.local:1181`` "
+"adresine gidin. :ref:`docs/software/vision-processing/systemcore/using-the-"
+"cameraserver-on-systemcore:Simple CameraServer Program` dışında ek bir koda "
+"gerek yoktur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:6
+msgid ""
+"The port ``1181`` is used for the first camera. The port increments for each"
+" additional camera, so if you have two cameras, replace ``1181`` above with "
+"``1182``."
+msgstr ""
+"İlk kamera için ``1181`` portu kullanılır. Port her ek kamera için bir "
+"artar; bu yüzden iki kameranız varsa yukarıdaki ``1181``'i ``1182`` ile "
+"değiştirin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:9
+msgid "Camera Settings"
+msgstr "Kamera Ayarları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:11
+msgid "CameraServer webpage showing camera image and settings sliders."
+msgstr ""
+"Kamera görüntüsü ve ayar kaydırıcılarını gösteren bir CameraServer web "
+"sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:14
+msgid ""
+"The web server will show a live camera image and has sliders to adjust "
+"various camera settings, such as brightness, contrast, sharpness, and many "
+"other options. You can adjust the values and see the results live, and then "
+"use the ``VideoCamera`` class to set those in your robot code."
+msgstr ""
+"Web sunucusu canlı bir kamera görüntüsü gösterecektir ve sunucu, parlaklık, "
+"kontrast, keskinlik vb. çeşitli kamera ayarlarının değiştirilmesine olanak "
+"tanıyan kaydırıcılar içermektedir. Ayarın değerlerini değiştirip görüntüdeki"
+" sonuçlarını canlı bir şekilde görüntüleyebilir ve ardından ``VideoCamera`` "
+"sınıfını kullanarak tercih ettiğiniz ayarları robot kodunuza "
+"uygulayabilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:17
+msgid "Camera Video Modes"
+msgstr "Kamerdaki Video Modları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:19
+msgid "CameraServer webpage showing camera video modes"
+msgstr "Kameradaki video modlarını gösteren bir CameraServer web sayfası."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/cameraserver-webserver.rst:22
+msgid ""
+"One useful feature is the list of supported video modes at the bottom of the"
+" web page. This shows all the supported modes that the camera supports to "
+"enable you to choose the one that is the best combination of resolution and "
+"frame rate for your requirements."
+msgstr ""
+"Faydalı özelliklerden biri web sayfasının en altında sıralanan destekli "
+"video modlarıdır. Bu liste size, ihtiyaçlarınız doğrultusunda en iyi "
+"çözünürlük ve kare hızı birleşimini seçmenize olanak tanıyan, kameranın "
+"desteklediği destekli modları gösterecektir"

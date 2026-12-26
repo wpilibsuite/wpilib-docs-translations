@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -83,6 +83,23 @@ msgstr ""
 msgid "User Code Setup"
 msgstr "Kullanıcı Kod Kurulumu"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:17
+msgid ""
+"Some familiarity with your language's units library is recommended and "
+"knowing how to use Consumers is required. This page assumes you are using "
+"the Commands framework (:doc:`v2 "
+"</docs/software/commandbased/commands-v2/index>` or :doc:`v3 "
+"</docs/software/commandbased/commands-v3/index>`). Commands v3 has its own "
+"``SysIdRoutine`` in ``org.wpilib.command3.sysid``; differences are noted "
+"below."
+msgstr ""
+"Kullandığınız dilin birim kütüphanesine biraz aşina olmanız önerilir ve "
+"Consumer'ların nasıl kullanılacağını bilmeniz gerekir. Bu sayfa Commands "
+"framework'ünü (:doc:`v2 </docs/software/commandbased/commands-v2/index>` "
+"veya :doc:`v3 </docs/software/commandbased/commands-v3/index>`) "
+"kullandığınızı varsayar. Commands v3'ün ``org.wpilib.command3.sysid`` içinde"
+" kendi ``SysIdRoutine`` sınıfı vardır; farklar aşağıda belirtilmiştir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:19
 msgid ""
 "To assist in creating SysId-compatible identification routines, WPILib "
@@ -101,6 +118,24 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:22
 msgid "Routine Config"
 msgstr "Rutin Yapılandırması"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:24
+msgid ""
+"The ``Config`` object takes in a voltage ramp rate for use in Quasistatic "
+"tests, a steady state step voltage for use in Dynamic tests, a time to use "
+"as the maximum test duration for safety reasons, and a callback method that "
+"accepts the current test state (such as \"dynamic-forward\") for use by a "
+"3rd party logging solution. The constructor may be left blank to default the"
+" ramp rate to 1 volt per second and the step voltage to 7 volts. In Commands"
+" v3, use ``SysIdRoutine.Config.defaults()`` instead."
+msgstr ""
+"``Config`` nesnesi; Quasistatic testlerde kullanılacak bir voltaj rampa "
+"hızı, Dynamic testlerde kullanılacak sabit bir adım voltajı, güvenlik "
+"nedeniyle azami test süresi olarak kullanılacak bir süre ve üçüncü taraf bir"
+" kayıt çözümünde kullanılmak üzere mevcut test durumunu (\"dynamic-forward\""
+" gibi) alan bir callback yöntemi alır. Rampa hızının saniyede 1 volt, adım "
+"voltajının 7 volt varsayılması için yapıcı boş bırakılabilir. Commands v3'te"
+" bunun yerine ``SysIdRoutine.Config.defaults()`` kullanın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:26
 msgid ""
@@ -156,6 +191,16 @@ msgstr ""
 " bağlıdır ve varsayılan olarak getName() tarafından döndürülen dize "
 "kullanılır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:35
+msgid ""
+"In Commands v3, use ``SysIdRoutine.SysIdMechanism`` instead, which takes the"
+" :doc:`mechanism </docs/software/commandbased/commands-v3/mechanisms>` being"
+" characterized in place of the subsystem."
+msgstr ""
+"Commands v3'te bunun yerine, alt sistem yerine karakterize edilen "
+":doc:`mechanism </docs/software/commandbased/commands-v3/mechanisms>` "
+"nesnesini alan ``SysIdRoutine.SysIdMechanism`` kullanın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:37
 msgid ""
 "The callbacks can either be created in-place via Lambda expressions or can "
@@ -167,6 +212,14 @@ msgstr ""
 "başına fonksiyonlar olup yöntem referanslarıyla aktarılabilir. En iyi "
 "uygulama, sızıntıyı önlemek için rutini ve geri çağırmaları alt sistemin "
 "içinde oluşturmaktır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:51
+msgid ""
+"For Commands v3, create the routine from "
+"``org.wpilib.command3.sysid.SysIdRoutine``:"
+msgstr ""
+"Commands v3 için rutini ``org.wpilib.command3.sysid.SysIdRoutine`` "
+"sınıfından oluşturun:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:61
 msgid "Mechanism Callbacks"
@@ -221,6 +274,10 @@ msgid ""
 msgstr ""
 "Testleri çalıştırabilmek için SysIdRoutine test \"fabrikalarını\", yani her "
 "biri belirli bir testi yürütecek bir komut döndüren fonksiyonları sunar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:86
+msgid "The test factories are the same in Commands v3."
+msgstr "Test fabrika yöntemleri Commands v3'te aynıdır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/creating-routine.rst:88
 msgid ""

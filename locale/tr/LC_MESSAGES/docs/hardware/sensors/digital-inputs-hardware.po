@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:00+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -88,9 +88,90 @@ msgstr ""
 msgid "The Systemcore, with the location of the Smart I/O ports highlighted."
 msgstr "Smart I/O portlarının konumu vurgulanmış Systemcore."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:22
+msgid ""
+"The Systemcore drawings on this page are courtesy of FRC\\ |reg| Team 3161 "
+"and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki Systemcore çizimleri FRC\\ |reg| Team 3161 ve Stefen Acepcion "
+"izniyle kullanılmıştır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:24
+msgid ""
+"The Systemcore has 6 Smart I/O ports (numbered 0-5), as seen in the image "
+"above.  Each port has three pins - signal (\"S\"), power (\"+\", 3.3V), and "
+"ground (\"-\").  The \"power\" and \"ground\" pins are used to power the "
+"peripheral sensors that connect to the digital input ports - there is a "
+"constant 3.3V potential difference between the \"power\" and the \"ground\" "
+"pins [2]_.  The signal pin is the pin on which the signal is actually "
+"measured."
+msgstr ""
+"Yukarıdaki görselde görüldüğü gibi Systemcore'da 6 adet Smart I/O portu (0-5"
+" numaralı) vardır.  Her portun üç pini bulunur: sinyal (\"S\"), güç (\"+\", "
+"3.3V) ve toprak (\"-\").  \"Güç\" ve \"toprak\" pinleri, dijital giriş "
+"portlarına bağlanan harici sensörleri beslemek için kullanılır; \"güç\" ve "
+"\"toprak\" pinleri arasında sabit 3.3V potansiyel farkı vardır [2]_.  Sinyal"
+" pini, sinyalin fiilen ölçüldüğü pindir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:26
+msgid ""
+"All Smart I/O ports have built-in \"pull-up\" resistors between the power "
+"pins and the signal pins - these ensure that when the signal pin is "
+"\"floating\" (i.e. is not connected to any circuit), they consistently "
+"remain in a \"high\" state."
+msgstr ""
+"Tüm Smart I/O portlarında güç pinleri ile sinyal pinleri arasında yerleşik "
+"\"pull-up\" dirençleri bulunur; bunlar, sinyal pini \"floating\" durumdayken"
+" (yani herhangi bir devreye bağlı değilken) pinin tutarlı biçimde \"high\" "
+"durumunda kalmasını sağlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:28
+msgid ""
+"Alpha Systemcore units had pull-down resistors instead of pull-up; take care"
+" when reading any team or vendor information related to alpha units."
+msgstr ""
+"Alpha Systemcore birimlerinde pull-up yerine pull-down dirençleri vardı; "
+"alpha birimleriyle ilgili takım veya üretici bilgilerini okurken dikkatli "
+"olun."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:32
 msgid "Connecting a simple switch to a DIO port"
 msgstr "Basit bir anahtarı bir DIO bağlantı noktasına bağlama"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:34
+msgid ""
+"The simplest device that can be connected to a DIO port is a switch (such as"
+" a :external+frc:doc:`limit switch <docs/hardware/sensors/proximity-"
+"switches>`).  When a switch is connected correctly to a DIO port, the port "
+"will read \"high\" when the circuit is open, and \"low\" when the circuit is"
+" closed."
+msgstr ""
+"Bir DIO portuna bağlanabilecek en basit cihaz bir anahtardır "
+"(:external+frc:doc:`limit switch <docs/hardware/sensors/proximity-switches>`"
+" gibi).  Bir anahtar DIO portuna doğru bağlandığında port, devre açıkken "
+"\"high\", devre kapalıyken \"low\" okur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:36
+msgid ""
+"A simple switch does not need to be powered, and thus only has two wires.  "
+"Switches should be wired between the *signal* and the *ground* pins of the "
+"DIO port.  When the switch circuit is open, the signal pin will float, and "
+"the pull-up resistor will ensure that it reads \"high.\"  When the switch "
+"circuit is closed, it will connect directly to the ground rail, and thus "
+"read \"low.\""
+msgstr ""
+"Basit bir anahtarın beslenmesi gerekmez, bu nedenle yalnızca iki kablosu "
+"vardır.  Anahtarlar DIO portunun *sinyal* ve *toprak* pinleri arasına "
+"bağlanmalıdır.  Anahtar devresi açıkken sinyal pini boşta kalır ve pull-up "
+"direnci pinin \"high\" okumasını sağlar.  Anahtar devresi kapandığında "
+"doğrudan toprak hattına bağlanır ve bu nedenle \"low\" okur."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:38
+msgid ""
+"Connecting a normally open limit switch to a Smart I/O port of Systemcore."
+msgstr ""
+"Normalde açık bir limit switch'in Systemcore'un Smart I/O portuna "
+"bağlanması."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:42
 msgid "Connecting a powered sensor to a DIO port"
@@ -107,6 +188,10 @@ msgstr ""
 "için güce ihtiyaç duyar. Elektrikli bir sensörün genellikle üç kablosu "
 "vardır - sinyal, güç ve toprak. Bunlar, DIO portunun ilgili pinlerine "
 "bağlanmalıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:46
+msgid "Connecting a Hall Effect sensor to a Systemcore Smart I/O port."
+msgstr "Bir Hall Effect sensörünün Systemcore Smart I/O portuna bağlanması."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:49
 msgid ""
@@ -136,6 +221,14 @@ msgstr ""
 "DIO portuna bağlanması gerekebilir. Genel olarak bu sensörler yalnızca tek "
 "bir güç ve tek bir toprak pini gerektirir; ek port(lar)ın yalnızca sinyal "
 "pini kullanılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:56
+msgid ""
+"Connecting a REV Through Bore Encoder to two different Smart I/O ports of "
+"Systemcore."
+msgstr ""
+"Bir REV Through Bore Encoder'ın Systemcore'un iki farklı Smart I/O portuna "
+"bağlanması."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/hardware/sensors/digital-inputs-hardware.rst:60
 msgid "Footnotes"

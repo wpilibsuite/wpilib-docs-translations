@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2022-02-28 04:13+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -74,9 +74,106 @@ msgstr ""
 "``DataLogReader`` sınıfı yalnızca veri günlüklerini okuyabilir (veri "
 "günlüğündeki verilerin değiştirilmesini desteklememektedir)."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:11
+msgid ""
+"Data logs consist of a series of timestamped records.  Control records allow"
+" starting, finishing, or changing the metadata of entries, and data records "
+"record data value changes.  Timestamps are stored in the file in integer "
+"microseconds (the ``DataLog`` API uses integer nanoseconds); by default, the"
+" monotonic clock is used (the same time base as "
+"``Timer.getMonotonicTimestamp()``)."
+msgstr ""
+"Veri log'ları, zaman damgalı bir dizi kayıttan oluşur. Kontrol kayıtları "
+"entry'lerin başlatılmasına, bitirilmesine veya meta verisinin "
+"değiştirilmesine olanak tanır; veri kayıtları ise veri değeri "
+"değişikliklerini kaydeder. Zaman damgaları dosyada tam sayı mikrosaniye "
+"olarak saklanır (``DataLog`` API'si tam sayı nanosaniye kullanır); "
+"varsayılan olarak monoton saat kullanılır (``Timer.getMonotonicTimestamp()``"
+" ile aynı zaman tabanı)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:13
+msgid ""
+"For more information on the details of the data log file format, see the "
+"`WPILib Data Log File Format Specification "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/datalog/doc/datalog.adoc>`__."
+msgstr ""
+"Veri log dosyası biçiminin ayrıntıları hakkında daha fazla bilgi için "
+"`WPILib Data Log File Format Specification "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/datalog/doc/datalog.adoc>`__'na"
+" bakın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:16
 msgid "Standard Data Logging using DataLogManager"
 msgstr "DataLogManager ile Standart Veri Kaydı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:18
+msgid ""
+"The ``DataLogManager`` class (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`) provides a centralized"
+" data log that provides automatic data log file management.  It "
+"automatically cleans up old files when disk space is low and renames the "
+"file based either on current date/time or (if available) competition match "
+"number.  The data file will be saved to a USB flash drive in a folder called"
+" ``logs`` if one is attached, or to ``/home/systemcore/logs`` otherwise.  "
+"When logging falls back to internal storage, USB storage is checked every 5 "
+"seconds; if it becomes available and the current file is at most 10 MB, the "
+"file is moved to USB storage and logging continues there."
+msgstr ""
+"``DataLogManager`` sınıfı (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/DataLogManager.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_data_log_manager.html>`__,"
+" :external:py:class:`Python <wpilib.DataLogManager>`), veri log dosyalarını "
+"otomatik yöneten merkezi bir veri log'u sağlar. Disk alanı azaldığında eski "
+"dosyaları otomatik olarak temizler ve dosyayı mevcut tarih/saate ya da "
+"(varsa) yarışma maç numarasına göre yeniden adlandırır. Veri dosyası, "
+"takılıysa bir USB flash sürücüdeki ``logs`` adlı klasöre, aksi halde "
+"``/home/systemcore/logs`` konumuna kaydedilir. Loglama dahili depolamaya "
+"düştüğünde USB depolama her 5 saniyede bir kontrol edilir; kullanılabilir "
+"hale gelirse ve mevcut dosya en fazla 10 MB ise dosya USB depolamaya taşınır"
+" ve loglama orada devam eder."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:20
+msgid ""
+"USB flash drives need to be formatted as FAT32 or exFAT to work with "
+"Systemcore.  NTFS formatted drives will not work."
+msgstr ""
+"USB flash sürücülerin Systemcore ile çalışabilmesi için FAT32 veya exFAT "
+"olarak biçimlendirilmesi gerekir. NTFS biçimli sürücüler çalışmaz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:22
+msgid ""
+"Log files are initially named ``WPILIB_TBD_{random}.wpilog`` until the DS "
+"connects.  After the DS connects, the log file is renamed to "
+"``WPILIB_yyyyMMdd_HHmmss.wpilog`` (where the date/time is UTC).  If the "
+":term:`FMS` is connected and provides a match number, the log file is "
+"renamed to ``WPILIB_yyyyMMdd_HHmmss_{event}_{match}.wpilog``."
+msgstr ""
+"Log dosyaları, DS bağlanana kadar başlangıçta ``WPILIB_TBD_{random}.wpilog``"
+" olarak adlandırılır. DS bağlandıktan sonra log dosyası "
+"``WPILIB_yyyyMMdd_HHmmss.wpilog`` olarak yeniden adlandırılır (tarih/saat "
+"UTC'dir). :term:`FMS` bağlıysa ve bir maç numarası sağlıyorsa log dosyası "
+"``WPILIB_yyyyMMdd_HHmmss_{event}_{match}.wpilog`` olarak yeniden "
+"adlandırılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:24
+msgid ""
+"On startup, all existing log files where a DS has not been connected "
+"(``WPILIB_TBD_`` files) will be deleted.  If there is less than 200 MB of "
+"free space on the target storage, non-match ``WPILIB_`` log files are "
+"deleted (oldest to newest) until there is 200 MB free OR there are 10 files "
+"remaining.  Competition match logs are never deleted.  An alert is shown "
+"while less than 400 MB is available."
+msgstr ""
+"Başlangıçta, DS'in hiç bağlanmadığı tüm mevcut log dosyaları "
+"(``WPILIB_TBD_`` dosyaları) silinir. Hedef depolamada 200 MB'tan az boş alan"
+" varsa, maça ait olmayan ``WPILIB_`` log dosyaları 200 MB boş alan oluşana "
+"VEYA 10 dosya kalana kadar (en eskiden en yeniye) silinir. Yarışma maçı "
+"log'ları asla silinmez. Kullanılabilir alan 400 MB'ın altındayken bir uyarı "
+"gösterilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:26
 msgid ""
@@ -100,6 +197,18 @@ msgstr ""
 "kaydedilmesine olanak tanıyan bir kolaylık işlevi (``DataLogManager.log()``)"
 " sağlamaktadır. Ayrıca mesajın standart çıkışa çıktısı alınmaktadır, yani bu"
 " fonksiyon ``System.out.println()``'in yerine geçebilmektedir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:52
+msgid ""
+"DataLogManager also records the current Systemcore system time (in UTC) to "
+"the data log every ~5 seconds to the ``systemTime`` entry in the data log.  "
+"This can be used to (roughly) synchronize the data log with other records "
+"such as DS logs or match video."
+msgstr ""
+"DataLogManager ayrıca mevcut Systemcore sistem saatini (UTC olarak) yaklaşık"
+" her 5 saniyede bir veri log'undaki ``systemTime`` entry'sine kaydeder. Bu, "
+"veri log'unu DS log'ları veya maç videosu gibi diğer kayıtlarla (yaklaşık "
+"olarak) eşzamanlamak için kullanılabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/datalog.rst:54
 msgid ""

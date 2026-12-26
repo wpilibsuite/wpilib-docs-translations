@@ -11,18 +11,18 @@
 # ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2025
 # Deniz Ornek <ornekdenizz@gmail.com>, 2025
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2025-01-05 04:06+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -72,6 +72,14 @@ msgstr ""
 "radyosunun kablolama bilgisi için :ref:`docs/zero-to-robot/step-1/basic-"
 "robot-wiring:Radio Power` bölümüne bakmalıdır."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:22
+msgid ""
+"Layout of the core components of the control system, including Systemcore, "
+"and introductory information for them."
+msgstr ""
+"Systemcore dahil olmak üzere kontrol sisteminin temel bileşenlerinin "
+"yerleşimi ve bunlara ilişkin tanıtıcı bilgiler."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:26
 msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
 msgstr ""
@@ -81,6 +89,14 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:28
 msgid "Todo"
 msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:28
+msgid ""
+"Add the full control system diagrams (formerly REV and CTRE versions) back "
+"if Systemcore versions are published."
+msgstr ""
+"Systemcore sürümleri yayımlanırsa tam kontrol sistemi şemalarını (eski REV "
+"ve CTRE sürümleri) geri ekleyin."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:32
 msgid "Gather Materials"
@@ -94,17 +110,41 @@ msgstr "Aşağıdaki kontrol sistemi bileşenlerini ve aletleri bulun"
 msgid "Kit Materials:"
 msgstr "Kit Malzemeleri:"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:38
+msgid ""
+"Power Distribution Hub (:external+wpilib:term:`PDH`) / Power Distribution "
+"Panel (:external+wpilib:term:`PDP`)"
+msgstr ""
+"Power Distribution Hub (:external+wpilib:term:`PDH`) / Power Distribution "
+"Panel (:external+wpilib:term:`PDP`)"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:39
 msgid "roboRIO"
 msgstr "roboRIO"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:40
+msgid ""
+"Pneumatics Hub (:external+wpilib:term:`PH`) / Pneumatics Control Module "
+"(:external+wpilib:term:`PCM`)"
+msgstr ""
+"Pneumatics Hub (:external+wpilib:term:`PH`) / Pneumatics Control Module "
+"(:external+wpilib:term:`PCM`)"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:41
 msgid "VH-109 radio"
 msgstr "VH-109 radyosu"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:42
+msgid "Robot Signal Light (:external+wpilib:term:`RSL`)"
+msgstr "Robot Signal Light (:external+wpilib:term:`RSL`)"
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:43
 msgid "4x SPARK MAX or other motor controllers"
 msgstr "4x SPARK MAX veya diğer motor sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:44
+msgid "2x :external+wpilib:term:`PWM` y-cables"
+msgstr "2 adet :external+wpilib:term:`PWM` y-kablosu"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:45
 msgid "120A Circuit breaker"
@@ -125,6 +165,14 @@ msgstr "10 AWG (6 :math:`mm^2`) Kırmızı / Siyah kablo"
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:49
 msgid "18 AWG (1 :math:`mm^2`) Red/Black wire"
 msgstr "18 AWG (1 :math:`mm^2`) Kırmızı / Siyah kablo"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:50
+msgid ""
+"22 AWG (0.5 :math:`mm^2`) Yellow/Green twisted :external+wpilib:term:`CAN` "
+"cable"
+msgstr ""
+"22 AWG (0.5 :math:`mm^2`) Sarı/Yeşil bükümlü :external+wpilib:term:`CAN` "
+"kablosu"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:51
 msgid ""
@@ -927,6 +975,14 @@ msgstr "Kablonun ucundan ~5/16\" (~8 mm) kesin ve soyun."
 msgid "Connect the wire to the VH-109 \"12V\" Weidmuller terminals."
 msgstr "Kabloyu VH-109'un \"12V\" Weidmuller terminallerine bağlayın."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:364
+msgid ""
+"The radio can additionally be powered by :external+wpilib:term:`PoE` to "
+"create a more redundant connection."
+msgstr ""
+"Daha yedekli bir bağlantı oluşturmak için radyo ayrıca "
+":external+wpilib:term:`PoE` ile de beslenebilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:366
 msgid ""
 "If powering the radio this way, the roboRIO must be connected via a PoE "
@@ -1044,6 +1100,14 @@ msgstr ""
 "roboRIO'nun RJ45 (Ethernet) soketinden VH-109 radyosundaki `RIO` portuna bir"
 " Ethernet kablosu bağlayın."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:420
+msgid ""
+"If using :external+wpilib:term:`PoE` you may need a second Ethernet cable or"
+" longer power wires."
+msgstr ""
+":external+wpilib:term:`PoE` kullanıyorsanız ikinci bir Ethernet kablosuna "
+"veya daha uzun güç kablolarına ihtiyaç duyabilirsiniz."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:422
 msgid ""
 "If the VH-109 is powered using the 12V input terminals, the roboRIO should "
@@ -1055,6 +1119,16 @@ msgstr ""
 "`RIO` portu yerine bir PoE enjektörü, modifiye edilmiş bir ethernet kablosu "
 "üzerinden ya da ilgili DIP anahtarı kapalı (varsayılan) konumdayken "
 "VH-109'daki `AUX` portlarından birine bağlanmalıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:424
+msgid ""
+"DO NOT connect the Rev passive :external+wpilib:term:`PoE` injector cable "
+"directly to the roboRIO. The roboRIO MUST connect to the socket end of the "
+"cable using an additional Ethernet cable as shown in the next step."
+msgstr ""
+"Rev pasif :external+wpilib:term:`PoE` enjektör kablosunu doğrudan roboRIO'ya"
+" TAKMAYIN. roboRIO, sonraki adımda gösterildiği gibi ek bir Ethernet kablosu"
+" kullanılarak kablonun soket ucuna bağlanmak ZORUNDADIR."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:427
 msgid "CAN Devices"
@@ -1553,6 +1627,10 @@ msgid ""
 msgstr ""
 "Gerekenler: Kablo soyucu, pabuç sıkma pensesi, yıldız uçlu tornavida, kablo "
 "bağlantı malzemeleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:601
+msgid "For each :external+wpilib:term:`CIM` motor:"
+msgstr "Her :external+wpilib:term:`CIM` motoru için:"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-1/basic-robot-wiring.rst:603
 msgid "Strip the ends of the red and black wires from the CIM"

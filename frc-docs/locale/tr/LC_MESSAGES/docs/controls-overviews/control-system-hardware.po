@@ -8,18 +8,18 @@
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Tuna Özer, 2022
 # Mayra Şengel, 2022
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Deniz Şentürk, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -56,6 +56,14 @@ msgstr ""
 msgid "Overview of Control System"
 msgstr "Kontrol Sistemine Genel Bakış"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:13
+msgid ""
+"Layout of the core components of the control system, including Systemcore, "
+"and introductory information for them."
+msgstr ""
+"Systemcore dahil olmak üzere kontrol sisteminin temel bileşenlerinin "
+"yerleşimi ve bunlara ilişkin tanıtıcı bilgiler."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:17
 msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
 msgstr ""
@@ -67,15 +75,61 @@ msgstr ""
 msgid "Todo"
 msgstr "Yapılacaklar"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:19
+msgid ""
+"Add the full control system diagrams (formerly REV and CTRE versions) back "
+"if Systemcore versions are published. The roboRIO versions were removed."
+msgstr ""
+"Systemcore sürümleri yayımlanırsa tam kontrol sistemi şemalarını (eski REV "
+"ve CTRE sürümleri) geri ekleyin. roboRIO sürümleri kaldırıldı."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:22
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:24
 msgid "Limelight Systemcore"
 msgstr "Limelight Systemcore"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:28
+msgid ""
+"The :external+wpilib:doc:`Limelight Systemcore <docs/software/systemcore-"
+"info/systemcore-introduction>` is the main robot controller used for FRC. "
+"The Systemcore serves as the \"brain\" for the robot running team-generated "
+"code that commands all of the other hardware."
+msgstr ""
+":external+wpilib:doc:`Limelight Systemcore <docs/software/systemcore-"
+"info/systemcore-introduction>`, FRC'de kullanılan ana robot kontrolcüsüdür. "
+"Systemcore, diğer tüm donanımlara komut veren ve takımın ürettiği kodu "
+"çalıştıran robotun \"beyni\" olarak görev yapar."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:31
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:33
 msgid "CTRE Power Distribution Panel"
 msgstr "CTRE Power Distribution Panel - Güç Dağıtım Paneli"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:37
+msgid ""
+"The :external+wpilib:doc:`CTRE Power Distribution Panel <docs/software/can-"
+"devices/power-distribution-module>` (PDP) is designed to distribute power "
+"from a 12VDC battery to various robot components through auto-resetting "
+"circuit breakers and a small number of special function fused connections. "
+"The PDP provides 8 output pairs rated for 40A continuous current and 8 pairs"
+" rated for 30A continuous current. The PDP provides dedicated 12V connectors"
+" for the Systemcore, as well as connectors for the Voltage Regulator Module "
+"and Pneumatics Control Module. It also includes a CAN interface for logging "
+"current, temperature, and battery voltage. For more detailed information, "
+"see the `PDP User Manual <https://ctre.download/files/user-"
+"manual/PDP%20User's%20Guide.pdf>`__."
+msgstr ""
+":external+wpilib:doc:`CTRE Power Distribution Panel <docs/software/can-"
+"devices/power-distribution-module>` (PDP), 12VDC aküden gelen gücü otomatik "
+"sıfırlanan devre kesiciler ve az sayıda özel amaçlı sigortalı bağlantı "
+"aracılığıyla çeşitli robot bileşenlerine dağıtmak için tasarlanmıştır. PDP, "
+"40A sürekli akım değerine sahip 8 çıkış çifti ve 30A sürekli akım değerine "
+"sahip 8 çıkış çifti sunar. PDP, Systemcore için özel 12V konnektörlerin yanı"
+" sıra Voltage Regulator Module ve Pneumatics Control Module için "
+"konnektörler sağlar. Ayrıca akım, sıcaklık ve akü voltajını kaydetmek için "
+"bir CAN arayüzü içerir. Daha ayrıntılı bilgi için `PDP User Manual "
+"<https://ctre.download/files/user-manual/PDP%20User's%20Guide.pdf>`__ "
+"belgesine bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:40
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:42
@@ -95,6 +149,16 @@ msgstr ""
 "çeşitli robot bileşenlerine dağıtmak için tasarlanmıştır. PDP 2.0, 24 adet "
 "40A kanala sahiptir ve ATO sigortalarını barındırabilir. PDP 2.0 verimliliği"
 " en üst düzeye çıkarmak için tasarlanmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:48
+msgid ""
+"The PDP 2.0 does not have built-in current logging and current logs will not"
+" be available in the :external+wpilib:doc:`Log Viewer "
+"<docs/software/firstdriverstation/first-driver-station-log-viewer>`"
+msgstr ""
+"PDP 2.0'da yerleşik akım kaydı yoktur ve akım kayıtları "
+":external+wpilib:doc:`Log Viewer <docs/software/firstdriverstation/first-"
+"driver-station-log-viewer>` içinde bulunmaz"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:51
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:53
@@ -140,6 +204,40 @@ msgstr ""
 "40A porta sahiptir. Aletsiz kollu konektörleri ve temiz kablolama için 22,5 "
 "derece açılı çıkışlarıyla AMPD robot kablolamasını basitleştirmek için "
 "tasarlanmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:68
+msgid ""
+"The AMPD does not have built-in current logging and current logs will not be"
+" available in the :external+wpilib:doc:`Log Viewer "
+"<docs/software/firstdriverstation/first-driver-station-log-viewer>`"
+msgstr ""
+"AMPD'de yerleşik akım kaydı yoktur ve akım kayıtları "
+":external+wpilib:doc:`Log Viewer <docs/software/firstdriverstation/first-"
+"driver-station-log-viewer>` içinde bulunmaz"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:71
+msgid "Thrifty Power Hub"
+msgstr "Thrifty Power Hub"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:73
+msgid "Add an image of the Thrifty Power Hub."
+msgstr "Thrifty Power Hub'ın bir görselini ekleyin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:75
+msgid ""
+"The `Thrifty Power Hub <https://www.thethriftybot.com/products/thrifty-"
+"powerhub>`__ from The Thrifty Bot is designed to distribute power from a "
+"12VDC battery to various robot components. It has 24 ATO-sized channels with"
+" spring-loaded lever lock connectors and a screw terminal input that accepts"
+" up to 0 AWG wire. It logs the current on every channel over CAN or USB to "
+"help with debugging."
+msgstr ""
+"The Thrifty Bot'un `Thrifty Power Hub "
+"<https://www.thethriftybot.com/products/thrifty-powerhub>`__ ürünü, 12VDC "
+"aküden gelen gücü çeşitli robot bileşenlerine dağıtmak için tasarlanmıştır. "
+"Yaylı kollu kilitli konnektörlere sahip 24 adet ATO boyutlu kanalı ve 0 "
+"AWG'ye kadar kablo kabul eden vidalı klemens girişi vardır. Hata ayıklamaya "
+"yardımcı olmak için her kanaldaki akımı CAN veya USB üzerinden kaydeder."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:78
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:80
@@ -187,10 +285,49 @@ msgstr ""
 "zamanda ek ağ anahtarına olan ihtiyacı azaltan 4 adet ethernet girişine "
 "sahiptir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:95
+msgid ""
+"The `VH-109 Robot Radio V2 <https://wcproducts.com/products/frc-radio-v2>`__"
+" adds 5 GHz Wi-Fi, improved thermal management, more visible status LEDs, "
+"improved wireless performance, and active :external+wpilib:term:`PoE` "
+"(802.3at). The original VH-109 radios (V1 and V1.5) remain supported at "
+"official events outside China."
+msgstr ""
+"`VH-109 Robot Radio V2 <https://wcproducts.com/products/frc-radio-v2>`__; 5 "
+"GHz Wi-Fi, iyileştirilmiş ısı yönetimi, daha görünür durum LED'leri, daha "
+"iyi kablosuz performans ve aktif :external+wpilib:term:`PoE` (802.3at) "
+"ekler. Orijinal VH-109 radyoları (V1 ve V1.5), Çin dışındaki resmi "
+"etkinliklerde desteklenmeye devam etmektedir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:98
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:100
 msgid "120A Circuit Breaker"
 msgstr "120A Devre Kesici - 120A Circuit Breaker"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:104
+msgid ""
+"The 120A Main Circuit Breaker serves two roles on the robot: the main robot "
+"power switch and a protection device for downstream robot wiring and "
+"components. The 120A circuit breaker is wired to the positive terminals of "
+"the robot battery and Power Distribution boards. For more information, "
+"please see the `Cooper Bussmann 18X Series Datasheet (PN: 185120F) "
+"<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__."
+" The `Littelfuse 120 Amp Circuit Breaker (PN: 185120) "
+"<https://www.littelfuse.com/products/fuses-overcurrent-protection/circuit-"
+"breakers/box/hi-amp-thermo-plastic-circuit-breakers/0185120-xp>`__ is also "
+"legal and may be available from local auto parts retailers in some areas."
+msgstr ""
+"120A Ana Devre Kesici robotta iki görev üstlenir: robotun ana güç anahtarı "
+"ve sonrasındaki robot kablolaması ile bileşenleri için bir koruma cihazı. "
+"120A devre kesici, robot aküsünün ve Güç Dağıtım kartlarının pozitif "
+"uçlarına bağlanır. Daha fazla bilgi için `Cooper Bussmann 18X Series "
+"Datasheet (PN: 185120F) "
+"<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__"
+" belgesine bakın. `Littelfuse 120 Amp Circuit Breaker (PN: 185120) "
+"<https://www.littelfuse.com/products/fuses-overcurrent-protection/circuit-"
+"breakers/box/hi-amp-thermo-plastic-circuit-breakers/0185120-xp>`__ de "
+"kurallara uygundur ve bazı bölgelerde yerel oto yedek parça satıcılarında "
+"bulunabilir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:107
 msgid "Snap Action Circuit Breakers"
@@ -261,6 +398,27 @@ msgstr ""
 "sıfırlamalı devre kesicilerdir. 40A, 30A, 20A ve 10A varyantlarında "
 "gelirler. Bu özel ATO boyutlu sigortalar attıktan sonra otomatik olarak "
 "sıfırlanır ve yüzlerce atmadan sonra bile tutarlı performans sağlar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:134
+msgid "Thrifty Breakers"
+msgstr "Thrifty Devre Kesiciler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:136
+msgid "Thrifty Breaker"
+msgstr "Thrifty Devre Kesici"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:140
+msgid ""
+"The `Thrifty Breakers <https://www.thethriftybot.com/products/breakers>`__ "
+"from The Thrifty Bot are ATO-sized circuit breakers that fit standard ATO "
+"channels and are compatible with all currently released power distribution "
+"devices. They come in 40A, 30A, 20A, and 10A variants."
+msgstr ""
+"The Thrifty Bot'un `Thrifty Breakers "
+"<https://www.thethriftybot.com/products/breakers>`__ ürünleri, standart ATO "
+"kanallarına uyan ve şu anda piyasaya sürülmüş tüm güç dağıtım cihazlarıyla "
+"uyumlu olan ATO boyutlu devre kesicilerdir. 40A, 30A, 20A ve 10A seçenekleri"
+" vardır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:143
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:145
@@ -333,6 +491,26 @@ msgstr ""
 msgid "CTRE Pneumatics Control Module"
 msgstr " CTRE Pnömatik Kontrol Modülü - CTRE Pneumatics Control Module"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:183
+msgid ""
+"The :external+wpilib:doc:`CTRE Pneumatics Control Module <docs/software/can-"
+"devices/pneumatics-control-module>` (PCM) contains all of the inputs and "
+"outputs required to operate 12V or 24V pneumatic solenoids and the onboard "
+"compressor. The PCM contains an input for the pressure sensor and will "
+"control the compressor automatically when the robot is enabled and a "
+"solenoid has been created in the code. For more information see the `PCM "
+"User Manual <https://ctre.download/files/user-"
+"manual/PCM%20User's%20Guide.pdf>`__."
+msgstr ""
+":external+wpilib:doc:`CTRE Pneumatics Control Module <docs/software/can-"
+"devices/pneumatics-control-module>` (PCM), 12V veya 24V pnömatik "
+"solenoidleri ve robot üzerindeki kompresörü çalıştırmak için gereken tüm "
+"giriş ve çıkışları içerir. PCM'de basınç sensörü için bir giriş bulunur; "
+"robot etkinleştirildiğinde ve kodda bir solenoid oluşturulduğunda kompresörü"
+" otomatik olarak kontrol eder. Daha fazla bilgi için `PCM User Manual "
+"<https://ctre.download/files/user-manual/PCM%20User's%20Guide.pdf>`__ "
+"belgesine bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:186
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:188
 msgid "REV Pneumatic Hub"
@@ -374,6 +552,34 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:197
 msgid "Motor Controllers"
 msgstr "Motor Sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:199
+msgid ""
+"There are a variety of different :external+wpilib:doc:`motor controllers "
+"<docs/software/hardware-apis/index>` which work with the FRC Control System "
+"and are approved for use. These devices are used to provide variable voltage"
+" control of the brushed and brushless DC motors used in FRC. They are listed"
+" here in order of `usage <https://community.firstinspires.org/control-"
+"system-beta-testing-and-usage-reporting>`__ placement is estimated for "
+"devices where data is unavailable."
+msgstr ""
+"FRC Kontrol Sistemi ile çalışan ve kullanımı onaylanmış çeşitli "
+":external+wpilib:doc:`motor sürücüleri <docs/software/hardware-apis/index>` "
+"vardır. Bu cihazlar, FRC'de kullanılan fırçalı ve fırçasız DC motorların "
+"değişken voltajla kontrol edilmesini sağlar. Burada `kullanım "
+"<https://community.firstinspires.org/control-system-beta-testing-and-usage-"
+"reporting>`__ sırasına göre listelenmişlerdir; verisi bulunmayan cihazların "
+"sıralaması tahminidir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:201
+msgid ""
+"3rd Party CAN control is not supported from WPILib. See this section on "
+":external+wpilib:doc:`Third-Party CAN Devices <docs/software/can-"
+"devices/third-party-devices>` for more information."
+msgstr ""
+"Üçüncü taraf CAN kontrolü WPILib tarafından desteklenmez. Daha fazla bilgi "
+"için :external+wpilib:doc:`Üçüncü Taraf CAN Cihazları <docs/software/can-"
+"devices/third-party-devices>` hakkındaki bu bölüme bakın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:204
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:206
@@ -451,6 +657,27 @@ msgstr ""
 msgid "Talon SRX"
 msgstr "Talon SRX"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:237
+msgid ""
+"The `Talon SRX Motor Controller <https://store.ctr-electronics.com/talon-"
+"srx/>`__ is a \"smart motor controller\" from Cross The Road Electronics/VEX"
+" Robotics. The Talon SRX can be controlled over the CAN bus or "
+":external+wpilib:term:`PWM` interface. When using the CAN bus control, this "
+"device can take inputs from limit switches and potentiometers, encoders, or "
+"similar sensors in order to perform advanced control. For more information "
+"see the `Talon SRX User's Guide <https://ctre.download/files/user-"
+"manual/Talon%20SRX%20User's%20Guide.pdf>`__."
+msgstr ""
+"`Talon SRX Motor Controller <https://store.ctr-electronics.com/talon-"
+"srx/>`__, Cross The Road Electronics/VEX Robotics'in bir \"akıllı motor "
+"sürücüsü\"dür. Talon SRX, CAN hattı veya :external+wpilib:term:`PWM` arayüzü"
+" üzerinden kontrol edilebilir. CAN hattı kontrolü kullanıldığında bu cihaz, "
+"gelişmiş kontrol gerçekleştirmek için limit switch'lerden ve "
+"potansiyometrelerden, enkoderlerden veya benzeri sensörlerden girdi "
+"alabilir. Daha fazla bilgi için `Talon SRX User's Guide "
+"<https://ctre.download/files/user-"
+"manual/Talon%20SRX%20User's%20Guide.pdf>`__ belgesine bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:240
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:242
 msgid "SPARK Motor Controller"
@@ -517,6 +744,22 @@ msgstr ""
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Sürücüsü"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:266
+msgid ""
+"The `Venom Motor Controller "
+"<https://www.playingwithfusion.com/productview.php?pdid=99>`__ from Playing "
+"With Fusion is integrated into a motor based on the original "
+":external+wpilib:term:`CIM`.  Speed, current, temperature, and position are "
+"all measured onboard, enabling advanced control modes without complicated "
+"sensing and wiring schemes."
+msgstr ""
+"Playing With Fusion'ın `Venom Motor Controller "
+"<https://www.playingwithfusion.com/productview.php?pdid=99>`__ ürünü, "
+"orijinal :external+wpilib:term:`CIM` temel alınarak yapılmış bir motora "
+"entegredir.  Hız, akım, sıcaklık ve konumun tamamı cihaz üzerinde ölçülür; "
+"böylece karmaşık algılama ve kablolama düzenleri olmadan gelişmiş kontrol "
+"modları kullanılabilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:270
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:272
 msgid "Thrifty Nova Motor Controller"
@@ -560,6 +803,43 @@ msgstr ""
 msgid "Koors 40 Brushed DC Motor Controller"
 msgstr "Koors 40 Fırçalı DC Motor Sürücüsü"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:294
+msgid ""
+"The `Koors 40 Brushed DC Motor Controller "
+"<https://www.andymark.com/products/koors-40-brushed-dc-motor-controller>`__ "
+"is an inexpensive PWM brushed DC motor controller from AndyMark with "
+"features such as Ground Loss Protection for PWM, Thermal, and Overcurrent "
+"Protection, and Reverse Polarity Protection. The Koors40 CAN version adds "
+"CAN control while keeping standard and extended-range PWM input."
+msgstr ""
+"`Koors 40 Brushed DC Motor Controller "
+"<https://www.andymark.com/products/koors-40-brushed-dc-motor-controller>`__,"
+" AndyMark'ın uygun fiyatlı bir PWM fırçalı DC motor sürücüsüdür; PWM için "
+"Toprak Kaybı Koruması, Termal ve Aşırı Akım Koruması ile Ters Polarite "
+"Koruması gibi özelliklere sahiptir. Koors40 CAN sürümü, standart ve "
+"genişletilmiş aralıklı PWM girişini korurken CAN kontrolü ekler."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:297
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:299
+msgid "SPARK Lite Motor Controller"
+msgstr "SPARK Lite Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:303
+msgid ""
+"The `SPARK Lite Motor Controller "
+"<https://www.revrobotics.com/rev-11-3350/>`__ from REV Robotics is a low-"
+"cost motor controller designed to provide the essential features needed to "
+"drive high-powered motors. It can drive any standalone FRC brushless or "
+"brushed motor. Its 1/2in grid mounting holes make the compact controller "
+"compatible with many standard FRC building systems."
+msgstr ""
+"REV Robotics'in `SPARK Lite Motor Controller "
+"<https://www.revrobotics.com/rev-11-3350/>`__ ürünü, yüksek güçlü motorları "
+"sürmek için gereken temel özellikleri sunmak üzere tasarlanmış düşük "
+"maliyetli bir motor sürücüsüdür. FRC'deki herhangi bir bağımsız fırçasız "
+"veya fırçalı motoru sürebilir. 1/2in ızgara aralıklı montaj delikleri, bu "
+"kompakt kontrolcüyü birçok standart FRC yapı sistemiyle uyumlu kılar."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:306
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:308
 msgid "Servo Hub"
@@ -593,11 +873,83 @@ msgstr ""
 "sinyalleri doğrudan Systemcore'dan geçirilir. Daha fazla bilgi için `Servo "
 "Power Module webpage <https://www.revrobotics.com/rev-11-1144/>`__'na bakın."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:324
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:326
+msgid "goBILDA 6V Servo Power Injector"
+msgstr "goBILDA 6V Servo Güç Enjektörü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:330
+msgid ""
+"The `goBILDA 6V Servo Power Injector <https://www.gobilda.com/6v-servo-"
+"power-injector-6-channel-8-15v-input/>`__ (PN: 3125-0001-0001) is capable of"
+" powering servos. It provides 6V power to 6 channels from an 8-15V input."
+msgstr ""
+"`goBILDA 6V Servo Power Injector <https://www.gobilda.com/6v-servo-power-"
+"injector-6-channel-8-15v-input/>`__ (PN: 3125-0001-0001) servolara güç "
+"verebilir. 8-15V girişten 6 kanala 6V güç sağlar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:333
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:335
+msgid "Studica Servo Power Block"
+msgstr "Studica Servo Güç Bloğu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:339
+msgid ""
+"The `Studica Servo Power Block <https://www.studica.com/servo-power-"
+"block>`__ (PN: 75006) is capable of powering servos."
+msgstr ""
+"`Studica Servo Power Block <https://www.studica.com/servo-power-block>`__ "
+"(PN: 75006) servolara güç verebilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:342
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:344
 msgid "Microsoft Lifecam HD3000"
 msgstr "Microsoft Lifecam HD3000"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:348
+msgid ""
+"The Microsoft Lifecam HD3000 is a USB webcam that can be plugged directly "
+"into the Systemcore. The camera is capable of capturing up to 1280x720 video"
+" at 30 FPS. For more information about the camera, see the `Microsoft "
+"product page <https://www.microsoft.com/en/accessories/business/lifecam-"
+"hd-3000-for-business>`__. For more information about using the camera with "
+"the Systemcore, see the :external+wpilib:doc:`Vision Processing "
+"<docs/software/vision-processing/index>` section of this documentation."
+msgstr ""
+"Microsoft Lifecam HD3000, doğrudan Systemcore'a takılabilen bir USB web "
+"kamerasıdır. Kamera, 30 FPS'de 1280x720'ye kadar video yakalayabilir. Kamera"
+" hakkında daha fazla bilgi için `Microsoft ürün sayfasına "
+"<https://www.microsoft.com/en/accessories/business/lifecam-hd-3000-for-"
+"business>`__ bakın. Kameranın Systemcore ile kullanımı hakkında daha fazla "
+"bilgi için bu belgelerin :external+wpilib:doc:`Görüntü İşleme "
+"<docs/software/vision-processing/index>` bölümüne bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:351
 msgid "Image Credits"
 msgstr "Görsel Alıntılar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:353
+msgid ""
+"Images of Talon SRX and Victor SPX courtesy of VEX Robotics, Inc. Image of "
+"SPARK MAX, SPARK Flex, SPARK Lite, Servo Hub, ATO Breakers, Power "
+"Distribution Hub, and Pneumatic Hub courtesy of REV Robotics. Images of "
+"TalonFX, TalonFXS, Power Distribution Panel 2.0, and Power Distribution "
+"Panel Breakers courtesy of Cross The Road Electronics, LLC. Images of "
+"Thrifty Nova and Thrifty Breakers courtesy of The Thrifty Bot. Image of the "
+"6V Servo Power Injector courtesy of goBILDA. Image of the Servo Power Block "
+"courtesy of Studica. Lifecam, PDP, PCM, SPARK, and VRM photos courtesy of "
+"*FIRST*\\ |reg|. Image of the VH-109 radio courtesy of Vivid-Hosting. Image "
+"of Systemcore courtesy of Limelight. All other photos courtesy of AndyMark "
+"Inc."
+msgstr ""
+"Talon SRX ve Victor SPX görselleri VEX Robotics, Inc. izniyle "
+"kullanılmıştır. SPARK MAX, SPARK Flex, SPARK Lite, Servo Hub, ATO Breakers, "
+"Power Distribution Hub ve Pneumatic Hub görselleri REV Robotics izniyle; "
+"TalonFX, TalonFXS, Power Distribution Panel 2.0 ve Power Distribution Panel "
+"Breakers görselleri Cross The Road Electronics, LLC izniyle kullanılmıştır. "
+"Thrifty Nova ve Thrifty Breakers görselleri The Thrifty Bot izniyle; 6V "
+"Servo Power Injector görseli goBILDA izniyle; Servo Power Block görseli "
+"Studica izniyle kullanılmıştır. Lifecam, PDP, PCM, SPARK ve VRM fotoğrafları"
+" *FIRST*\\ |reg| izniyle; VH-109 radyo görseli Vivid-Hosting izniyle; "
+"Systemcore görseli Limelight izniyle kullanılmıştır. Diğer tüm fotoğraflar "
+"AndyMark Inc. izniyle kullanılmıştır."

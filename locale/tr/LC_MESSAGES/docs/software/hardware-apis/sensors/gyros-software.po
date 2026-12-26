@@ -5,17 +5,17 @@
 # 
 # Translators:
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -154,9 +154,38 @@ msgstr "Systemcore, analog jiroskopları desteklemez."
 msgid "navX"
 msgstr "navX"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:69
+msgid ""
+"See the `Studica documentation <https://learn.studica.com/docs/frc/intro>`__"
+" for using the navX."
+msgstr ""
+"navX'i kullanmak için `Studica documentation "
+"<https://learn.studica.com/docs/frc/intro>`__ belgelerine bakın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:72
 msgid "Pigeon 2"
 msgstr "Pigeon 2"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:74
+msgid ""
+"See the `CTR Electronics Phoenix 6 documentation <https://v6.docs.ctr-"
+"electronics.com/en/stable/index.html>`__ for using the Pigeon 2."
+msgstr ""
+"Pigeon 2'yi kullanmak için `CTR Electronics Phoenix 6 documentation "
+"<https://v6.docs.ctr-electronics.com/en/stable/index.html>`__ belgelerine "
+"bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:77
+msgid "Boron Canandgyro"
+msgstr "Boron Canandgyro"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:79
+msgid ""
+"See the `Redux Robotics documentation "
+"<https://docs.reduxrobotics.com/canandgyro/>`__ for using the Canandgyro."
+msgstr ""
+"Canandgyro'yu kullanmak için `Redux Robotics documentation "
+"<https://docs.reduxrobotics.com/canandgyro/>`__ belgelerine bakın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:82
 msgid "Using gyros in code"
@@ -181,6 +210,19 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:87
 msgid "Displaying the robot heading on the dashboard"
 msgstr "Robot yöneliminin dashboard'da görüntülenmesi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:89
+msgid ""
+"To view the robot heading on a dashboard, record the heading value with a "
+"Telemetry call and add a widget for that value to your :doc:`dashboard "
+"</docs/software/dashboards/dashboard-intro>`.  This can be helpful for "
+"viewing the robot heading when sight lines to the robot are obscured."
+msgstr ""
+"Robotun yönelimini bir dashboard'da görüntülemek için yönelim değerini bir "
+"Telemetry çağrısıyla kaydedin ve :doc:`dashboard'unuza "
+"</docs/software/dashboards/dashboard-intro>` bu değer için bir widget "
+"ekleyin.  Bu, robota olan görüş hatları engellendiğinde robotun yönelimini "
+"görmek için faydalı olabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:92
 msgid "Stabilizing heading while driving"
@@ -240,6 +282,18 @@ msgstr ""
 "değeri kullanır; robot bu yönelimde başlamıyorsa, sürmeden önce hedef değeri"
 " başlangıç yönelimine ayarlayın veya IMU yaw değerini sıfırlayın."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:119
+msgid ""
+"More-advanced implementations can use a more-complicated control loop.  When"
+" closing the loop on the heading for heading stabilization, PD loops are "
+"particularly effective.  When closing the loop on the turn rate instead, PI "
+"loops are particularly effective."
+msgstr ""
+"Daha ileri uygulamalar daha karmaşık bir kontrol döngüsü kullanabilir.  "
+"Yönelim sabitleme için döngü yönelim üzerinde kapatılırken PD döngüleri "
+"özellikle etkilidir.  Bunun yerine döngü dönüş hızı üzerinde kapatılırken PI"
+" döngüleri özellikle etkilidir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:122
 msgid "Turning to a set heading"
 msgstr "Belirli bir yönelime dönme"
@@ -256,6 +310,16 @@ msgstr ""
 "rutininin bir bileşeni olabilir veya bir robotu saha öğeleriyle hizalamaya "
 "yardımcı olmak için teleoperasyon (sürücü kontrolü) sırasında "
 "kullanılabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:126
+msgid ""
+"Much like with heading stabilization, this is often accomplished with a PID "
+"loop - unlike with stabilization, however, the loop can only be closed on "
+"the heading."
+msgstr ""
+"Yönelim sabitlemede olduğu gibi bu da çoğunlukla bir PID döngüsüyle yapılır;"
+" ancak sabitlemeden farklı olarak döngü yalnızca yönelim üzerinde "
+"kapatılabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:128
 msgid ""

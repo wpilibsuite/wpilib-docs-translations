@@ -7,17 +7,17 @@
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2026
 # Lal Serdaroğlu, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:05+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -44,6 +44,32 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:7
 msgid "Sending Robot Pose from User Code"
 msgstr "Kullanıcı Kodundan Robot Pozunu Gönderme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:9
+msgid ""
+"To send your robot's position (usually obtained by :ref:`odometry "
+"<docs/software/kinematics-and-odometry/intro-and-chassis-velocities:What is "
+"odometry?>` or a pose estimator), a ``Field2d`` instance must be created in "
+"robot code. Then, every loop, update it with the latest robot pose and "
+"publish it to NetworkTables using the Telemetry API."
+msgstr ""
+"Robotunuzun konumunu (genellikle :ref:`odometri <docs/software/kinematics-"
+"and-odometry/intro-and-chassis-velocities:What is odometry?>` veya bir pose "
+"kestiricisiyle elde edilir) göndermek için robot kodunda bir ``Field2d`` "
+"örneği oluşturulmalıdır. Ardından her döngüde onu en güncel robot pose'uyla "
+"güncelleyip Telemetry API kullanarak NetworkTables'a yayımlayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:0
+msgid "Python"
+msgstr "Python"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:39
 msgid "Sending Trajectories to Field2d"
@@ -149,6 +175,24 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:81
 msgid "Selecting Field Image"
 msgstr "Saha Görüntüsünün Seçilmesi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:83
+msgid ""
+"You can choose from an existing field layout using the :guilabel:`Image` "
+"drop-down. Or you can select a custom file by setting the :guilabel:`Image` "
+"to ``Custom`` and selecting :guilabel:`Load JSON/image...`. You can choose "
+"to either select an image file or a field image JSON file as long as the "
+"image file is in the same directory.  Choosing the JSON file will "
+"automatically import the correct location of the field in the image and the "
+"correct size of the field."
+msgstr ""
+":guilabel:`Image` açılır menüsünü kullanarak mevcut bir saha düzeninden "
+"seçim yapabilirsiniz. Ya da :guilabel:`Image` değerini ``Custom`` yapıp "
+":guilabel:`Load JSON/image...` seçeneğini seçerek özel bir dosya "
+"seçebilirsiniz. Görsel dosyası aynı dizinde olduğu sürece bir görsel dosyası"
+" veya saha görseli JSON dosyası seçebilirsiniz.  JSON dosyasını seçmek, "
+"sahanın görseldeki doğru konumunu ve sahanın doğru boyutunu otomatik olarak "
+"içe aktarır."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:85
 msgid ""

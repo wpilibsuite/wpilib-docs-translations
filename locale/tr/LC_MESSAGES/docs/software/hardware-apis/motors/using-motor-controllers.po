@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,9 +26,57 @@ msgstr ""
 msgid "Using Motor Controllers in Code"
 msgstr "Kodda Motor Sürücüleri Kullanmak"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:4
+msgid ""
+"Motor controllers come in two main flavors: :term:`CAN` and :term:`PWM`. A "
+"CAN controller can send more detailed status information back to Systemcore,"
+" whereas a PWM controller can only be set to a value. For information on "
+"using these motors with the WPILib drivetrain classes, see :doc:`wpi-drive-"
+"classes`."
+msgstr ""
+"Motor sürücüleri iki ana türdedir: :term:`CAN` ve :term:`PWM`. CAN "
+"kontrolcüsü Systemcore'a daha ayrıntılı durum bilgisi geri gönderebilirken "
+"PWM kontrolcüsü yalnızca bir değere ayarlanabilir. Bu motorların WPILib "
+"drivetrain sınıflarıyla kullanımı hakkında bilgi için :doc:`wpi-drive-"
+"classes` sayfasına bakın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:7
 msgid "Using PWM Motor Controllers"
 msgstr "PWM Motor Sürücülerinin Kullanımı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:9
+msgid ""
+"For a more detailed background on *how* PWM motor controllers work, see "
+":doc:`pwm-controllers`. To use a PWM motor controller, simply use the "
+"appropriate motor controller class provided by WPILib and supply it the port"
+" the motor controller(s) are plugged into on Systemcore.  All approved motor"
+" controllers have WPILib classes provided for them."
+msgstr ""
+"PWM motor sürücülerinin *nasıl* çalıştığına dair daha ayrıntılı bilgi için "
+":doc:`pwm-controllers` sayfasına bakın. Bir PWM motor sürücüsü kullanmak "
+"için WPILib'in sağladığı uygun motor sürücüsü sınıfını kullanın ve ona motor"
+" sürücüsünün (kontrolcülerinin) Systemcore'da takılı olduğu portu verin.  "
+"Onaylı tüm motor sürücüleri için WPILib sınıfları sağlanmıştır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:11
+msgid ""
+"The ``Spark`` class is used here as an example; other PWM motor controller "
+"classes have exactly the same API. PWM motor controller classes are in the "
+"WPILib drivers library (``org.wpilib.drivers.motor`` in Java, "
+"``wpi/drivers/motor`` in C++, and ``wpilib_drivers`` in Python)."
+msgstr ""
+"Burada örnek olarak ``Spark`` sınıfı kullanılmıştır; diğer PWM motor "
+"sürücüsü sınıfları tamamen aynı API'ye sahiptir. PWM motor sürücüsü "
+"sınıfları WPILib sürücü kütüphanesindedir (Java'da "
+"``org.wpilib.drivers.motor``, C++'ta ``wpi/drivers/motor`` ve Python'da "
+"``wpilib_drivers``)."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:13
+msgid ""
+"The ``setThrottle()`` method accepts values from **-1.0 to 1.0**, where:"
+msgstr ""
+"``setThrottle()`` yöntemi **-1.0 ile 1.0** arasındaki değerleri kabul eder; "
+"burada:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/using-motor-controllers.rst:15
 msgid "**-1.0** = full speed reverse"

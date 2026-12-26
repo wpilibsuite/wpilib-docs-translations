@@ -5,17 +5,17 @@
 # 
 # Translators:
 # ceren oktemer <ceren.oktemer@gmail.com>, 2021
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,6 +27,18 @@ msgstr ""
 msgid "Swerve Drive Kinematics"
 msgstr "Swerve Drive Kinematiği"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:3
+msgid ""
+"The ``SwerveDriveKinematics`` class is a useful tool that converts between a"
+" ``ChassisVelocities`` object and several ``SwerveModuleVelocity`` objects, "
+"which contain velocities and angles for each swerve module of a swerve drive"
+" robot."
+msgstr ""
+"``SwerveDriveKinematics`` sınıfı, bir ``ChassisVelocities`` nesnesi ile "
+"swerve sürüşlü bir robotun her swerve modülünün hızını ve açısını içeren "
+"birkaç ``SwerveModuleVelocity`` nesnesi arasında dönüşüm yapan kullanışlı "
+"bir araçtır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:5
 msgid ""
 "Swerve drive kinematics uses a common coordinate system. You may wish to "
@@ -36,6 +48,21 @@ msgstr ""
 "Swerve sürüş kinematiği ortak bir koordinat sistemi kullanır. Ayrıntılar "
 "için :doc:`/docs/software/basic-programming/coordinate-system` bölümüne "
 "başvurmak isteyebilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:8
+msgid "The swerve module velocity class"
+msgstr "Swerve modül hızı sınıfı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:9
+msgid ""
+"The ``SwerveModuleVelocity`` class contains information about the velocity "
+"and angle of a singular module of a swerve drive. The constructor for a "
+"``SwerveModuleVelocity`` takes in two arguments, the velocity of the wheel "
+"on the module, and the angle of the module."
+msgstr ""
+"``SwerveModuleVelocity`` sınıfı, bir swerve sürüşün tek bir modülünün hızı "
+"ve açısı hakkında bilgi içerir. ``SwerveModuleVelocity`` yapıcısı iki "
+"argüman alır: modüldeki tekerleğin hızı ve modülün açısı."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:11
 msgid ""
@@ -71,6 +98,21 @@ msgstr ""
 msgid "A swerve drive must have 2 or more modules."
 msgstr "Swerve sürücüsünün 2 veya daha fazla modülü olmalıdır."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:20
+msgid ""
+"In C++, the class is templated on the number of modules. Therefore, when "
+"constructing a ``SwerveDriveKinematics`` object as a member variable of a "
+"class, the number of modules must be passed in as a template argument. For "
+"example, for a typical swerve drive with four modules, the kinematics object"
+" must be constructed as follows: ``wpi::math::SwerveDriveKinematics<4> "
+"m_kinematics{...}``."
+msgstr ""
+"C++'ta sınıf, modül sayısı üzerinden şablonlanmıştır. Bu nedenle bir "
+"``SwerveDriveKinematics`` nesnesini bir sınıfın üye değişkeni olarak "
+"oluştururken modül sayısı şablon argümanı olarak verilmelidir. Örneğin dört "
+"modüllü tipik bir swerve sürüş için kinematik nesnesi şu şekilde "
+"oluşturulmalıdır: ``wpi::math::SwerveDriveKinematics<4> m_kinematics{...}``."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:22
 msgid ""
 "The locations for the modules must be relative to the center of the robot. "
@@ -81,25 +123,240 @@ msgstr ""
 "robotun önüne doğru hareket etmeyi temsil ederken, pozitif y değerleri "
 "robotun soluna doğru hareket etmeyi temsil eder."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:68
+msgid "Converting chassis velocities to module velocities"
+msgstr "Şasi hızlarını modül hızlarına dönüştürme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:69
+msgid ""
+"The ``toSwerveModuleVelocities(ChassisVelocities chassisVelocities)`` (Java)"
+" / ``to_swerve_module_velocities(chassis_velocities)`` (Python) / "
+"``ToSwerveModuleVelocities(ChassisVelocities chassisVelocities)`` (C++) "
+"method should be used to convert a ``ChassisVelocities`` object to an array "
+"of ``SwerveModuleVelocity`` objects. This is useful in situations where you "
+"have to convert a forward velocity, sideways velocity, and an angular "
+"velocity into individual module velocities."
+msgstr ""
+"Bir ``ChassisVelocities`` nesnesini bir ``SwerveModuleVelocity`` nesneleri "
+"dizisine dönüştürmek için ``toSwerveModuleVelocities(ChassisVelocities "
+"chassisVelocities)`` (Java) / "
+"``to_swerve_module_velocities(chassis_velocities)`` (Python) / "
+"``ToSwerveModuleVelocities(ChassisVelocities chassisVelocities)`` (C++) "
+"yöntemi kullanılmalıdır. Bu, ileri hız, yana doğru hız ve açısal hızı ayrı "
+"modül hızlarına dönüştürmeniz gereken durumlarda kullanışlıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:71
+msgid ""
+"The elements in the array that is returned by this method are the same order"
+" in which the kinematics object was constructed. For example, if the "
+"kinematics object was constructed with the front left module location, front"
+" right module location, back left module location, and the back right module"
+" location in that order, the elements in the array would be the front left "
+"module velocity, front right module velocity, back left module velocity, and"
+" back right module velocity in that order."
+msgstr ""
+"Bu yöntemin döndürdüğü dizideki elemanlar, kinematik nesnesinin "
+"oluşturulduğu sırayla aynı sıradadır. Örneğin kinematik nesnesi sırasıyla ön"
+" sol modül konumu, ön sağ modül konumu, arka sol modül konumu ve arka sağ "
+"modül konumuyla oluşturulduysa dizideki elemanlar aynı sırayla ön sol, ön "
+"sağ, arka sol ve arka sağ modül hızları olur."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:117
 msgid "Module angle optimization"
 msgstr "Modül açısı optimizasyonu"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:118
+msgid ""
+"The ``SwerveModuleVelocity`` class contains an ``optimize()`` (Java / "
+"Python) / ``Optimize()`` (C++) method that is used to \"optimize\" the "
+"velocity and angle setpoint of a given ``SwerveModuleVelocity`` to minimize "
+"the change in heading. For example, if the angular setpoint of a certain "
+"module from inverse kinematics is 90 degrees, but your current angle is -89 "
+"degrees, this method will automatically negate the velocity of the module "
+"setpoint and make the angular setpoint -90 degrees to reduce the distance "
+"the module has to travel."
+msgstr ""
+"``SwerveModuleVelocity`` sınıfı, yönelim değişimini en aza indirmek için "
+"belirli bir ``SwerveModuleVelocity`` nesnesinin hız ve açı setpoint'ini "
+"\"optimize etmekte\" kullanılan bir ``optimize()`` (Java / Python) / "
+"``Optimize()`` (C++) yöntemi içerir. Örneğin ters kinematikten gelen bir "
+"modülün açısal setpoint'i 90 derece, mevcut açınız ise -89 dereceyse bu "
+"yöntem, modülün katetmesi gereken mesafeyi azaltmak için modül setpoint'inin"
+" hızını otomatik olarak negatife çevirir ve açısal setpoint'i -90 derece "
+"yapar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:120
+msgid ""
+"Call this method on the desired module velocity (usually from the "
+"``toSwerveModuleVelocities`` method) and pass in the current angle. It "
+"returns a new, optimized ``SwerveModuleVelocity`` which you can use as the "
+"setpoint in your feedback control loop. The original object is not changed, "
+"so be sure to use the returned value."
+msgstr ""
+"Bu yöntemi istenen modül hızı üzerinde (genellikle "
+"``toSwerveModuleVelocities`` yönteminden gelen) çağırın ve mevcut açıyı "
+"verin. Geri besleme kontrol döngünüzde setpoint olarak kullanabileceğiniz "
+"yeni, optimize edilmiş bir ``SwerveModuleVelocity`` döndürür. Orijinal nesne"
+" değişmez; bu yüzden dönen değeri kullandığınızdan emin olun."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:143
 msgid "Cosine compensation"
 msgstr "Kosinüs telafisi"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:144
+msgid ""
+"Cosine compensation is a technique that reduces the velocity of a module "
+"when it is not pointing in the desired direction. This is done by "
+"multiplying the desired velocity of the module by the cosine of the angle "
+"error."
+msgstr ""
+"Kosinüs telafisi, istenen yönü göstermeyen bir modülün hızını azaltan bir "
+"tekniktir. Bu, modülün istenen hızı açı hatasının kosinüsüyle çarpılarak "
+"yapılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:146
+msgid ""
+"If the wheel is pointing straight in the desired direction, then the "
+"velocity remains unchanged as :math:`\\cos(0^\\circ) = 1`."
+msgstr ""
+"Tekerlek doğrudan istenen yönü gösteriyorsa :math:`\\cos(0^\\circ) = 1` "
+"olduğundan hız değişmez."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:147
+msgid ""
+"If the wheel is perpendicular to the desired direction of motion, then the "
+"velocity is reduced to 0 as :math:`\\cos(90^\\circ) = 0`."
+msgstr ""
+"Tekerlek istenen hareket yönüne dikse :math:`\\cos(90^\\circ) = 0` "
+"olduğundan hız 0'a düşer."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:148
 msgid "Everything in between follows the cosine curve."
 msgstr "Aradaki her şey kosinüs eğrisini izler."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:150
+msgid ""
+"Cosine compensation has been shown to reduce the amount of \"skew\" a swerve"
+" drive experiences when changing direction. The ``cosineScale()`` (Java) / "
+"``cosine_scale()`` (Python) / ``CosineScale()`` (C++) method applies it. "
+"Like ``optimize()``, it returns a new ``SwerveModuleVelocity``, so the two "
+"calls can be chained."
+msgstr ""
+"Kosinüs telafisinin, bir swerve sürüşün yön değiştirirken yaşadığı \"skew\" "
+"(çarpılma) miktarını azalttığı gösterilmiştir. Bunu ``cosineScale()`` (Java)"
+" / ``cosine_scale()`` (Python) / ``CosineScale()`` (C++) yöntemi uygular. "
+"``optimize()`` gibi yeni bir ``SwerveModuleVelocity`` döndürür, bu yüzden "
+"iki çağrı zincirlenebilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:173
 msgid "Field-oriented drive"
 msgstr "Field-oriented / Saha-odaklı sürüş"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:174
+msgid ""
+":ref:`Recall <docs/software/kinematics-and-odometry/intro-and-chassis-"
+"velocities:Creating a Robot-Relative ChassisVelocities Object from Field-"
+"Relative Velocities>` that a robot-relative ``ChassisVelocities`` object can"
+" be created from a set of desired field-oriented velocities. This feature "
+"can be used to get module velocities from a set of desired field-oriented "
+"velocities."
+msgstr ""
+":ref:`Hatırlayın <docs/software/kinematics-and-odometry/intro-and-chassis-"
+"velocities:Creating a Robot-Relative ChassisVelocities Object from Field-"
+"Relative Velocities>`; robota göre bir ``ChassisVelocities`` nesnesi, "
+"istenen sahaya göre hızlardan oluşturulabilir. Bu özellik, istenen sahaya "
+"göre hızlardan modül hızlarını elde etmek için kullanılabilir."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:222
 msgid "Using custom centers of rotation"
 msgstr "Özel döndürme merkezlerini kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:223
+msgid ""
+"Sometimes, rotating around one specific corner might be desirable for "
+"certain evasive maneuvers. This type of behavior is also supported by the "
+"WPILib classes. The same ``toSwerveModuleVelocities()`` (Java) / "
+"``to_swerve_module_velocities()`` (Python) / ``ToSwerveModuleVelocities()`` "
+"(C++) method accepts a second parameter for the center of rotation (as a "
+"``Translation2d``). Just like the wheel locations, the ``Translation2d`` "
+"representing the center of rotation should be relative to the robot center."
+msgstr ""
+"Bazı kaçınma manevraları için belirli bir köşe etrafında dönmek istenebilir."
+" Bu tür bir davranış WPILib sınıfları tarafından da desteklenir. Aynı "
+"``toSwerveModuleVelocities()`` (Java) / ``to_swerve_module_velocities()`` "
+"(Python) / ``ToSwerveModuleVelocities()`` (C++) yöntemi, dönme merkezi için "
+"ikinci bir parametre (``Translation2d`` olarak) kabul eder. Tekerlek "
+"konumlarında olduğu gibi, dönme merkezini temsil eden ``Translation2d`` "
+"robot merkezine göre olmalıdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:225
+msgid ""
+"Because all robots are a rigid frame, the provided ``vx`` and ``vy`` "
+"velocities from the ``ChassisVelocities`` object will still apply for the "
+"entirety of the robot. However, the ``omega`` from the ``ChassisVelocities``"
+" object will be measured from the center of rotation."
+msgstr ""
+"Tüm robotlar rijit bir gövde olduğundan, ``ChassisVelocities`` nesnesinden "
+"verilen ``vx`` ve ``vy`` hızları yine robotun tamamı için geçerli olur. "
+"Ancak ``ChassisVelocities`` nesnesindeki ``omega`` dönme merkezinden "
+"ölçülür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:227
+msgid ""
+"For example, one can set the center of rotation on a certain module and if "
+"the provided ``ChassisVelocities`` object has a ``vx`` and ``vy`` of zero "
+"and a non-zero ``omega``, the robot will appear to rotate around that "
+"particular swerve module."
+msgstr ""
+"Örneğin dönme merkezi belirli bir modüle ayarlanabilir; verilen "
+"``ChassisVelocities`` nesnesinin ``vx`` ve ``vy`` değerleri sıfır, ``omega``"
+" değeri sıfırdan farklıysa robot o swerve modülünün etrafında dönüyor gibi "
+"görünür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:230
+msgid "Converting module velocities to chassis velocities"
+msgstr "Modül hızlarını şasi hızlarına dönüştürme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:231
+msgid ""
+"One can also use the kinematics object to convert an array of "
+"``SwerveModuleVelocity`` objects to a singular ``ChassisVelocities`` object."
+" The ``toChassisVelocities(SwerveModuleVelocity... moduleVelocities)`` "
+"(Java) / ``to_chassis_velocities(module_velocities)`` (Python) / "
+"``ToChassisVelocities(SwerveModuleVelocity... moduleVelocities)`` (C++) "
+"method can be used to achieve this."
+msgstr ""
+"Kinematik nesnesi bir ``SwerveModuleVelocity`` nesneleri dizisini tek bir "
+"``ChassisVelocities`` nesnesine dönüştürmek için de kullanılabilir. Bunun "
+"için ``toChassisVelocities(SwerveModuleVelocity... moduleVelocities)`` "
+"(Java) / ``to_chassis_velocities(module_velocities)`` (Python) / "
+"``ToChassisVelocities(SwerveModuleVelocity... moduleVelocities)`` (C++) "
+"yöntemi kullanılabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:283
+msgid "Module velocity visualization with AdvantageScope"
+msgstr "AdvantageScope ile modül hızı görselleştirmesi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:284
+msgid ""
+"By recording a set of swerve module velocities using :ref:`NetworkTables "
+"<docs/software/networktables/networktables-intro:What is NetworkTables>` or "
+":ref:`WPILib data logs <docs/software/telemetry/datalog:On-Robot Telemetry "
+"Recording Into Data Logs>`, :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` can be used to "
+"visualize the state of a swerve drive. The code below shows how a set of "
+"``SwerveModuleVelocity`` objects can be logged with the telemetry API, which"
+" publishes them to NetworkTables as ``/Telemetry/SwerveStates``."
+msgstr ""
+"Bir swerve modül hızları kümesi :ref:`NetworkTables "
+"<docs/software/networktables/networktables-intro:What is NetworkTables>` "
+"veya :ref:`WPILib data logs <docs/software/telemetry/datalog:On-Robot "
+"Telemetry Recording Into Data Logs>` kullanılarak kaydedildiğinde, swerve "
+"sürüşün durumunu görselleştirmek için :ref:`AdvantageScope "
+"<docs/software/dashboards/advantagescope:AdvantageScope>` kullanılabilir. "
+"Aşağıdaki kod, bir ``SwerveModuleVelocity`` nesneleri kümesinin telemetry "
+"API ile nasıl loglanabileceğini gösterir; API bunları NetworkTables'a "
+"``/Telemetry/SwerveStates`` olarak yayımlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/swerve-drive-kinematics.rst:329
 msgid ""

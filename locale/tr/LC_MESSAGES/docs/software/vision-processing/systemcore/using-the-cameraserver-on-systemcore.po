@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-12-23 04:03+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,3 +23,228 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:2
+msgid "Using the CameraServer on Systemcore"
+msgstr "CameraServer'ı Systemcore Üzerinde Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:4
+msgid ""
+"CameraServer is provided as a WPILib vendordep. In Java and C++, install the"
+" ``CameraServer`` vendordep with the :doc:`Dependency Manager "
+"</docs/software/vscode-overview/3rd-party-libraries>`, then call "
+"``CameraServer.initialize()`` (Java) / ``wpi::CameraServer::Initialize()`` "
+"(C++) once in the ``Robot`` constructor before using CameraServer. In "
+"Python, add ``cscore`` to the ``components`` list in ``pyproject.toml``."
+msgstr ""
+"CameraServer bir WPILib vendordep olarak sunulur. Java ve C++'ta "
+"``CameraServer`` vendordep'ini :doc:`Dependency Manager "
+"</docs/software/vscode-overview/3rd-party-libraries>` ile yükleyin, ardından"
+" CameraServer'ı kullanmadan önce ``Robot`` yapıcısında bir kez "
+"``CameraServer.initialize()`` (Java) / ``wpi::CameraServer::Initialize()`` "
+"(C++) çağırın. Python'da ``pyproject.toml`` içindeki ``components`` "
+"listesine ``cscore`` ekleyin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:7
+msgid "Simple CameraServer Program"
+msgstr "Basit CameraServer Programı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:9
+msgid ""
+"The following program starts automatic capture of a USB camera like the "
+"Microsoft LifeCam that is connected to Systemcore. In this mode, the camera "
+"will capture frames and send them to the dashboard. To view the images in "
+":doc:`Elastic </docs/software/dashboards/elastic>`, click :guilabel:`Add "
+"Widget`, open the :guilabel:`Cameras` tab, and drag the camera onto the "
+"dashboard. The images are unprocessed and just forwarded from the camera to "
+"the dashboard."
+msgstr ""
+"Aşağıdaki program, Systemcore'a bağlı Microsoft LifeCam gibi bir USB "
+"kameradan otomatik görüntü yakalamayı başlatır. Bu modda kamera kareleri "
+"yakalar ve dashboard'a gönderir. Görüntüleri :doc:`Elastic "
+"</docs/software/dashboards/elastic>` içinde görmek için :guilabel:`Add "
+"Widget` düğmesine tıklayın, :guilabel:`Cameras` sekmesini açın ve kamerayı "
+"dashboard üzerine sürükleyin. Görüntüler işlenmez, yalnızca kameradan "
+"dashboard'a iletilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:33
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:33
+msgid "update RLIs"
+msgstr "RLI'leri güncelleyin"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:36
+msgid "Advanced Camera Server Program"
+msgstr "Gelişmiş Camera Server Programı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:38
+msgid ""
+"In the following example a thread created in ``Robot`` constructor gets the "
+"Camera Server instance. Each frame of the video is individually processed, "
+"in this case drawing a rectangle on the image using the OpenCV "
+"``rectangle()`` method. The resultant images are then passed to the output "
+"stream and sent to the dashboard. You can replace the ``rectangle`` "
+"operation with any image processing code that is necessary for your "
+"application. You can even annotate the image using OpenCV methods to write "
+"targeting information onto the image being sent to the dashboard."
+msgstr ""
+"Aşağıdaki örnekte ``Robot`` yapıcısında oluşturulan bir iş parçacığı Camera "
+"Server örneğini alır. Videonun her karesi ayrı ayrı işlenir; bu durumda "
+"OpenCV ``rectangle()`` yöntemi kullanılarak görüntüye bir dikdörtgen "
+"çizilir. Ortaya çıkan görüntüler daha sonra çıkış akışına aktarılır ve "
+"dashboard'a gönderilir. ``rectangle`` işlemini uygulamanız için gereken "
+"herhangi bir görüntü işleme koduyla değiştirebilirsiniz. Hatta dashboard'a "
+"gönderilen görüntüye hedefleme bilgisi yazmak için OpenCV yöntemlerini "
+"kullanarak görüntüye açıklama da ekleyebilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:0
+msgid "c++"
+msgstr "c++"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:0
+msgid "PYTHON"
+msgstr "PYTHON"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:60
+msgid ""
+"Image processing on Systemcore when using Python is slightly different from "
+"C++/Java. Instead of using a separate thread, we need to launch the image "
+"processing code in a completely separate process."
+msgstr ""
+"Python kullanırken Systemcore üzerinde görüntü işleme C++/Java'dan biraz "
+"farklıdır. Ayrı bir iş parçacığı kullanmak yerine görüntü işleme kodunu "
+"tamamen ayrı bir süreçte başlatmamız gerekir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:62
+msgid ""
+"Image processing is a CPU intensive task, and because of the Python Global "
+"Interpreter Lock (GIL) **we do NOT recommend using cscore directly in your "
+"robot process**. Don't do it. Really."
+msgstr ""
+"Görüntü işleme CPU yoğun bir görevdir ve Python Global Interpreter Lock "
+"(GIL) nedeniyle **cscore'u doğrudan robot sürecinizde kullanmanızı "
+"ÖNERMİYORUZ**. Yapmayın. Gerçekten."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:64
+msgid ""
+"For more information on the GIL and its effects, you may wish to read the "
+"following resources:"
+msgstr ""
+"GIL ve etkileri hakkında daha fazla bilgi için aşağıdaki kaynakları okumak "
+"isteyebilirsiniz:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:66
+msgid ""
+"`Python Wiki: Global Interpreter Lock "
+"<https://wiki.python.org/moin/GlobalInterpreterLock>`__"
+msgstr ""
+"`Python Wiki: Global Interpreter Lock "
+"<https://wiki.python.org/moin/GlobalInterpreterLock>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:67
+msgid ""
+"`Efficiently Exploiting Multiple Cores with Python <http://python-"
+"notes.curiousefficiency.org/en/latest/python3/multicore_python.html>`__"
+msgstr ""
+"`Efficiently Exploiting Multiple Cores with Python <http://python-"
+"notes.curiousefficiency.org/en/latest/python3/multicore_python.html>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:69
+msgid ""
+"This introduces a number of rules that your image processing code must "
+"follow to efficiently and safely run on Systemcore:"
+msgstr ""
+"Bu da görüntü işleme kodunuzun Systemcore üzerinde verimli ve güvenli "
+"çalışması için uyması gereken birtakım kurallar getirir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:71
+msgid ""
+"Your image processing code must be in its own file. It's easiest to just "
+"place it next to your ``robot.py``"
+msgstr ""
+"Görüntü işleme kodunuz kendi dosyasında olmalıdır. En kolayı onu "
+"``robot.py`` dosyanızın yanına koymaktır"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:72
+msgid ""
+"Never import the ``cscore`` package from your robot code, it will just waste"
+" memory"
+msgstr ""
+"``cscore`` paketini asla robot kodunuzdan içe aktarmayın, yalnızca bellek "
+"israf eder"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:73
+msgid ""
+"Never import the ``wpilib`` or ``hal`` packages from your image processing "
+"file"
+msgstr ""
+"``wpilib`` veya ``hal`` paketlerini asla görüntü işleme dosyanızdan içe "
+"aktarmayın"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:74
+msgid ""
+"The camera code will be killed when the ``robot.py`` program exits. If you "
+"wish to perform cleanup, you should register an atexit handler."
+msgstr ""
+"``robot.py`` programı çıktığında kamera kodu sonlandırılır. Temizlik yapmak "
+"istiyorsanız bir atexit işleyicisi kaydetmelisiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:75
+msgid ""
+"``robotpy-cscore`` is not installed on Systemcore by default, you need to "
+"update your ``pyproject.toml`` file to install it"
+msgstr ""
+"``robotpy-cscore`` Systemcore'da varsayılan olarak yüklü değildir; yüklemek "
+"için ``pyproject.toml`` dosyanızı güncellemeniz gerekir"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:77
+msgid ""
+"``wpilib`` may not be imported from two programs on Systemcore. If this "
+"happens, the second program will attempt to kill the first program."
+msgstr ""
+"``wpilib``, Systemcore üzerinde iki ayrı programdan içe aktarılamaz. Bu "
+"olursa ikinci program ilk programı sonlandırmaya çalışır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:79
+msgid ""
+"Here's what your ``robot.py`` needs to contain to launch the image "
+"processing process:"
+msgstr ""
+"Görüntü işleme sürecini başlatmak için ``robot.py`` dosyanızın içermesi "
+"gerekenler şunlardır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:92
+msgid ""
+"The ``launch(\"vision.py:main\")`` function says to launch ``vision.py`` and"
+" call the ``main`` function in that file. Here's what is in ``vision.py``:"
+msgstr ""
+"``launch(\"vision.py:main\")`` fonksiyonu, ``vision.py`` dosyasını başlatıp "
+"o dosyadaki ``main`` fonksiyonunu çağırmayı belirtir. ``vision.py`` "
+"dosyasının içeriği şöyledir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:99
+msgid ""
+"You need to update ``pyproject.toml`` contents to include cscore in the "
+"components list (this only shows the portions you need to update):"
+msgstr ""
+"cscore'u components listesine eklemek için ``pyproject.toml`` içeriğini "
+"güncellemeniz gerekir (bu yalnızca güncellemeniz gereken kısımları "
+"gösterir):"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-the-cameraserver-on-systemcore.rst:109
+msgid ""
+"Notice that in these examples, the ``putVideo()`` (Java) / ``PutVideo()`` "
+"(C++) / ``put_video()`` (Python) method writes the video to a named stream. "
+"To view that stream in Elastic, drag the stream with that name from the "
+":guilabel:`Cameras` tab. In this case that is \"Rectangle\"."
+msgstr ""
+"Bu örneklerde ``putVideo()`` (Java) / ``PutVideo()`` (C++) / ``put_video()``"
+" (Python) yönteminin videoyu adlandırılmış bir akışa yazdığına dikkat edin. "
+"Bu akışı Elastic'te görüntülemek için :guilabel:`Cameras` sekmesinden o ada "
+"sahip akışı sürükleyin. Bu örnekte ad \"Rectangle\" şeklindedir."

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -30,6 +30,17 @@ msgstr "Analog Girişler - Yazılım"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:4
 msgid "This section covers analog inputs in software."
 msgstr "Bu bölüm analog girişlerin yazılımda kullanımını ele alır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:6
+msgid ""
+"Systemcore's Smart I/O supports up to 6 analog input channels that can be "
+"used to read the value of an analog voltage from a sensor.  Analog inputs "
+"may be used for any sensor that outputs a simple voltage."
+msgstr ""
+"Systemcore'un Smart I/O'su, bir sensörden gelen analog voltaj değerini "
+"okumak için kullanılabilecek 6'ya kadar analog giriş kanalını destekler.  "
+"Analog girişler, basit bir voltaj çıkışı veren her sensör için "
+"kullanılabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:8
 msgid ""
@@ -84,6 +95,12 @@ msgstr "Bir :code:`AnalogInput` aşağıdaki gibi başlatılabilir:"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:35
 msgid "Reading values from an AnalogInput"
 msgstr "AnalogInput'tan değer okuma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:37
+msgid ""
+"Values can be read from an AnalogInput with the :code:`getVoltage` method."
+msgstr ""
+"Bir AnalogInput'tan değerler :code:`getVoltage` yöntemiyle okunabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/analog-inputs-software.rst:39
 msgid ""

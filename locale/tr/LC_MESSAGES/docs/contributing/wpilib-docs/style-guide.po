@@ -8,17 +8,17 @@
 # Ela Derin Sakiz, 2026
 # Mayra Şengel, 2026
 # Lal Serdaroğlu, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:13+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -497,6 +497,27 @@ msgstr ""
 "software:Initializing a Quadrature Encoder>``` şu şekilde görüntülenir: "
 ":ref:`custom text <docs/software/hardware-apis/sensors/encoders-"
 "software:Initializing a Quadrature Encoder>`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:209
+msgid "Links to the FRC Docs"
+msgstr "FRC Docs Bağlantıları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:211
+msgid ""
+"The FRC docs are a separate site. To link to them, use the formats below "
+"instead of the full URL, so that the build reports links to missing pages."
+msgstr ""
+"FRC Docs ayrı bir sitedir. Oraya bağlantı vermek için tam URL yerine "
+"aşağıdaki biçimleri kullanın; böylece derleme, eksik sayfalara verilen "
+"bağlantıları bildirir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:218
+msgid ""
+"These link to a document and a document section. You must use the absolute "
+"path of the document, without a forward slash at the beginning."
+msgstr ""
+"Bunlar bir belgeye ve bir belge bölümüne bağlantı verir. Belgenin mutlak "
+"yolunu, başında eğik çizgi olmadan kullanmalısınız."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:221
 msgid "External Links"

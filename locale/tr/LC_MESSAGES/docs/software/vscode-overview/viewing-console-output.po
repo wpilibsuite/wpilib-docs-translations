@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -28,6 +28,51 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:4
 msgid "Viewing Console Output"
 msgstr "Konsol Çıktısını Görüntüleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:6
+msgid ""
+"For viewing the console output of text based programs Systemcore implements "
+"a NetConsole. There are two main ways to view the NetConsole output from "
+"Systemcore: the Logs tab in the FIRST Driver Station and the Riolog plugin "
+"in VS Code. The robot program's output is also shown in the :ref:`Robot "
+"Program Log <docs/software/systemcore-info/systemcore-web-dashboard:System>`"
+" on the web dashboard System page."
+msgstr ""
+"Metin tabanlı programların konsol çıktısını görüntülemek için Systemcore bir"
+" NetConsole sunar. Systemcore'dan gelen NetConsole çıktısını görüntülemenin "
+"başlıca iki yolu vardır: FIRST Driver Station'daki Logs sekmesi ve VS "
+"Code'daki Riolog eklentisi. Robot programının çıktısı ayrıca web "
+"dashboard'un System sayfasındaki :ref:`Robot Program Log "
+"<docs/software/systemcore-info/systemcore-web-dashboard:System>` bölümünde "
+"de gösterilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:8
+msgid ""
+"On Systemcore, the NetConsole is only for program output.  If you want to "
+"interact with the system console you will need to use :doc:`SSH "
+"</docs/software/systemcore-info/systemcore-ssh>` or the :ref:`web dashboard "
+"Terminal <docs/software/systemcore-info/systemcore-web-dashboard:Home>`."
+msgstr ""
+"Systemcore'da NetConsole yalnızca program çıktısı içindir. Sistem konsoluyla"
+" etkileşmek istiyorsanız :doc:`SSH </docs/software/systemcore-"
+"info/systemcore-ssh>` veya :ref:`web dashboard Terminal "
+"<docs/software/systemcore-info/systemcore-web-dashboard:Home>` kullanmanız "
+"gerekir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:11
+msgid "Driver Station Logs Tab"
+msgstr "Driver Station Logs Sekmesi"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:13
+msgid ""
+"The :ref:`Logs tab <docs/software/firstdriverstation/first-driver-station-"
+"introduction:Logs Tab>` in the FIRST\\ |reg| Driver Station displays "
+"messages from the DS, WPILib, your robot program, and Systemcore."
+msgstr ""
+"FIRST\\ |reg| Driver Station'daki :ref:`Logs sekmesi "
+"<docs/software/firstdriverstation/first-driver-station-introduction:Logs "
+"Tab>`; DS'ten, WPILib'den, robot programınızdan ve Systemcore'dan gelen "
+"mesajları görüntüler."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:16
 msgid "Riolog VS Code Plugin"
@@ -54,6 +99,18 @@ msgstr "|RioLog View'ı Açma|"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:45
 msgid "Opening Riolog View"
 msgstr "Riolog Görünümünü Açma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:25
+msgid ""
+"By default, the RioLog view will open automatically at the end of each "
+"deploy. To launch the RioLog view manually, press :kbd:`Ctrl+Shift+P` to "
+"open the command palette and start typing \"RioLog\", then select the "
+"WPILib: Start RioLog option."
+msgstr ""
+"Varsayılan olarak RioLog görünümü her yüklemenin sonunda otomatik açılır. "
+"RioLog görünümünü elle başlatmak için :kbd:`Ctrl+Shift+P` tuşlarına basarak "
+"command palette'i açın, \"RioLog\" yazmaya başlayın ve WPILib: Start RioLog "
+"seçeneğini seçin."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:28
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:46
@@ -143,3 +200,12 @@ msgstr ""
 "**Save Log-Log Kaydet** - Log içeriğini kaydedip görüntüleyebileceğiniz veya"
 " daha sonra RioLog görüntüleyiciyle açabileceğiniz bir dosyaya kopyalar "
 "(bkz. Switch to Viewer above Yukarıdaki Görüntüleyiciye Geç)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/viewing-console-output.rst:43
+msgid ""
+"**Set Team Number** - Sets the team number of the robot to connect to the "
+"console stream on, set automatically if RioLog is launched by the deploy "
+"process"
+msgstr ""
+"**Set Team Number** - Konsol yayınına bağlanılacak robotun takım numarasını "
+"ayarlar; RioLog yükleme süreciyle başlatılırsa otomatik ayarlanır"

@@ -8,17 +8,17 @@
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Melis Uysal, 2022
 # Baran Mutaf, 2024
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -245,6 +245,18 @@ msgstr "RoboRIO gücü üzerinde çekme testi."
 msgid "Tug test on the connectors at the bottom of the PDP."
 msgstr "PDP’nin tabanı üzerinde çekme testi."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:81
+msgid ""
+"The Weidmuller contacts for power, compressor output, and radio power, as "
+"well as the Systemcore power connector, are important to verify by tugging "
+"on the connections as shown.  Make sure that none of the connections pull "
+"out."
+msgstr ""
+"Güç, kompresör çıkışı ve radyo gücü için Weidmuller kontaklarının yanı sıra "
+"Systemcore güç konnektörünü de gösterildiği gibi bağlantıları çekerek "
+"doğrulamak önemlidir.  Bağlantıların hiçbirinin yerinden çıkmadığından emin "
+"olun."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:83
 msgid ""
 "Look for possible or impending shorts with Weidmuller connections that are "
@@ -307,9 +319,58 @@ msgstr ""
 "değillerdir. Robot çalışması sırasında dışarı çıkmamaları için PDP'ye "
 "tamamen oturduklarından emin olun."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:105
+msgid "Systemcore swarf"
+msgstr "Systemcore talaşı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:107
+msgid ""
+"Swarf is fine chips or filings of stone, metal, or other material produced "
+"by a machining operation. Often modifications must be made to a robot while "
+"the control system parts are in place. Systemcore's ports are better "
+"protected against swarf than the roboRIO's were, but metal chips can still "
+"get inside and short out components. Exercise care in making sure that none "
+"of the chips end up in Systemcore or any of the other components. A quick "
+"sweep around each side with a flashlight is usually sufficient to find the "
+"really bad areas of infiltration."
+msgstr ""
+"Talaş (swarf), bir işleme operasyonu sırasında ortaya çıkan ince taş, metal "
+"veya başka malzeme kırıntıları ya da eğe tozlarıdır. Çoğu zaman kontrol "
+"sistemi parçaları yerindeyken robotta değişiklik yapılması gerekir. "
+"Systemcore'un portları talaşa karşı roboRIO'nunkilerden daha iyi korunur, "
+"ancak metal parçacıkları yine de içeri girip bileşenlerde kısa devre "
+"yaptırabilir. Talaşın Systemcore'un veya diğer bileşenlerin içine "
+"girmediğinden emin olmaya özen gösterin. Gerçekten kötü sızma bölgelerini "
+"bulmak için genellikle her tarafı bir el feneriyle hızlıca taramak "
+"yeterlidir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:109
+msgid ""
+"Systemcore contains gaskets to help keep swarf out; disassembling it may "
+"disrupt these gaskets. It is not recommended to disassemble Systemcore "
+"without contacting Limelight support."
+msgstr ""
+"Systemcore, talaşı dışarıda tutmaya yardımcı olan contalar içerir; cihazı "
+"sökmek bu contaları bozabilir. Limelight desteğiyle iletişime geçmeden "
+"Systemcore'u sökmeniz önerilmez."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:112
 msgid "Ethernet Cable"
 msgstr "Ethernet kablosu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:114
+msgid ""
+"If the Systemcore to radio ethernet cable is missing the clip that locks the"
+" connector in, get another cable.  This is a common problem that will happen"
+" several times in every competition. Make sure that your cables are secure. "
+"The clip often breaks off, especially when pulling it through a tight path, "
+"it snags on something then breaks."
+msgstr ""
+"Systemcore ile radyo arasındaki ethernet kablosunda konnektörü yerine "
+"kilitleyen klips yoksa başka bir kablo alın.  Bu, her yarışmada birkaç kez "
+"yaşanan yaygın bir sorundur. Kablolarınızın sağlam olduğundan emin olun. "
+"Klips, özellikle kabloyu dar bir yoldan çekerken sık sık kopar; bir şeye "
+"takılır ve kırılır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/preemptive-troubleshooting.rst:117
 msgid "Loose Cables"

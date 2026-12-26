@@ -5,20 +5,136 @@
 # 
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2026-12-23 04:03+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:2
+msgid "Using Multiple Cameras"
+msgstr "Birden Fazla Kamera Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:5
+msgid "Switching the Driver Views"
+msgstr "Sürücü Görünümlerini Değiştirme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:7
+msgid ""
+"If you're interested in just switching what the driver sees, you can change "
+"the camera used by the camera server dynamically. If you open a stream "
+"viewer nominally to camera1, the robot code will change the stream contents "
+"to either camera1 or camera2 based on the joystick trigger."
+msgstr ""
+"Yalnızca sürücünün gördüğü şeyi değiştirmekle ilgileniyorsanız, kamera "
+"sunucusunun kullandığı kamerayı dinamik olarak değiştirebilirsiniz. Nominal "
+"olarak camera1'e bir akış görüntüleyici açarsanız, robot kodu joystick "
+"tetiğine göre akış içeriğini camera1 veya camera2 olarak değiştirir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:68
+msgid "Keeping Streams Open"
+msgstr "Akışları Açık Tutmak"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:70
+msgid ""
+"By default, the cscore library is pretty aggressive in turning off cameras "
+"not in use. What this means is that when you switch cameras, it may "
+"disconnect from the camera not in use, so switching back will have some "
+"delay as it reconnects to the camera. To keep both camera connections open, "
+"use the ``SetConnectionStrategy()`` method to tell the library to keep the "
+"streams open, even if you aren't using them."
+msgstr ""
+"Varsayılan olarak, cscore kitaplığı, kullanılmayan kameraları kapatmada "
+"oldukça agresiftir. Bunun anlamı, kameraları değiştirdiğinizde, kullanımda "
+"olmayan kamerayla bağlantısının kesilebileceği, bu nedenle geri geçişin "
+"kameraya yeniden bağlanırken biraz gecikeceği anlamına gelir. Her iki kamera"
+" bağlantısını da açık tutmak için kitaplığa, kullanmıyor olsanız bile "
+"akışları açık tutmasını söylemek için ``SetConnectionStrategy()`` yöntemini "
+"kullanın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:0
+msgid "Java"
+msgstr "Java"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:0
+msgid "C++"
+msgstr "C++"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:0
+msgid "PYTHON"
+msgstr "PYTHON"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:137
+msgid ""
+"Python requires you to place your image processing code in a separate file "
+"from your robot code. You can create ``robot.py`` and ``vision.py`` in the "
+"same directory."
+msgstr ""
+"Python, görüntü işleme kodunuzu robot kodunuzdan ayrı bir dosyaya koymanızı "
+"gerektirir. ``robot.py`` ve ``vision.py`` dosyalarını aynı dizinde "
+"oluşturabilirsiniz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:139
+msgid "``robot.py`` contents:"
+msgstr "``robot.py`` içeriği:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:150
+msgid "``vision.py`` contents:"
+msgstr "``vision.py`` içeriği:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:164
+msgid ""
+"``pyproject.toml`` contents (this only shows the portions you need to "
+"update):"
+msgstr ""
+"``pyproject.toml`` içeriği (bu yalnızca güncellemeniz gereken kısımları "
+"gösterir):"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:175
+msgid ""
+"If both cameras are USB, you may run into USB bandwidth limitations with "
+"higher resolutions, as in both of these cases Systemcore is going to be "
+"streaming data from both cameras simultaneously (for a short period when "
+"switching, and continuously when keeping streams open). It is theoretically "
+"possible for the library to avoid this simultaneity when switching, but this"
+" is not currently implemented."
+msgstr ""
+"Her iki kamera da USB ise yüksek çözünürlüklerde USB bant genişliği "
+"sınırlamalarıyla karşılaşabilirsiniz; çünkü bu durumların ikisinde de "
+"Systemcore her iki kameradan aynı anda veri akıtacaktır (geçiş yaparken kısa"
+" bir süre, akışları açık tutarken ise sürekli). Kütüphanenin geçiş sırasında"
+" bu eşzamanlılıktan kaçınması teorik olarak mümkündür, ancak bu şu anda "
+"uygulanmamıştır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:177
+msgid ""
+"Different cameras report bandwidth usage differently. The library will tell "
+"you if you're hitting the limit; you'll get this error message:"
+msgstr ""
+"Farklı kameralar bant genişliği kullanımını farklı şekilde rapor eder. "
+"Kütüphane, sınıra ulaşıp ulaşmadığınızı size söyleyecektir; bu hata mesajını"
+" alacaksınız:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/systemcore/using-multiple-cameras.rst:186
+msgid ""
+"If you're keeping streams open, it will give you this error during the "
+"``Robot`` constructor. Thus you should just try your desired resolution and "
+"adjust as necessary until you both don't get that error and don't exceed the"
+" radio bandwidth limitations."
+msgstr ""
+"Akışları açık tutuyorsanız bu hatayı ``Robot`` yapıcısı sırasında verir. Bu "
+"nedenle istediğiniz çözünürlüğü denemeli ve hem bu hatayı almayacak hem de "
+"radyo bant genişliği sınırlarını aşmayacak hale gelene kadar gerektiği gibi "
+"ayarlamalısınız."

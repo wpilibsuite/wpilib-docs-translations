@@ -7,17 +7,17 @@
 # Lal Serdaroğlu, 2023
 # Mayra Şengel, 2023
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:02+0000\n"
 "PO-Revision-Date: 2023-10-29 04:08+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -53,6 +53,33 @@ msgstr ":ref:`create_java_cpp_project`"
 msgid ":ref:`create_python_project`"
 msgstr ":ref:`create_python_project`"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:9
+msgid ""
+"This guide includes code examples that involve vendor hardware for the "
+"convenience of the user. In this document, :external+wpilib:term:`PWM` "
+"refers to the motor controller included in the KOP. The CTRE tab references "
+"the Talon FX motor controller (Falcon 500 motor), but usage is similar for "
+"TalonSRX and VictorSPX. The REV tab references the CAN SPARK MAX controlling"
+" a brushless motor, but it's similar for brushed motor. There is an "
+"assumption that the user has already installed the required "
+":external+wpilib:doc:`vendordeps <docs/software/vscode-overview/3rd-party-"
+"libraries>` and configured the device(s) (update firmware, assign CAN IDs, "
+"etc.) according to the manufacturer documentation (`CTRE <https://docs.ctr-"
+"electronics.com/>`__ / `REV <https://docs.revrobotics.com/brushless/spark-"
+"max/gs>`__)."
+msgstr ""
+"Bu kılavuz, kullanıcıya kolaylık olması için üretici donanımı içeren kod "
+"örnekleri barındırır. Bu belgede :external+wpilib:term:`PWM`, KOP'a dahil "
+"olan motor sürücüsünü ifade eder. CTRE sekmesi Talon FX motor sürücüsüne "
+"(Falcon 500 motoru) atıfta bulunur, ancak kullanım TalonSRX ve VictorSPX "
+"için de benzerdir. REV sekmesi fırçasız bir motoru süren CAN SPARK MAX'e "
+"atıfta bulunur, ancak fırçalı motorda da benzerdir. Kullanıcının gerekli "
+":external+wpilib:doc:`vendordep'leri <docs/software/vscode-overview/3rd-"
+"party-libraries>` zaten kurduğu ve cihazları üretici belgelerine (`CTRE "
+"<https://docs.ctr-electronics.com/>`__ / `REV "
+"<https://docs.revrobotics.com/brushless/spark-max/gs>`__) göre "
+"yapılandırdığı (firmware güncelleme, CAN ID atama vb.) varsayılmaktadır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:14
 msgid "Creating a New WPILib Project (Java/C++)"
 msgstr "Yeni Bir WPILib Projesi Oluşturma (Java/C++)"
@@ -76,6 +103,18 @@ msgstr "Bu, \"WPILib New Project Creator\" penceresini açacaktır"
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:23
 msgid "The project type selector of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın proje türü seçicisi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:26
+msgid ""
+"The **Project Type** chooses between an empty template project, or a "
+":external+wpilib:doc:`WPILib example project <docs/software/examples-"
+"tutorials/wpilib-examples>`. For this example, select :guilabel:`Example` "
+"and then choose :guilabel:`Next`."
+msgstr ""
+"**Project Type**, boş bir şablon proje ile :external+wpilib:doc:`WPILib "
+"örnek projesi <docs/software/examples-tutorials/wpilib-examples>` arasında "
+"seçim yapar. Bu örnek için :guilabel:`Example` seçeneğini işaretleyin ve "
+"ardından :guilabel:`Next`'e tıklayın."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:28
 msgid "This will bring up the language and base selection window."
@@ -147,6 +186,24 @@ msgid ""
 msgstr ""
 "**Team Number**: Proje içindeki paket adlarında ve kod yüklenirken robotu "
 "bulmak için kullanılacak takım numarası."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:47
+msgid ""
+"**Enable Desktop Support**: Enables unit test and simulation support (see "
+":external+wpilib:doc:`Introduction to Robot Simulation "
+"<docs/software/wpilib-tools/robot-simulation/introduction>`). While WPILib "
+"supports this, third party software libraries may not. If libraries do not "
+"support desktop, then your code may not compile or may crash. It should be "
+"left unchecked unless unit testing or simulation is needed and all libraries"
+" support it. For this example, do not check this box."
+msgstr ""
+"**Enable Desktop Support**: Birim testi ve simülasyon desteğini "
+"etkinleştirir (bkz. :external+wpilib:doc:`Robot Simülasyonuna Giriş "
+"<docs/software/wpilib-tools/robot-simulation/introduction>`). WPILib bunu "
+"desteklese de üçüncü taraf yazılım kütüphaneleri desteklemeyebilir. "
+"Kütüphaneler desktop'ı desteklemiyorsa kodunuz derlenmeyebilir veya "
+"çökebilir. Birim testi veya simülasyon gerekmedikçe ve tüm kütüphaneler "
+"desteklemedikçe işaretlenmemelidir. Bu örnek için bu kutuyu işaretlemeyin."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:49
 msgid ""
@@ -541,7 +598,23 @@ msgstr ""
 "ayıklamak için kullanılır; bu, Systemcore üzerinde çalışan robot kodu için "
 "geçerli değildir."
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:585
+msgid ""
+"For more detailed instructions, see :external+wpilib:doc:`Deploy Java/C++ "
+"code <docs/software/vscode-overview/deploying-robot-code>`."
+msgstr ""
+"Daha ayrıntılı talimatlar için :external+wpilib:doc:`Java/C++ kodunu yükleme"
+" <docs/software/vscode-overview/deploying-robot-code>` sayfasına bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:589
 msgid ""
 "In the terminal, run the following command to deploy the code to the robot:"
 msgstr "Kodu robota yüklemek için terminalde aşağıdaki komutu çalıştırın:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.rst:617
+msgid ""
+"For more detailed instructions, see :external+wpilib:doc:`Deploy Python code"
+" <docs/software/python/subcommands/deploy>`."
+msgstr ""
+"Daha ayrıntılı talimatlar için :external+wpilib:doc:`Python kodunu yükleme "
+"<docs/software/python/subcommands/deploy>` sayfasına bakın."

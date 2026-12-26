@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 16:06+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -76,6 +76,15 @@ msgstr "Önerilen NT4 karşılığı (yeni):"
 msgid "Shuffleboard"
 msgstr "Shuffleboard"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:162
+msgid ""
+"Shuffleboard has been removed for 2027. See "
+":doc:`/docs/software/dashboards/dashboard-intro` for other dashboard "
+"options."
+msgstr ""
+"Shuffleboard 2027 için kaldırılmıştır. Diğer dashboard seçenekleri için "
+":doc:`/docs/software/dashboards/dashboard-intro` sayfasına bakın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:165
 msgid "Force Set Operations"
 msgstr "Zorla Ayarlama (Force Set) İşlemleri"
@@ -136,6 +145,18 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:177
 msgid "Client/Server Operations"
 msgstr "İstemci/Sunucu İşlemleri"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:179
+msgid ""
+"NT3 support has been removed for 2027, so a NetworkTable server uses a "
+"single port, and clients start with ``startClient()``. The client must "
+"specify a unique name for itself--the server will reject connection attempts"
+" with duplicate names."
+msgstr ""
+"NT3 desteği 2027 için kaldırılmıştır; bu nedenle bir NetworkTable sunucusu "
+"tek bir port kullanır ve istemciler ``startClient()`` ile başlar. İstemci "
+"kendisi için benzersiz bir ad belirtmelidir; sunucu yinelenen adlı bağlantı "
+"girişimlerini reddeder."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/nt4-migration-guide.rst:182
 msgid "C++ Changes"

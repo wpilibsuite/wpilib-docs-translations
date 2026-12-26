@@ -6,16 +6,15 @@
 # Translators:
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2024
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
-# Doruk Doğular, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 16:02+0000\n"
+"POT-Creation-Date: 2026-12-26 04:01+0000\n"
 "PO-Revision-Date: 2024-01-15 04:06+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -138,6 +137,26 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:27
 msgid "The WPILib System Identification Tool (SysId)"
 msgstr "WPILib Sistem Tanılama Aracı (SysId)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:29
+msgid ""
+"The WPILib system identification tool consists of the SysId application that"
+" runs on the user's PC and a routine that lives in the code running on the "
+"user's robot. The routine will generate control signals which user-defined "
+"callbacks will send to the motors being characterized, while the robot "
+"records data into a log file. After the routine completes, the user will "
+"retrieve this file from Systemcore and load it into SysId. SysId then "
+"processes the data and determines model parameters for the user's robot "
+"mechanism, as well as producing diagnostic plots."
+msgstr ""
+"WPILib sistem tanılama aracı, kullanıcının bilgisayarında çalışan SysId "
+"uygulaması ile kullanıcının robotunda çalışan kodda bulunan bir rutinden "
+"oluşur. Rutin, kullanıcı tanımlı callback'lerin karakterize edilen motorlara"
+" göndereceği kontrol sinyallerini üretirken robot da verileri bir log "
+"dosyasına kaydeder. Rutin tamamlandıktan sonra kullanıcı bu dosyayı "
+"Systemcore'dan alıp SysId'ye yükler. SysId ardından verileri işler, "
+"kullanıcının robot mekanizmasına ait model parametrelerini belirler ve "
+"tanılama grafikleri üretir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/system-identification/introduction.rst:32
 msgid "Included Tools"
