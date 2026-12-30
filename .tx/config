@@ -1,6 +1,6 @@
 [main]
 host     = https://www.transifex.com
-lang_map = he_IL: he, tr_TR: tr, es_MX: es, fr_CA: fr
+lang_map = fr_CA: fr, he_IL: he, tr_TR: tr, es_MX: es
 
 [o:wpilib:p:wpilib-docs:r:404]
 file_filter   = locale/<lang>/LC_MESSAGES/404.po
@@ -2150,6 +2150,20 @@ source_file   = locale/pot/docs/yearly-overview/returning-quickstart.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--yearly-overview--returning-quickstart
+
+[o:wpilib:p:wpilib-docs:r:docs--yearly-overview--roborio-to-systemcore-hardware]
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/yearly-overview/roborio-to-systemcore-hardware.po
+source_file   = frc-docs/locale/pot/docs/yearly-overview/roborio-to-systemcore-hardware.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--yearly-overview--roborio-to-systemcore-hardware
+
+[o:wpilib:p:wpilib-docs:r:docs--yearly-overview--roborio-to-systemcore-software]
+file_filter   = frc-docs/locale/<lang>/LC_MESSAGES/docs/yearly-overview/roborio-to-systemcore-software.po
+source_file   = frc-docs/locale/pot/docs/yearly-overview/roborio-to-systemcore-software.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--yearly-overview--roborio-to-systemcore-software
 
 [o:wpilib:p:wpilib-docs:r:docs--yearly-overview--yearly-changelog]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/yearly-overview/yearly-changelog.po

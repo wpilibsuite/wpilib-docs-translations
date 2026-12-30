@@ -11,16 +11,15 @@
 # Emiliano, 2023
 # Luis Enrique Vázquez Marín <luisenriqueva08@gmail.com>, 2024
 # Alexis Moreno, 2024
-# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"POT-Creation-Date: 2026-12-30 04:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
+"Last-Translator: Alexis Moreno, 2024\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -32,7 +31,7 @@ msgstr ""
 msgid "Encoders - Software"
 msgstr "Codificadores - Software"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:54
 msgid ""
 "**1X Decoding**: Increments the distance for every complete period of the "
 "encoder signal (once per four edges)."
@@ -40,7 +39,7 @@ msgstr ""
 "**Decodificación 1X**: aumenta la distancia por cada período completo de la "
 "señal del codificador (una vez cada cuatro bordes)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:55
 msgid ""
 "**2X Decoding**: Increments the distance for every half-period of the "
 "encoder signal (once per two edges)."
@@ -48,7 +47,7 @@ msgstr ""
 "**Decodificación 2X**: Incrementa la distancia por cada medio período de la "
 "señal del codificador (una vez por dos bordes)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
 msgid ""
 "**4X Decoding**: Increments the distance for every edge of the encoder "
 "signal (four times per period)."
@@ -56,11 +55,11 @@ msgstr ""
 "**Decodificación 4X**: aumenta la distancia para cada borde de la señal del "
 "codificador (cuatro veces por período)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:95
 msgid "Distance"
 msgstr "Distancia"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:99
 msgid ""
 "Users can obtain the total distance traveled by the encoder with the "
 ":code:`getDistance()` method:"
@@ -68,11 +67,11 @@ msgstr ""
 "Los usuarios pueden obtener la distancia total recorrida por el codificador "
 "con el método :code:`getDistance()`:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:112
 msgid "Rate"
 msgstr "Velocidad"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:116
 msgid ""
 "Users can obtain the current rate of change of the encoder with the "
 ":code:`getRate()` method:"
@@ -80,11 +79,11 @@ msgstr ""
 "Los usuarios pueden obtener la tasa actual de cambio del codificador con el "
 "método :code:`getRate()`:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:133
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:131
 msgid "Stopped"
 msgstr "Detenido"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:133
 msgid ""
 "Users can obtain whether the encoder is stationary with the "
 ":code:`getStopped()` method:"
@@ -92,11 +91,11 @@ msgstr ""
 "Los usuarios pueden obtener si el codificador está estacionario con el "
 "método :code:`getStopped()`:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:146
 msgid "Direction"
 msgstr "Dirección"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:148
 msgid ""
 "Users can obtain the direction in which the encoder last moved with the "
 ":code:`getDirection()` method:"

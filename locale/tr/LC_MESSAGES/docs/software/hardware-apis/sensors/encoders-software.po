@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Deniz Şentürk, 2026
+# Deniz Şentürk, 2025
 # Doruk Doğular, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2026-12-30 04:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -28,10 +28,6 @@ msgid "Encoders - Software"
 msgstr "Enkoderler - Yazılım"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:6
-msgid "This section covers encoders in software."
-msgstr "Bu bölüm enkoderlerin yazılımda kullanımını ele alır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:8
 msgid ""
 "Encoders are devices used to measure motion (usually, the rotation of a "
 "shaft)."
@@ -39,7 +35,7 @@ msgstr ""
 "Enkoderler hareket (genellikle bir milin rotasyon) ölçümünde kullanılan "
 "cihazlardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:8
 msgid ""
 "The classes in this document are only used for encoders that are plugged "
 "directly into Systemcore! Please reference the appropriate vendors' "
@@ -49,11 +45,11 @@ msgstr ""
 " kullanılır! Motor sürücülerine takılı enkoderlerin kullanımı için lütfen "
 "ilgili üreticinin belgelerine başvurun."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:11
 msgid "Quadrature Encoders - The :code:`QuadratureEncoder` Class"
 msgstr "Quadrature Enkoderler - :code:`QuadratureEncoder` Sınıfı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:13
 msgid ""
 "WPILib provides support for quadrature encoders through the "
 ":code:`QuadratureEncoder` class (`Java "
@@ -70,7 +66,7 @@ msgstr ""
 " aracılığıyla destek sağlar. Bu sınıf enkoderleri yapılandırmak ve onlardan "
 "veri okumak için basit bir API sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:15
 msgid ""
 "Quadrature Encoders determine direction by observing which pulse channel (A "
 "or B) receives a pulse first."
@@ -78,7 +74,7 @@ msgstr ""
 "Dördün Enkoderler, bir darbenin (A veya B) darbe kanallarından ilk hangisine"
 " ulaştığını gözlemleyerek yön belirlemektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:18
 msgid ""
 "These encoders produce square-wave signals on two channels that are a "
 "quarter-period out-of-phase (hence the term, \"quadrature\").  The pulses "
@@ -90,11 +86,11 @@ msgstr ""
 "rotasyonun ölçümünde kullanılmakta ve ölçülen hareketin yönü hangi kanalın "
 "diğerinden \"önce geldiğine\" göre belirlenebilmektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:20
 msgid "A Quadrature Decoder analyzing the A, B, and Index signals."
 msgstr "A, B ve indeks sinyallerini çözümleyen bir Dördün Kodlayıcı."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:23
 msgid ""
 "Systemcore's Smart I/O supports up to 3 quadrature encoders. Encoder "
 "channels must be paired as 0/1, 2/3, or 4/5, with the lower channel as A."
@@ -103,11 +99,11 @@ msgstr ""
 "kanalları, düşük numaralı kanal A olacak şekilde 0/1, 2/3 veya 4/5 olarak "
 "eşleştirilmelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:25
 msgid "Examples of quadrature encoders:"
 msgstr "Dördün enkoder örnekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:27
 msgid ""
 "`AMT103-V <https://www.cuidevices.com/product/motion/rotary-"
 "encoders/incremental/modular/amt10-v-kit/amt103-v>`__ available through "
@@ -117,7 +113,7 @@ msgstr ""
 "<https://www.cuidevices.com/product/motion/rotary-"
 "encoders/incremental/modular/amt10-v-kit/amt103-v>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:28
 msgid ""
 "`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
 "high-resolution>`__"
@@ -125,49 +121,49 @@ msgstr ""
 "`CIMcoder <https://www.andymark.com/products/cimcoder-encoder-cim-motor-"
 "high-resolution>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:31
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:187
 msgid ""
 "`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
 msgstr ""
 "`CTRE Mag Encoder <https://store.ctr-electronics.com/srx-mag-encoder/>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:30
+msgid ""
+"`Grayhill 63r "
+"<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
+msgstr ""
+"`Grayhill 63r "
+"<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:188
+msgid ""
+"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
+msgstr ""
+"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:32
 msgid ""
-"`Grayhill 63r "
-"<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
-msgstr ""
-"`Grayhill 63r "
-"<https://www.mouser.com/datasheet/2/626/grhls00779_1-2289364.pdf>`__"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:33
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:190
-msgid ""
-"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
-msgstr ""
-"`REV Through Bore Encoder <https://www.revrobotics.com/rev-11-1271/>`__"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:34
-msgid ""
 "`US Digital E4T <https://www.andymark.com/products/e4t-oem-miniature-"
 "optical-encoder-kit>`__"
 msgstr ""
 "`US Digital E4T <https://www.andymark.com/products/e4t-oem-miniature-"
 "optical-encoder-kit>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:35
 msgid "Initializing a Quadrature Encoder"
 msgstr "Dördün Bir Enkoderin Başlatılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:37
 msgid "A quadrature encoder can be instantiated as follows:"
 msgstr "Dördün bir enkoder aşağıdaki şekilde örneklendirilebilmektedir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:50
 msgid "Decoding Type"
 msgstr "Kod Çözme Türü"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:52
 msgid ""
 "The WPILib :code:`QuadratureEncoder` class can decode encoder signals in "
 "three different modes:"
@@ -175,7 +171,7 @@ msgstr ""
 "WPILib :code:`QuadratureEncoder` sınıfı enkoder sinyallerini üç farklı modda"
 " çözebilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:54
 msgid ""
 "**1X Decoding**: Increments the distance for every complete period of the "
 "encoder signal (once per four edges)."
@@ -183,7 +179,7 @@ msgstr ""
 "**1X Decoding**: Enkoder sinyalinin her tam periyodunda (dört kenarda bir) "
 "mesafeyi artırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:55
 msgid ""
 "**2X Decoding**: Increments the distance for every half-period of the "
 "encoder signal (once per two edges)."
@@ -191,7 +187,7 @@ msgstr ""
 "**2X Decoding**: Enkoder sinyalinin her yarım periyodunda (iki kenarda bir) "
 "mesafeyi artırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:56
 msgid ""
 "**4X Decoding**: Increments the distance for every edge of the encoder "
 "signal (four times per period)."
@@ -199,7 +195,7 @@ msgstr ""
 "** 4X Decoding **: Enkoder sinyalinin her kenarı için mesafeyi artırır "
 "(periyot başına dört kez)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:58
 msgid ""
 "Systemcore always decodes encoders in full quadrature (4X) in hardware. 1X "
 "and 2X decoding are scaled in software, so they offer no rate measurement "
@@ -211,11 +207,11 @@ msgstr ""
 "fayda sağlamaz.  Farklı bir çözme türü kullanmak için aşağıdaki yapıcıyı "
 "kullanın:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:71
 msgid "Configuring Quadrature Encoder Parameters"
 msgstr "Dördün Enkoder Parametrelerinin Yapılandırılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:73
 msgid ""
 "The :code:`QuadratureEncoder` class does not make any assumptions about "
 "units of distance; it will return values in whatever units were used to "
@@ -229,7 +225,7 @@ msgstr ""
 " mesafe birimleri üzerinde tam kontrole sahiptir.  Ancak zaman birimi *her "
 "zaman* saniyedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:75
 msgid ""
 "The number of pulses used in the distance-per-pulse calculation does *not* "
 "depend on the :ref:`decoding type <docs/software/hardware-"
@@ -240,18 +236,18 @@ msgstr ""
 "<docs/software/hardware-apis/sensors/encoders-software:Decoding type>` bağlı"
 " *değildir*, her bir \"darbe\" tam bir döngü (dört kenarlı) sayılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:77
 msgid ""
 "The :code:`QuadratureEncoder` class offers a number of configuration "
 "methods:"
 msgstr ""
 ":code:`QuadratureEncoder` sınıfı çeşitli yapılandırma yöntemleri sunar:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:90
 msgid "Reading information from Quadrature Encoders"
 msgstr "Dördün Enkoderler Üzerinden Bilgi Okumak"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:92
 msgid ""
 "The :code:`QuadratureEncoder` class provides a wealth of information to the "
 "user about the motion of the encoder."
@@ -259,11 +255,11 @@ msgstr ""
 ":code:`QuadratureEncoder` sınıfı, kullanıcıya enkoderin hareketi hakkında "
 "zengin bilgi sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:95
 msgid "Distance"
 msgstr "Mesafe"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:97
 msgid ""
 "Quadrature encoders measure *relative* distance, not absolute; the distance "
 "value returned will depend on the position of the encoder when the robot was"
@@ -277,7 +273,7 @@ msgstr ""
 "apis/sensors/encoders-software:Resetting a quadrature encoder>` andaki "
 "konumuna bağlı olacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:99
 msgid ""
 "Users can obtain the total distance traveled by the encoder with the "
 ":code:`getDistance()` method:"
@@ -285,18 +281,11 @@ msgstr ""
 "Kullanıcılar, enkoderin kat ettiği toplam mesafeyi :code:`getDistance()` "
 "yöntemiyle elde edebilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:112
 msgid "Rate"
 msgstr "Rate (Hız)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:116
-msgid ""
-"Units of time for the :code:`QuadratureEncoder` class are *always* in "
-"seconds."
-msgstr ""
-":code:`QuadratureEncoder` sınıfında zaman birimi *her zaman* saniyedir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:118
 msgid ""
 "Users can obtain the current rate of change of the encoder with the "
 ":code:`getRate()` method:"
@@ -304,24 +293,11 @@ msgstr ""
 "Kullanıcılar, enkoderin geçerli değişim oranını :code:`getRate ()` "
 "yöntemiyle elde edebilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:130
-msgid "Todo"
-msgstr "Yapılacaklar"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:130
-msgid ""
-"Document ``setRateWindow()``, which sets the time window used to calculate "
-"the encoder rate, once an upstream snippet or example uses it."
-msgstr ""
-"Enkoder hızını hesaplamak için kullanılan zaman penceresini ayarlayan "
-"``setRateWindow()`` yöntemini, upstream'de bir kod parçacığı veya örnek onu "
-"kullandığında belgeleyin."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:133
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:131
 msgid "Stopped"
 msgstr "Stopped (Durdu)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:135
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:133
 msgid ""
 "Users can obtain whether the encoder is stationary with the "
 ":code:`getStopped()` method:"
@@ -329,11 +305,11 @@ msgstr ""
 "Kullanıcılar, enkoderin sabit olup olmadığını şu yöntemle öğrenebilir  "
 ":code:`getStopped ()` yöntemi:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:146
 msgid "Direction"
 msgstr "Direction (Yön)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:148
 msgid ""
 "Users can obtain the direction in which the encoder last moved with the "
 ":code:`getDirection()` method:"
@@ -341,11 +317,11 @@ msgstr ""
 "Kullanıcılar, enkoderin en son hareket ettiği yönü :code:`getDirection ()` "
 "yöntemiyle elde edebilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:161
 msgid "Resetting a Quadrature Encoder"
 msgstr "Dördün Bir Enkoderin Yeniden Başlatılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:165
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:163
 msgid ""
 "To reset a quadrature encoder to a distance reading of zero, call the "
 ":code:`reset()` method.  This is useful for ensuring that the measured "
@@ -359,11 +335,11 @@ msgstr ""
 "genellikle :ref:`özgüdümleme <docs/software/hardware-apis/sensors/encoders-"
 "software:Homing a mechanism>` rutininde çağrılmaktadır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:178
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:176
 msgid "Duty Cycle Encoders - The :code:`DutyCycleEncoder` class"
 msgstr "Görev Döngüsü Enkoderleri - :code:`DutyCycleEncoder` Sınıfı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:180
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:178
 msgid ""
 "WPILib provides support for duty cycle (also marketed as :term:`PWM`) "
 "encoders through the :code:`DutyCycleEncoder` class (`Java "
@@ -381,11 +357,11 @@ msgstr ""
 " aracılığıyla destek sağlar. Bu sınıf görev döngüsü enkoderlerini "
 "yapılandırmak ve onlardan veri okumak için basit bir API sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:182
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:180
 msgid "Systemcore handles duty cycle encoders automatically."
 msgstr "Systemcore duty cycle enkoderleri otomatik olarak işler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:184
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:182
 msgid ""
 "In 2025 the API changed to remove rollover detection as rollover detection "
 "did not work. The :code:`get()` method returns the value within a rotation "
@@ -396,18 +372,18 @@ msgstr ""
 "şekilde değiştirildi. :code:`get()` metodu bir tur içindeki değeri döndürür;"
 " bir turdaki maksimum değer yapıcıda tanımlanır (varsayılan 1)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:186
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:184
 msgid "Examples of duty cycle encoders:"
 msgstr "Görev döngüsü enkoderleri örnekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:188
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:186
 msgid ""
 "`AndyMark Mag Encoder <https://www.andymark.com/products/am-mag-encoder>`__"
 msgstr ""
 "`AndyMark Mag Encoder <https://www.andymark.com/products/am-mag-encoder>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:191
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:269
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:267
 msgid ""
 "`Team 221 Lamprey2 <https://www.andymark.com/products/lamprey-absolute-"
 "encoder>`__"
@@ -415,8 +391,8 @@ msgstr ""
 "`Takım 221 Lamprey2 <https://www.andymark.com/products/lamprey-absolute-"
 "encoder>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:192
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:271
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:190
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:269
 msgid ""
 "`US Digital MA3 "
 "<https://www.usdigital.com/products/encoders/absolute/shaft/ma3/>`__"
@@ -424,20 +400,20 @@ msgstr ""
 "`US Digital MA3 "
 "<https://www.usdigital.com/products/encoders/absolute/shaft/ma3/>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:195
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:193
 msgid "Initializing a Duty Cycle Encoder"
 msgstr "Bir Görev Döngüsü Enkoderinin Başlatılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:197
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:195
 msgid "A duty cycle encoder can be instantiated as follows:"
 msgstr ""
 "Bir görev döngüsü enkoder aşağıdaki şekilde örneklendirilebilmektedir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:210
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:208
 msgid "Configuring Duty Cycle Encoder Range and Zero"
 msgstr "Görev Döngüsü Enkoderinin Etki Alanı ve Sıfırının Yapılandırılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:212
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:210
 msgid ""
 "The :code:`DutyCycleEncoder` class does not assume specific units of "
 "rotation. It returns values in the same units used to calculate the full "
@@ -448,7 +424,7 @@ msgstr ""
 "hesaplanmasında kullanılan birimlerin aynılarıyla döndürerek kullanıcılara "
 "rotasyon birimleri üzerinde eksiksiz bir kontrol olanağı tanımaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:212
 msgid ""
 "The :code:`DutyCycleEncoder` class provides an alternate constructor that "
 "allows control over the full range and the zero position of the encoder."
@@ -457,7 +433,7 @@ msgstr ""
 "ve sıfır konumu üzerinde eksiksiz kontrol olanağı tanıyan başka constructor "
 "seçenekleri sağlamaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:214
 msgid ""
 "The zero position is useful for ensuring that the measured rotation "
 "corresponds to the desired physical measurement. Unlike quadrature encoders,"
@@ -473,11 +449,11 @@ msgstr ""
 "</docs/software/basic-programming/robot-preferences>`, bu değerleri "
 "Systemcore'a kaydetmek ve geri almak için yöntemler sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:227
 msgid "Reading Rotation from Duty Cycle Encoders"
 msgstr "Görev Döngüsü Enkoderleri Üzerinden Rotasyonun Okunması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:229
 msgid ""
 "Duty Cycle encoders measure absolute rotation. They do not depend on the "
 "starting position of the encoder."
@@ -485,8 +461,8 @@ msgstr ""
 "Görev Döngüsü enkoderleri mutlak dönüşü ölçer. Enkoderin başlangıç konumuna "
 "bağlı değildirler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:233
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:312
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:310
 msgid ""
 "Users can obtain the rotation measured by the encoder with the :code:`get()`"
 " method:"
@@ -494,11 +470,11 @@ msgstr ""
 "Kullanıcılar, enkoder tarafından ölçülmüş rotasyona :code:`get()` metodu ile"
 " erişebilmektedir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:246
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:244
 msgid "Detecting a Duty Cycle Encoder is Connected"
 msgstr "Görev Döngüsü Enkoderinin Bağlandığını Tespit Etmek"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:248
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:246
 msgid ""
 "As duty cycle encoders output a continuous set of pulses, it is possible to "
 "detect that the encoder has been unplugged."
@@ -506,11 +482,11 @@ msgstr ""
 "Görev döngüsü enkoderleri sürekli bir darbe dizisi ürettikleri için "
 "enkoderin bağlanıp bağlanmadığını belirlemek mümkündür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:261
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:259
 msgid "Analog Encoders - The :code:`AnalogEncoder` Class"
 msgstr "Analog Enkoderler - :code:`AnalogEncoder` Sınıfı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:263
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:261
 msgid ""
 "WPILib provides support for analog absolute encoders through the "
 ":code:`AnalogEncoder` class (`Java "
@@ -527,7 +503,7 @@ msgstr ""
 " aracılığıyla destek sağlar. Bu sınıf analog enkoderleri yapılandırmak ve "
 "onlardan veri okumak için basit bir API sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:265
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:263
 msgid ""
 "Systemcore's Smart I/O analog inputs only measure up to 3.3V. Check your "
 "encoder's output voltage range before connecting it."
@@ -535,11 +511,11 @@ msgstr ""
 "Systemcore'un Smart I/O analog girişleri yalnızca 3.3V'a kadar ölçüm yapar. "
 "Bağlamadan önce enkoderinizin çıkış voltajı aralığını kontrol edin."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:267
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:265
 msgid "Examples of analog encoders:"
 msgstr "Analog enkoder örnekleri:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:270
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:268
 msgid ""
 "`Thrifty Absolute Magnetic Encoder "
 "<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
@@ -549,19 +525,19 @@ msgstr ""
 "<https://www.thethriftybot.com/products/thrifty-absolute-magnetic-"
 "encoder>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:274
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:272
 msgid "Initializing an Analog Encoder"
 msgstr "Analog Bir Enkoderin Başlatılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:276
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:274
 msgid "An analog encoder can be instantiated as follows:"
 msgstr "Analog bir enkoder aşağıdaki şekilde örneklendirilebilmektedir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:289
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:287
 msgid "Configuring Analog Encoder Range and Zero"
 msgstr "Analog Enkoderin Etki Alanı ve Sıfırının Yapılandırılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:291
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:289
 msgid ""
 "The :code:`AnalogEncoder` class makes no assumptions about rotation units, "
 "returning values in the same units used to calculate the full range. This "
@@ -572,7 +548,7 @@ msgstr ""
 "birimlerin aynılarıyla döndürerek kullanıcılara rotasyon birimleri üzerinde "
 "eksiksiz bir kontrol olanağı tanımaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:293
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:291
 msgid ""
 "The :code:`AnalogEncoder` class offers an alternate constructor that offers "
 "control over the full range of rotation and zero position of the encoder."
@@ -581,7 +557,7 @@ msgstr ""
 "sıfır konumu üzerinde eksiksiz kontrol olanağı tanıyan başka constructor "
 "seçenekleri sağlamaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:295
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:293
 msgid ""
 "The zero position is useful for ensuring that the measured rotation "
 "corresponds to the desired physical measurement. Unlike quadrature encoders,"
@@ -597,11 +573,11 @@ msgstr ""
 "</docs/software/basic-programming/robot-preferences>`, bu değerleri "
 "Systemcore'a kaydetmek ve geri almak için yöntemler sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:308
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:306
 msgid "Reading Rotation from Analog Encoders"
 msgstr "Analog Enkoderler Üzerinden Rotasyonun Okunması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:310
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:308
 msgid ""
 "Analog encoders measure absolute rotation. It does not depend on the "
 "starting position of the encoder."
@@ -609,29 +585,15 @@ msgstr ""
 "Analog enkoderler mutlak rotasyon ölçümü yaptıkları için ölçüm enkoderin "
 "başlangıç konumuna bağlı değildir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:325
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:323
 msgid "Using Encoders in Code"
 msgstr "Enkoderlerin Kod içerisinde Kullanımı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:327
-msgid ""
-"Encoders are some of the most useful sensors in FRC\\ |reg|; they are very "
-"nearly a requirement to make a robot capable of nontrivially-automated "
-"actuations and movement.  The potential applications of encoders in robot "
-"code are too numerous to summarize fully here, but an example is provided "
-"below:"
-msgstr ""
-"Enkoderler, FRC\\ |reg|'deki en faydalı sensörlerden biridir; bir robotun "
-"kayda değer bir şekilde otonom işletimi ve hareketine olanak tanımak için "
-"neredeyse bir zorunluluktur. Enkoderlerin robot kodundaki olası uygulamaları"
-" tamamı burada sayılamayacak kadar fazladır, ancak aşağıda bu kullanımlara "
-"bir örnek bulunmaktadır:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:330
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:328
 msgid "Driving to a Distance"
 msgstr "Bir Mesafeye Sürüş"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:332
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:330
 msgid ""
 "Encoders can be used on a robot drive to create a simple \"drive to "
 "distance\" routine.  This is useful in autonomous mode, but has the "
@@ -647,7 +609,7 @@ msgstr ""
 "controls/introduction/introduction-to-pid>` veya :doc:`Yol Planlama "
 "</docs/software/pathplanning/index>` kullanmak yer alır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:334
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:332
 msgid ""
 "The following example uses the `Encoder` class, but is similar if a "
 "`DutyCycleEncoder` or `AnalogEncoder` is used. However, quadrature encoders "
@@ -659,11 +621,11 @@ msgstr ""
 "birçok kez tur attıkları ve mutlak bir konumları olmadığı için genellikle "
 "drivetrain'ler için daha uygundur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:348
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:346
 msgid "Homing a Mechanism"
 msgstr "Bir Mekanizmayı Başlangıç Konumuna Getirme (Homing)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:350
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:348
 msgid ""
 "Since quadrature encoders measure *relative* distance, it is often important"
 " to ensure that their \"zero-point\" is in the right place.  A typical way "
@@ -679,7 +641,7 @@ msgstr ""
 "\"güdümlendiği\", ve ardından enkoderin yeniden başlatıldığı bir \"özgüdüm "
 "rutinidir\". Aşağıdaki kod bunun için temel bir örnek sunmaktadır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:352
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:350
 msgid ""
 "Homing is not necessary for absolute encoders like duty cycle encoders and "
 "analog encoders."

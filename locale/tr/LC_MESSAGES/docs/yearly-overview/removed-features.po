@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2026-12-30 04:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -24,15 +24,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:2
 msgid "Removed features"
 msgstr "Kaldırılan özellikler"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:5
 msgid "LabVIEW"
 msgstr "LabVIEW"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:6
 msgid ""
 "LabVIEW is not currently supported on Systemcore. Old LabVIEW docs can be "
 "found `here "
@@ -43,11 +43,11 @@ msgstr ""
 "<https://docs.wpilib.org/en/stable/docs/software/labview/index.html>`__ "
 "bulunabilir."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:9
 msgid "NetworkTables 3"
 msgstr "NetworkTables 3"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:10
 msgid ""
 "Removed since NetworkTables 4 has been out for a few years and is a better "
 "protocol bandwidth-wise."
@@ -55,19 +55,19 @@ msgstr ""
 "NetworkTables 4 birkaç yıldır kullanımda olduğu ve bant genişliği açısından "
 "daha iyi bir protokol olduğu için kaldırıldı."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:13
 msgid "Java tools"
 msgstr "Java araçları"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:14
 msgid "All Java GUI tools have been removed due to lack of maintenance."
 msgstr "Bakım eksikliği nedeniyle tüm Java GUI araçları kaldırıldı."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:17
 msgid "Shuffleboard"
 msgstr "Shuffleboard"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:18
 msgid ""
 "Use :doc:`/docs/software/dashboards/elastic` as a driver dashboard and use "
 ":doc:`/docs/software/dashboards/advantagescope` for debugging and data "
@@ -77,11 +77,11 @@ msgstr ""
 "ayıklama ve veri görselleştirme için "
 ":doc:`/docs/software/dashboards/advantagescope` kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:21
 msgid "SmartDashboard"
 msgstr "SmartDashboard"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:22
 msgid ""
 "In addition to lack of maintenance, SmartDashboard uses the NT3 protocol, "
 "which has been removed, and SmartDashboard does not support modern platforms"
@@ -95,21 +95,21 @@ msgstr ""
 "ayıklama ve veri görselleştirme için "
 ":doc:`/docs/software/dashboards/advantagescope` kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:25
 msgid "RobotBuilder"
 msgstr "RobotBuilder"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:26
 msgid "No replacement. There are many upcoming codegen projects however."
 msgstr ""
 "Yerine geçen bir şey yok. Ancak yakında çıkacak birçok kod üretme projesi "
 "var."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:29
 msgid "PathWeaver"
 msgstr "PathWeaver"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:30
 msgid ""
 "PathWeaver has been removed for 2027 due to its lack of swerve support and "
 "lack of a maintainer. Use :doc:`/docs/software/pathplanning/choreo/index`, "
@@ -124,55 +124,55 @@ msgstr ""
 "<https://www.chiefdelphi.com/t/introducing-bline-a-new-rapid-polyline-"
 "autonomous-path-planning-suite/509778>`__ kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:33
 msgid "roboRIO Team Number Setter"
 msgstr "roboRIO Takım Numarası Belirleyicisi"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:34
 msgid "Config for Systemcore will be handled via the web interface."
 msgstr "Systemcore yapılandırması web arayüzü üzerinden yapılacaktır."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:37
 msgid "WPILib Standalone Utility"
 msgstr "WPILib Bağımsız Yardımcı Programı"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:38
 msgid "Removed because of low use."
 msgstr "Düşük kullanım nedeniyle kaldırıldı."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:41
 msgid "Hardware"
 msgstr "Donanım"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:44
 msgid "Relay"
 msgstr "Relay"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:45
 msgid "Systemcore doesn't support Relays."
 msgstr "Systemcore Röleleri desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:48
 msgid "Analog Output"
 msgstr "Analog Çıkış"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:49
 msgid "Systemcore doesn't support Analog Outputs."
 msgstr "Systemcore Analog Çıkışları desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:52
 msgid "Analog Gyro"
 msgstr "Analog Jiroskop"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:53
 msgid "Systemcore doesn't support Analog Gyros."
 msgstr "Systemcore Analog Jiroskopları desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:56
 msgid "SPI"
 msgstr "SPI"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:57
 msgid ""
 "Systemcore doesn't support SPI. Several IMUs that WPILib had built-in "
 "support for also used SPI, and therefore also aren't supported on "
@@ -182,78 +182,69 @@ msgstr ""
 " IMU da SPI kullandığından bunlar da Systemcore'da desteklenmez. Kaldırılan "
 "IMU'lar:"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:59
 msgid "ADIS16448"
 msgstr "ADIS16448"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:60
 msgid "ADIS16470"
 msgstr "ADIS16470"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:61
 msgid "ADXL345"
 msgstr "ADXL345"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:62
 msgid "ADXRS450"
 msgstr "ADXRS450"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:65
 msgid "DigitalGlitchFilter"
 msgstr "DigitalGlitchFilter"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:66
 msgid "Systemcore doesn't support DigitalGlitchFilter."
 msgstr "Systemcore DigitalGlitchFilter'ı desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:69
 msgid "Analog Trigger"
 msgstr "Analog Tetikleyici"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:70
 msgid "Systemcore doesn't support Analog Triggers."
 msgstr "Systemcore Analog Tetikleyicileri desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:73
 msgid "DMA"
 msgstr "DMA"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:74
 msgid "Systemcore doesn't support DMA."
 msgstr "Systemcore DMA'yı desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:77
 msgid "Counter"
 msgstr "Sayaç (Counter)"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:78
-msgid "Systemcore doesn't support Counters."
-msgstr "Systemcore Sayaçları desteklemez."
-
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:81
 msgid "Servo"
 msgstr "Servo"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:82
 msgid ""
 "Systemcore doesn't have the ability to give servos the power they demand."
 msgstr ""
 "Systemcore servoların talep ettiği gücü sağlama yeteneğine sahip değildir."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:85
 msgid "Ultrasonic"
 msgstr "Ultrasonik"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:86
-msgid ""
-"Systemcore doesn't support Ultrasonic because it doesn't support Counters."
-msgstr "Systemcore Sayaçları desteklemediği için Ultrasonik'i desteklemez."
-
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:89
 msgid "DigitalSource"
 msgstr "DigitalSource"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:90
 msgid ""
 "Digital IO works differently on Systemcore and DigitalSource was removed as "
 "part of the transition."
@@ -261,19 +252,19 @@ msgstr ""
 "Dijital IO Systemcore'da farklı çalışır ve DigitalSource geçişin bir parçası"
 " olarak kaldırıldı."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:93
 msgid "Interrupts"
 msgstr "Kesmeler (Interrupts)"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:94
 msgid "Systemcore doesn't support Interrupts."
 msgstr "Systemcore Kesmeleri desteklemez."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:97
 msgid "Axis Camera"
 msgstr "Axis Kamera"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:98
 msgid ""
 "Explicit support removed because it required special software support, and "
 "Usage Reporting indicated extremely few users. Usage is still possible with "
@@ -283,11 +274,11 @@ msgstr ""
 "kullanıcı olduğunu gösterdiği için açık destek kaldırıldı. HttpCamera ile "
 "kullanım hâlâ mümkündür."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:101
 msgid "Nidec Dynamo Brushless"
 msgstr "Nidec Dynamo Brushless"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:102
 msgid ""
 "Support removed because per https://community.firstinspires.org/more-"
 "reefscape-by-the-numbers-new-legal-devices, zero teams used it, and because "
@@ -297,20 +288,20 @@ msgstr ""
 "by-the-numbers-new-legal-devices, sayfasına göre hiçbir takım kullanmadı ve "
 "Systemcore kontrol yöntemini desteklemiyor."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:105
 msgid "RamseteController/RamseteCommand"
 msgstr "RamseteController/RamseteCommand"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:106
 msgid "Use LTV Unicycle Controller, which has more intuitive tuning."
 msgstr ""
 "Daha sezgisel ayarlamaya sahip olan LTV Unicycle Controller'ı kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:109
 msgid "Control commands/subsystems"
 msgstr "Kontrol komutları/alt sistemleri"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:110
 msgid ""
 "PIDCommand, ProfiledPIDCommand, TrapezoidProfileCommand, and their subsystem"
 " counterparts have been removed for being poor abstractions. Instead, use "
@@ -322,11 +313,11 @@ msgstr ""
 "yerine PIDController/ProfiledPIDController/TrapezoidProfile'ın kendilerini "
 "komutlarda/alt sistemlerde kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:113
 msgid "Mutable Java units"
 msgstr "Değiştirilebilir Java birimleri"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:114
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:114
 msgid ""
 "Mutable Java units can cause many confusing issues if used incorrectly, and "
 "only exist because of the roboRIO's lack of RAM. Systemcore has enough RAM "
@@ -336,26 +327,26 @@ msgstr ""
 "soruna yol açabilir ve yalnızca roboRIO'nun RAM eksikliği nedeniyle vardır. "
 "Systemcore değiştirilemez birimleri kaldıracak kadar RAM'e sahiptir."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:117
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:117
 msgid "``robotInit()``"
 msgstr "``robotInit()``"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:118
 msgid "Use a constructor instead."
 msgstr "Bunun yerine bir yapıcı kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:121
 msgid "``MathUtil.clamp()``"
 msgstr "``MathUtil.clamp()``"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:122
 msgid "Use ``Math.clamp()`` instead."
 msgstr "Bunun yerine ``Math.clamp()`` kullanın."
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:125
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:125
 msgid "``Pose2/3d.exp(Twist2/3d)``"
 msgstr "``Pose2/3d.exp(Twist2/3d)``"
 
-#: ../../wpilib-docs/source/docs/yearly-overview/removed-features.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:126
 msgid "Use ``Pose2/3d.plus(Twist2/3d.exp())`` instead."
 msgstr "Bunun yerine ``Pose2/3d.plus(Twist2/3d.exp())`` kullanın."
