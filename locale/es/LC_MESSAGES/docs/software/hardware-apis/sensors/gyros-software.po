@@ -8,16 +8,15 @@
 # Fernando Soltero <fersg806@gmail.com>, 2021
 # Diana Ramos <dianaracasas@gmail.com>, 2021
 # Emiliano, 2023
-# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"POT-Creation-Date: 2026-12-30 16:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
-"Last-Translator: Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2026\n"
+"Last-Translator: Emiliano, 2023\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,49 +28,32 @@ msgstr ""
 msgid "Gyroscopes - Software"
 msgstr "Giroscopios - Software"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:12
 msgid ""
 "It is crucial that the robot remain stationary while calibrating a gyro."
 msgstr "Es crucial que el robot permanezca inmóvil al calibrar el giroscopio."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:48
 msgid "ADXRS450_Gyro"
 msgstr "ADXRS450_Gyro"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:53
 msgid "AnalogGyro"
 msgstr "AnalogGyro "
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:73
 msgid "Using gyros in code"
 msgstr "Usando giroscopios en código"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:84
-msgid ""
-"Gyros are extremely useful in FRC for both measuring and controlling robot "
-"heading.  Since FRC matches are generally short, total gyro drift over the "
-"course of an FRC match tends to be manageably small (on the order of a "
-"couple of degrees for a good-quality gyro).  Moreover, not all useful gyro "
-"applications require the absolute heading measurement to remain accurate "
-"over the course of the entire match."
-msgstr ""
-"Los gyros son extremadamente útiles en el FRC tanto para medir como para "
-"controlar el rumbo de los robots. Dado que las coincidencias de FRC son "
-"generalmente cortas, la deriva total del giróscopo en el curso de un partido"
-" de FRC tiende a ser manejablemente pequeña (del orden de un par de grados "
-"para un giróscopo de buena calidad). Además, no todas las aplicaciones "
-"útiles de los giroscopios requieren que la medición absoluta del rumbo sea "
-"precisa durante todo el partido."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:87
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:78
 msgid "Displaying the robot heading on the dashboard"
 msgstr "Mostrando el rumbo del robot en la dashboard"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:99
 msgid "Stabilizing heading while driving"
 msgstr "Estabilizando el rumbo mientras se maneja"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:101
 msgid ""
 "A very common use for a gyro is to stabilize robot heading while driving, so"
 " that the robot drives straight.  This is especially important for holonomic"
@@ -83,7 +65,7 @@ msgstr ""
 "para los impulsos holonómicos como el mecanismo y el desvío, pero también es"
 " muy útil para los impulsos de los tanques."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:103
 msgid ""
 "This is typically achieved by closing a PID controller on either the turn "
 "rate or the heading, and piping the output of the loop to one's turning "
@@ -95,7 +77,7 @@ msgstr ""
 "giro de uno (en el caso del accionamiento de un tanque, esto sería una "
 "diferencia de velocidad entre los dos lados de la unidad)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:105
 msgid ""
 "Like with all control loops, users should be careful to ensure that the "
 "sensor direction and the turning direction are consistent.  If they are not,"
@@ -106,11 +88,11 @@ msgstr ""
 "consistentes. Si no lo son, el bucle será inestable y el robot girará "
 "salvajemente."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:129
 msgid "Turning to a set heading"
 msgstr "Pasando a un rumbo fijo"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:131
 msgid ""
 "Another common and highly-useful application for a gyro is turning a robot "
 "to face a specified direction.  This can be a component of an autonomous "
@@ -122,7 +104,7 @@ msgstr ""
 "una rutina de conducción autónoma, o puede utilizarse durante el control "
 "teleoperado para ayudar a alinear un robot con los elementos de campo."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:135
 msgid ""
 "As before, more-advanced implementations can use more-complicated control "
 "loops."
@@ -130,7 +112,7 @@ msgstr ""
 "Al igual que antes, las implementaciones más avanzadas pueden utilizar "
 "bucles de control más complicados."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:130
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/gyros-software.rst:137
 msgid ""
 "Turn-to-angle loops can be tricky to tune correctly due to static friction "
 "in the drivetrain, especially if a simple P loop is used.  There are a "
