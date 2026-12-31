@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 16:01+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:13+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -155,6 +155,52 @@ msgid "Use literals for filenames, function, and variable names."
 msgstr ""
 "Dosya adları, fonksiyon ve değişken adları için literal (kod) biçimini "
 "kullanın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:42
+msgid ""
+"Use of the registered trademark *FIRST*\\ |reg| should follow the Policy "
+"from `this page <https://www.firstinspires.org/about/brand>`__. "
+"Specifically, where possible (i.e. not nested inside other markup or in a "
+"document title), the first use of the trademark should have the |reg| symbol"
+" and all instances of *FIRST* should be italicized. The |reg| symbol can be "
+"added by using ``.. include:: <isonum.txt>`` at the top of the document and "
+"then using ``*FIRST*\\ |reg|``."
+msgstr ""
+"Tescilli ticari marka *FIRST*\\ |reg| kullanımı `bu sayfadaki "
+"<https://www.firstinspires.org/about/brand>`__ Politikaya uymalıdır. "
+"Özellikle, mümkün olduğunda (yani başka bir işaretlemenin içinde veya bir "
+"belge başlığında olmadığında), ticari markanın ilk kullanımında |reg| "
+"sembolü bulunmalı ve tüm *FIRST* örnekleri italik olmalıdır. |reg| sembolü, "
+"belgenin başında ``.. include:: <isonum.txt>`` kullanılıp ardından "
+"``*FIRST*\\ |reg|`` yazılarak eklenebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:44
+msgid "Do not use the abbreviations FRC or FTC in text:"
+msgstr "Metinde FRC veya FTC kısaltmalarını kullanmayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:46
+msgid ""
+"If the text applies to both programs, use *FIRST* or leave out the program "
+"name."
+msgstr ""
+"Metin her iki program için de geçerliyse *FIRST* kullanın veya program adını"
+" yazmayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:47
+msgid ""
+"If the text applies to only one program, write out the name: *FIRST* "
+"Robotics Competition or *FIRST* Tech Challenge."
+msgstr ""
+"Metin yalnızca bir program için geçerliyse adını açık yazın: *FIRST* "
+"Robotics Competition veya *FIRST* Tech Challenge."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:48
+msgid ""
+"Code, URLs, and exact names, such as FTC Docs or the text on a button, can "
+"keep the abbreviation."
+msgstr ""
+"Kod, URL'ler ve FTC Docs ya da bir düğmenin üzerindeki metin gibi tam adlar "
+"kısaltmayı koruyabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/contributing/wpilib-docs/style-guide.rst:50
 msgid ""

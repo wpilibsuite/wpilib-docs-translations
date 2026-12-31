@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 04:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -154,6 +154,34 @@ msgstr "**Status**"
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:557
 msgid "Solid Red"
 msgstr "Sabit Kırmızı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+msgid "Uncleared hardware fault"
+msgstr "Temizlenmemiş donanım arızası"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+msgid "Blinking Red (50 ms)"
+msgstr "Yanıp Sönen Kırmızı (50 ms)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+msgid "Brownout protection tripped (outputs disabled)"
+msgstr "Brownout koruması devreye girdi (çıkışlar devre dışı)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+msgid "Blinking Red (100 ms)"
+msgstr "Yanıp Sönen Kırmızı (100 ms)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+msgid "CAN bus fault (check CAN bus health on the display)"
+msgstr "CAN hattı arızası (ekrandan CAN hattı durumunu kontrol edin)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
+msgid "Red Blinks, 1 s Pauses"
+msgstr "Kırmızı Yanıp Sönme, 1 sn Duraklama"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
+msgid "Display hardware fault"
+msgstr "Ekran donanım arızası"
 
 #: ../../../wpilib-docs/frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
 msgid "No faults"

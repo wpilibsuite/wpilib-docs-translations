@@ -5,7 +5,7 @@
 # 
 # Translators:
 # Andre Theberge <atheberge2@videotron.ca>, 2021
-# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2026
+# Regis Bekale <rbekale@robotiquefirstquebec.org>, 2022
 # Sidney Lavoie, 2026
 # Austin Shalit <austinshalit@gmail.com>, 2026
 # 
@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:05+0000\n"
 "Last-Translator: Austin Shalit <austinshalit@gmail.com>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -48,45 +48,19 @@ msgstr "Envoi de la pose du robot à partir du code utilisateur"
 msgid "Sending Trajectories to Field2d"
 msgstr "Envoi de trajectoires à Field2d"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:41
-msgid ""
-"Visualizing your trajectory is a great debugging step for verifying that "
-"your trajectories are created as intended. Trajectories can be easily "
-"visualized in :ref:`Field2d "
-"<docs/software/dashboards/glass/field2d-widget:The Field2d Widget>` using "
-"the ``setTrajectory()``/``SetTrajectory()`` functions."
-msgstr ""
-"La visualisation de votre trajectoire est une excellente étape de débogage "
-"pour vérifier que vos trajectoires ont été créées comme prévu. Les "
-"trajectoires peuvent être facilement visualisées dans :ref:`Field2d "
-"<docs/software/dashboards/glass/field2d-widget:The Field2d Widget>` en "
-"faisant usage des fonctions ``setTrajectory()``/``SetTrajectory()``."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:58
 msgid "Viewing Trajectories with Glass"
 msgstr "Affichage des trajectoires à l'aide de Glass"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:64
-msgid ""
-"The sent trajectory can be viewed with :ref:`Glass "
-"<docs/software/dashboards/glass/index:Glass>` through the dropdown "
-":guilabel:`NetworkTables` -> :guilabel:`SmartDashboard` -> "
-":guilabel:`Field2d`."
-msgstr ""
-"La trajectoire envoyée peut être visualisée avec :ref:`Glass "
-"<docs/software/dashboards/glass/index:Glass>` via la liste déroulante "
-":guilabel:`NetworkTables` -> :guilabel:`SmartDashboard` -> "
-":guilabel:`Field2d`."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:62
 msgid "Picture containing Field2d and the generated trajectory"
 msgstr "Image contenant Field2d et la trajectoire générée"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:66
 msgid "Viewing the Robot Pose in Glass"
 msgstr "Affichage de la pose du robot dans Glass"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:68
 msgid ""
 "After sending the ``Field2d`` instance over NetworkTables, the "
 ":guilabel:`Field2d` widget can be added to Glass by selecting "
@@ -99,7 +73,7 @@ msgstr ""
 " table sur laquelle l'instance a été envoyée, et puis en cliquant sur le "
 "bouton :guilabel:`Field`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:73
 msgid ""
 "Once the widget appears, you can resize and place it on the Glass workspace "
 "as you desire. Right-clicking the top of the widget will allow you to "
@@ -112,26 +86,15 @@ msgstr ""
 " une image de champ personnalisée, de sélectionner une image de robot "
 "personnalisée et de choisir les dimensions du champ et du robot."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:85
 msgid "Modifying Pose Style"
 msgstr "Modification du style de pose"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:92
-msgid ""
-"Poses can be customized in a plethora of ways by right clicking on the "
-"Field2d menu bar. Examples of customization are: line width, line weight, "
-"style, arrow width, arrow weight, color, etc."
-msgstr ""
-"Les Poses peuvent être personnalisées de nombreuses façons en cliquant avec "
-"le bouton droit de la souris sur la barre de menus Field2d. Exemples de "
-"personnalisation : largeur de la ligne, épaisseur de la ligne, style, "
-"largeur de la flèche, épaisseur de la flèche, couleur, etc."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:89
 msgid "Showcases the right click menu of field2d customization options"
 msgstr "Présente le menu contextuel des options de personnalisation field2d"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:92
 msgid ""
 "One usage of customizing the pose style is converting the previously shown "
 "``traj`` pose object to a line, rather than a list of poses. Click on the "
@@ -144,12 +107,12 @@ msgstr ""
 "sélectionnez :guilabel:`Line`. Vous devriez remarquer un changement immédiat"
 " dans l’apparence de la trajectoire."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:94
 msgid "Selecting the \"style\" dropdown and then selecting \"line\"."
 msgstr ""
 "En sélectionnant la liste déroulante \"style\", puis en sélectionnant "
 "\"line\"."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:99
 msgid "Unchecked arrows checkbox to showcase fluid line."
 msgstr "  Flèches décochées de la case pour mettre en valeur la ligne fluide."

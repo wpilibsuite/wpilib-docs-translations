@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 04:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -226,6 +226,20 @@ msgstr "Systemcore DMA'yı desteklemez."
 msgid "Counter"
 msgstr "Sayaç (Counter)"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:78
+msgid ""
+"The ``Counter`` class was removed, but Systemcore can still count pulses on "
+"a single digital input. Use ``EdgeCounter`` to count rising or falling "
+"edges, or ``Tachometer`` to measure how fast they happen. The other "
+"``Counter`` modes, such as measuring pulse length or counting up and down "
+"with two inputs, aren't supported."
+msgstr ""
+"``Counter`` sınıfı kaldırıldı, ancak Systemcore tek bir dijital girişteki "
+"darbeleri hâlâ sayabilir. Yükselen veya düşen kenarları saymak için "
+"``EdgeCounter``, bunların ne kadar hızlı gerçekleştiğini ölçmek için "
+"``Tachometer`` kullanın. Darbe uzunluğunu ölçme veya iki girişle yukarı ve "
+"aşağı sayma gibi diğer ``Counter`` modları desteklenmez."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:81
 msgid "Servo"
 msgstr "Servo"
@@ -239,6 +253,14 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:85
 msgid "Ultrasonic"
 msgstr "Ultrasonik"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:86
+msgid ""
+"Systemcore doesn't support Ultrasonic because it doesn't support the "
+"``Counter`` mode that measured the length of the echo pulse."
+msgstr ""
+"Systemcore, yankı darbesinin uzunluğunu ölçen ``Counter`` modunu "
+"desteklemediği için Ultrasonic'i desteklemez."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/removed-features.rst:89
 msgid "DigitalSource"

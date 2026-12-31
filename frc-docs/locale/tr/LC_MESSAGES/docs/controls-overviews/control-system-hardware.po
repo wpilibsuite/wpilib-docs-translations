@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 16:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:02+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -31,6 +31,25 @@ msgstr ""
 msgid "Hardware Component Overview"
 msgstr "Donanım Bileşenine Genel Bakış"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:6
+msgid ""
+"The goal of this document is to provide a brief overview of the hardware "
+"components that make up the robot control system. Each component will "
+"contain a brief description of the component function and a link to more "
+"documentation."
+msgstr ""
+"Bu belgenin amacı, robot kontrol sistemini oluşturan donanım bileşenlerine "
+"kısa bir genel bakış sunmaktır. Her bileşen için işlevinin kısa bir "
+"açıklaması ve daha fazla dokümantasyona giden bir bağlantı yer alır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:8
+msgid ""
+"For wiring instructions/diagrams, please see the :doc:`robot wiring "
+"</docs/zero-to-robot/step-1/intro-to-frc-robot-wiring>` document."
+msgstr ""
+"Kablolama talimatları/şemaları için :doc:`robot kablolaması </docs/zero-to-"
+"robot/step-1/intro-to-frc-robot-wiring>` belgesine bakın."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:11
 msgid "Overview of Control System"
 msgstr "Kontrol Sistemine Genel Bakış"
@@ -42,6 +61,14 @@ msgid ""
 msgstr ""
 "Systemcore dahil olmak üzere kontrol sisteminin temel bileşenlerinin "
 "yerleşimi ve bunlara ilişkin tanıtıcı bilgiler."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:17
+msgid ""
+"Diagram courtesy of *FIRST*\\ |reg| Robotics Competition Team 3161 and "
+"Stefen Acepcion."
+msgstr ""
+"Şema, *FIRST*\\ |reg| Robotics Competition Takım 3161 ve Stefen Acepcion "
+"izniyle kullanılmıştır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:19
 msgid "Todo"
@@ -59,6 +86,18 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:24
 msgid "Limelight Systemcore"
 msgstr "Limelight Systemcore"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:28
+msgid ""
+"The :external+wpilib:doc:`Limelight Systemcore <docs/software/systemcore-"
+"info/systemcore-introduction>` is the main robot controller. The Systemcore "
+"serves as the \"brain\" for the robot running team-generated code that "
+"commands all of the other hardware."
+msgstr ""
+":external+wpilib:doc:`Limelight Systemcore <docs/software/systemcore-"
+"info/systemcore-introduction>` ana robot kontrolcüsüdür. Systemcore, diğer "
+"tüm donanımlara komut veren ve takımın ürettiği kodu çalıştıran robotun "
+"\"beyni\" olarak görev yapar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:31
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:33
@@ -225,6 +264,22 @@ msgstr "Vivid-Hosting VH-109 Radyosu"
 msgid "VH-109 Radio on a white background with nothing plugged in."
 msgstr "Beyaz bir arkaplanda, cihaza hiçbir kablo takılmamış VH-109 Radyosu"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:95
+msgid ""
+"The `Vivid-Hosting VH-109 radio <https://frc-radio.vivid-hosting.net/>`__ is"
+" designed specifically for *FIRST* Robotics Competition.  It uses Wi-Fi 6E "
+"to avoid the common congestion problems that plague 2.4 GHz Wi-Fi networks."
+"  The ruggedized design allows for unfiltered power input coming directly "
+"from a power distribution device.  It also has 4 Ethernet ports reducing the"
+" need for an additional network switch."
+msgstr ""
+"`Vivid-Hosting VH-109 radyosu <https://frc-radio.vivid-hosting.net/>`__ özel"
+" olarak *FIRST* Robotics Competition için tasarlanmıştır.  2.4 GHz Wi-Fi "
+"ağlarında sık görülen yoğunluk sorunlarından kaçınmak için Wi-Fi 6E "
+"kullanır.  Dayanıklı tasarımı, doğrudan bir güç dağıtım cihazından gelen "
+"filtrelenmemiş güç girişine olanak tanır.  Ayrıca 4 Ethernet portuna "
+"sahiptir; bu da ek bir ağ anahtarı ihtiyacını azaltır."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:97
 msgid ""
 "The `VH-109 Robot Radio V2 <https://wcproducts.com/products/frc-radio-v2>`__"
@@ -365,6 +420,29 @@ msgstr ""
 msgid "Robot Battery"
 msgstr "Robot Aküsü"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:151
+msgid ""
+"The power supply for a robot is a single 12V 18Ah Sealed Lead Acid (SLA) "
+"battery, capable of meeting the high current demands of a robot. For more "
+"information, see the :ref:`Robot Battery page. <docs/hardware/hardware-"
+"basics/robot-battery:Robot Battery Basics>`"
+msgstr ""
+"Bir robotun güç kaynağı, robotun yüksek akım taleplerini karşılayabilen tek "
+"bir 12V 18Ah Kapalı Kurşun Asit (SLA) aküdür. Daha fazla bilgi için "
+":ref:`Robot Aküsü sayfasına bakın. <docs/hardware/hardware-basics/robot-"
+"battery:Robot Battery Basics>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:153
+msgid ""
+"Multiple battery part numbers may be legal, consult the `game manual "
+"<https://www.firstinspires.org/resources/library/frc/season-"
+"materials?view=calendar>`__ for a complete list."
+msgstr ""
+"Birden fazla akü parça numarası kurallara uygun olabilir; tam liste için "
+"`oyun kılavuzuna "
+"<https://www.firstinspires.org/resources/library/frc/season-"
+"materials?view=calendar>`__ başvurun."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:156
 msgid "Robot Signal Light"
 msgstr "Robot Sinyal Işığı - Robot Signal Light - RSL"
@@ -393,6 +471,18 @@ msgstr "Turuncu Robot Sinyal Işığı - Orange Robot Signal Light (AndyMark)"
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:174
 msgid "AndyMark am-3583"
 msgstr "AndyMark am-3583"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:176
+msgid ""
+"The Robot Signal Light (RSL) is required to be either Allen-Bradley "
+"855PB-B12ME522 or AndyMark am-3583.  It is directly controlled by Systemcore"
+" and will flash when enabled and stay solid while disabled. It connects to "
+"the RSL port on Systemcore, which has a 2-pin Molex SL connector."
+msgstr ""
+"Robot Sinyal Işığının (RSL) Allen-Bradley 855PB-B12ME522 veya AndyMark "
+"am-3583 olması gerekir.  Doğrudan Systemcore tarafından kontrol edilir; "
+"etkinken yanıp söner, devre dışıyken sabit yanar. Systemcore üzerindeki, 2 "
+"pinli Molex SL konnektöre sahip RSL portuna bağlanır."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:179
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:181
@@ -460,6 +550,24 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:199
 msgid "Motor Controllers"
 msgstr "Motor Sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:201
+msgid ""
+"There are a variety of different :external+wpilib:doc:`motor controllers "
+"<docs/software/hardware-apis/index>` which work with the control system and "
+"are approved for use. These devices are used to provide variable voltage "
+"control of the brushed and brushless DC motors used on robots. They are "
+"listed here in order of `usage <https://community.firstinspires.org/control-"
+"system-beta-testing-and-usage-reporting>`__ placement is estimated for "
+"devices where data is unavailable."
+msgstr ""
+"Kontrol sistemiyle çalışan ve kullanımı onaylanmış çeşitli "
+":external+wpilib:doc:`motor sürücüleri <docs/software/hardware-apis/index>` "
+"vardır. Bu cihazlar, robotlarda kullanılan fırçalı ve fırçasız DC motorların"
+" değişken voltajla kontrol edilmesini sağlar. Burada `kullanım "
+"<https://community.firstinspires.org/control-system-beta-testing-and-usage-"
+"reporting>`__ sırasına göre listelenmişlerdir; verisi bulunmayan cihazların "
+"sıralaması tahminidir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:203
 msgid ""
@@ -572,6 +680,14 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:244
 msgid "SPARK Motor Controller"
 msgstr "SPARK Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:248
+msgid ""
+"While this motor controller is still legal for use, the manufacturer has "
+"discontinued this product."
+msgstr ""
+"Bu motor sürücüsünün kullanımı hâlâ kurallara uygun olsa da üretici bu "
+"ürünün üretimini durdurmuştur."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:250
 msgid ""
@@ -705,6 +821,23 @@ msgstr ""
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:301
 msgid "SPARK Lite Motor Controller"
 msgstr "SPARK Lite Motor Sürücüsü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:305
+msgid ""
+"The `SPARK Lite Motor Controller "
+"<https://www.revrobotics.com/rev-11-3350/>`__ from REV Robotics is a low-"
+"cost motor controller designed to provide the essential features needed to "
+"drive high-powered motors. It can drive any standalone *FIRST* Robotics "
+"Competition brushless or brushed motor. Its 1/2in grid mounting holes make "
+"the compact controller compatible with many standard robot building systems."
+msgstr ""
+"REV Robotics'in `SPARK Lite Motor Controller "
+"<https://www.revrobotics.com/rev-11-3350/>`__ ürünü, yüksek güçlü motorları "
+"sürmek için gereken temel özellikleri sunmak üzere tasarlanmış düşük "
+"maliyetli bir motor sürücüsüdür. *FIRST* Robotics Competition'daki herhangi "
+"bir bağımsız fırçasız veya fırçalı motoru sürebilir. 1/2in ızgara aralıklı "
+"montaj delikleri, bu kompakt sürücüyü birçok standart robot yapı sistemiyle "
+"uyumlu kılar."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:308
 #: ../../../wpilib-docs/frc-docs/source/docs/controls-overviews/control-system-hardware.rst:310

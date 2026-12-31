@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2020-11-03 16:30+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -52,13 +52,6 @@ msgstr ""
 "<https://github.com/wpilibsuite/>`__ GitHub depolarında görüntülenebilir. "
 "Systemcore hakkında daha fazla bilgi :doc:`/docs/software/systemcore-"
 "info/systemcore-introduction` içinde bulunmaktadır."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:8
-msgid ""
-"It's recommended to also review the list of :doc:`known issues <known-"
-"issues>`."
-msgstr ""
-":doc:`Bilinen sorunlar <known-issues>` listesinin de incelenmesi önerilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:11
 msgid "Importing Projects from Previous Years"
@@ -155,34 +148,6 @@ msgid ""
 msgstr ""
 "Java 25 ve C++ 23 kullanılır. C++ takımları için simülasyonda Windows'ta "
 "Visual Studio 2026, Linux'ta GCC 14.x gereklidir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:32
-msgid ""
-"2027 Alpha 5: Add Commands v3 framework for Java. Documentation is in work. "
-"In the meantime, see the `Commands v3 Conference "
-"<https://www.chiefdelphi.com/t/wpilib-commands-v3-championship-"
-"conference/519702>`__, `Design Document "
-"<https://github.com/wpilibsuite/allwpilib/blob/main/design-"
-"docs/commands-v3.md>`__ and the port of the `Hatchbot example to Commands v3"
-" "
-"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotcmdv3>`__."
-msgstr ""
-"2027 Alpha 5: Java için Commands v3 çerçevesi eklendi. Dokümantasyon "
-"üzerinde çalışılıyor. Bu arada `Commands v3 Conference "
-"<https://www.chiefdelphi.com/t/wpilib-commands-v3-championship-"
-"conference/519702>`__'na, `Design Document "
-"<https://github.com/wpilibsuite/allwpilib/blob/main/design-"
-"docs/commands-v3.md>`__'na ve `Hatchbot example to Commands v3 "
-"<https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/examples/hatchbotcmdv3>`__'na"
-" bakın."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:33
-msgid ""
-"2027 Alpha 5: Add OpMode framework, similar to FTC. See "
-":doc:`/docs/software/basic-programming/opmodes` for documentation."
-msgstr ""
-"2027 Alpha 5: FTC'ye benzer OpMode çerçevesi eklendi. Dokümantasyon için "
-"bkz. :doc:`/docs/software/basic-programming/opmodes`."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:34
 msgid ""
@@ -461,10 +426,6 @@ msgid ""
 msgstr ""
 "2027 Alpha 5: ``MotorController`` ``set()``, ``setThrottle()`` olarak "
 "yeniden adlandırıldı"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:75
-msgid "2027 Alpha 5: Add FTC fields"
-msgstr "2027 Alpha 5: FTC sahaları eklendi"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:76
 #: ../../wpilib-docs/wpilib-docs/source/docs/yearly-overview/yearly-changelog.rst:257

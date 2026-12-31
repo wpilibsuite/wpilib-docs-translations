@@ -7,21 +7,883 @@
 # Deniz Ornek <ornekdenizz@gmail.com>, 2026
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
 # Seda Kılıçaslan <sedakilicaslan35@gmail.com>, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Doruk Doğular, 2026
-# Valentin Ozer, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 16:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:02+0000\n"
 "PO-Revision-Date: 2026-12-30 04:03+0000\n"
-"Last-Translator: Valentin Ozer, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:4
+msgid "roboRIO to Systemcore Hardware Transition"
+msgstr "roboRIO'dan Systemcore'a Donanım Geçişi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:6
+msgid ""
+"This article covers the wiring and sensor changes to plan for when you "
+"replace a roboRIO with Systemcore. For code changes, see :doc:`roborio-to-"
+"systemcore-software`. For complete specifications, see the `Systemcore "
+"datasheet "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__."
+msgstr ""
+"Bu makale, bir roboRIO'yu Systemcore ile değiştirirken planlamanız gereken "
+"kablolama ve sensör değişikliklerini ele alır. Kod değişiklikleri için "
+":doc:`roborio-to-systemcore-software` sayfasına bakın. Tüm teknik özellikler"
+" için `Systemcore veri sayfasına "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__"
+" bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:8
+msgid ""
+"The Systemcore drawings on this page are courtesy of FRC\\ |reg| Team 3161 "
+"and Stefen Acepcion."
+msgstr ""
+"Bu sayfadaki Systemcore çizimleri FRC\\ |reg| Team 3161 ve Stefen Acepcion "
+"izniyle kullanılmıştır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:11
+msgid "Check Before You Wire"
+msgstr "Kablolamadan Önce Kontrol Edin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:13
+msgid ""
+"These differences are the most likely to cause problems if you move your "
+"existing wiring to Systemcore."
+msgstr ""
+"Mevcut kablolamanızı Systemcore'a taşırsanız sorun çıkarma olasılığı en "
+"yüksek farklar bunlardır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:15
+msgid ""
+"The `power <Power Connector_>`_ and `CAN <CAN Buses_>`_ connectors are "
+"different, so your roboRIO wiring won't plug in."
+msgstr ""
+"`Güç <Power Connector_>`_ ve `CAN <CAN Buses_>`_ konnektörleri farklıdır, bu"
+" yüzden roboRIO kablolamanız takılmaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:16
+msgid ""
+"`Smart I/O ports <Smart I/O Ports_>`_ supply 3.3V instead of 5V, so servos "
+"and some sensors need a separate power source."
+msgstr ""
+"`Smart I/O portları <Smart I/O Ports_>`_ 5V yerine 3.3V sağlar; bu yüzden "
+"servolar ve bazı sensörler ayrı bir güç kaynağına ihtiyaç duyar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:17
+msgid ""
+"Analog inputs only measure up to 3.3V. Sensors that run on 5V may need a "
+"voltage divider, or may only be readable over part of their range."
+msgstr ""
+"Analog girişler yalnızca 3.3V'a kadar ölçüm yapar. 5V ile çalışan sensörler "
+"bir voltaj bölücü gerektirebilir veya yalnızca aralıklarının bir kısmında "
+"okunabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:18
+msgid ""
+"There are 6 Smart I/O ports in total for PWM, digital, and analog devices."
+msgstr "PWM, dijital ve analog cihazlar için toplam 6 Smart I/O portu vardır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:19
+msgid ""
+"The clock and data pins on the `I2C ports <I2C Ports_>`_ are in a different "
+"order."
+msgstr ""
+"`I2C portlarındaki <I2C Ports_>`_ saat ve veri pinleri farklı bir sıradadır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:20
+msgid ""
+"Each `CAN bus <CAN Buses_>`_ you use needs a terminating resistor at the far"
+" end."
+msgstr ""
+"Kullandığınız her `CAN hattının <CAN Buses_>`_ uzak ucunda bir sonlandırma "
+"direnci olmalıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:21
+msgid ""
+"`Relays, SPI devices, and MXP boards <Hardware Without Systemcore "
+"Support_>`_ can't be connected."
+msgstr ""
+"`Röleler, SPI cihazları ve MXP kartları <Hardware Without Systemcore "
+"Support_>`_ bağlanamaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:23
+msgid ""
+"Limelight and *FIRST* recommend gold terminals for all of the connectors on "
+"Systemcore. Check the terminal material when you buy cables or make your "
+"own. The `Systemcore datasheet "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__"
+" lists the connector and terminal part numbers for each port."
+msgstr ""
+"Limelight ve *FIRST*, Systemcore üzerindeki tüm konnektörler için altın "
+"kaplama terminaller önerir. Kablo satın alırken veya kendiniz yaparken "
+"terminal malzemesini kontrol edin. `Systemcore veri sayfası "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__"
+" her port için konnektör ve terminal parça numaralarını listeler."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:26
+msgid "Port Comparison"
+msgstr "Port Karşılaştırması"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:32
+msgid "Port"
+msgstr "Port"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:33
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:120
+msgid "roboRIO"
+msgstr "roboRIO"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:34
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:121
+msgid "Systemcore"
+msgstr "Systemcore"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:35
+msgid "PWM"
+msgstr "PWM"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:36
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:39
+msgid "10"
+msgstr "10"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:37
+msgid "6 Smart I/O ports, shared by all three types"
+msgstr "Üç türün de paylaştığı 6 Smart I/O portu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:38
+msgid "Digital input and output (DIO)"
+msgstr "Dijital giriş ve çıkış (DIO)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:40
+msgid "Uses Smart I/O"
+msgstr "Smart I/O kullanır"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:41
+msgid "Analog input"
+msgstr "Analog giriş"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:42
+msgid "4, up to 5V"
+msgstr "4, 5V'a kadar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:43
+msgid "Uses Smart I/O, up to 3.3V"
+msgstr "Smart I/O kullanır, 3.3V'a kadar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:44
+msgid "CAN"
+msgstr "CAN"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:45
+msgid "1 CAN 2.0 bus"
+msgstr "1 CAN 2.0 hattı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:46
+msgid "5 CAN FD buses"
+msgstr "5 CAN FD hattı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:47
+msgid "I2C"
+msgstr "I2C"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:48
+msgid "1, plus 1 on the MXP port"
+msgstr "1, ayrıca MXP portunda 1"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:49
+msgid "2"
+msgstr "2"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:50
+msgid "USB"
+msgstr "USB"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:51
+msgid "2 USB-A, 1 USB-B"
+msgstr "2 USB-A, 1 USB-B"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:52
+msgid "4 USB-A, 1 USB-C"
+msgstr "4 USB-A, 1 USB-C"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:53
+msgid "Robot Signal Light (RSL)"
+msgstr "Robot Sinyal Işığı - Robot Signal Light (RSL)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:54
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:55
+msgid "1"
+msgstr "1"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:56
+msgid "Relay"
+msgstr "Relay"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:57
+msgid "4"
+msgstr "4"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:58
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:61
+msgid "None"
+msgstr "Yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:59
+msgid "SPI, RS-232, MXP"
+msgstr "SPI, RS-232, MXP"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:60
+msgid "1 of each"
+msgstr "Her birinden 1"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:62
+msgid "Built-in sensors"
+msgstr "Yerleşik sensörler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:63
+msgid "Accelerometer"
+msgstr "İvmeölçer"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:64
+msgid "IMU (accelerometer and gyro)"
+msgstr "IMU (ivmeölçer ve jiroskop)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:66
+msgid ""
+"The MXP port on the roboRIO also had more PWM, digital, and analog pins."
+msgstr ""
+"roboRIO'daki MXP portunda ayrıca ek PWM, dijital ve analog pinler de vardı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:69
+msgid "Power Connector"
+msgstr "Güç Konnektörü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:71
+msgid ""
+"Power connects to the + and - pins of the port labeled PWR/BRIDGE, which is "
+"a Molex Micro-Fit+ connector. Two power cables come in the box:"
+msgstr ""
+"Güç, Molex Micro-Fit+ konnektör olan PWR/BRIDGE etiketli portun + ve - "
+"pinlerine bağlanır. Kutudan iki güç kablosu çıkar:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:73
+msgid ""
+"**Micro-Fit+ to bare wires:** use this cable to connect Systemcore to your "
+"power distribution device."
+msgstr ""
+"**Micro-Fit+ - çıplak kablo:** Systemcore'u güç dağıtım cihazınıza bağlamak "
+"için bu kabloyu kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:74
+msgid ""
+"**Micro-Fit+ to XT30:** this cable is intended for *FIRST* Tech Challenge. "
+"You can cut off the XT30 connector to make a spare."
+msgstr ""
+"**Micro-Fit+ - XT30:** bu kablo *FIRST* Tech Challenge için tasarlanmıştır. "
+"Yedek yapmak için XT30 konnektörünü kesebilirsiniz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:76
+msgid ""
+"You can also use the `Motioncore cable harness "
+"<https://www.thethriftybot.com/products/systemcore-motioncore-cables>`__ "
+"from The Thrifty Bot as a spare power cable. More cables may be available "
+"from vendors such as REV Robotics or Limelight."
+msgstr ""
+"Yedek güç kablosu olarak The Thrifty Bot'un `Motioncore kablo demetini "
+"<https://www.thethriftybot.com/products/systemcore-motioncore-cables>`__ de "
+"kullanabilirsiniz. REV Robotics veya Limelight gibi satıcılardan başka "
+"kablolar da temin edilebilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:78
+msgid ""
+"The H and L pins on this port are for CAN. See the warning in `CAN Buses`_ "
+"before you use them."
+msgstr ""
+"Bu porttaki H ve L pinleri CAN içindir. Bunları kullanmadan önce `CAN "
+"Buses`_ bölümündeki uyarıya bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:81
+msgid "Smart I/O Ports"
+msgstr "Smart I/O Portları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:83
+msgid "The six Smart I/O ports on Systemcore, highlighted."
+msgstr "Systemcore üzerindeki altı Smart I/O portu, vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:86
+msgid ""
+"Each Smart I/O port can be a PWM output, a digital input or output, or an "
+"analog input. Your robot code sets the type of each port. The ports are "
+"numbered 0 to 5, so devices that were on a higher number, or that shared a "
+"number (such as PWM 0 and DIO 0), need a new one."
+msgstr ""
+"Her Smart I/O portu bir PWM çıkışı, dijital giriş veya çıkış ya da analog "
+"giriş olabilir. Her portun türünü robot kodunuz belirler. Portlar 0'dan 5'e "
+"numaralandırılmıştır; bu yüzden daha yüksek bir numarada olan veya aynı "
+"numarayı paylaşan cihazlara (PWM 0 ve DIO 0 gibi) yeni bir numara gerekir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:88
+msgid ""
+"Each port has a 3-pin Molex SL connector. AndyMark sells `3-pin Molex SL "
+"cables and parts <https://andymark.com/pages/search-results-"
+"page?q=molex%20sl%203-pin>`__, and The Thrifty Bot sells an `IO cable "
+"<https://www.thethriftybot.com/products/systemcore-motioncore-cables>`__ "
+"with gold contacts."
+msgstr ""
+"Her portta 3 pinli bir Molex SL konnektör bulunur. AndyMark `3 pinli Molex "
+"SL kabloları ve parçaları <https://andymark.com/pages/search-results-"
+"page?q=molex%20sl%203-pin>`__ satar; The Thrifty Bot ise altın kontaklı bir "
+"`IO kablosu <https://www.thethriftybot.com/products/systemcore-motioncore-"
+"cables>`__ satar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:90
+msgid ""
+"Quadrature encoders use two ports, which must be 0 and 1, 2 and 3, or 4 and "
+"5. Connect channel A to the lower number."
+msgstr ""
+"Quadrature enkoderler iki port kullanır; bunlar 0 ve 1, 2 ve 3 ya da 4 ve 5 "
+"olmalıdır. A kanalını düşük numaraya bağlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:92
+msgid ""
+"If you need more than 6 ports, move some devices to CAN. For example, use "
+"CAN motor controllers instead of PWM, use CAN sensors, or connect encoders "
+"and limit switches to a motor controller that supports them."
+msgstr ""
+"6'dan fazla porta ihtiyacınız varsa bazı cihazları CAN'e taşıyın. Örneğin "
+"PWM yerine CAN motor sürücüleri kullanın, CAN sensörleri kullanın veya "
+"enkoderleri ve limit switch'leri bunları destekleyen bir motor sürücüsüne "
+"bağlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:95
+msgid "3.3V Power and Signals"
+msgstr "3.3V Güç ve Sinyaller"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:97
+msgid ""
+"The roboRIO supplied 5V on its DIO and analog ports and 6V on its PWM ports."
+" Smart I/O ports supply 3.3V. Check the datasheet of each sensor before you "
+"connect it."
+msgstr ""
+"roboRIO, DIO ve analog portlarında 5V, PWM portlarında 6V sağlıyordu. Smart "
+"I/O portları 3.3V sağlar. Bağlamadan önce her sensörün veri sayfasını "
+"kontrol edin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:99
+msgid ""
+"**Sensors that need 5V power** won't run from a Smart I/O port. This "
+"includes some common :doc:`encoders </docs/hardware/sensors/encoders-"
+"hardware>`. Replace them with a sensor that runs on 3.3V or connects by CAN."
+msgstr ""
+"**5V güç gerektiren sensörler** bir Smart I/O portundan çalışmaz. Buna bazı "
+"yaygın :doc:`enkoderler </docs/hardware/sensors/encoders-hardware>` de "
+"dahildir. Bunları 3.3V ile çalışan veya CAN ile bağlanan bir sensörle "
+"değiştirin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:100
+msgid ""
+"**Analog sensors with a 5V output** can go above the 3.3V that Systemcore "
+"can measure. For example, connect the REV Analog Pressure Sensor to the "
+"Pneumatic Hub instead."
+msgstr ""
+"**5V çıkışlı analog sensörler**, Systemcore'un ölçebildiği 3.3V'un üzerine "
+"çıkabilir. Örneğin REV Analog Basınç Sensörünü bunun yerine Pneumatic Hub'a "
+"bağlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:101
+msgid ""
+"**Potentiometers and other analog sensors that run on 3.3V** have a smaller "
+"voltage range than they did at 5V. Update any code that converts the voltage"
+" to a position or distance. The ``AnalogPotentiometer`` class already does "
+"this for you."
+msgstr ""
+"**3.3V ile çalışan potansiyometreler ve diğer analog sensörler**, 5V'ta "
+"olduğundan daha küçük bir voltaj aralığına sahiptir. Voltajı konuma veya "
+"mesafeye dönüştüren kodları güncelleyin. ``AnalogPotentiometer`` sınıfı bunu"
+" sizin için zaten yapar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:102
+msgid ""
+"**Servos** can't get power from a Smart I/O port. Use a :ref:`Servo Hub "
+"<docs/controls-overviews/control-system-hardware:Servo Hub>` or a separate "
+"power source, such as the :ref:`Servo Power Module <docs/controls-"
+"overviews/control-system-hardware:Servo Power Module>`."
+msgstr ""
+"**Servolar** bir Smart I/O portundan güç alamaz. Bir :ref:`Servo Hub "
+"<docs/controls-overviews/control-system-hardware:Servo Hub>` veya "
+":ref:`Servo Power Module <docs/controls-overviews/control-system-"
+"hardware:Servo Power Module>` gibi ayrı bir güç kaynağı kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:103
+msgid ""
+"**Addressable LEDs** that run on 5V need a separate 5V supply, and may need "
+"a level shifter for the signal. See "
+":external+wpilib:doc:`docs/software/hardware-apis/misc/addressable-leds`."
+msgstr ""
+"5V ile çalışan **adreslenebilir LED'ler** ayrı bir 5V beslemeye ihtiyaç "
+"duyar ve sinyal için bir seviye dönüştürücü gerektirebilir. Bkz. "
+":external+wpilib:doc:`docs/software/hardware-apis/misc/addressable-leds`."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:105
+msgid ""
+"For more information, see "
+":external+wpilib:doc:`docs/hardware/sensors/digital-inputs-hardware` and "
+":external+wpilib:doc:`docs/hardware/sensors/analog-inputs-hardware`."
+msgstr ""
+"Daha fazla bilgi için :external+wpilib:doc:`docs/hardware/sensors/digital-"
+"inputs-hardware` ve :external+wpilib:doc:`docs/hardware/sensors/analog-"
+"inputs-hardware` sayfalarına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:108
+msgid "I2C Ports"
+msgstr "I2C Portları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:110
+msgid "The two I2C ports on Systemcore, highlighted."
+msgstr "Systemcore üzerindeki iki I2C portu, vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:113
+msgid ""
+"Each port has a 4-pin Molex SL connector. The Thrifty Bot sells an `I2C "
+"cable <https://www.thethriftybot.com/products/systemcore-motioncore-"
+"cables>`__ with gold contacts. Check the pin order of your sensor before you"
+" connect it."
+msgstr ""
+"Her portta 4 pinli bir Molex SL konnektör bulunur. The Thrifty Bot altın "
+"kontaklı bir `I2C kablosu "
+"<https://www.thethriftybot.com/products/systemcore-motioncore-cables>`__ "
+"satar. Bağlamadan önce sensörünüzün pin sırasını kontrol edin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:115
+msgid ""
+"The clock (SCL) and data (SDA) pins are swapped compared to the roboRIO. A "
+"cable made for the roboRIO won't work until you swap those two wires."
+msgstr ""
+"Saat (SCL) ve veri (SDA) pinleri roboRIO'ya göre yer değiştirmiştir. roboRIO"
+" için yapılmış bir kablo, bu iki teli değiştirene kadar çalışmaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:122
+msgid "SDA"
+msgstr "SDA"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:123
+msgid "SCL (labeled C)"
+msgstr "SCL (C etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:124
+msgid "SCL"
+msgstr "SCL"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:125
+msgid "SDA (labeled D)"
+msgstr "SDA (D etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:126
+msgid "3.3V"
+msgstr "3.3V"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:127
+msgid "3.3V (labeled +)"
+msgstr "3.3V (+ etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:128
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:193
+msgid "Ground"
+msgstr "Toprak"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:129
+msgid "Ground (labeled -)"
+msgstr "Toprak (- etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:131
+msgid ""
+"The two ports are separate buses, so two devices with the same address can "
+"be used if they are on different ports."
+msgstr ""
+"İki port ayrı hatlardır; bu yüzden aynı adrese sahip iki cihaz, farklı "
+"portlarda olmaları koşuluyla kullanılabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:134
+msgid "CAN Buses"
+msgstr "CAN Hatları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:136
+msgid "The five CAN bus connectors (S0-S4) on Systemcore, highlighted."
+msgstr "Systemcore üzerindeki beş CAN hattı konnektörü (S0-S4), vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:139
+msgid ""
+"Systemcore has five CAN buses instead of one. You can keep all of your "
+"devices on one bus, or split them between buses. With more than one bus, "
+"each bus has less traffic, and a wiring problem on one bus doesn't affect "
+"the devices on the others."
+msgstr ""
+"Systemcore'da bir yerine beş CAN hattı vardır. Tüm cihazlarınızı tek bir "
+"hatta tutabilir veya hatlar arasında bölebilirsiniz. Birden fazla hat "
+"kullanıldığında her hattaki trafik azalır ve bir hattaki kablolama sorunu "
+"diğer hatlardaki cihazları etkilemez."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:141
+msgid ""
+"Each bus has a 2-pin Molex SL connector, instead of the terminals on the "
+"roboRIO that held bare wires."
+msgstr ""
+"Her hatta, roboRIO'daki çıplak tel tutan terminaller yerine 2 pinli bir "
+"Molex SL konnektör bulunur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:146
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:189
+msgid "Pin"
+msgstr "Pin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:147
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:190
+msgid "Signal"
+msgstr "Sinyal"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:148
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:191
+msgid "Wire Color"
+msgstr "Kablo Rengi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:149
+msgid "1 (labeled H/Y)"
+msgstr "1 (H/Y etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:150
+msgid "CAN High"
+msgstr "CAN High"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:151
+msgid "Yellow"
+msgstr "Sarı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:152
+msgid "2 (labeled L/G)"
+msgstr "2 (L/G etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:153
+msgid "CAN Low"
+msgstr "CAN Low"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:154
+msgid "Green"
+msgstr "Yeşil"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:156
+msgid "You can get cables and connector parts from these sources:"
+msgstr ""
+"Kabloları ve konnektör parçalarını şu kaynaklardan temin edebilirsiniz:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:158
+msgid "The Molex component kit in the Black Tote of the Kit of Parts"
+msgstr "Kit of Parts içindeki Black Tote'ta bulunan Molex bileşen seti"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:159
+msgid ""
+"`AndyMark <https://andymark.com/pages/search-results-page?q=molex%20sl>`__, "
+"which sells parts and cables"
+msgstr ""
+"Parça ve kablo satan `AndyMark <https://andymark.com/pages/search-results-"
+"page?q=molex%20sl>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:160
+msgid ""
+"`CTR Electronics <https://store.ctr-electronics.com/products/can-bus-power-"
+"cable-kit-2-pin-molex%C2%AE-sl%E2%84%A2-12>`__, which sells cables. The "
+"linked cable has gold contacts, but some of their other Molex SL cables have"
+" tin contacts."
+msgstr ""
+"Kablo satan `CTR Electronics <https://store.ctr-"
+"electronics.com/products/can-bus-power-cable-kit-2-pin-molex%C2%AE-"
+"sl%E2%84%A2-12>`__. Bağlantıdaki kablo altın kontaklıdır, ancak diğer bazı "
+"Molex SL kabloları kalay kontaklıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:161
+msgid ""
+"`The Thrifty Bot <https://www.thethriftybot.com/products/systemcore-"
+"motioncore-cables>`__, which sells a CAN cable with gold contacts"
+msgstr ""
+"Altın kontaklı bir CAN kablosu satan `The Thrifty Bot "
+"<https://www.thethriftybot.com/products/systemcore-motioncore-cables>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:163
+msgid ""
+"The CAN pins on the PWR/BRIDGE port and the S0 port are the same CAN bus. "
+"Use only one of the two for CAN. If you connect devices to both, Systemcore "
+"and its built-in terminating resistor are in the middle of the bus instead "
+"of at the end."
+msgstr ""
+"PWR/BRIDGE portundaki CAN pinleri ile S0 portu aynı CAN hattıdır. CAN için "
+"ikisinden yalnızca birini kullanın. Her ikisine de cihaz bağlarsanız "
+"Systemcore ve yerleşik sonlandırma direnci hattın sonunda değil, ortasında "
+"kalır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:165
+msgid "When you wire your CAN buses:"
+msgstr "CAN hatlarınızı kablolarken:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:167
+msgid ""
+"Systemcore has a terminating resistor built in for each bus. The far end of "
+"each bus that you use also needs one."
+msgstr ""
+"Systemcore'da her hat için yerleşik bir sonlandırma direnci vardır. "
+"Kullandığınız her hattın uzak ucunda da bir tane olmalıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:168
+msgid ""
+"Only one bus can end at the PDP or PDH. Add your own 120 :math:`\\Omega` "
+"resistor to the end of each other bus. See :doc:`/docs/hardware/hardware-"
+"basics/can-wiring-basics`."
+msgstr ""
+"Yalnızca bir hat PDP veya PDH'de sonlanabilir. Diğer her hattın sonuna kendi"
+" 120 :math:`\\Omega` direncinizi ekleyin. Bkz. "
+":doc:`/docs/hardware/hardware-basics/can-wiring-basics`."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:170
+msgid "You can make your own, or use a product with the resistor built in:"
+msgstr ""
+"Kendiniz yapabilir veya direnci yerleşik olan bir ürün kullanabilirsiniz:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:172
+msgid ""
+"`REV CAN Terminator Pack <https://www.revrobotics.com/rev-11-3324/>`__, "
+"which has one pin-side and one receptacle-side terminator"
+msgstr ""
+"Bir pin tarafı ve bir yuva tarafı sonlandırıcı içeren `REV CAN Terminator "
+"Pack <https://www.revrobotics.com/rev-11-3324/>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:173
+msgid ""
+"`SWYFT CANender <https://swyftrobotics.com/electrical/swyft-canender>`__, "
+"with a WAGO or Molex SL connector"
+msgstr ""
+"WAGO veya Molex SL konnektörlü `SWYFT CANender "
+"<https://swyftrobotics.com/electrical/swyft-canender>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:174
+msgid ""
+"`The Thrifty Bot CAN Termination Board "
+"<https://www.thethriftybot.com/products/can-termination-board>`__, with a "
+"WAGO connector"
+msgstr ""
+"WAGO konnektörlü `The Thrifty Bot CAN Termination Board "
+"<https://www.thethriftybot.com/products/can-termination-board>`__"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:176
+msgid ""
+"Your code must say which bus each device is on. See :ref:`docs/yearly-"
+"overview/roborio-to-systemcore-software:CAN Devices`."
+msgstr ""
+"Kodunuz her cihazın hangi hatta olduğunu belirtmelidir. Bkz. "
+":ref:`docs/yearly-overview/roborio-to-systemcore-software:CAN Devices`."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:179
+msgid "Robot Signal Light"
+msgstr "Robot Sinyal Işığı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:181
+msgid "The Robot Signal Light (RSL) port on Systemcore, highlighted."
+msgstr "Systemcore üzerindeki Robot Sinyal Işığı (RSL) portu, vurgulanmış."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:184
+msgid ""
+"The RSL port has a 2-pin Molex SL connector, the same type as the CAN ports."
+" You can get cables and parts from the sources listed in `CAN Buses`_. Label"
+" the RSL cable so it doesn't get plugged into a CAN port by mistake."
+msgstr ""
+"RSL portunda, CAN portlarıyla aynı türde 2 pinli bir Molex SL konnektör "
+"bulunur. Kabloları ve parçaları `CAN Buses`_ bölümünde listelenen "
+"kaynaklardan temin edebilirsiniz. Yanlışlıkla bir CAN portuna takılmaması "
+"için RSL kablosunu etiketleyin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:192
+msgid "1 (labeled -)"
+msgstr "1 (- etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:194
+msgid "Black"
+msgstr "Siyah"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:195
+msgid "2 (labeled +)"
+msgstr "2 (+ etiketli)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:196
+msgid "10V output"
+msgstr "10V çıkış"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:197
+msgid "Red"
+msgstr "Kırmızı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:199
+msgid ""
+"The RSL port on the roboRIO was a generic 2-pin header with 0.1 in. spacing,"
+" so some roboRIO cables may fit. Before you reuse one, check that it has "
+"gold terminals, latches into the port, and has its wires in this order."
+msgstr ""
+"roboRIO'daki RSL portu 0.1 inç aralıklı genel bir 2 pinli header'dı, bu "
+"yüzden bazı roboRIO kabloları uyabilir. Yeniden kullanmadan önce kablonun "
+"altın terminalli olduğunu, porta kilitlendiğini ve tellerinin bu sırada "
+"olduğunu kontrol edin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:202
+msgid "Hardware Without Systemcore Support"
+msgstr "Systemcore Desteği Olmayan Donanımlar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:208
+msgid "Not Supported"
+msgstr "Desteklenmiyor"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:209
+msgid "Use Instead"
+msgstr "Yerine Kullanın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:210
+msgid "Relay modules, such as the Spike"
+msgstr "Spike gibi röle modülleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:211
+msgid ""
+"A motor controller. For a small load, you can also use the "
+":external+wpilib:ref:`switchable channel <docs/software/can-devices/power-"
+"distribution-module:Using the Switchable Channel (PDH)>` on the PDH."
+msgstr ""
+"Bir motor sürücüsü. Küçük bir yük için PDH üzerindeki "
+":external+wpilib:ref:`anahtarlanabilir kanalı <docs/software/can-"
+"devices/power-distribution-module:Using the Switchable Channel (PDH)>` da "
+"kullanabilirsiniz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:212
+msgid "SPI gyros and IMUs (ADIS16448, ADIS16470, ADXRS450) and analog gyros"
+msgstr ""
+"SPI jiroskopları ve IMU'ları (ADIS16448, ADIS16470, ADXRS450) ve analog "
+"jiroskoplar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:213
+msgid ""
+"The IMU built into Systemcore, or a :doc:`CAN gyro "
+"</docs/hardware/sensors/gyros-hardware>`"
+msgstr ""
+"Systemcore'un yerleşik IMU'su veya bir :doc:`CAN jiroskopu "
+"</docs/hardware/sensors/gyros-hardware>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:214
+msgid "SPI accelerometers (ADXL345, ADXL362)"
+msgstr "SPI ivmeölçerler (ADXL345, ADXL362)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:215
+msgid ""
+"The IMU built into Systemcore. The ADXL345 can also be connected by I2C."
+msgstr ""
+"Systemcore'un yerleşik IMU'su. ADXL345 ayrıca I2C ile de bağlanabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:216
+msgid "Boards that plug into the MXP port"
+msgstr "MXP portuna takılan kartlar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:217
+msgid ""
+"A version of the device that connects by CAN, USB, or I2C. Check with the "
+"vendor for Systemcore support."
+msgstr ""
+"Cihazın CAN, USB veya I2C ile bağlanan bir sürümü. Systemcore desteği için "
+"satıcıya danışın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:218
+msgid "RS-232 devices"
+msgstr "RS-232 cihazları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:219
+msgid "A version of the device that connects by CAN, USB, or I2C"
+msgstr "Cihazın CAN, USB veya I2C ile bağlanan bir sürümü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:220
+msgid "Ultrasonic sensors with ping and echo pins"
+msgstr "Ping ve echo pinli ultrasonik sensörler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:221
+msgid ""
+"A :ref:`time of flight sensor <docs/hardware/sensors/proximity-"
+"switches:Time-of-flight Proximity Switches>`, or a distance sensor with an "
+"analog output of 3.3V or less"
+msgstr ""
+"Bir :ref:`time of flight sensörü <docs/hardware/sensors/proximity-"
+"switches:Time-of-flight Proximity Switches>` veya 3.3V ya da daha düşük "
+"analog çıkışlı bir mesafe sensörü"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:222
+msgid "Devices controlled by an analog output"
+msgstr "Analog çıkışla kontrol edilen cihazlar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:223
+msgid "No direct replacement"
+msgstr "Doğrudan bir karşılığı yok"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:225
+msgid ""
+"Sensors that send pulses on one wire, such as a Hall effect sensor on a "
+"flywheel, still work. Only the class used to read them changed. See "
+":ref:`docs/yearly-overview/removed-features:Counter`."
+msgstr ""
+"Bir volandaki Hall effect sensörü gibi tek tel üzerinden darbe gönderen "
+"sensörler çalışmaya devam eder. Yalnızca bunları okumak için kullanılan "
+"sınıf değişti. Bkz. :ref:`docs/yearly-overview/removed-features:Counter`."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:228
+msgid "Built-in IMU"
+msgstr "Yerleşik IMU"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:230
+msgid ""
+"The :external+wpilib:doc:`IMU in Systemcore <docs/software/hardware-"
+"apis/sensors/gyros-software>` can measure your robot's heading without a "
+"separate gyro. Your code needs to know how Systemcore is mounted: flat, or "
+"standing on its short or long side. Choose the mounting position with this "
+"in mind."
+msgstr ""
+":external+wpilib:doc:`Systemcore'daki IMU <docs/software/hardware-"
+"apis/sensors/gyros-software>`, ayrı bir jiroskop olmadan robotunuzun "
+"yönelimini ölçebilir. Kodunuzun Systemcore'un nasıl monte edildiğini bilmesi"
+" gerekir: yatık ya da kısa veya uzun kenarı üzerinde dik. Montaj konumunu "
+"bunu göz önünde bulundurarak seçin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:233
+msgid "Mounting and Brownouts"
+msgstr "Montaj ve Brownout'lar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:235
+msgid ""
+"Systemcore is smaller than the roboRIO, so the mounting holes don't line up."
+" See the `Systemcore datasheet "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__"
+" for dimensions and mounting examples."
+msgstr ""
+"Systemcore roboRIO'dan küçüktür, bu yüzden montaj delikleri denk gelmez. "
+"Ölçüler ve montaj örnekleri için `Systemcore veri sayfasına "
+"<https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf>`__"
+" bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-hardware.rst:236
+msgid ""
+"The default brownout voltage is 6.75V, the same as the roboRIO 2. The "
+"roboRIO 1 used 6.3V. See :external+wpilib:doc:`docs/software/systemcore-"
+"info/systemcore-brownouts`."
+msgstr ""
+"Varsayılan brownout voltajı, roboRIO 2 ile aynı şekilde 6.75V'tur. roboRIO "
+"1'de 6.3V kullanılıyordu. Bkz. "
+":external+wpilib:doc:`docs/software/systemcore-info/systemcore-brownouts`."

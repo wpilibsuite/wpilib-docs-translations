@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2021-01-02 04:30+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -26,17 +26,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:4
 msgid "Programming the Romi"
 msgstr "Romi'yi Programlamak"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:6
-msgid ""
-"Writing a program for the Romi is very similar to writing a program for a "
-"regular FRC\\ |reg| or FTC\\ |reg| robot. In fact, all the same tools "
-"(Visual Studio Code, Driver Station, SmartDashboard, etc) can be used with "
-"the Romi."
-msgstr ""
-"Romi için program yazmak, normal bir FRC\\ |reg| veya FTC\\ |reg| robotu "
-"için program yazmaya çok benzer. Aslında tüm aynı araçlar (Visual Studio "
-"Code, Driver Station, SmartDashboard vb.) Romi ile kullanılabilir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:9
 msgid "Creating a Romi Program"
@@ -133,18 +122,6 @@ msgstr ""
 "oyun kolu kullanarak Romi'yi sürmenize olanak tanıyan ilişkili bir "
 "varsayılan komuta sahiptir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:43
-msgid ""
-"One aspect where a Romi project differs from a regular FRC or FTC robot "
-"project is that the code is not deployed directly to the Romi. Instead, a "
-"Romi project runs on your development computer and leverages the WPILib "
-"simulation framework to communicate with the Romi robot."
-msgstr ""
-"Bir Romi projesinin normal bir FRC veya FTC robot projesinden farklı olduğu "
-"bir nokta, kodun doğrudan Romi'ye yüklenmemesidir. Bunun yerine bir Romi "
-"projesi geliştirme bilgisayarınızda çalışır ve Romi robotuyla iletişim "
-"kurmak için WPILib simülasyon çerçevesinden yararlanır."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:45
 msgid ""
 "To run a Romi program, first, ensure that your Romi is powered on. Next, "
@@ -174,14 +151,6 @@ msgstr ""
 msgid "Launching simulation via the WPILib Command Palette"
 msgstr "WPILib Komut Paneliyle simülasyonun başlatılması"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:58
-msgid ""
-"If all goes well, you should see a line in the console output that reads "
-"\"HALSimWS: WebSocket Connected\":"
-msgstr ""
-"Her şey yolunda giderse, konsol çıktısında \"HALSimWS:WebSocket Connected\" "
-"yazan bir satır görmelisiniz:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:64
 msgid "Your Romi code is now running!"
 msgstr "Romi kodunuz şimdi çalışıyor!"

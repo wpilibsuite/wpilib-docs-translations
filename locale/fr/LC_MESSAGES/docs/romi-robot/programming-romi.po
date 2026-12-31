@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2021-01-02 04:30+0000\n"
 "Last-Translator: Andre Theberge <atheberge2@videotron.ca>, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,15 +22,15 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:4
 msgid "Programming the Romi"
 msgstr "Programmation de Romi"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:9
 msgid "Creating a Romi Program"
 msgstr "Créer un programme Romi"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:13
 msgid ""
 "WPILib comes with two templates for Romi projects, including one based on "
 "TimedRobot, and a Command-Based project template. Additionally, an example "
@@ -43,11 +43,11 @@ msgstr ""
 "d'un projet est fourni qui présente certaines des fonctionnalités intégrées "
 "du Romi. Cet article décrit la création d’un projet à partir de cet exemple."
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:18
 msgid "Creating a New WPILib Romi Project"
 msgstr "Création d'un nouveau projet WPILib Romi"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:20
 msgid ""
 "Bring up the Visual Studio Code command palette with :kbd:`Ctrl+Shift+P`, "
 "and type \"New project\" into the prompt. Select the \"Create a new "
@@ -56,7 +56,7 @@ msgstr ""
 "Affichez la palette de commandes Visual Studio Code avec :kbd:`Ctrl+Maj+P`, "
 "et tapez \"New project\". Sélectionnez la commande \"Create a new project\":"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:32
 msgid ""
 "Next, a list of examples will appear. Scroll through the list to find the "
 "\"RomiReference\" example:"
@@ -64,7 +64,7 @@ msgstr ""
 "Ensuite, une liste d'exemples apparaîtra. Faites défiler la liste pour "
 "trouver l'exemple \"RomiReference\":"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:36
 msgid ""
 "Fill out the rest of the fields in the \"New Project Creator\" and click "
 "\"Generate Project\" to create the new robot project."
@@ -72,11 +72,11 @@ msgstr ""
 "Remplissez le reste des champs dans le \"New Project Creator\" et cliquez "
 "sur \"Generate Project\" pour créer le nouveau projet de robot."
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:39
 msgid "Running a Romi Program"
 msgstr "Exécution d'un programme Romi"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:41
 msgid ""
 "Once the robot project is generated, it is essentially ready to run. The "
 "project has a pre-built ``Drivetrain`` class and associated default command "
@@ -87,7 +87,7 @@ msgstr ""
 "l'installation logicielle et d’une commande par défaut associée qui vous "
 "permet de conduire le Romi à l’aide d’un joystick."
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:45
 msgid ""
 "To run a Romi program, first, ensure that your Romi is powered on. Next, "
 "connect to the ``WPILibPi-<number>`` WiFi network broadcast by the Romi. If "
@@ -104,7 +104,7 @@ msgstr ""
 " faire, ouvrez le fichier ``build.gradle`` et mettez à jour la ligne "
 "``wpi.sim.envVar`` avec l'adresse IP appropriée."
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:53
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:53
 msgid ""
 "Now to start your Romi robot code, open the WPILib Command Palette (type "
 ":kbd:`Ctrl+Shift+P`) and select \"Simulate Robot Code\", or press :kbd:`F5`."
@@ -113,18 +113,10 @@ msgstr ""
 "commandes WPILib (tapez :kbd:`Ctrl+Shift+P`) et sélectionnez \"Simulate "
 "Robot Code\", ou appuyez sur :kbd:`F5`."
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:55
 msgid "Launching simulation via the WPILib Command Palette"
 msgstr "Lancer la simulation via la palette de commandes WPILib"
 
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:58
-msgid ""
-"If all goes well, you should see a line in the console output that reads "
-"\"HALSimWS: WebSocket Connected\":"
-msgstr ""
-"Si tout se passe bien, vous devriez voir une ligne dans la sortie de la "
-"console qui lit \"HALSimWS: WebSocket Connected\":"
-
-#: ../../wpilib-docs/source/docs/romi-robot/programming-romi.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/romi-robot/programming-romi.rst:64
 msgid "Your Romi code is now running!"
 msgstr "Votre code Romi est maintenant en cours d'exécution!"

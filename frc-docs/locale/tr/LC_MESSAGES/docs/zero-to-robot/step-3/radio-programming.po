@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 04:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:02+0000\n"
 "PO-Revision-Date: 2020-11-20 04:22+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -303,6 +303,28 @@ msgstr ""
 msgid "Use Systemcore's Built-in Wi-Fi"
 msgstr "Systemcore'un Yerleşik Wi-Fi'ını Kullanma"
 
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:93
+msgid ""
+"Systemcore has built-in 2.4 GHz and 5 GHz Wi-Fi and hosts its own access "
+"point. For testing, you can connect the driver station laptop directly to "
+"Systemcore's Wi-Fi network instead of going through a radio. On this "
+"network, Systemcore's IP address is ``172.30.0.1``. The default network name"
+" is ``Systemcore-XXXX``, where the suffix comes from the Systemcore serial "
+"number. Until a password has been set, the Wi-Fi password is shown on the "
+"Systemcore screen. The network name and password can be changed on the "
+":external+wpilib:ref:`Systemcore web dashboard <docs/software/systemcore-"
+"info/systemcore-web-dashboard:Configure & Update>`."
+msgstr ""
+"Systemcore'da yerleşik 2.4 GHz ve 5 GHz Wi-Fi vardır ve kendi erişim "
+"noktasını barındırır. Test için driver station dizüstü bilgisayarını bir "
+"radyo üzerinden geçmek yerine doğrudan Systemcore'un Wi-Fi ağına "
+"bağlayabilirsiniz. Bu ağda Systemcore'un IP adresi ``172.30.0.1``'dir. "
+"Varsayılan ağ adı ``Systemcore-XXXX`` olup son ek Systemcore seri "
+"numarasından gelir. Bir parola belirlenene kadar Wi-Fi parolası Systemcore "
+"ekranında gösterilir. Ağ adı ve parolası :external+wpilib:ref:`Systemcore "
+"web dashboard <docs/software/systemcore-info/systemcore-web-"
+"dashboard:Configure & Update>` üzerinden değiştirilebilir."
+
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:95
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:112
 msgid "Advantages:"
@@ -312,6 +334,10 @@ msgstr "Avantajları:"
 msgid ""
 "No additional hardware is needed, and the VH-109 can stay on the robot."
 msgstr "Ek donanım gerekmez ve VH-109 robotta kalabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:98
+msgid "It can use the 5 GHz band, which is less congested than 2.4 GHz."
+msgstr "2.4 GHz'e göre daha az kalabalık olan 5 GHz bandını kullanabilir."
 
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:100
 #: ../../../wpilib-docs/frc-docs/source/docs/zero-to-robot/step-3/radio-programming.rst:117

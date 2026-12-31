@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 04:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -285,6 +285,10 @@ msgstr ""
 msgid "Rate"
 msgstr "Rate (Hız)"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:114
+msgid "Encoder rates are *always* per second."
+msgstr "Enkoder hızları *her zaman* saniye başınadır."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:116
 msgid ""
 "Users can obtain the current rate of change of the encoder with the "
@@ -292,6 +296,21 @@ msgid ""
 msgstr ""
 "Kullanıcılar, enkoderin geçerli değişim oranını :code:`getRate ()` "
 "yöntemiyle elde edebilir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:128
+msgid ""
+"The rate is calculated over a time window, which is 50 milliseconds by "
+"default.  Use the :code:`setRateWindow()` method to change it to any value "
+"from 5 to 255 milliseconds, as shown in `Configuring Quadrature Encoder "
+"Parameters`_.  A longer window gives a smoother rate, but responds more "
+"slowly to changes."
+msgstr ""
+"Hız, varsayılan olarak 50 milisaniye olan bir zaman penceresi üzerinden "
+"hesaplanır.  `Configuring Quadrature Encoder Parameters`_ bölümünde "
+"gösterildiği gibi, bunu 5 ile 255 milisaniye arasında herhangi bir değere "
+"değiştirmek için :code:`setRateWindow()` yöntemini kullanın.  Daha uzun bir "
+"pencere daha düzgün bir hız verir, ancak değişikliklere daha yavaş tepki "
+"verir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:131
 msgid "Stopped"
@@ -588,6 +607,20 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:323
 msgid "Using Encoders in Code"
 msgstr "Enkoderlerin Kod içerisinde Kullanımı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:325
+msgid ""
+"Encoders are some of the most useful sensors in *FIRST*\\ |reg|; they are "
+"very nearly a requirement to make a robot capable of nontrivially-automated "
+"actuations and movement.  The potential applications of encoders in robot "
+"code are too numerous to summarize fully here, but an example is provided "
+"below:"
+msgstr ""
+"Enkoderler *FIRST*\\ |reg|'teki en faydalı sensörlerden bazılarıdır; bir "
+"robotun kayda değer düzeyde otomatik eyleme ve hareket yapabilmesi için "
+"neredeyse zorunludur.  Enkoderlerin robot kodundaki olası uygulamaları "
+"burada tam olarak özetlenemeyecek kadar çoktur, ancak aşağıda bir örnek "
+"verilmiştir:"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/sensors/encoders-software.rst:328
 msgid "Driving to a Distance"

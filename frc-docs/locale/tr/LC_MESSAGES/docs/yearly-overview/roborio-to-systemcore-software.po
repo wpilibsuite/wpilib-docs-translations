@@ -7,20 +7,1802 @@
 # Çağan Uslu, 2026
 # ADA ZAGYAPAN <azagyapan24@my.uaa.k12.tr>, 2026
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # Valentin Ozer, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: FRC Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 16:02+0000\n"
+"POT-Creation-Date: 2026-12-31 04:02+0000\n"
 "PO-Revision-Date: 2026-12-30 04:03+0000\n"
-"Last-Translator: Valentin Ozer, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:2
+msgid "roboRIO to Systemcore Software Transition"
+msgstr "roboRIO'dan Systemcore'a Yazılım Geçişi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:4
+msgid ""
+"This article covers the changes most teams need to make to bring a 2026 "
+"roboRIO robot project to 2027 and Systemcore. For wiring and sensor changes,"
+" see :doc:`roborio-to-systemcore-hardware`. For the complete list of "
+"software changes, see the :doc:`changelog <yearly-changelog>`."
+msgstr ""
+"Bu makale, çoğu takımın 2026 roboRIO robot projesini 2027'ye ve Systemcore'a"
+" taşımak için yapması gereken değişiklikleri ele alır. Kablolama ve sensör "
+"değişiklikleri için :doc:`roborio-to-systemcore-hardware` sayfasına bakın. "
+"Yazılım değişikliklerinin tam listesi için :doc:`değişiklik günlüğüne "
+"<yearly-changelog>` bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:6
+msgid ""
+"Many changes cause an error when you build (or when you run the code, in "
+"Python), so they are easy to find. Others build normally but make the robot "
+"behave differently. Those are marked **Silent change** in this article."
+msgstr ""
+"Birçok değişiklik derleme sırasında (Python'da ise kodu çalıştırırken) "
+"hataya yol açar, bu yüzden bulunmaları kolaydır. Diğerleri normal şekilde "
+"derlenir ama robotun farklı davranmasına neden olur. Bunlar bu makalede "
+"**Sessiz değişiklik** olarak işaretlenmiştir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:8
+msgid ""
+"This article describes the project importer in the Kickoff release of "
+"WPILib. If you use the Beta, you may have more one-for-one changes to make "
+"by hand, such as renamed classes and methods."
+msgstr ""
+"Bu makale, WPILib'in Kickoff sürümündeki proje içe aktarıcısını anlatır. "
+"Beta sürümünü kullanıyorsanız, yeniden adlandırılan sınıflar ve yöntemler "
+"gibi elle yapmanız gereken daha fazla bire bir değişiklik olabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:11
+msgid "Start With the Project Importer"
+msgstr "Proje İçe Aktarıcısıyla Başlayın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:13
+msgid ""
+"Java and C++ teams should start by :external+wpilib:doc:`importing the 2026 "
+"project <docs/software/vscode-overview/importing-last-years-robot-code>`. "
+"The importer works well for most teams. It creates a new 2027 project that "
+"includes your code, and makes most of the one-for-one changes for you, "
+"including:"
+msgstr ""
+"Java ve C++ takımları :external+wpilib:doc:`2026 projesini içe aktararak "
+"<docs/software/vscode-overview/importing-last-years-robot-code>` "
+"başlamalıdır. İçe aktarıcı çoğu takım için iyi çalışır. Kodunuzu içeren yeni"
+" bir 2027 projesi oluşturur ve bire bir değişikliklerin çoğunu sizin "
+"yerinize yapar; bunlar arasında şunlar vardır:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:15
+msgid ""
+"Package, header, and namespace names (``edu.wpi.first`` to ``org.wpilib``, "
+"``frc::`` to ``wpi::``)"
+msgstr ""
+"Paket, başlık dosyası ve ad alanı adları (``edu.wpi.first`` yerine "
+"``org.wpilib``, ``frc::`` yerine ``wpi::``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:16
+msgid ""
+"Robot mode methods (``teleopInit()`` to ``teleopStart()``, ``teleopExit()`` "
+"to ``teleopEnd()``, ``testPeriodic()`` to ``utilityPeriodic()``)"
+msgstr ""
+"Robot modu yöntemleri (``teleopInit()`` yerine ``teleopStart()``, "
+"``teleopExit()`` yerine ``teleopEnd()``, ``testPeriodic()`` yerine "
+"``utilityPeriodic()``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:17
+msgid ""
+"Many class names, such as ``ChassisSpeeds`` to ``ChassisVelocities`` and "
+"``Encoder`` to ``QuadratureEncoder``"
+msgstr ""
+"``ChassisSpeeds`` yerine ``ChassisVelocities`` ve ``Encoder`` yerine "
+"``QuadratureEncoder`` gibi birçok sınıf adı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:18
+msgid ""
+"``DriverStation`` methods, which are now split between classes such as "
+"``MatchState`` and ``RobotState``"
+msgstr ""
+"Artık ``MatchState`` ve ``RobotState`` gibi sınıflar arasında bölünmüş olan "
+"``DriverStation`` yöntemleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:19
+msgid ""
+"``SmartDashboard.putNumber()``, ``putString()``, and ``putBoolean()`` to "
+"``Telemetry.log()``"
+msgstr ""
+"``SmartDashboard.putNumber()``, ``putString()`` ve ``putBoolean()`` yerine "
+"``Telemetry.log()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:21
+msgid ""
+"For some teams, the importer may do more harm than good. If that happens to "
+"you, consider discarding the imported project. Instead, "
+":external+wpilib:ref:`create a new 2027 project <docs/software/vscode-"
+"overview/creating-robot-program:Creating a New WPILib Project>`, copy your "
+"old code into it, and fix the errors by hand using this article and the "
+":doc:`changelog <yearly-changelog>`."
+msgstr ""
+"Bazı takımlar için içe aktarıcı yarardan çok zarar verebilir. Bu sizin "
+"başınıza gelirse içe aktarılan projeyi bırakmayı düşünün. Bunun yerine "
+":external+wpilib:ref:`yeni bir 2027 projesi oluşturun <docs/software/vscode-"
+"overview/creating-robot-program:Creating a New WPILib Project>`, eski "
+"kodunuzu içine kopyalayın ve hataları bu makaleyi ve :doc:`değişiklik "
+"günlüğünü <yearly-changelog>` kullanarak elle düzeltin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:23
+msgid "Whichever way you create the project, you also need to:"
+msgstr ""
+"Projeyi hangi yolla oluşturursanız oluşturun, ayrıca şunları da yapmanız "
+"gerekir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:25
+msgid ""
+"Install the 2027 version of each :external+wpilib:doc:`vendor library "
+"<docs/software/vscode-overview/3rd-party-libraries>`."
+msgstr ""
+"Her :external+wpilib:doc:`üretici kütüphanesinin <docs/software/vscode-"
+"overview/3rd-party-libraries>` 2027 sürümünü kurun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:26
+msgid ""
+"Regenerate any code that came from a vendor tool, such as a swerve "
+"generator, using the 2027 version of that tool."
+msgstr ""
+"Swerve üreteci gibi bir üretici aracından gelen kodları, o aracın 2027 "
+"sürümünü kullanarak yeniden üretin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:27
+msgid "Redo any custom changes to ``build.gradle``."
+msgstr "``build.gradle`` dosyasındaki özel değişikliklerinizi yeniden yapın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:28
+msgid ""
+"Build the project and use the rest of this article to fix the remaining "
+"errors."
+msgstr ""
+"Projeyi derleyin ve kalan hataları düzeltmek için bu makalenin geri kalanını"
+" kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:30
+msgid ""
+"There is no importer for Python. See `Python Projects`_ for the names that "
+"need to be changed by hand."
+msgstr ""
+"Python için içe aktarıcı yoktur. Elle değiştirilmesi gereken adlar için "
+"`Python Projects`_ bölümüne bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:33
+msgid "New Java Build Errors"
+msgstr "Yeni Java Derleme Hataları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:35
+msgid ""
+"The Java build now checks for more common mistakes, so code that built in "
+"2026 may have new errors:"
+msgstr ""
+"Java derlemesi artık daha fazla yaygın hatayı denetliyor; bu yüzden 2026'da "
+"derlenen kodda yeni hatalar çıkabilir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:37
+msgid ""
+"**Integer division** where a decimal value is expected, such as ``double "
+"ratio = 1 / 2;``. Write ``1.0 / 2`` instead."
+msgstr ""
+"Ondalık değer beklenen yerde **tam sayı bölmesi**; örneğin ``double ratio = "
+"1 / 2;``. Bunun yerine ``1.0 / 2`` yazın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:38
+msgid ""
+"**Ignored return values** from some swerve and kinematics methods. See "
+"`Swerve and Kinematics Methods`_."
+msgstr ""
+"Bazı swerve ve kinematik yöntemlerinde **yok sayılan dönüş değerleri**. Bkz."
+" `Swerve and Kinematics Methods`_."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:40
+msgid "Other checks only apply if you start using these new features:"
+msgstr ""
+"Diğer denetimler yalnızca şu yeni özellikleri kullanmaya başlarsanız "
+"geçerlidir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:42
+msgid ""
+"**OpModes**: ``@Autonomous``, ``@Teleop``, and ``@Utility`` must be on a "
+"non-abstract class that is an ``OpMode``. Names are limited to 32 "
+"characters, groups to 12, and descriptions to 64."
+msgstr ""
+"**OpMode'lar**: ``@Autonomous``, ``@Teleop`` ve ``@Utility``, ``OpMode`` "
+"olan ve soyut olmayan bir sınıfta bulunmalıdır. Adlar 32, gruplar 12, "
+"açıklamalar 64 karakterle sınırlıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:43
+msgid ""
+"**Commands v3**: common coroutine mistakes, such as :external+wpilib:doc:`a "
+"while loop that never yields "
+"<docs/software/commandbased/commands-v3/troubleshooting>` or code after "
+"``coroutine.park()``, and :external+wpilib:doc:`state machine "
+"<docs/software/commandbased/commands-v3/state-machines>` setup mistakes, "
+"such as not setting an initial state."
+msgstr ""
+"**Commands v3**: :external+wpilib:doc:`hiç yield etmeyen bir while döngüsü "
+"<docs/software/commandbased/commands-v3/troubleshooting>` veya "
+"``coroutine.park()`` sonrasındaki kod gibi yaygın coroutine hataları ve "
+"başlangıç durumu ayarlamamak gibi :external+wpilib:doc:`durum makinesi "
+"<docs/software/commandbased/commands-v3/state-machines>` kurulum hataları."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:45
+msgid ""
+"If the code is correct as written, most of these errors include the "
+"``@SuppressWarnings`` annotation to add to silence them."
+msgstr ""
+"Kod yazıldığı haliyle doğruysa, bu hataların çoğu onları susturmak için "
+"eklenecek ``@SuppressWarnings`` anotasyonunu içerir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:48
+msgid "Check Before You Enable"
+msgstr "Etkinleştirmeden Önce Kontrol Edin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:50
+msgid ""
+"These changes do not cause an error. Check each one that applies to your "
+"robot before enabling it."
+msgstr ""
+"Bu değişiklikler hataya yol açmaz. Robotu etkinleştirmeden önce robotunuz "
+"için geçerli olan her birini kontrol edin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:52
+msgid "`Raw button and axis numbers`_ changed."
+msgstr ""
+"`Raw button and axis numbers`_ (ham düğme ve eksen numaraları) değişti."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:53
+msgid "Controller classes apply a `default deadband`_ to sticks and triggers."
+msgstr ""
+"Kontrolcü sınıfları çubuklara ve tetiklere bir `default deadband`_ "
+"(varsayılan ölü bölge) uygular."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:54
+msgid "`MecanumDrive directions`_ are reversed for strafing and rotation."
+msgstr ""
+"`MecanumDrive directions`_ (MecanumDrive yönleri) yana kayma ve dönüş için "
+"tersine çevrildi."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:55
+msgid ""
+"The `field coordinate system`_ has a new origin and new axis directions. "
+"This also reverses field-oriented driving code that depends on your "
+"alliance."
+msgstr ""
+"`field coordinate system`_ (saha koordinat sistemi) yeni bir orijine ve yeni"
+" eksen yönlerine sahiptir. Bu, ittifakınıza bağlı olan sahaya göre sürüş "
+"kodunu da tersine çevirir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:56
+msgid "Dashboard values are published to `new NetworkTables paths`_."
+msgstr ""
+"Dashboard değerleri `new NetworkTables paths`_ (yeni NetworkTables yolları) "
+"altında yayımlanır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:57
+msgid ""
+"``Rotation2d`` angles wrap, and integer timestamps, including NetworkTables "
+"timestamps, are in nanoseconds. See `Angles and Timestamps`_."
+msgstr ""
+"``Rotation2d`` açıları sarmalanır ve NetworkTables zaman damgaları dahil tam"
+" sayı zaman damgaları nanosaniye cinsindendir. Bkz. `Angles and "
+"Timestamps`_."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:58
+msgid ""
+"In Java, the game data is now an ``Optional``, so comparing it directly to a"
+" string always returns false. See `Other Renames and Removals`_."
+msgstr ""
+"Java'da oyun verisi artık bir ``Optional``'dır; bu yüzden onu doğrudan bir "
+"dizgeyle karşılaştırmak her zaman false döndürür. Bkz. `Other Renames and "
+"Removals`_."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:59
+msgid ""
+"In Python, `swerve and kinematics methods`_ that used to change an object "
+"now do nothing unless you use the returned value."
+msgstr ""
+"Python'da, eskiden bir nesneyi değiştiren `swerve and kinematics methods`_ "
+"(swerve ve kinematik yöntemleri) artık dönen değeri kullanmadığınız sürece "
+"hiçbir şey yapmaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:61
+msgid ""
+"Put the robot on blocks the first time you enable it with updated code, and "
+"be ready to disable it."
+msgstr ""
+"Güncellenmiş kodla ilk kez etkinleştirirken robotu takozların üzerine koyun "
+"ve devre dışı bırakmaya hazır olun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:64
+msgid "Removed Hardware Classes"
+msgstr "Kaldırılan Donanım Sınıfları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:66
+msgid "Classes for hardware that Systemcore does not support were removed."
+msgstr "Systemcore'un desteklemediği donanımlara ait sınıflar kaldırıldı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:72
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:537
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:539
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:543
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:581
+msgid "Removed"
+msgstr "Kaldırıldı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:73
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:582
+msgid "Use Instead"
+msgstr "Yerine Kullanın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:74
+msgid ""
+"``ADIS16448_IMU``, ``ADIS16470_IMU``, ``ADXRS450_Gyro``, ``AnalogGyro``"
+msgstr ""
+"``ADIS16448_IMU``, ``ADIS16470_IMU``, ``ADXRS450_Gyro``, ``AnalogGyro``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:75
+msgid ""
+"``OnboardIMU``, or the class for :external+wpilib:doc:`another supported "
+"gyro <docs/software/hardware-apis/sensors/gyros-software>`"
+msgstr ""
+"``OnboardIMU`` veya :external+wpilib:doc:`desteklenen başka bir jiroskopun "
+"<docs/software/hardware-apis/sensors/gyros-software>` sınıfı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:76
+msgid "``BuiltInAccelerometer``, ``ADXL345_SPI``, ``ADXL362``"
+msgstr "``BuiltInAccelerometer``, ``ADXL345_SPI``, ``ADXL362``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:77
+msgid ""
+"``OnboardIMU``, or the class for an :external+wpilib:doc:`I2C or analog "
+"accelerometer <docs/software/hardware-apis/sensors/accelerometers-software>`"
+msgstr ""
+"``OnboardIMU`` veya bir :external+wpilib:doc:`I2C ya da analog ivmeölçerin "
+"<docs/software/hardware-apis/sensors/accelerometers-software>` sınıfı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:78
+msgid "``Counter``"
+msgstr "``Counter``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:79
+msgid ""
+"``EdgeCounter`` to count pulses, or ``Tachometer`` to measure the rate of "
+"pulses"
+msgstr ""
+"Darbeleri saymak için ``EdgeCounter`` veya darbe hızını ölçmek için "
+"``Tachometer``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:80
+msgid ""
+"``Relay``, ``AnalogOutput``, ``AnalogTrigger``, ``Ultrasonic``, "
+"``DigitalGlitchFilter``, interrupts, DMA"
+msgstr ""
+"``Relay``, ``AnalogOutput``, ``AnalogTrigger``, ``Ultrasonic``, "
+"``DigitalGlitchFilter``, kesmeler, DMA"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:81
+msgid ""
+"No replacement class. See :doc:`roborio-to-systemcore-hardware` for other "
+"hardware you can use."
+msgstr ""
+"Yerine geçen bir sınıf yok. Kullanabileceğiniz diğer donanımlar için "
+":doc:`roborio-to-systemcore-hardware` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:83
+msgid "See :doc:`removed-features` for the full list."
+msgstr "Tam liste için :doc:`removed-features` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:86
+msgid "Gamepads and Joysticks"
+msgstr "Gamepad'ler ve Joystick'ler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:89
+msgid "Raw Button and Axis Numbers"
+msgstr "Ham Düğme ve Eksen Numaraları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:91
+msgid ""
+"**Silent change:** Button numbers now start at 0 instead of 1. On gamepads, "
+"the order of the buttons and axes also changed. This affects "
+"``getRawButton()``, ``getRawAxis()``, ``JoystickButton``, and "
+"``CommandGenericHID``."
+msgstr ""
+"**Sessiz değişiklik:** Düğme numaraları artık 1 yerine 0'dan başlıyor. "
+"Gamepad'lerde düğmelerin ve eksenlerin sırası da değişti. Bu, "
+"``getRawButton()``, ``getRawAxis()``, ``JoystickButton`` ve "
+"``CommandGenericHID`` kullanımını etkiler."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:93
+msgid ""
+"For gamepads, the best fix is to stop using numbers and use a controller "
+"class with named buttons, such as ``getLeftBumperButton()``. For other "
+"devices, use the :external+wpilib:ref:`Gamepad Tab "
+"<docs/software/firstdriverstation/first-driver-station-introduction:Gamepad "
+"Tab>` of the Driver Station to find the new numbers."
+msgstr ""
+"Gamepad'ler için en iyi çözüm, numara kullanmayı bırakıp "
+"``getLeftBumperButton()`` gibi adlandırılmış düğmeleri olan bir kontrolcü "
+"sınıfı kullanmaktır. Diğer cihazlar için yeni numaraları bulmak üzere Driver"
+" Station'ın :external+wpilib:ref:`Gamepad Sekmesini "
+"<docs/software/firstdriverstation/first-driver-station-introduction:Gamepad "
+"Tab>` kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:96
+msgid "Default Deadband"
+msgstr "Varsayılan Ölü Bölge (Deadband)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:98
+msgid ""
+"**Silent change:** ``Gamepad`` and the controller-specific classes, such as "
+"``XboxController``, now ignore small stick and trigger movements. The "
+"default deadband is 0.1 for sticks and 0.01 for triggers. If your code "
+"already applies a deadband, remove it or change the default with methods "
+"such as ``setLeftXDeadband()``. On command-based classes such as "
+"``CommandXboxController``, call ``getController()`` first. ``Joystick`` and "
+"``GenericHID`` do not apply a deadband."
+msgstr ""
+"**Sessiz değişiklik:** ``Gamepad`` ve ``XboxController`` gibi kontrolcüye "
+"özgü sınıflar artık küçük çubuk ve tetik hareketlerini yok sayar. Varsayılan"
+" deadband çubuklar için 0.1, tetikler için 0.01'dir. Kodunuz zaten bir "
+"deadband uyguluyorsa onu kaldırın veya ``setLeftXDeadband()`` gibi "
+"yöntemlerle varsayılanı değiştirin. ``CommandXboxController`` gibi komut "
+"tabanlı sınıflarda önce ``getController()`` çağırın. ``Joystick`` ve "
+"``GenericHID`` deadband uygulamaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:101
+msgid "Renamed Classes and Methods"
+msgstr "Yeniden Adlandırılan Sınıflar ve Yöntemler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:103
+msgid ""
+"Some controller classes and methods have new names. For example, "
+"``PS4Controller`` is now ``DualShock4Controller``, and the Xbox back and "
+"start buttons are now view and menu (``getBackButton()`` is now "
+"``getViewButton()``)."
+msgstr ""
+"Bazı kontrolcü sınıflarının ve yöntemlerinin yeni adları var. Örneğin "
+"``PS4Controller`` artık ``DualShock4Controller``; Xbox back ve start "
+"düğmeleri ise artık view ve menu (``getBackButton()`` artık "
+"``getViewButton()``)."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:105
+msgid "These changes need more than a new name:"
+msgstr "Şu değişiklikler için yeni bir addan fazlası gerekir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:111
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:398
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:417
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:530
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:636
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:711
+msgid "2026"
+msgstr "2026"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:112
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:399
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:418
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:531
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:637
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:712
+msgid "2027"
+msgstr "2027"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:113
+msgid "``StadiaController``"
+msgstr "``StadiaController``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:114
+msgid "Removed. Use ``Gamepad``."
+msgstr "Kaldırıldı. ``Gamepad`` kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:115
+msgid ""
+"``getRawButton()``, ``getRawAxis()``, or ``getPOV()`` on a controller class"
+msgstr ""
+"Bir kontrolcü sınıfında ``getRawButton()``, ``getRawAxis()`` veya "
+"``getPOV()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:116
+msgid ""
+"Use the named methods, or call ``getHID()`` first. On command-based classes,"
+" use ``getController()`` for the named methods or ``getHID().getHID()`` for "
+"the raw ones."
+msgstr ""
+"Adlandırılmış yöntemleri kullanın veya önce ``getHID()`` çağırın. Komut "
+"tabanlı sınıflarda adlandırılmış yöntemler için ``getController()``, ham "
+"olanlar için ``getHID().getHID()`` kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:117
+msgid "``CommandJoystick`` ``button()``"
+msgstr "``CommandJoystick`` ``button()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:118
+msgid "``getHID().button()``"
+msgstr "``getHID().button()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:119
+msgid "``new GenericHID(port)``"
+msgstr "``new GenericHID(port)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:120
+msgid "``DriverStation.getGenericHID(port)``"
+msgstr "``DriverStation.getGenericHID(port)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:121
+msgid "``setRumble()`` with ``RumbleType.kBothRumble``"
+msgstr "``RumbleType.kBothRumble`` ile ``setRumble()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:122
+msgid "Call ``setRumble()`` twice, with ``LEFT_RUMBLE`` and ``RIGHT_RUMBLE``"
+msgstr ""
+"``setRumble()`` yöntemini ``LEFT_RUMBLE`` ve ``RIGHT_RUMBLE`` ile iki kez "
+"çağırın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:123
+msgid "``DriverStation.silenceJoystickConnectionWarning()``"
+msgstr "``DriverStation.silenceJoystickConnectionWarning()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:124
+msgid ""
+"Removed. Joystick connection warnings are now :external+wpilib:doc:`Alerts "
+"<docs/software/telemetry/persistent-alerts>`, so you don't need to silence "
+"them."
+msgstr ""
+"Kaldırıldı. Joystick bağlantı uyarıları artık birer "
+":external+wpilib:doc:`Alert <docs/software/telemetry/persistent-alerts>`; bu"
+" yüzden onları susturmanız gerekmez."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:126
+msgid ""
+"The new ``Gamepad`` class works with any gamepad and names the buttons by "
+"position, such as ``faceDown`` for A on an Xbox controller. See "
+":external+wpilib:doc:`docs/software/basic-programming/joystick` for more "
+"information."
+msgstr ""
+"Yeni ``Gamepad`` sınıfı her gamepad ile çalışır ve düğmeleri konumlarına "
+"göre adlandırır; örneğin Xbox kontrolcüsündeki A için ``faceDown``. Daha "
+"fazla bilgi için :external+wpilib:doc:`docs/software/basic-"
+"programming/joystick` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:129
+msgid "POV"
+msgstr "POV"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:131
+msgid ""
+"``getPOV()`` returns a ``POVDirection`` instead of an angle in degrees."
+msgstr ""
+"``getPOV()`` derece cinsinden bir açı yerine bir ``POVDirection`` döndürür."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:153
+msgid ""
+"``XboxController`` and the other controller-specific classes have named "
+"D-pad buttons instead, such as ``getDpadRightButton()``. For the command-"
+"based classes, ``povRight()`` is now ``dpadRight()``."
+msgstr ""
+"``XboxController`` ve diğer kontrolcüye özgü sınıflarda bunun yerine "
+"``getDpadRightButton()`` gibi adlandırılmış D-pad düğmeleri vardır. Komut "
+"tabanlı sınıflarda ``povRight()`` artık ``dpadRight()`` oldu."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:156
+msgid "SmartDashboard, NetworkTables, and Data Logs"
+msgstr "SmartDashboard, NetworkTables ve Veri Log'ları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:158
+msgid ""
+"``SmartDashboard``, ``SendableChooser``, and ``Sendable`` were removed. "
+"Choose the replacement based on what the value is for."
+msgstr ""
+"``SmartDashboard``, ``SendableChooser`` ve ``Sendable`` kaldırıldı. Yerine "
+"neyi kullanacağınızı değerin ne için olduğuna göre seçin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:164
+msgid "To Do This"
+msgstr "Bunu Yapmak İçin"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:165
+msgid "Use"
+msgstr "Kullanın"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:166
+msgid "Show or record a value (``SmartDashboard.putNumber()``)"
+msgstr "Bir değeri gösterme veya kaydetme (``SmartDashboard.putNumber()``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:167
+msgid "``Telemetry.log()``, called every loop"
+msgstr "Her döngüde çağrılan ``Telemetry.log()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:168
+msgid "Show an object such as ``Field2d`` (``SmartDashboard.putData()``)"
+msgstr "``Field2d`` gibi bir nesneyi gösterme (``SmartDashboard.putData()``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:169
+msgid ""
+"``Telemetry.log()``, called every loop. In 2026, ``putData()`` was only "
+"called once."
+msgstr ""
+"Her döngüde çağrılan ``Telemetry.log()``. 2026'da ``putData()`` yalnızca bir"
+" kez çağrılırdı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:170
+msgid "Show a button that runs a command (``SmartDashboard.putData()``)"
+msgstr "Komut çalıştıran bir düğme gösterme (``SmartDashboard.putData()``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:171
+msgid ""
+"``Tunables.publish()``, called once. ``Telemetry.log()`` also builds, but "
+"does not add a button."
+msgstr ""
+"Bir kez çağrılan ``Tunables.publish()``. ``Telemetry.log()`` da derlenir ama"
+" düğme eklemez."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:172
+msgid "Change a value from the dashboard (``SmartDashboard.getNumber()``)"
+msgstr "Dashboard'dan bir değeri değiştirme (``SmartDashboard.getNumber()``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:173
+msgid ""
+"``Tunables.addDouble()``, called once. Then read the value with ``get()``."
+msgstr ""
+"Bir kez çağrılan ``Tunables.addDouble()``. Ardından değeri ``get()`` ile "
+"okuyun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:174
+msgid "Choose an option, such as an autonomous routine (``SendableChooser``)"
+msgstr "Otonom rutin gibi bir seçenek seçme (``SendableChooser``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:175
+msgid ""
+"``Selectable``, published once with ``Tunables.publish()``. For autonomous "
+"routines, you can also use `OpModes <Using OpModes_>`_."
+msgstr ""
+"``Tunables.publish()`` ile bir kez yayımlanan ``Selectable``. Otonom "
+"rutinler için `OpMode'ları <Using OpModes_>`_ da kullanabilirsiniz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:176
+msgid "Show the values in your own class (``Sendable``)"
+msgstr "Kendi sınıfınızdaki değerleri gösterme (``Sendable``)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:177
+msgid ""
+"``TelemetryLoggable`` for values that are only shown. Then send the values "
+"with ``Telemetry.log()``, called every loop."
+msgstr ""
+"Yalnızca gösterilen değerler için ``TelemetryLoggable``. Ardından değerleri "
+"her döngüde çağrılan ``Telemetry.log()`` ile gönderin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:179
+msgid ""
+"``ComplexTunable`` for values that the dashboard can change. Then publish "
+"them once with ``Tunables.publish()``."
+msgstr ""
+"Dashboard'un değiştirebildiği değerler için ``ComplexTunable``. Ardından "
+"bunları ``Tunables.publish()`` ile bir kez yayımlayın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:181
+msgid "A class that has both kinds of values needs both."
+msgstr "Her iki türden değere sahip bir sınıf ikisine de ihtiyaç duyar."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:183
+msgid ""
+"For more about writing your own class, see the API documentation for "
+"``TelemetryLoggable`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.telemetry/org/wpilib/telemetry/TelemetryLoggable.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1telemetry_1_1_telemetry_loggable.html>`__,"
+" :external:py:class:`Python <telemetry.TelemetryLoggable>`) and "
+"``ComplexTunable`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.tunable/org/wpilib/tunable/ComplexTunable.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1tunables_1_1_complex_tunable.html>`__,"
+" :external:py:class:`Python <tunables.ComplexTunable>`). The WPILib "
+"``PIDController`` class (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpimath/src/main/java/org/wpilib/math/controller/PIDController.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpimath/src/main/native/cpp/controller/PIDController.cpp>`__)"
+" is an example that uses both."
+msgstr ""
+"Kendi sınıfınızı yazma hakkında daha fazla bilgi için ``TelemetryLoggable`` "
+"(`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.telemetry/org/wpilib/telemetry/TelemetryLoggable.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1telemetry_1_1_telemetry_loggable.html>`__,"
+" :external:py:class:`Python <telemetry.TelemetryLoggable>`) ve "
+"``ComplexTunable`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.tunable/org/wpilib/tunable/ComplexTunable.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1tunables_1_1_complex_tunable.html>`__,"
+" :external:py:class:`Python <tunables.ComplexTunable>`) API dokümantasyonuna"
+" bakın. WPILib ``PIDController`` sınıfı (`Java "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpimath/src/main/java/org/wpilib/math/controller/PIDController.java>`__,"
+" `C++ "
+"<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpimath/src/main/native/cpp/controller/PIDController.cpp>`__)"
+" her ikisini de kullanan bir örnektir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:185
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:700
+msgid "Todo"
+msgstr "Yapılacaklar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:185
+msgid ""
+"Link to the Telemetry, Tunables, Selectable, and migration pages when they "
+"are published (PR 3380)."
+msgstr ""
+"Telemetry, Tunables, Selectable ve geçiş sayfaları yayımlandığında bunlara "
+"bağlantı verin (PR 3380)."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:188
+msgid "Showing a Value"
+msgstr "Bir Değeri Gösterme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:211
+msgid "Changing a Value From the Dashboard"
+msgstr "Bir Değeri Dashboard'dan Değiştirme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:213
+msgid ""
+"The importer changes ``putNumber()`` to ``Telemetry.log()``, even for values"
+" that your code also reads with ``getNumber()``. Replace both calls with one"
+" tunable."
+msgstr ""
+"İçe aktarıcı, kodunuzun ``getNumber()`` ile de okuduğu değerler için bile "
+"``putNumber()`` çağrısını ``Telemetry.log()`` olarak değiştirir. Her iki "
+"çağrıyı tek bir tunable ile değiştirin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:246
+msgid "Choosing an Autonomous Routine"
+msgstr "Otonom Rutin Seçme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:248
+msgid ""
+"There are two ways to replace a ``SendableChooser`` for autonomous routines:"
+msgstr ""
+"Otonom rutinler için ``SendableChooser``'ın yerine geçecek iki yol vardır:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:250
+msgid ""
+"``Selectable`` is the closest match. The routine is still chosen on a "
+"dashboard, and only a few lines change."
+msgstr ""
+"En yakın karşılık ``Selectable``'dır. Rutin yine bir dashboard'dan seçilir "
+"ve yalnızca birkaç satır değişir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:251
+msgid ""
+"OpModes let you choose the routine on the Driver Station, with no dashboard "
+"needed. This is a larger change, because the ``Robot`` class must extend "
+"``OpModeRobot`` instead of ``TimedRobot``, and teleop code also moves to an "
+"opmode."
+msgstr ""
+"OpMode'lar rutini Driver Station'dan seçmenizi sağlar; dashboard gerekmez. "
+"Bu daha büyük bir değişikliktir, çünkü ``Robot`` sınıfı ``TimedRobot`` "
+"yerine ``OpModeRobot`` sınıfından türemelidir ve teleop kodu da bir opmode'a"
+" taşınır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:254
+msgid "Using Selectable"
+msgstr "Selectable Kullanma"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:287
+msgid ""
+"``getSelected()`` works the same way as before. ``Selectable`` does not work"
+" with 2026 dashboards, so use the 2027 version of your dashboard."
+msgstr ""
+"``getSelected()`` eskisi gibi çalışır. ``Selectable`` 2026 dashboard'larıyla"
+" çalışmaz, bu yüzden dashboard'unuzun 2027 sürümünü kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:290
+msgid "Using OpModes"
+msgstr "OpMode Kullanma"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:292
+msgid ""
+"Write each autonomous routine as its own opmode class. The name you give it "
+"appears in the autonomous list on the Driver Station."
+msgstr ""
+"Her otonom rutini kendi opmode sınıfı olarak yazın. Verdiğiniz ad Driver "
+"Station'daki otonom listesinde görünür."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:320
+msgid ""
+"Before a match, select both an autonomous and a teleop opmode on the Driver "
+"Station. See :external+wpilib:doc:`docs/software/basic-programming/opmodes` "
+"for complete examples."
+msgstr ""
+"Maçtan önce Driver Station'da hem bir otonom hem de bir teleop opmode'u "
+"seçin. Eksiksiz örnekler için :external+wpilib:doc:`docs/software/basic-"
+"programming/opmodes` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:323
+msgid "New NetworkTables Paths"
+msgstr "Yeni NetworkTables Yolları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:325
+msgid ""
+"**Silent change:** Values are published to new locations, so dashboard "
+"layouts that use the old paths need to be updated."
+msgstr ""
+"**Sessiz değişiklik:** Değerler yeni konumlara yayımlanır; bu yüzden eski "
+"yolları kullanan dashboard düzenlerinin güncellenmesi gerekir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:327
+msgid "``/SmartDashboard/Arm/angle`` is now ``/Telemetry/Arm/angle``."
+msgstr "``/SmartDashboard/Arm/angle`` artık ``/Telemetry/Arm/angle``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:328
+msgid "Tunables and selectables are under ``/Tunables``."
+msgstr "Tunable'lar ve selectable'lar ``/Tunables`` altındadır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:329
+msgid ""
+":external+wpilib:doc:`Epilogue <docs/software/telemetry/robot-telemetry-"
+"with-annotations>` values in ``/Robot`` are now in ``/Telemetry/Robot``."
+msgstr ""
+"``/Robot`` içindeki :external+wpilib:doc:`Epilogue "
+"<docs/software/telemetry/robot-telemetry-with-annotations>` değerleri artık "
+"``/Telemetry/Robot`` içindedir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:330
+msgid "Match information in ``/FMSInfo`` is now in ``/DriverStation``."
+msgstr ""
+"``/FMSInfo`` içindeki maç bilgileri artık ``/DriverStation`` içindedir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:333
+msgid "Manual NetworkTables and Data Log Code"
+msgstr "Elle Yazılmış NetworkTables ve Veri Log'u Kodu"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:335
+msgid ""
+"Code that publishes to :external+wpilib:doc:`NetworkTables "
+"<docs/software/networktables/networktables-intro>` or writes "
+":external+wpilib:doc:`data log <docs/software/telemetry/datalog>` entries "
+"directly still works. If it only sends values out of the robot, "
+"``Telemetry.log()`` can replace it with less code."
+msgstr ""
+":external+wpilib:doc:`NetworkTables "
+"<docs/software/networktables/networktables-intro>`'a yayın yapan veya "
+"doğrudan :external+wpilib:doc:`veri log'u <docs/software/telemetry/datalog>`"
+" entry'leri yazan kod çalışmaya devam eder. Yalnızca robottan dışarıya değer"
+" gönderiyorsa ``Telemetry.log()`` daha az kodla onun yerini alabilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:337
+msgid ""
+"Telemetry is not saved on the robot by default. Keep the call to "
+"``DataLogManager.start()`` to save it to a log file, or set the telemetry "
+"backend to a ``DataLogTelemetryBackend`` with "
+"``TelemetryRegistry.registerBackend()`` to write values directly to the log."
+" Setting the backend replaces the default one, so the values are no longer "
+"sent to dashboards. To do both, use a ``MultiTelemetryBackend``."
+msgstr ""
+"Telemetry varsayılan olarak robotta kaydedilmez. Bir log dosyasına kaydetmek"
+" için ``DataLogManager.start()`` çağrısını koruyun veya değerleri doğrudan "
+"log'a yazmak için ``TelemetryRegistry.registerBackend()`` ile telemetry "
+"backend'ini bir ``DataLogTelemetryBackend`` olarak ayarlayın. Backend'i "
+"ayarlamak varsayılanın yerini alır, bu yüzden değerler artık dashboard'lara "
+"gönderilmez. İkisini birden yapmak için ``MultiTelemetryBackend`` kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:340
+msgid "Dashboards"
+msgstr "Dashboard'lar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:342
+msgid ""
+"The Shuffleboard and SmartDashboard programs were removed. See "
+":external+wpilib:doc:`docs/software/dashboards/dashboard-intro` to choose a "
+"replacement."
+msgstr ""
+"Shuffleboard ve SmartDashboard programları kaldırıldı. Yerine "
+"kullanacağınızı seçmek için "
+":external+wpilib:doc:`docs/software/dashboards/dashboard-intro` sayfasına "
+"bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:345
+msgid "Robot Class and Package"
+msgstr "Robot Sınıfı ve Paketi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:347
+msgid ""
+"``robotInit()`` was removed. Move its code to the ``Robot`` constructor "
+"(``__init__`` in Python)."
+msgstr ""
+"``robotInit()`` kaldırıldı. Kodunu ``Robot`` yapıcısına (Python'da "
+"``__init__``) taşıyın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:348
+msgid ""
+"``TimedRobot`` is still supported. The new :external+wpilib:doc:`OpMode "
+"framework <docs/software/basic-programming/opmodes>` is optional."
+msgstr ""
+"``TimedRobot`` hâlâ desteklenir. Yeni :external+wpilib:doc:`OpMode "
+"framework'ü <docs/software/basic-programming/opmodes>` isteğe bağlıdır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:349
+msgid ""
+"New Java projects put robot code in the ``first.robot`` package instead of "
+"``frc.robot``. Imported projects keep ``frc.robot``, which still works, so "
+"you do not need to rename it. If you copy files from another project, such "
+"as your 2026 code or a 2027 example or template, change the ``package`` "
+"line, and any ``frc.robot`` or ``first.robot`` imports, to match your "
+"project."
+msgstr ""
+"Yeni Java projeleri robot kodunu ``frc.robot`` yerine ``first.robot`` "
+"paketine koyar. İçe aktarılan projeler ``frc.robot`` paketini korur; bu hâlâ"
+" çalışır, yeniden adlandırmanız gerekmez. 2026 kodunuz ya da bir 2027 örneği"
+" veya şablonu gibi başka bir projeden dosya kopyalarsanız ``package`` "
+"satırını ve tüm ``frc.robot`` veya ``first.robot`` import'larını projenize "
+"uyacak şekilde değiştirin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:352
+msgid "Motor Controllers"
+msgstr "Motor Sürücüleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:354
+msgid ""
+"Motor controller ``set()`` and ``get()`` are now ``setThrottle()`` and "
+"``getThrottle()``."
+msgstr ""
+"Motor sürücüsü ``set()`` ve ``get()`` yöntemleri artık ``setThrottle()`` ve "
+"``getThrottle()``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:355
+msgid ""
+"Motor controller ``disable()`` and ``stopMotor()`` were removed. Use "
+"``setThrottle(0)``."
+msgstr ""
+"Motor sürücüsü ``disable()`` ve ``stopMotor()`` yöntemleri kaldırıldı. "
+"``setThrottle(0)`` kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:356
+msgid ""
+"The PWM motor controller classes moved to a new package. The importer "
+"handles this for Java and C++. In Python, they are in the ``wpilib_drivers``"
+" package."
+msgstr ""
+"PWM motor sürücüsü sınıfları yeni bir pakete taşındı. İçe aktarıcı bunu Java"
+" ve C++ için halleder. Python'da ``wpilib_drivers`` paketindedirler."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:357
+msgid ""
+"``MotorControllerGroup`` was removed. Use ``addFollower()`` for PWM motor "
+"controllers, or the follower feature in your vendor's library."
+msgstr ""
+"``MotorControllerGroup`` kaldırıldı. PWM motor sürücüleri için "
+"``addFollower()`` veya üreticinizin kütüphanesindeki follower özelliğini "
+"kullanın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:358
+msgid ""
+"``Talon`` and ``VictorSP`` were removed since they are no longer legal."
+msgstr ""
+"``Talon`` ve ``VictorSP`` artık kurallara uygun olmadıkları için kaldırıldı."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:360
+msgid ""
+"These changes apply to WPILib classes. Check your vendor's documentation for"
+" changes to CAN motor controllers."
+msgstr ""
+"Bu değişiklikler WPILib sınıfları için geçerlidir. CAN motor sürücülerindeki"
+" değişiklikler için üreticinizin dokümantasyonuna bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:363
+msgid "Drivetrains"
+msgstr "Drivetrain'ler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:366
+msgid "MecanumDrive Directions"
+msgstr "MecanumDrive Yönleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:368
+msgid ""
+"**Silent change:** In 2026, ``MecanumDrive`` strafed and rotated in the "
+"opposite direction from its documentation. In 2027, it matches the "
+"documentation: positive Y is left, and positive rotation is "
+"counterclockwise. If your 2026 robot drove correctly, reverse the sign of "
+"the Y and rotation values you pass to ``driveCartesian()``."
+msgstr ""
+"**Sessiz değişiklik:** 2026'da ``MecanumDrive``, dokümantasyonundakinin ters"
+" yönünde yana kayıyor ve dönüyordu. 2027'de dokümantasyonla uyumludur: "
+"pozitif Y soldur ve pozitif dönüş saat yönünün tersinedir. 2026 robotunuz "
+"doğru sürüyorduysa ``driveCartesian()`` yöntemine verdiğiniz Y ve dönüş "
+"değerlerinin işaretini ters çevirin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:388
+msgid "Swerve and Kinematics Methods"
+msgstr "Swerve ve Kinematik Yöntemleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:390
+msgid ""
+"\"Speeds\" and \"states\" are now called \"velocities\". For example, "
+"``SwerveModuleState`` is now ``SwerveModuleVelocity``, and "
+"``toSwerveModuleStates()`` is now ``toSwerveModuleVelocities()``. The "
+"importer updates these names for you."
+msgstr ""
+"\"Speeds\" ve \"states\" artık \"velocities\" olarak adlandırılıyor. Örneğin"
+" ``SwerveModuleState`` artık ``SwerveModuleVelocity``, "
+"``toSwerveModuleStates()`` ise artık ``toSwerveModuleVelocities()``. İçe "
+"aktarıcı bu adları sizin için günceller."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:392
+msgid ""
+"Several methods that changed an existing object now leave it alone and "
+"return a new one. The importer does not fix this, so you must change your "
+"code to use the returned value."
+msgstr ""
+"Mevcut bir nesneyi değiştiren bazı yöntemler artık nesneye dokunmaz ve yeni "
+"bir nesne döndürür. İçe aktarıcı bunu düzeltmez; bu yüzden kodunuzu dönen "
+"değeri kullanacak şekilde değiştirmelisiniz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:400
+msgid "``state.optimize(angle);``"
+msgstr "``state.optimize(angle);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:401
+msgid "``velocity = velocity.optimize(angle);``"
+msgstr "``velocity = velocity.optimize(angle);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:402
+msgid "``state.cosineScale(angle);``"
+msgstr "``state.cosineScale(angle);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:403
+msgid "``velocity = velocity.cosineScale(angle);``"
+msgstr "``velocity = velocity.cosineScale(angle);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:404
+msgid "``SwerveDriveKinematics.desaturateWheelSpeeds(states, max);``"
+msgstr "``SwerveDriveKinematics.desaturateWheelSpeeds(states, max);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:405
+msgid ""
+"``velocities = SwerveDriveKinematics.desaturateWheelVelocities(velocities, "
+"max);``"
+msgstr ""
+"``velocities = SwerveDriveKinematics.desaturateWheelVelocities(velocities, "
+"max);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:406
+msgid "``wheelSpeeds.desaturate(max);`` (mecanum and differential)"
+msgstr "``wheelSpeeds.desaturate(max);`` (mecanum ve diferansiyel)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:407
+msgid "``wheelVelocities = wheelVelocities.desaturate(max);``"
+msgstr "``wheelVelocities = wheelVelocities.desaturate(max);``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:409
+msgid ""
+"If you forget to use the returned value, the Java build reports an error and"
+" the C++ compiler gives a warning. **Silent change:** Python does not report"
+" anything, and the wheel or module velocities are not adjusted."
+msgstr ""
+"Dönen değeri kullanmayı unutursanız Java derlemesi hata bildirir, C++ "
+"derleyicisi ise uyarı verir. **Sessiz değişiklik:** Python hiçbir şey "
+"bildirmez ve tekerlek veya modül hızları ayarlanmaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:411
+msgid ""
+"Some ``ChassisSpeeds`` methods that were static are now called on the "
+"object. The importer also makes these changes:"
+msgstr ""
+"Statik olan bazı ``ChassisSpeeds`` yöntemleri artık nesne üzerinden "
+"çağrılır. İçe aktarıcı bu değişiklikleri de yapar:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:419
+msgid "``ChassisSpeeds.fromFieldRelativeSpeeds(speeds, robotAngle)``"
+msgstr "``ChassisSpeeds.fromFieldRelativeSpeeds(speeds, robotAngle)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:420
+msgid "``velocities.toRobotRelative(robotAngle)``"
+msgstr "``velocities.toRobotRelative(robotAngle)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:421
+msgid "``ChassisSpeeds.fromRobotRelativeSpeeds(speeds, robotAngle)``"
+msgstr "``ChassisSpeeds.fromRobotRelativeSpeeds(speeds, robotAngle)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:422
+msgid "``velocities.toFieldRelative(robotAngle)``"
+msgstr "``velocities.toFieldRelative(robotAngle)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:423
+msgid "``ChassisSpeeds.discretize(speeds, dt)``"
+msgstr "``ChassisSpeeds.discretize(speeds, dt)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:424
+msgid "``velocities.discretize(dt)``"
+msgstr "``velocities.discretize(dt)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:426
+msgid ""
+"Together, a field-relative swerve drive method looks like this in 2027:"
+msgstr ""
+"Hepsi bir arada, sahaya göre bir swerve sürüş yöntemi 2027'de şöyle görünür:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:475
+msgid ""
+"See :external+wpilib:doc:`docs/software/kinematics-and-odometry/swerve-"
+"drive-kinematics` for more information."
+msgstr ""
+"Daha fazla bilgi için :external+wpilib:doc:`docs/software/kinematics-and-"
+"odometry/swerve-drive-kinematics` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:478
+msgid "Field Coordinate System"
+msgstr "Saha Koordinat Sistemi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:480
+msgid ""
+"**Silent change:** The origin is now at the center of the field, and the "
+"positive X axis points toward the blue alliance wall. In 2026, the origin "
+"was at a corner of the blue alliance wall, and the positive X axis pointed "
+"away from it."
+msgstr ""
+"**Sessiz değişiklik:** Orijin artık sahanın merkezindedir ve pozitif X "
+"ekseni mavi ittifak duvarına doğrudur. 2026'da orijin mavi ittifak duvarının"
+" bir köşesindeydi ve pozitif X ekseni duvardan uzağa doğruydu."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:482
+msgid ""
+"Convert any field positions stored in your code, including starting poses, "
+"scoring positions, saved paths, and custom AprilTag layouts. See "
+":external+wpilib:ref:`docs/software/basic-programming/coordinate-"
+"system:Converting from the previous convention` for the formula. The field "
+"and AprilTag layouts included with WPILib are already converted."
+msgstr ""
+"Başlangıç pose'ları, skor konumları, kayıtlı yollar ve özel AprilTag "
+"yerleşimleri dahil kodunuzda saklanan tüm saha konumlarını dönüştürün. "
+"Formül için :external+wpilib:ref:`docs/software/basic-"
+"programming/coordinate-system:Converting from the previous convention` "
+"bölümüne bakın. WPILib ile gelen saha ve AprilTag yerleşimleri zaten "
+"dönüştürülmüştür."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:484
+msgid "Also check these kinds of code:"
+msgstr "Şu tür kodları da kontrol edin:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:486
+msgid ""
+"**Field-oriented driving:** If your 2026 code inverts the driver's controls,"
+" or uses a heading of 180 degrees, for the red alliance, it must now do that"
+" for the blue alliance instead. See "
+":external+wpilib:ref:`docs/software/basic-programming/coordinate-"
+"system:Dealing with red or blue alliance` for examples."
+msgstr ""
+"**Sahaya göre sürüş:** 2026 kodunuz kırmızı ittifak için sürücünün "
+"kontrollerini ters çeviriyor veya 180 derecelik bir yönelim kullanıyorsa, "
+"artık bunu mavi ittifak için yapmalıdır. Örnekler için "
+":external+wpilib:ref:`docs/software/basic-programming/coordinate-"
+"system:Dealing with red or blue alliance` bölümüne bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:487
+msgid ""
+"**Flipping positions between alliances:** Code that calculates the other "
+"side of the field with ``fieldLength - x`` must now use ``-x``. If it also "
+"uses ``fieldWidth - y``, that is now ``-y``."
+msgstr ""
+"**Konumları ittifaklar arasında çevirme:** Sahanın diğer tarafını "
+"``fieldLength - x`` ile hesaplayan kod artık ``-x`` kullanmalıdır. "
+"``fieldWidth - y`` de kullanıyorsa bu artık ``-y`` olur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:488
+msgid ""
+"**Checking if a position is on the field:** X and Y now range from negative "
+"half to positive half of the field size, instead of starting at 0."
+msgstr ""
+"**Bir konumun sahada olup olmadığını kontrol etme:** X ve Y artık 0'dan "
+"başlamak yerine saha boyutunun eksi yarısı ile artı yarısı arasında değişir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:491
+msgid "Angles and Timestamps"
+msgstr "Açılar ve Zaman Damgaları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:493
+msgid ""
+"**Silent change:** ``Rotation2d`` methods that return an angle, such as "
+"``getDegrees()``, now wrap. An angle of 190 degrees is returned as -170. If "
+"you need to count full turns, use a ``double`` or ``Angle`` instead. To find"
+" the difference between two angles, use ``angle1.minus(angle2)``. "
+"Subtracting the ``getDegrees()`` or ``getRotations()`` values can be off by "
+"a full turn."
+msgstr ""
+"**Sessiz değişiklik:** ``getDegrees()`` gibi açı döndüren ``Rotation2d`` "
+"yöntemleri artık sarmalanır. 190 derecelik bir açı -170 olarak döner. Tam "
+"turları saymanız gerekiyorsa bunun yerine ``double`` veya ``Angle`` "
+"kullanın. İki açı arasındaki farkı bulmak için ``angle1.minus(angle2)`` "
+"kullanın. ``getDegrees()`` veya ``getRotations()`` değerlerini çıkarmak tam "
+"bir tur kadar hatalı sonuç verebilir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:494
+msgid ""
+"**Silent change:** Integer timestamps are in nanoseconds instead of "
+"microseconds. This includes ``RobotController.getTime()`` and the timestamps"
+" of NetworkTables values. If your code divides one by 1,000,000 to get "
+"seconds, divide by 1,000,000,000 instead. ``Timer`` still uses seconds."
+msgstr ""
+"**Sessiz değişiklik:** Tam sayı zaman damgaları mikrosaniye yerine "
+"nanosaniye cinsindendir. Buna ``RobotController.getTime()`` ve NetworkTables"
+" değerlerinin zaman damgaları dahildir. Kodunuz saniye elde etmek için "
+"birini 1.000.000'a bölüyorsa bunun yerine 1.000.000.000'a bölün. ``Timer`` "
+"hâlâ saniye kullanır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:495
+msgid ""
+"``Timer.getFPGATimestamp()`` is now ``getMonotonicTimestamp()``, and "
+"``RobotController.getFPGATime()`` is now ``getMonotonicTime()``."
+msgstr ""
+"``Timer.getFPGATimestamp()`` artık ``getMonotonicTimestamp()``, "
+"``RobotController.getFPGATime()`` ise artık ``getMonotonicTime()``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:498
+msgid "RobotController"
+msgstr "RobotController"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:500
+msgid ""
+"The brownout setting now has two values: the voltage where the robot enters "
+"a brownout, and the voltage where it recovers."
+msgstr ""
+"Brownout ayarının artık iki değeri var: robotun brownout'a girdiği voltaj ve"
+" toparlandığı voltaj."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:522
+msgid ""
+"See :external+wpilib:ref:`docs/software/systemcore-info/systemcore-"
+"brownouts:Settable Brownout` for the allowed values and the defaults."
+msgstr ""
+"İzin verilen değerler ve varsayılanlar için "
+":external+wpilib:ref:`docs/software/systemcore-info/systemcore-"
+"brownouts:Settable Brownout` bölümüne bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:524
+msgid "Other methods changed because the hardware is different:"
+msgstr "Donanım farklı olduğu için diğer yöntemler de değişti:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:532
+msgid "``getInputVoltage()``"
+msgstr "``getInputVoltage()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:533
+msgid "``getBatteryVoltage()``"
+msgstr "``getBatteryVoltage()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:534
+msgid "``getCANStatus()``"
+msgstr "``getCANStatus()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:535
+msgid "``getCANStatus(CANPort.CAN_S0)``. See `CAN Devices`_."
+msgstr "``getCANStatus(CANPort.CAN_S0)``. Bkz. `CAN Devices`_."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:536
+msgid "``getInputCurrent()``, ``getBrownoutVoltage()``"
+msgstr "``getInputCurrent()``, ``getBrownoutVoltage()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:538
+msgid ""
+"Methods for the 5V and 6V rails, such as ``getVoltage5V()`` and "
+"``setEnabled6V()``"
+msgstr ""
+"``getVoltage5V()`` ve ``setEnabled6V()`` gibi 5V ve 6V hatlarına ait "
+"yöntemler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:540
+msgid "``getVoltage3V3()``, ``setEnabled3V3()``, ``resetRailFaultCounts()``"
+msgstr "``getVoltage3V3()``, ``setEnabled3V3()``, ``resetRailFaultCounts()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:541
+msgid ""
+"Removed. ``getCurrent3V3()``, ``getEnabled3V3()``, and "
+"``getFaultCount3V3()`` still work."
+msgstr ""
+"Kaldırıldı. ``getCurrent3V3()``, ``getEnabled3V3()`` ve "
+"``getFaultCount3V3()`` çalışmaya devam eder."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:542
+msgid ""
+"``getUserButton()``, ``getRSLState()``, ``getComments()``, "
+"``getFPGAVersion()``, ``getFPGARevision()``, and the radio LED methods"
+msgstr ""
+"``getUserButton()``, ``getRSLState()``, ``getComments()``, "
+"``getFPGAVersion()``, ``getFPGARevision()`` ve radyo LED yöntemleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:546
+msgid "CAN Devices"
+msgstr "CAN Cihazları"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:548
+msgid ""
+"Systemcore has more than one CAN bus, so WPILib classes for CAN devices now "
+"take a ``CANPort`` as the first argument. This includes "
+"``PowerDistribution``, ``PneumaticHub``, ``PneumaticsControlModule``, "
+"``Compressor``, ``Solenoid``, and ``DoubleSolenoid``."
+msgstr ""
+"Systemcore'da birden fazla CAN hattı vardır; bu yüzden CAN cihazlarına ait "
+"WPILib sınıfları artık ilk argüman olarak bir ``CANPort`` alır. Buna "
+"``PowerDistribution``, ``PneumaticHub``, ``PneumaticsControlModule``, "
+"``Compressor``, ``Solenoid`` ve ``DoubleSolenoid`` dahildir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:570
+msgid ""
+"``CAN_S0`` through ``CAN_S4`` are the CAN ports on Systemcore. Use the one "
+"that the device is wired to. The ``CAN_D`` ports are on Motioncore. See "
+":ref:`docs/yearly-overview/roborio-to-systemcore-hardware:CAN Buses` for how"
+" to wire more than one bus."
+msgstr ""
+"``CAN_S0`` ile ``CAN_S4`` arası, Systemcore üzerindeki CAN portlarıdır. "
+"Cihazın bağlı olduğu portu kullanın. ``CAN_D`` portları Motioncore "
+"üzerindedir. Birden fazla hattın nasıl kablolanacağı için :ref:`docs/yearly-"
+"overview/roborio-to-systemcore-hardware:CAN Buses` bölümüne bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:573
+msgid "Command-Based"
+msgstr "Komut Tabanlı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:575
+msgid ""
+"Commands v2 is still supported. :external+wpilib:doc:`Commands v3 "
+"<docs/software/commandbased/index>` is a new, optional framework for Java."
+msgstr ""
+"Commands v2 hâlâ desteklenir. :external+wpilib:doc:`Commands v3 "
+"<docs/software/commandbased/index>`, Java için yeni ve isteğe bağlı bir "
+"framework'tür."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:583
+msgid ""
+"``PIDCommand``, ``ProfiledPIDCommand``, ``TrapezoidProfileCommand``, and the"
+" matching subsystems"
+msgstr ""
+"``PIDCommand``, ``ProfiledPIDCommand``, ``TrapezoidProfileCommand`` ve "
+"bunlara karşılık gelen alt sistemler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:584
+msgid ""
+"A ``PIDController``, ``ProfiledPIDController``, or ``TrapezoidProfile`` "
+"inside your own command or subsystem"
+msgstr ""
+"Kendi komutunuzun veya alt sisteminizin içinde bir ``PIDController``, "
+"``ProfiledPIDController`` veya ``TrapezoidProfile``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:585
+msgid ""
+"``MecanumControllerCommand``, ``SwerveControllerCommand``, "
+"``HolonomicDriveController``"
+msgstr ""
+"``MecanumControllerCommand``, ``SwerveControllerCommand``, "
+"``HolonomicDriveController``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:586
+msgid "Your own command, or a path following library"
+msgstr "Kendi komutunuz veya bir yol takip kütüphanesi"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:587
+msgid "``command.schedule()`` (Java and C++)"
+msgstr "``command.schedule()`` (Java ve C++)"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:588
+msgid "``CommandScheduler.getInstance().schedule(command)``"
+msgstr "``CommandScheduler.getInstance().schedule(command)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:591
+msgid "Motion Profiles and Trajectories"
+msgstr "Hareket Profilleri ve Trajectory'ler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:594
+msgid "Trapezoid and Exponential Profiles"
+msgstr "Trapez ve Üstel Profiller"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:596
+msgid ""
+"``TrapezoidProfile`` and ``ExponentialProfile`` no longer have a "
+"``calculate()`` method. Instead, call ``generate()`` with the constraints, "
+"the current state, and the goal, then call ``sampleAt()`` with the time. The"
+" result is a sample instead of a ``State``, so make a new ``State`` from it "
+"if you need one for the next loop."
+msgstr ""
+"``TrapezoidProfile`` ve ``ExponentialProfile`` sınıflarında artık "
+"``calculate()`` yöntemi yoktur. Bunun yerine kısıtlar, mevcut durum ve "
+"hedefle ``generate()`` çağırın, ardından zamanla ``sampleAt()`` çağırın. "
+"Sonuç bir ``State`` yerine bir örnektir (sample); sonraki döngü için "
+"gerekiyorsa ondan yeni bir ``State`` oluşturun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:625
+msgid ""
+"``totalTime()`` is now ``duration()``. ``isFinished()`` and "
+"``timeLeftUntil()`` were removed, so use ``duration()`` instead. See "
+":external+wpilib:doc:`docs/software/advanced-"
+"controls/controllers/trapezoidal-profiles` for more information."
+msgstr ""
+"``totalTime()`` artık ``duration()``. ``isFinished()`` ve "
+"``timeLeftUntil()`` kaldırıldı; bunların yerine ``duration()`` kullanın. "
+"Daha fazla bilgi için :external+wpilib:doc:`docs/software/advanced-"
+"controls/controllers/trapezoidal-profiles` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:627
+msgid ""
+"If you use ``ProfiledPIDController``, its methods for following a profile "
+"did not change."
+msgstr ""
+"``ProfiledPIDController`` kullanıyorsanız profil takibine ilişkin yöntemleri"
+" değişmedi."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:630
+msgid "Trajectories"
+msgstr "Trajectory'ler"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:638
+msgid "``TrajectoryGenerator.generateTrajectory()``"
+msgstr "``TrajectoryGenerator.generateTrajectory()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:639
+msgid "``DrivetrainSplineTrajectoryGenerator.generate()``"
+msgstr "``DrivetrainSplineTrajectoryGenerator.generate()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:640
+msgid "``Trajectory``, ``Trajectory.State``"
+msgstr "``Trajectory``, ``Trajectory.State``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:641
+msgid "``DrivetrainSplineTrajectory``, ``DrivetrainSplineSample``"
+msgstr "``DrivetrainSplineTrajectory``, ``DrivetrainSplineSample``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:642
+msgid "``trajectory.sample(time)``"
+msgstr "``trajectory.sample(time)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:643
+msgid "``trajectory.sampleAt(time)``"
+msgstr "``trajectory.sampleAt(time)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:644
+msgid "``trajectory.getTotalTimeSeconds()``"
+msgstr "``trajectory.getTotalTimeSeconds()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:645
+msgid "``trajectory.duration()``"
+msgstr "``trajectory.duration()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:646
+msgid "``RamseteController``, ``RamseteCommand``"
+msgstr "``RamseteController``, ``RamseteCommand``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:647
+msgid ""
+":external+wpilib:doc:`LTV unicycle controller <docs/software/advanced-"
+"controls/trajectories/ltv>`"
+msgstr ""
+":external+wpilib:doc:`LTV unicycle kontrolcüsü <docs/software/advanced-"
+"controls/trajectories/ltv>`"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:648
+msgid "PathWeaver"
+msgstr "PathWeaver"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:649
+msgid ""
+":external+wpilib:doc:`Choreo <docs/software/pathplanning/choreo/index>` or "
+"another path planning tool"
+msgstr ""
+":external+wpilib:doc:`Choreo <docs/software/pathplanning/choreo/index>` veya"
+" başka bir yol planlama aracı"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:651
+msgid ""
+"See :external+wpilib:doc:`docs/software/advanced-"
+"controls/trajectories/trajectory-generation` for more information."
+msgstr ""
+"Daha fazla bilgi için :external+wpilib:doc:`docs/software/advanced-"
+"controls/trajectories/trajectory-generation` sayfasına bakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:654
+msgid "AprilTags and Cameras"
+msgstr "AprilTag'ler ve Kameralar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:657
+msgid "AprilTag Layouts"
+msgstr "AprilTag Yerleşimleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:659
+msgid ""
+"``AprilTagFieldLayout`` is now ``Field``, and ``AprilTagFields`` is now "
+"``Fields`` (``FieldId`` in C++ and Python)."
+msgstr ""
+"``AprilTagFieldLayout`` artık ``Field``, ``AprilTagFields`` ise artık "
+"``Fields`` (C++ ve Python'da ``FieldId``)."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:681
+msgid ""
+"If you have a custom layout file, convert it or make a new one. The file "
+"format changed, so a 2026 file causes an error when your code loads it. The "
+"tag positions also need to use the new `field coordinate system`_. In Java, "
+"load the new file with ``Field.loadFromFile()``."
+msgstr ""
+"Özel bir yerleşim dosyanız varsa onu dönüştürün veya yenisini oluşturun. "
+"Dosya biçimi değişti; bu yüzden 2026 dosyası kodunuz onu yüklerken hataya "
+"yol açar. Etiket konumlarının da yeni `field coordinate system`_ (saha "
+"koordinat sistemi) ile verilmesi gerekir. Java'da yeni dosyayı "
+"``Field.loadFromFile()`` ile yükleyin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:684
+msgid "Vision Processing"
+msgstr "Görüntü İşleme"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:686
+msgid ""
+"The AprilTag detection and CameraServer libraries are now separate "
+":external+wpilib:doc:`vendor libraries <docs/software/vscode-overview/3rd-"
+"party-libraries>`. The importer does not add them, so install them if your "
+"code still uses them."
+msgstr ""
+"AprilTag algılama ve CameraServer kütüphaneleri artık ayrı "
+":external+wpilib:doc:`üretici kütüphaneleridir <docs/software/vscode-"
+"overview/3rd-party-libraries>`. İçe aktarıcı bunları eklemez; kodunuz hâlâ "
+"kullanıyorsa kurun."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:688
+msgid ""
+"If your code uses these libraries with a camera plugged into Systemcore, you"
+" also need to turn off the built-in Limelight vision software for that USB "
+"port. Open the :external+wpilib:ref:`Configure & Update page "
+"<docs/software/systemcore-info/systemcore-web-dashboard:Configure & Update>`"
+" of the web dashboard and disable the vision instance for the port."
+msgstr ""
+"Kodunuz bu kütüphaneleri Systemcore'a takılı bir kamerayla kullanıyorsa, o "
+"USB portu için yerleşik Limelight görüntü işleme yazılımını da kapatmanız "
+"gerekir. Web dashboard'un :external+wpilib:ref:`Configure & Update sayfasını"
+" <docs/software/systemcore-info/systemcore-web-dashboard:Configure & "
+"Update>` açın ve ilgili port için görüntü işleme örneğini devre dışı "
+"bırakın."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:690
+msgid ""
+"Instead of processing images in your robot code, consider the Limelight "
+"vision software built into Systemcore. It works with cameras plugged into "
+"Systemcore's USB ports, and you can view and configure them on the "
+":external+wpilib:ref:`Cameras page <docs/software/systemcore-"
+"info/systemcore-web-dashboard:Cameras>` of the web dashboard. Your robot "
+"code reads the results, including AprilTag pose estimates, with the "
+"``Limelight`` class. The same class works with separate Limelight cameras."
+msgstr ""
+"Görüntüleri robot kodunuzda işlemek yerine Systemcore'da yerleşik gelen "
+"Limelight görüntü işleme yazılımını değerlendirin. Systemcore'un USB "
+"portlarına takılı kameralarla çalışır; bunları web dashboard'un "
+":external+wpilib:ref:`Cameras sayfasında <docs/software/systemcore-"
+"info/systemcore-web-dashboard:Cameras>` görüntüleyip yapılandırabilirsiniz. "
+"Robot kodunuz AprilTag pose tahminleri dahil sonuçları ``Limelight`` "
+"sınıfıyla okur. Aynı sınıf ayrı Limelight kameralarıyla da çalışır."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:692
+msgid "The class is part of WPILib, so no vendor library is needed:"
+msgstr "Sınıf WPILib'in parçasıdır, bu yüzden üretici kütüphanesi gerekmez:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:694
+msgid "Java: ``org.wpilib.drivers.vision.limelight.Limelight``"
+msgstr "Java: ``org.wpilib.drivers.vision.limelight.Limelight``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:695
+msgid ""
+"C++: ``wpi::limelight::Limelight``, in "
+"``wpi/drivers/vision/limelight/Limelight.hpp``"
+msgstr ""
+"C++: ``wpi::limelight::Limelight``, "
+"``wpi/drivers/vision/limelight/Limelight.hpp`` içinde"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:696
+msgid "Python: ``wpilib_drivers.limelight.Limelight``"
+msgstr "Python: ``wpilib_drivers.limelight.Limelight``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:698
+msgid ""
+"If your project has a copy of ``LimelightHelpers``, replace it with this "
+"class. The 2026 Java version does not build, because it uses the Jackson "
+"library, which is no longer included. Its pose timestamps would also be "
+"wrong, because it expects NetworkTables timestamps in microseconds. See "
+"`Angles and Timestamps`_."
+msgstr ""
+"Projenizde ``LimelightHelpers`` kopyası varsa onu bu sınıfla değiştirin. "
+"2026 Java sürümü derlenmez, çünkü artık dahil edilmeyen Jackson "
+"kütüphanesini kullanır. NetworkTables zaman damgalarını mikrosaniye "
+"cinsinden beklediği için pose zaman damgaları da yanlış olur. Bkz. `Angles "
+"and Timestamps`_."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:700
+msgid ""
+"Link to the Limelight vision pages in the vision processing section when "
+"they are written."
+msgstr ""
+"Görüntü işleme bölümündeki Limelight sayfaları yazıldığında bunlara bağlantı"
+" verin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:703
+msgid "Other Renames and Removals"
+msgstr "Diğer Ad Değişiklikleri ve Kaldırılanlar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:705
+msgid ""
+"Constants and enum values are now in all caps. For example, "
+"``DebounceType.kBoth`` is now ``DebounceType.BOTH``. The importer changes "
+"many of these, but not all of them."
+msgstr ""
+"Sabitler ve enum değerleri artık tamamen büyük harflidir. Örneğin "
+"``DebounceType.kBoth`` artık ``DebounceType.BOTH``. İçe aktarıcı bunların "
+"birçoğunu değiştirir, ama hepsini değil."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:713
+msgid "``DriverStation.getGameSpecificMessage()``"
+msgstr "``DriverStation.getGameSpecificMessage()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:714
+msgid ""
+"``MatchState.getGameData()``, which is empty until the data is received. In "
+"Java it returns an ``Optional``, so get the text with ``orElse(\"\")`` "
+"before you compare it. **Silent change:** comparing the ``Optional`` to a "
+"string with ``equals()`` builds, but is always false."
+msgstr ""
+"``MatchState.getGameData()``; veri alınana kadar boştur. Java'da bir "
+"``Optional`` döndürür; bu yüzden karşılaştırmadan önce metni "
+"``orElse(\"\")`` ile alın. **Sessiz değişiklik:** ``Optional``'ı bir "
+"dizgeyle ``equals()`` kullanarak karşılaştırmak derlenir, ancak her zaman "
+"false olur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:715
+msgid "``Translation2d.getAngle()``"
+msgstr "``Translation2d.getAngle()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:716
+msgid ""
+"Also returns an ``Optional`` in Java and C++. It is empty when X and Y are "
+"both 0."
+msgstr ""
+"Java ve C++'ta bu da bir ``Optional`` döndürür. X ve Y'nin ikisi de 0 "
+"olduğunda boştur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:717
+msgid "``AddressableLED.start()``"
+msgstr "``AddressableLED.start()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:718
+msgid "Removed. Delete the call."
+msgstr "Kaldırıldı. Çağrıyı silin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:719
+msgid "``getCurrentDrawAmps()`` in simulation classes"
+msgstr "Simülasyon sınıflarında ``getCurrentDrawAmps()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:720
+msgid ""
+"``getMotorCurrent()`` for the current in the motor, or "
+"``getSupplyCurrent()`` for the current from the battery"
+msgstr ""
+"Motordaki akım için ``getMotorCurrent()`` veya aküden çekilen akım için "
+"``getSupplyCurrent()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:721
+msgid "``HAL.initialize(500, 0)`` in Java unit tests"
+msgstr "Java birim testlerinde ``HAL.initialize(500, 0)``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:722
+msgid "``HAL.initialize()``"
+msgstr "``HAL.initialize()``"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:723
+msgid "GoogleTest in C++ unit tests"
+msgstr "C++ birim testlerinde GoogleTest"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:724
+msgid "Catch2"
+msgstr "Catch2"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:725
+msgid "Jackson, for reading and writing JSON files in Java"
+msgstr "Java'da JSON dosyalarını okumak ve yazmak için Jackson"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:726
+msgid ""
+"`Avaje Jsonb <https://avaje.io/jsonb/>`__, which is included with WPILib. To"
+" keep using Jackson, add it to ``build.gradle``."
+msgstr ""
+"WPILib ile birlikte gelen `Avaje Jsonb <https://avaje.io/jsonb/>`__. Jackson"
+" kullanmaya devam etmek için onu ``build.gradle`` dosyasına ekleyin."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:727
+msgid "Files in ``/home/lvuser``"
+msgstr "``/home/lvuser`` içindeki dosyalar"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:728
+msgid ""
+"Use ``Filesystem.getOperatingDirectory()`` or "
+"``Filesystem.getDeployDirectory()`` instead of writing out the path. "
+"**Silent change:** the folder on Systemcore is ``/home/systemcore``."
+msgstr ""
+"Yolu elle yazmak yerine ``Filesystem.getOperatingDirectory()`` veya "
+"``Filesystem.getDeployDirectory()`` kullanın. **Sessiz değişiklik:** "
+"Systemcore'daki klasör ``/home/systemcore``'dur."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:730
+msgid ""
+"If the C++ compiler can't find a WPILib name, the class may have moved to "
+"another namespace, such as ``wpi::math``, ``wpi::util``, ``wpi::nt``, or "
+"``wpi::net``. For example, ``frc::Alert`` is now ``wpi::util::Alert``."
+msgstr ""
+"C++ derleyicisi bir WPILib adını bulamıyorsa sınıf ``wpi::math``, "
+"``wpi::util``, ``wpi::nt`` veya ``wpi::net`` gibi başka bir ad alanına "
+"taşınmış olabilir. Örneğin ``frc::Alert`` artık ``wpi::util::Alert``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:733
+msgid "Python Projects"
+msgstr "Python Projeleri"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:735
+msgid ""
+"Everything in this article applies to Python, but the names need to be "
+"updated by hand:"
+msgstr ""
+"Bu makaledeki her şey Python için de geçerlidir, ancak adların elle "
+"güncellenmesi gerekir:"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:737
+msgid ""
+"Functions and variables use ``snake_case``. For example, ``getLeftY()`` is "
+"now ``get_left_y()``."
+msgstr ""
+"Fonksiyonlar ve değişkenler ``snake_case`` kullanır. Örneğin ``getLeftY()`` "
+"artık ``get_left_y()``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:738
+msgid ""
+"Robot mode methods are renamed, such as ``teleopInit()`` to "
+"``teleop_start()`` and ``testPeriodic()`` to ``utility_periodic()``."
+msgstr ""
+"Robot modu yöntemleri yeniden adlandırıldı; örneğin ``teleopInit()`` yerine "
+"``teleop_start()``, ``testPeriodic()`` yerine ``utility_periodic()``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:739
+msgid ""
+"Most ``wpimath`` classes are imported directly from ``wpimath``. For "
+"example, ``wpimath.geometry.Pose2d`` is now ``wpimath.Pose2d``."
+msgstr ""
+"Çoğu ``wpimath`` sınıfı doğrudan ``wpimath`` içinden import edilir. Örneğin "
+"``wpimath.geometry.Pose2d`` artık ``wpimath.Pose2d``."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:740
+msgid "``telemetry``, ``tunables``, and ``wpilib_drivers`` are new packages."
+msgstr "``telemetry``, ``tunables`` ve ``wpilib_drivers`` yeni paketlerdir."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:743
+msgid "Driver Station and Web Dashboard"
+msgstr "Driver Station ve Web Dashboard"
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:745
+msgid ""
+"Only the :external+wpilib:doc:`2027 FIRST Driver Station "
+"<docs/software/firstdriverstation/first-driver-station-introduction>` works "
+"with Systemcore. The NI Driver Station used in 2026 does not."
+msgstr ""
+"Systemcore ile yalnızca :external+wpilib:doc:`2027 FIRST Driver Station "
+"<docs/software/firstdriverstation/first-driver-station-introduction>` "
+"çalışır. 2026'da kullanılan NI Driver Station çalışmaz."
+
+#: ../../../wpilib-docs/frc-docs/source/docs/yearly-overview/roborio-to-systemcore-software.rst:747
+msgid ""
+"The :external+wpilib:doc:`Systemcore web dashboard "
+"<docs/software/systemcore-info/systemcore-web-dashboard>` takes the place of"
+" the roboRIO web dashboard. Open it at ``http://robot.local`` to check the "
+"status of Systemcore, change its settings, and update it."
+msgstr ""
+":external+wpilib:doc:`Systemcore web dashboard <docs/software/systemcore-"
+"info/systemcore-web-dashboard>`, roboRIO web dashboard'unun yerini alır. "
+"Systemcore'un durumunu kontrol etmek, ayarlarını değiştirmek ve güncellemek "
+"için ``http://robot.local`` adresinden açın."

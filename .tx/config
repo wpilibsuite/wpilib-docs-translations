@@ -1,6 +1,6 @@
 [main]
 host     = https://www.transifex.com
-lang_map = fr_CA: fr, he_IL: he, tr_TR: tr, es_MX: es
+lang_map = es_MX: es, fr_CA: fr, he_IL: he, tr_TR: tr
 
 [o:wpilib:p:wpilib-docs:r:404]
 file_filter   = locale/<lang>/LC_MESSAGES/404.po
@@ -2074,6 +2074,13 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--wpilib-tools--wpical--index
 
+[o:wpilib:p:wpilib-docs:r:docs--xrp-robot--connecting-to-xrp]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/xrp-robot/connecting-to-xrp.po
+source_file   = locale/pot/docs/xrp-robot/connecting-to-xrp.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--xrp-robot--connecting-to-xrp
+
 [o:wpilib:p:wpilib-docs:r:docs--xrp-robot--getting-to-know-xrp]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/xrp-robot/getting-to-know-xrp.po
 source_file   = locale/pot/docs/xrp-robot/getting-to-know-xrp.pot
@@ -2108,13 +2115,6 @@ source_file   = locale/pot/docs/xrp-robot/programming-xrp.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--xrp-robot--programming-xrp
-
-[o:wpilib:p:wpilib-docs:r:docs--xrp-robot--web-ui]
-file_filter   = locale/<lang>/LC_MESSAGES/docs/xrp-robot/web-ui.po
-source_file   = locale/pot/docs/xrp-robot/web-ui.pot
-type          = PO
-minimum_perc  = 0
-resource_name = docs--xrp-robot--web-ui
 
 [o:wpilib:p:wpilib-docs:r:docs--yearly-overview--2026-game-data]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/yearly-overview/2026-game-data.po
