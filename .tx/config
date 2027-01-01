@@ -835,6 +835,13 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--basic-programming--deploy-directory
 
+[o:wpilib:p:wpilib-docs:r:docs--software--basic-programming--field-layouts]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/basic-programming/field-layouts.po
+source_file   = locale/pot/docs/software/basic-programming/field-layouts.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--software--basic-programming--field-layouts
+
 [o:wpilib:p:wpilib-docs:r:docs--software--basic-programming--functions-as-data]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/basic-programming/functions-as-data.po
 source_file   = locale/pot/docs/software/basic-programming/functions-as-data.pot
@@ -1696,6 +1703,13 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--telemetry--3rd-party-libraries
 
+[o:wpilib:p:wpilib-docs:r:docs--software--telemetry--custom-telemetry]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/custom-telemetry.po
+source_file   = locale/pot/docs/software/telemetry/custom-telemetry.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--software--telemetry--custom-telemetry
+
 [o:wpilib:p:wpilib-docs:r:docs--software--telemetry--datalog]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/datalog.po
 source_file   = locale/pot/docs/software/telemetry/datalog.pot
@@ -1717,6 +1731,13 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--telemetry--index
 
+[o:wpilib:p:wpilib-docs:r:docs--software--telemetry--migration]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/migration.po
+source_file   = locale/pot/docs/software/telemetry/migration.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--software--telemetry--migration
+
 [o:wpilib:p:wpilib-docs:r:docs--software--telemetry--persistent-alerts]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/persistent-alerts.po
 source_file   = locale/pot/docs/software/telemetry/persistent-alerts.pot
@@ -1731,12 +1752,26 @@ type          = PO
 minimum_perc  = 0
 resource_name = docs--software--telemetry--robot-telemetry-with-annotations
 
+[o:wpilib:p:wpilib-docs:r:docs--software--telemetry--selectable]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/selectable.po
+source_file   = locale/pot/docs/software/telemetry/selectable.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--software--telemetry--selectable
+
 [o:wpilib:p:wpilib-docs:r:docs--software--telemetry--telemetry]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/telemetry.po
 source_file   = locale/pot/docs/software/telemetry/telemetry.pot
 type          = PO
 minimum_perc  = 0
 resource_name = docs--software--telemetry--telemetry
+
+[o:wpilib:p:wpilib-docs:r:docs--software--telemetry--tunables]
+file_filter   = locale/<lang>/LC_MESSAGES/docs/software/telemetry/tunables.po
+source_file   = locale/pot/docs/software/telemetry/tunables.pot
+type          = PO
+minimum_perc  = 0
+resource_name = docs--software--telemetry--tunables
 
 [o:wpilib:p:wpilib-docs:r:docs--software--vision-processing--apriltag--apriltag-intro]
 file_filter   = locale/<lang>/LC_MESSAGES/docs/software/vision-processing/apriltag/apriltag-intro.po

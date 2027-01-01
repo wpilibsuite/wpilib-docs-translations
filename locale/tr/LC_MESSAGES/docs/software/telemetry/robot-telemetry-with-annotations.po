@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2024-08-14 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,10 +22,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:2
-msgid "New for 2025: Robot Telemetry with Annotations (Java Only)"
-msgstr "2025'te Yeni: Ek Açıklamalarla Robot Telemetrisi (Yalnızca Java)"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:4
 msgid ""
@@ -46,19 +42,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:7
 msgid "Bind the logger to the robot in the constructor to start logging"
 msgstr "Kayda başlamak için yapıcıda logger'ı robota bağlayın"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:9
-msgid ""
-"This is enough to start logging data to NetworkTables for display and "
-"capture on a desktop application like a dashboard or AdvantageScope. "
-"Optionally, you can start the data log manager to capture the NetworkTables-"
-"logged data and save it to a log file on Systemcore."
-msgstr ""
-"Bu, bir dashboard veya AdvantageScope gibi bir masaüstü uygulamasında "
-"görüntülemek ve yakalamak üzere NetworkTables'a veri loglamaya başlamak için"
-" yeterlidir. İsteğe bağlı olarak, NetworkTables'a loglanan veriyi yakalayıp "
-"Systemcore üzerinde bir log dosyasına kaydetmek için data log manager'ı "
-"başlatabilirsiniz."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:39
 msgid ""
@@ -183,13 +166,6 @@ msgstr ""
 "``Set<String>`` veya ``List<SwerveModuleVelocity>`` gibi, ``String`` ya da "
 "``StructSerializable`` nesnelerinden oluşan ``List`` ve ``Set`` türü Java "
 "koleksiyonları"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:55
-msgid ""
-"Any ``TelemetryLoggable`` object, like a ``DigitalInput`` or ``Mechanism2d``"
-msgstr ""
-"``DigitalInput`` veya ``Mechanism2d`` gibi herhangi bir "
-"``TelemetryLoggable`` nesnesi"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:56
 msgid ""
@@ -325,25 +301,9 @@ msgstr "Kayıtlı kod (minimal)"
 msgid "Data will be logged as:"
 msgstr "Veriler şu şekilde kaydedilecektir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:145
-msgid ""
-"``` /Robot/arm/atLowStop /Robot/arm/atHighStop /Robot/arm/lastPosition "
-"/Robot/arm/getPosition /Robot/arm/getSpeed ```"
-msgstr ""
-"``` /Robot/arm/atLowStop /Robot/arm/atHighStop /Robot/arm/lastPosition "
-"/Robot/arm/getPosition /Robot/arm/getSpeed ```"
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:0
 msgid "Code with logging (configured)"
 msgstr "Kayıtlı kod (yapılandırılmış)"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:193
-msgid ""
-"``` /Robot/Arm/At Low Stop /Robot/Arm/atHighStop /Robot/Arm/Position "
-"/Robot/Arm/getSpeed ```"
-msgstr ""
-"``` /Robot/Arm/At Low Stop /Robot/Arm/atHighStop /Robot/Arm/Position "
-"/Robot/Arm/getSpeed ```"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:201
 msgid "The Epilogue Class"
@@ -511,24 +471,6 @@ msgstr ""
 " yazarak bunları yine de kaydedebilirsiniz! Bu sınıflar aslında WPILib ek "
 "açıklamalarının üreteceği şeydir; üçüncü taraf koda ek açıklama yapılamadığı"
 " için özel bir tane yazarsınız."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:281
-msgid ""
-"Custom loggers can be declared in any package, and only need to have the "
-"``@CustomLoggerFor`` annotation present to be able to be detected and used. "
-"They must extend from ``ClassSpecificLogger`` (`Javadoc "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.epilogue/org/wpilib/epilogue/logging/ClassSpecificLogger.html>`__)"
-" and must have a public no-argument constructor - failing to declare one "
-"will result in a compilation error - and must pass the type they log to the "
-"superclass constructor."
-msgstr ""
-"Özel logger'lar herhangi bir pakette bildirilebilir ve algılanıp "
-"kullanılabilmeleri için yalnızca ``@CustomLoggerFor`` ek açıklamasına sahip "
-"olmaları gerekir. ``ClassSpecificLogger``'dan (`Javadoc "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.epilogue/org/wpilib/epilogue/logging/ClassSpecificLogger.html>`__)"
-" türemeleri, public ve argümansız bir yapıcıya sahip olmaları - "
-"bildirilmemesi derleme hatasına yol açar - ve kaydettikleri türü üst sınıf "
-"yapıcısına vermeleri gerekir."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/robot-telemetry-with-annotations.rst:283
 msgid ""

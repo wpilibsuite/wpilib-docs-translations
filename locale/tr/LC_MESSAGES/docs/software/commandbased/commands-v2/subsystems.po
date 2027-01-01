@@ -6,7 +6,6 @@
 # Translators:
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
 # Lal Serdaroğlu, 2026
-# Doruk Doğular, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -14,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -155,23 +154,6 @@ msgstr "C++"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:0
 msgid "Python"
 msgstr "Python"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:67
-msgid ""
-"This class contains a few convenience features on top of the basic "
-"``Subsystem`` interface: it automatically calls the ``register()`` method in"
-" its constructor to register the subsystem with the scheduler (this is "
-"necessary for the ``periodic()`` method to be called when the scheduler "
-"runs), and also implements the ``TelemetryLoggable`` interface so that it "
-"can be logged with the Telemetry API to display/log relevant status "
-"information."
-msgstr ""
-"Bu sınıf, temel ``Subsystem`` arayüzünün üzerine birkaç kolaylık özelliği "
-"ekler: alt sistemi zamanlayıcıya kaydetmek için yapıcısında ``register()`` "
-"yöntemini otomatik olarak çağırır (zamanlayıcı çalışırken ``periodic()`` "
-"yönteminin çağrılması için bu gereklidir) ve ayrıca ilgili durum bilgisini "
-"görüntülemek/kaydetmek üzere Telemetry API ile loglanabilmesi için "
-"``TelemetryLoggable`` arayüzünü uygular."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:69
 msgid ""

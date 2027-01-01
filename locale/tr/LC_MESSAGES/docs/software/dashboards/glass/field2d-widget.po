@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -45,20 +45,6 @@ msgstr ""
 msgid "Sending Robot Pose from User Code"
 msgstr "Kullanıcı Kodundan Robot Pozunu Gönderme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:9
-msgid ""
-"To send your robot's position (usually obtained by :ref:`odometry "
-"<docs/software/kinematics-and-odometry/intro-and-chassis-velocities:What is "
-"odometry?>` or a pose estimator), a ``Field2d`` instance must be created in "
-"robot code. Then, every loop, update it with the latest robot pose and "
-"publish it to NetworkTables using the Telemetry API."
-msgstr ""
-"Robotunuzun konumunu (genellikle :ref:`odometri <docs/software/kinematics-"
-"and-odometry/intro-and-chassis-velocities:What is odometry?>` veya bir pose "
-"kestiricisiyle elde edilir) göndermek için robot kodunda bir ``Field2d`` "
-"örneği oluşturulmalıdır. Ardından her döngüde onu en güncel robot pose'uyla "
-"güncelleyip Telemetry API kullanarak NetworkTables'a yayımlayın."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:0
 msgid "Java"
 msgstr "Java"
@@ -71,23 +57,50 @@ msgstr "C++"
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:41
 msgid "Sending Trajectories to Field2d"
 msgstr "Field2d'ye Yörüngelerin Gönderilmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:43
+msgid ""
+"Visualizing your trajectory is a great debugging step for verifying that "
+"your trajectories are created as intended. Trajectories can be easily "
+"visualized in :ref:`Field2d "
+"<docs/software/dashboards/glass/field2d-widget:The Field2d Widget>` using "
+"the ``setTrajectory()`` (Java) / ``SetTrajectory()`` (C++) / "
+"``set_trajectory()`` (Python) method."
+msgstr ""
+"Trajectory'nizi görselleştirmek, trajectory'lerinizin istediğiniz gibi "
+"oluşturulduğunu doğrulamak için çok iyi bir hata ayıklama adımıdır. "
+"Trajectory'ler ``setTrajectory()`` (Java) / ``SetTrajectory()`` (C++) / "
+"``set_trajectory()`` (Python) yöntemi kullanılarak :ref:`Field2d "
+"<docs/software/dashboards/glass/field2d-widget:The Field2d Widget>` içinde "
+"kolayca görselleştirilebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:60
 msgid "Viewing Trajectories with Glass"
 msgstr "Glass ile Yörüngelerin Görüntülenmesi"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:62
+msgid ""
+"The sent trajectory can be viewed with :ref:`Glass "
+"<docs/software/dashboards/glass/index:Glass>` through the dropdown "
+":guilabel:`NetworkTables` -> :guilabel:`Telemetry` -> :guilabel:`Field`."
+msgstr ""
+"Gönderilen trajectory, :ref:`Glass "
+"<docs/software/dashboards/glass/index:Glass>` ile :guilabel:`NetworkTables` "
+"-> :guilabel:`Telemetry` -> :guilabel:`Field` açılır menüsü üzerinden "
+"görüntülenebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:64
 msgid "Picture containing Field2d and the generated trajectory"
 msgstr "Oluşturulan yörünge be Field2d'yi içeren bir resim"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:68
 msgid "Viewing the Robot Pose in Glass"
 msgstr "Robot Pozunun Glass'da Görüntülenmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:70
 msgid ""
 "After sending the ``Field2d`` instance over NetworkTables, the "
 ":guilabel:`Field2d` widget can be added to Glass by selecting "
@@ -99,7 +112,11 @@ msgstr ""
 "seçilerek ve ardından :guilabel:`Field` düğmesine tıklanarak "
 ":guilabel:`Field2d` widget'ı Glass'a eklenebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:72
+msgid "The Glass NetworkTables menu, open to Telemetry and then Field."
+msgstr "Glass NetworkTables menüsü; Telemetry ve ardından Field açılmış."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:75
 msgid ""
 "Once the widget appears, you can resize and place it on the Glass workspace "
 "as you desire. Right-clicking the top of the widget will allow you to "
@@ -112,11 +129,11 @@ msgstr ""
 "bir robot görüntüsü seçmenize ve alan ile robotun boyutlarını seçmenize "
 "olanak tanır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:110
 msgid "Selecting Field Image"
 msgstr "Saha Görüntüsünün Seçilmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:112
 msgid ""
 "You can choose from an existing field layout using the :guilabel:`Image` "
 "drop-down. Or you can select a custom file by setting the :guilabel:`Image` "
@@ -134,7 +151,7 @@ msgstr ""
 "sahanın görseldeki doğru konumunu ve sahanın doğru boyutunu otomatik olarak "
 "içe aktarır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:114
 msgid ""
 "You can retrieve the latest field image and JSON files from `here "
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/fields/src/main/native/resources/org/wpilib/fields>`__."
@@ -143,15 +160,25 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/fields/src/main/native/resources/org/wpilib/fields>`__"
 " alabilirsiniz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:119
 msgid "Modifying Pose Style"
 msgstr "Poz Stilinin Değiştirilmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:121
+msgid ""
+"Poses can be customized in a plethora of ways by right clicking on the "
+"Field2d menu bar. Examples of customization are: line width, line weight, "
+"style, arrow size, arrow weight, color, etc."
+msgstr ""
+"Pose'lar, Field2d menü çubuğuna sağ tıklanarak pek çok şekilde "
+"özelleştirilebilir. Özelleştirme örnekleri: çizgi genişliği, çizgi "
+"kalınlığı, stil, ok boyutu, ok kalınlığı, renk vb."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:123
 msgid "Showcases the right click menu of field2d customization options"
 msgstr "Field2d özelleştirme ayarlarının sağ tık menüsünün bir görüntüsü"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:126
 msgid ""
 "One usage of customizing the pose style is converting the previously shown "
 "``traj`` pose object to a line, rather than a list of poses. Click on the "
@@ -164,11 +191,11 @@ msgstr ""
 "seçeneğini seçiniz. Anında yörüngenin görünümünde bir değişiklik fark "
 "edeceksinizdir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:128
 msgid "Selecting the \"style\" dropdown and then selecting \"line\"."
 msgstr "\"Style\" açılır listesinden \"line\" seçeneğinin işaretlenmesi."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:131
 msgid ""
 "Now, uncheck the :guilabel:`Arrows` checkbox. This will cause our trajectory"
 " to look like a nice and fluid line!"
@@ -176,15 +203,15 @@ msgstr ""
 "Şimdi :guilabel:`Arrows` kutucuğuna tıklayarak işaretini kaldırınız. Bu "
 "yörüngemizin güzel ve akıcı bir görünüm kazanmasını sağlayacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:133
 msgid "Unchecked arrows checkbox to showcase fluid line."
 msgstr "Akıcı çizgiyi göstermek için işareti kaldırılmış bir arrows kutucuğu."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:137
 msgid "Viewing Pose Data with AdvantageScope"
 msgstr "AdvantageScope ile Poz Verilerinin Görüntülenmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:139
 msgid ""
 ":ref:`AdvantageScope "
 "<docs/software/dashboards/advantagescope:AdvantageScope>` is an alternative "
@@ -207,7 +234,7 @@ msgstr ""
 "reference/odometry>`__ ve `3D field <https://docs.advantagescope.org/tab-"
 "reference/3d-field>`__  sekmeleri."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/field2d-widget.rst:141
 msgid ""
 "Screenshot of an AdvantageScope window displaying a robot and trajectory on "
 "a 3D field."

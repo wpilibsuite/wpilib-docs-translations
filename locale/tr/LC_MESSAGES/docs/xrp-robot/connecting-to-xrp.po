@@ -4,20 +4,169 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Valentin Ozer, 2026
 # Doruk Doğular, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 16:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2026-12-31 04:02+0000\n"
-"Last-Translator: Doruk Doğular, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:2
+msgid "Connecting to the XRP"
+msgstr "XRP'ye Bağlanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:4
+msgid ""
+"Your computer connects to the XRP with Bluetooth. You choose which XRP to "
+"use in the simulation GUI, so you don't need to pair the XRP in your "
+"computer's Bluetooth settings."
+msgstr ""
+"Bilgisayarınız XRP'ye Bluetooth ile bağlanır. Hangi XRP'yi kullanacağınızı "
+"simülasyon GUI'sinde seçersiniz; bu nedenle XRP'yi bilgisayarınızın "
+"Bluetooth ayarlarında eşleştirmeniz gerekmez."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:6
+msgid ""
+"This needs version 3.0.0 or later of the XRP firmware. See :ref:`docs/xrp-"
+"robot/hardware-and-imaging:Imaging your XRP`."
+msgstr ""
+"Bunun için XRP firmware'inin 3.0.0 veya daha yeni bir sürümü gerekir. Bkz. "
+":ref:`docs/xrp-robot/hardware-and-imaging:Imaging your XRP`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:9
+msgid "Connecting"
+msgstr "Bağlanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:11
+msgid ""
+"Place the XRP on a flat surface and turn it on. Wait for the green LED to "
+"stop blinking."
+msgstr ""
+"XRP'yi düz bir yüzeye yerleştirin ve açın. Yeşil LED'in yanıp sönmeyi "
+"bırakmasını bekleyin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:13
+msgid ""
+":ref:`Run your XRP program <docs/xrp-robot/programming-xrp:Running an XRP "
+"Program>` to open the simulation GUI. Leave the robot disabled."
+msgstr ""
+"Simülasyon GUI'sini açmak için :ref:`XRP programınızı çalıştırın <docs/xrp-"
+"robot/programming-xrp:Running an XRP Program>`. Robotu devre dışı bırakılmış"
+" halde tutun."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:15
+msgid ""
+"Find the :guilabel:`XRP Bluetooth` window. If it isn't open, click the "
+"Bluetooth icon at the right end of the menu bar."
+msgstr ""
+":guilabel:`XRP Bluetooth` penceresini bulun. Açık değilse menü çubuğunun sağ"
+" ucundaki Bluetooth simgesine tıklayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:17
+msgid "The XRP Bluetooth window in the simulation GUI."
+msgstr "Simülasyon GUI'sindeki XRP Bluetooth penceresi."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:20
+msgid ""
+"Click :guilabel:`Scan`, then select your XRP from the :guilabel:`Device` "
+"list. The name starts with ``WPIXRP-``."
+msgstr ""
+":guilabel:`Scan` düğmesine tıklayın, ardından :guilabel:`Device` listesinden"
+" XRP'nizi seçin. Adı ``WPIXRP-`` ile başlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:22
+msgid ""
+"Click :guilabel:`Connect`. The dot in the menu bar turns from red to green "
+"when the XRP is connected."
+msgstr ""
+":guilabel:`Connect` düğmesine tıklayın. XRP bağlandığında menü çubuğundaki "
+"nokta kırmızıdan yeşile döner."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:24
+msgid ""
+"Click :guilabel:`Identify` to check that you connected to the right XRP. Its"
+" green LED will flash for 5 seconds."
+msgstr ""
+"Doğru XRP'ye bağlandığınızı kontrol etmek için :guilabel:`Identify` "
+"düğmesine tıklayın. XRP'nin yeşil LED'i 5 saniye boyunca yanıp söner."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:26
+msgid ""
+"You can now enable the robot. The simulation GUI remembers your XRP, and "
+"connects to it the next time you run a program."
+msgstr ""
+"Artık robotu etkinleştirebilirsiniz. Simülasyon GUI'si XRP'nizi hatırlar ve "
+"bir sonraki program çalıştırışınızda ona bağlanır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:28
+msgid ""
+"If you reconnect while the robot is enabled, the XRP won't move until you "
+"disable the robot and enable it again."
+msgstr ""
+"Robot etkinken yeniden bağlanırsanız, robotu devre dışı bırakıp tekrar "
+"etkinleştirene kadar XRP hareket etmez."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:31
+msgid "Using More Than One XRP"
+msgstr "Birden Fazla XRP Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:33
+msgid ""
+"By default, each XRP has a different name, such as ``WPIXRP-1234-ABCD``. To "
+"find the name of an XRP, connect it to a computer with a USB cable, open the"
+" ``PICODISK`` drive that appears, and open the ``XRP-Status.txt`` file."
+msgstr ""
+"Varsayılan olarak her XRP'nin ``WPIXRP-1234-ABCD`` gibi farklı bir adı "
+"vardır. Bir XRP'nin adını bulmak için onu bir USB kablosuyla bilgisayara "
+"bağlayın, görünen ``PICODISK`` sürücüsünü açın ve ``XRP-Status.txt`` "
+"dosyasını açın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:35
+msgid ""
+"Any computer nearby can connect to an XRP that isn't in use. Check that you "
+"selected the right XRP before you enable the robot."
+msgstr ""
+"Yakındaki herhangi bir bilgisayar, kullanımda olmayan bir XRP'ye "
+"bağlanabilir. Robotu etkinleştirmeden önce doğru XRP'yi seçtiğinizden emin "
+"olun."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:37
+msgid "These options help when there are several XRPs in the same room:"
+msgstr "Aynı odada birkaç XRP olduğunda şu seçenekler işe yarar:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:39
+msgid ""
+"Click :guilabel:`Rename` while connected to give your XRP a name that is "
+"easier to recognize. The XRP will restart to apply it."
+msgstr ""
+"XRP'nize daha kolay tanınacak bir ad vermek için bağlıyken "
+":guilabel:`Rename` düğmesine tıklayın. Değişikliğin uygulanması için XRP "
+"yeniden başlatılır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:40
+msgid ""
+"Enter a name in :guilabel:`Computer label`, such as ``Table 07``. Other "
+"computers that scan will see that your XRP is in use by ``Table 07``."
+msgstr ""
+":guilabel:`Computer label` alanına ``Table 07`` gibi bir ad girin. Tarama "
+"yapan diğer bilgisayarlar, XRP'nizin ``Table 07`` tarafından kullanıldığını "
+"görür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/connecting-to-xrp.rst:42
+msgid ""
+"Only one computer can connect to an XRP at a time. To switch to a different "
+"computer, click :guilabel:`Disconnect` on the first one."
+msgstr ""
+"Bir XRP'ye aynı anda yalnızca bir bilgisayar bağlanabilir. Başka bir "
+"bilgisayara geçmek için ilkinde :guilabel:`Disconnect` düğmesine tıklayın."

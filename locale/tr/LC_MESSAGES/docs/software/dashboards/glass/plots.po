@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2021-06-22 22:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -23,11 +23,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:2
 msgid "Plots"
 msgstr "Plots - Grafikler"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:4
 msgid ""
 "Glass excels at high-performance, comprehensive plotting of data from "
 "NetworkTables. Some features include resizable plots, plots with multiple y "
@@ -39,11 +39,11 @@ msgstr ""
 "grafikleri duraklatma, inceleme ve devam ettirmeye olanak tanıması yer "
 "almaktadır."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:7
 msgid "Creating a Plot"
 msgstr "Grafik Oluşturmak"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:9
 msgid ""
 "A new plot widget can be created by selecting the :guilabel:`Plot` button on"
 " the main menu bar and then clicking on :guilabel:`New Plot Window`. Several"
@@ -60,11 +60,11 @@ msgstr ""
 ":guilabel:`NetworkTables` aracından çeşitli kaynakları grafiğine içerisine "
 "sürükleyebilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:14
 msgid "Manipulating Plots"
 msgstr "Grafikleri Düzenlenmesi"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:16
 msgid ""
 "You can click and drag on the plot to move around and scroll on top of the "
 "plot to zoom the y axes in and out. Double clicking on the graph will "
@@ -80,7 +80,7 @@ msgstr ""
 "üçüncül y eksenlerini göstermek, belirli eksenleri kilitlemek vb. dahil çok "
 "sayıda seçenek sunar."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:20
 msgid ""
 "If you choose to make secondary and tertiary y axes available, you can drag "
 "data sources onto those axes to make their lines correspond with your "
@@ -90,22 +90,11 @@ msgstr ""
 "çizgilerinin istediğiniz eksene karşılık gelmesini sağlamak için veri "
 "kaynaklarını bu eksenlere sürükleyebilirsiniz:"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:24
-msgid ""
-"Then, you can lock certain axes so that their range always remains constant,"
-" regardless of panning. In this example, the secondary axis range (with the "
-"``/SmartDashboard/Kp`` entry) was locked between 9 and 12."
-msgstr ""
-"Ardından, kaydırma fark etmeksizin aralıklarının her zaman sabit kalması "
-"için belirli eksenleri kilitleyebilirsiniz. Bu örnekte, "
-"(``/SmartDashboard/Kp`` girişine sahip) ikincil eksen aralığı 9 ile 12 "
-"arasında kilitlenmiştir."
-
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:29
 msgid "Plotting with AdvantageScope"
 msgstr "AdvantageScope ile Grafik Çizimi"
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:31
 msgid ""
 ":ref:`AdvantageScope "
 "<docs/software/dashboards/advantagescope:AdvantageScope>` is an alternative "
@@ -124,7 +113,7 @@ msgstr ""
 "<https://docs.advantagescope.org/tab-reference/line-graph>`__ sekmesindeki "
 "dokümantasyon."
 
-#: ../../wpilib-docs/source/docs/software/dashboards/glass/plots.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/plots.rst:33
 msgid ""
 "Screenshot of an AdvantageScope window displaying a line graph with several "
 "numeric and discrete fields."

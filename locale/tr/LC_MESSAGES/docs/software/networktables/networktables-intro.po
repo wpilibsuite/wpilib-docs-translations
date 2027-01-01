@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:04+0000\n"
 "Last-Translator: Doruk Doğular, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -363,56 +363,6 @@ msgstr ""
 msgid "NetworkTables Organization"
 msgstr "NetworkTables Organizasyonu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:61
-msgid ""
-"Data is organized in NetworkTables in a hierarchy much like a filesystem's "
-"folders and files. There can be multiple subtables (folders) and topics "
-"(files) that may be nested in whatever way fits the data organization "
-"desired. At the top level (``NetworkTableInstance``: `Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
-" :external:py:class:`Python <ntcore.NetworkTableInstance>`), topic names are"
-" handled similar to absolute paths in a filesystem: subtables are "
-"represented as a long topic name with slashes (\"/\") separating the nested "
-"subtable and value names. A ``NetworkTable`` (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTable.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table.html>`__,"
-" :external:py:class:`Python <ntcore.NetworkTable>`) object represents a "
-"single subtable (folder), so topic names are relative to the NetworkTable's "
-"base path: e.g. for a root table called \"SmartDashboard\" with a topic "
-"named \"xValue\", the same topic can be accessed via "
-"``NetworkTableInstance`` as a topic named \"/SmartDashboard/xValue\". "
-"However, unlike a filesystem, subtables don't really exist in the same way "
-"folders do, as there is no way to represent an empty subtable on the network"
-"--a subtable \"appears\" only as long as there are topics published within "
-"it."
-msgstr ""
-"NetworkTables'ta veriler, bir dosya sisteminin klasörlerine ve dosyalarına "
-"çok benzeyen bir hiyerarşide düzenlenir. İstenen veri düzenine uyan herhangi"
-" bir şekilde iç içe olabilen birden fazla alt tablo (klasör) ve topic "
-"(dosya) olabilir. En üst düzeyde (``NetworkTableInstance``: `Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTableInstance.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table_instance.html>`__,"
-" :external:py:class:`Python <ntcore.NetworkTableInstance>`) topic adları bir"
-" dosya sistemindeki mutlak yollara benzer şekilde ele alınır: alt tablolar, "
-"iç içe alt tablo ve değer adlarını eğik çizgilerle (\"/\") ayıran uzun bir "
-"topic adı olarak temsil edilir. Bir ``NetworkTable`` (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.ntcore/org/wpilib/networktables/NetworkTable.html>`__,"
-" `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1nt_1_1_network_table.html>`__,"
-" :external:py:class:`Python <ntcore.NetworkTable>`) nesnesi tek bir alt "
-"tabloyu (klasörü) temsil eder; bu yüzden topic adları NetworkTable'ın temel "
-"yoluna görelidir: ör. \"xValue\" adlı bir topic'e sahip \"SmartDashboard\" "
-"adlı bir kök tablo için aynı topic'e ``NetworkTableInstance`` üzerinden "
-"\"/SmartDashboard/xValue\" adlı bir topic olarak erişilebilir. Ancak bir "
-"dosya sisteminden farklı olarak alt tablolar klasörlerin var olduğu şekilde "
-"gerçekten var olmaz, çünkü ağda boş bir alt tabloyu temsil etmenin bir yolu "
-"yoktur--bir alt tablo yalnızca içinde yayınlanmış topic'ler olduğu sürece "
-"\"görünür\"."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:63
 msgid ""
 ":ref:`docs/software/wpilib-tools/outlineviewer/index:outlineviewer` is a "
@@ -425,41 +375,9 @@ msgstr ""
 "düz bir görünüm (mutlak yollu topic'ler) veya iç içe bir görünüm (alt "
 "tablolar ve topic'ler) gösterebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:65
-msgid ""
-"There are some default tables that are created automatically when a robot "
-"program starts up:"
-msgstr ""
-"Bir robot programı başladığında otomatik olarak oluşturulan bazı varsayılan "
-"tablolar vardır:"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:68
-msgid "Table name"
-msgstr "Tablo ismi"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:71
 msgid "Use"
 msgstr "Kullanım"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
-msgid "/Telemetry"
-msgstr "/Telemetry"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:70
-msgid "Values logged with ``Telemetry.log()``."
-msgstr "``Telemetry.log()`` ile loglanan değerler."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:73
-msgid "/Tunables"
-msgstr "/Tunables"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:73
-msgid "Values that can be changed from a dashboard (Tunables)."
-msgstr "Bir dashboard'dan değiştirilebilen değerler (Tunables)."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
-msgid "/Robot"
-msgstr "/Robot"
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:77
 msgid ""
@@ -469,22 +387,10 @@ msgstr ""
 "WPILib sürümü ve program başlangıç zamanı gibi robot programı bilgileri."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:82
-msgid "/DriverStation"
-msgstr "/DriverStation"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:82
-msgid ""
-"Information about the currently running match that comes from the Driver "
-"Station and the Field Management System."
-msgstr ""
-"Driver Station ve Field Management System'den gelen, o an oynanan maça "
-"ilişkin bilgiler."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:90
 msgid "NetworkTables API Variants"
 msgstr "NetworkTables API Varyantları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:84
 msgid ""
 "There are two major variants of the NetworkTables API. The object-oriented "
 "API (C++ and Java) is recommended for robot code and general team use, and "
@@ -498,11 +404,11 @@ msgstr ""
 "dilleri için nesne yönelimli sarmalayıcılar yazmak gibi ileri kullanım "
 "senaryoları için ayrıca C/C++ handle tabanlı bir API de vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:87
 msgid "Lifetime Management"
 msgstr "Ömür Yönetimi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:89
 msgid ""
 "Publishers, subscribers, and entries only exist as long as the objects "
 "exist."
@@ -510,7 +416,7 @@ msgstr ""
 "Publisher'lar, subscriber'lar ve entry'ler yalnızca nesneler var olduğu "
 "sürece var olur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:99
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:91
 msgid ""
 "In Java, a common bug is to create a subscriber or publisher and not "
 "properly release it by calling ``close()``, as this will result in the "
@@ -526,7 +432,7 @@ msgstr ""
 "boyunca var olan bir örnek değişkeninde saklandığı sürece bu, robot "
 "programlarında daha az yaygın bir sorundur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:93
 msgid ""
 "In C++, publishers, subscribers, and entries are :term:`RAII`, which means "
 "they are automatically destroyed when they go out of scope. "
@@ -539,7 +445,7 @@ msgstr ""
 "``NetworkTableInstance`` bunun bir istisnasıdır; açıkça yok edilecek şekilde"
 " tasarlanmıştır, bu yüzden global bir örneğini tutmak gerekmez."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/networktables/networktables-intro.rst:95
 msgid ""
 "Python is similar to Java, except that subscribers or publishers are "
 "released when they are garbage collected."

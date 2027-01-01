@@ -6,20 +6,17 @@
 # Translators:
 # Karina Torres <karina.torres0399@gmail.com>, 2020
 # Sofia Fernandez <sofiafdz.val@gmail.com>, 2020
-# Pierre Cote <persini24@outlook.com>, 2020
 # Román Hernandez sosa, 2024
 # Diana Ramos <dianaracasas@gmail.com>, 2024
-# Heber Sepúlveda <heber.sepulveda.m@gmail.com>, 2024
-# Isabella Rodriguez, 2025
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Isabella Rodriguez, 2025\n"
+"Last-Translator: Diana Ramos <dianaracasas@gmail.com>, 2024\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,37 +24,19 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:2
 msgid "The C++ Units Library"
 msgstr "Biblioteca de unidades de C++"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:7
 msgid "Using the Units Library"
 msgstr "Usar la Biblioteca de Unidades"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:9
-msgid ""
-"The units library is a header-only library. You must include the relevant "
-"header in your source files for the units you want to use. Here's a list of "
-"available units."
-msgstr ""
-"La biblioteca de las unidades es una biblioteca de sólo cabecera. Debe "
-"incluir la cabecera correspondiente en sus archivos fuente para las unidades"
-" que desea utilizar. Aquí tienes una lista de las unidades disponibles."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:53
-msgid ""
-"The ``units/math.h`` header provides unit-aware functions like "
-"``units::math::abs()``."
-msgstr ""
-"El encabezado ``units/math.h`` proporciona funciones de reconocimiento de "
-"unidades como ``units::math::abs()``."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:60
 msgid "Unit Types and Container Types"
 msgstr "Tipos de Unidades y Tipos de Contenedores"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:62
 msgid ""
 "The C++ units library is based around two sorts of type definitions: unit "
 "types and container types."
@@ -65,11 +44,11 @@ msgstr ""
 "Las librerías de unidades de C++ están basadas en dos clases de "
 "definiciones: tipos de unidades y tipos de contenedores."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:61
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:65
 msgid "Unit Types"
 msgstr "Tipos de Unidades"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:67
 msgid ""
 "Unit types correspond to the abstract concept of a unit, without any actual "
 "stored value.  Unit types are the fundamental \"building block\" of the "
@@ -84,27 +63,11 @@ msgstr ""
 "``compound_unit``) de un número pequeño de unit types \"básicas\" (como "
 "``meters``, ``seconds``, etc)."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:72
 msgid "Container Types"
 msgstr "Tipos de contenedores"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:70
-msgid ""
-"Container types correspond to an actual quantity dimensioned according to "
-"some unit - that is, they are what actually hold the numerical value. "
-"Container types are constructed from unit types with the ``unit_t`` "
-"template.  Most unit types have a corresponding container type that has the "
-"same name suffixed by ``_t`` - for example, the unit type ``units::meter`` "
-"corresponds to the container type ``units::meter_t``."
-msgstr ""
-"Los tipos de contenedores corresponden a una cantidad actual dimensionada de"
-" acuerdo con cierta unidad – que es, ellos son los que contienen realmente "
-"el valor numérico. Container types son hechos de unit types con el modelo "
-"``unit_t``. La mayoría de los unit types tienen un container type que les "
-"correponde que tiene el mismo sufijo de nombre por ``_t`` - por ejemplo, el "
-"unit type ``units::meter`` corresponde al container type ``units::meter_t``."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:76
 msgid ""
 "Whenever a specific quantity of a unit is used (as a variable or a method "
 "parameter), it will be an instance of the container type.  By default, "
@@ -117,11 +80,11 @@ msgstr ""
 "como ``double`` - usuarios avanzados pueden cambiar esto llamando al modelo "
 "``unit_t`` manualmente."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:81
 msgid "Creating Instances of Units"
 msgstr "Creando instancias de unidades"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:83
 msgid ""
 "To create an instance of a specific unit, we create an instance of its "
 "container type:"
@@ -129,7 +92,7 @@ msgstr ""
 "Para crear una instancia de una unidad específica, creamos una instancia con"
 " su tipo contenedor:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:104
 msgid ""
 "In fact, all container types representing convertible unit types are "
 "*implicitly convertible*.  Thus, the following is perfectly legal:"
@@ -137,7 +100,7 @@ msgstr ""
 "DE hecho, todos los tipos contenedor representando tipo unidad convertibles "
 "son *implícitamente convertibles*. Así, lo siguiente es perfectamente legal:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:110
 msgid ""
 "In short, we can use *any* unit of length in place of *any other* unit of "
 "length, anywhere in our code; the units library will automatically perform "
@@ -147,11 +110,11 @@ msgstr ""
 "medida, en ningun lugar del codigo; las librerias de unidades pueden "
 "automáticamente realizar la conversión por nosotros."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:113
 msgid "Performing Arithmetic with Units"
 msgstr "Realizando aritmética con unidades"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:115
 msgid ""
 "Container types support all of the ordinary arithmetic operations of their "
 "underlying data type, with the added condition that the operation must be "
@@ -163,7 +126,7 @@ msgstr ""
 "debe estar *dimensionalmente* sólido. Así, las adiciones siempre tienen que "
 "estar realizadas en dos tipos de contenedores compatibles:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:126
 msgid ""
 "Multiplication may be performed on any pair of container types, and yields "
 "the container type of a compound unit:"
@@ -171,11 +134,11 @@ msgstr ""
 "La multiplicación debe de ser realizada en cualquier par de tipo contenedor,"
 " y dar al tipo contenedor de una unidad compuesta:"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:137
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:141
 msgid "``<cmath>`` Functions"
 msgstr "``<cmath>`` Funciones"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:139
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:143
 msgid ""
 "Some ``std`` functions (such as ``clamp``) are templated to accept any type "
 "on which the arithmetic operations can be performed.  Quantities stored as "
@@ -186,28 +149,15 @@ msgstr ""
 "almacenadas como tipo contenedores pueden funcionar con estas funciones sin "
 "ningún problema."
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:141
-msgid ""
-"However, other ``std`` functions work only on ordinary numerical types (e.g."
-" ``double``).  The units library's ``units::math`` namespace contains "
-"wrappers for several of these functions that accept units. Examples of such "
-"functions include ``sqrt``, ``pow``, etc."
-msgstr ""
-"De cualquier manera, otras funciones ``std`` funcionan solo con tipos "
-"numéricos ordinarios (por ejemplo, ``double``). Los espacios para el nombre "
-"de las librerías unitarias ``units::math``contienen envolvedores para "
-"algunas de estas funciones que aceptan unidades. Ejemplos de estas funciones"
-" incluyen ``sqrt``, ``pow``, etc."
-
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:149
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:153
 msgid "Removing the Unit Wrapper"
 msgstr "Quitar el envoltorio de la unidad"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:163
 msgid "Example of the Units Library in WPILib Code"
 msgstr "Ejemplo de librería de unidades en el código WPILib"
 
-#: ../../wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/cpp-units.rst:174
 msgid ""
 "Some WPILib classes represent objects that could naturally work with "
 "multiple choices of unit types - for example, a motion profile might operate"

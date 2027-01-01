@@ -6,8 +6,8 @@
 # Translators:
 # Andre Theberge <atheberge2@videotron.ca>, 2022
 # Regis Bekale <rbekale@robotiquefirstquebec.org>, 2023
-# Sidney Lavoie, 2024
 # Marc Lalonde, 2024
+# Sidney Lavoie, 2024
 # Martin Rioux <martin.rioux2@gmail.com>, 2025
 # 
 #, fuzzy
@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2022-11-19 04:05+0000\n"
 "Last-Translator: Martin Rioux <martin.rioux2@gmail.com>, 2025\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -46,19 +46,6 @@ msgstr ""
 "chercheurs de l'Université du Michigan visant à fournir une localisation "
 "d'emplacement à basse consommation de ressources et haute précision adaptée "
 "à plusieurs applications."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:14
-msgid "Application to FRC"
-msgstr "Application en FRC"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:16
-msgid ""
-"In the context of FRC, AprilTags are useful for helping your robot know "
-"where it is at on the field, so it can align itself to some goal position."
-msgstr ""
-"Dans le contexte de la FRC, les AprilTags sont utiles pour aider votre robot"
-" à savoir où il se trouve sur le terrain, afin qu'Il puisse s'aligner avec "
-"les positions de buts."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:18
 msgid ""
@@ -100,10 +87,6 @@ msgstr ""
 "Toutes les étiquettes seront imprimées de sorte que le \"corps\" principal "
 "de l'étiquette mesure 6,5 pouces de longueur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:37
-msgid "Diagram showing the dimensions of an FRC AprilTag fiducial target."
-msgstr "Diagramme montrant les dimensions d'un cible fiduciaire AprilTag FRC."
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:41
 msgid ""
 "For home usage, tag files may be printed off and placed around your practice"
@@ -126,17 +109,6 @@ msgstr "Support de publication Gradle et Maven"
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:53
 msgid "Processing Technique"
 msgstr "Technique de calcul"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:55
-msgid ""
-"While most FRC teams should not have to implement their own code to identify"
-" AprilTags in a camera image, it is useful to know the basics of how the "
-"underlying libraries function."
-msgstr ""
-"Bien que la plupart des équipes FRC ne devraient pas avoir à implémenter "
-"leur propre code pour identifier les AprilTags dans une image de caméra, il "
-"est utile de connaître les bases du fonctionnement des bibliothèques sous-"
-"jacentes."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:0
 msgid "Original Image"
@@ -347,19 +319,6 @@ msgid ""
 msgstr ""
 "Maintenant que nous avons un identifiant d'étiquette pour la région de "
 "pixels, nous devons faire quelque chose d'utile avec."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:135
-msgid ""
-"For most FRC applications, we care about knowing the precise location of the"
-" corners of the tag, or its center. In both cases, we expect the resolution-"
-"lowering operation we did at the beginning to have distorted the image, and "
-"we want to undo those effects."
-msgstr ""
-"Pour la plupart des applications en FRC, nous nous soucions de savoir la "
-"localisation précise des coins de l'étiquette, ou son centre. Dans les deux "
-"cas, nous nous attendons à ce que l'opération de diminution de la résolution"
-" que nous avons effectué au débit ait déformé l'image et nous voulons "
-"renverser ces effets."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/apriltag/apriltag-intro.rst:137
 msgid "The algorithm to do this is:"

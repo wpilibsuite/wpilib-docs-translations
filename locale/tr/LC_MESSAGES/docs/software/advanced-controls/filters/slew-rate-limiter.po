@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:02+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -25,27 +25,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:4
 msgid "Slew Rate Limiter"
 msgstr "Dönme Hızı Sınırlayıcı"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:6
-msgid ""
-"A common use for filters in FRC\\ |reg| & FTC\\ |reg| is to soften the "
-"behavior of control inputs (for example, the joystick inputs from your "
-"driver controls).  Unfortunately, a simple low-pass filter is poorly-suited "
-"for this job; while a low-pass filter will soften the response of an input "
-"stream to sudden changes, it will also wash out fine control detail and "
-"introduce phase lag.  A better solution is to limit the rate-of-change of "
-"the control input directly.  This is performed with a *slew rate limiter* - "
-"a filter that caps the maximum rate-of-change of the signal."
-msgstr ""
-"FRC\\ |reg| & FTC\\ |reg|'de filtrelerin yaygın bir kullanımı, kontrol "
-"girişlerinin (örneğin sürücü kontrollerinizden gelen joystick girişlerinin) "
-"davranışını yumuşatmaktır. Ne yazık ki basit bir alçak geçiren filtre bu iş "
-"için pek uygun değildir; alçak geçiren filtre bir giriş akışının ani "
-"değişikliklere verdiği yanıtı yumuşatsa da ince kontrol ayrıntılarını da "
-"silip faz gecikmesi ekler. Daha iyi bir çözüm, kontrol girişinin değişim "
-"hızını doğrudan sınırlamaktır. Bu bir *slew rate limiter* (değişim hızı "
-"sınırlayıcı) ile yapılır - sinyalin maksimum değişim hızını sınırlayan bir "
-"filtre."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:8
 msgid ""
@@ -134,14 +113,6 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:68
 msgid "Using a SlewRateLimiter with DifferentialDrive"
 msgstr "DifferentialDrive ile SlewRateLimiter Kullanımı"
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:70
-msgid ""
-"The C++ example below templates the filter on ``units::scalar`` for use with"
-" doubles, since joystick values are typically dimensionless."
-msgstr ""
-"Aşağıdaki C++ örneği, joystick değerleri genellikle boyutsuz olduğundan, "
-"filtreyi double'larla kullanmak için ``units::scalar`` üzerinde şablonlar."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:72
 msgid ""

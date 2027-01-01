@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2023-10-13 16:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -116,6 +116,16 @@ msgstr ""
 "<https://docs.sparkfun.com/SparkFun_XRP_Controller/introduction/>`__ "
 "kullanın."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:29
+msgid ""
+"WPILib 2027 needs version 3.1.0 or later of the XRP firmware, which connects"
+" to your computer with Bluetooth. Earlier versions connect with WiFi and "
+"don't work with WPILib 2027."
+msgstr ""
+"WPILib 2027, XRP firmware'inin bilgisayarınıza Bluetooth ile bağlanan 3.1.0 "
+"veya daha yeni bir sürümünü gerektirir. Daha eski sürümler WiFi ile bağlanır"
+" ve WPILib 2027 ile çalışmaz."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:31
 msgid ""
 "The XRP firmware must be downloaded and written to the Pico W. Click on "
@@ -143,6 +153,14 @@ msgstr ""
 "bulunmaz. Yanlış olanı seçerseniz basitçe kurulmaz; geri dönüp doğru olanı "
 "indirmeniz yeterlidir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:37
+msgid ""
+"If the file you downloaded is a ``.zip`` file, extract the ``.uf2`` file "
+"from it."
+msgstr ""
+"İndirdiğiniz dosya bir ``.zip`` dosyasıysa içinden ``.uf2`` dosyasını "
+"çıkarın."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:40
 msgid "Imaging"
 msgstr "İmaj Atma"
@@ -150,6 +168,14 @@ msgstr "İmaj Atma"
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:42
 msgid "To image the XRP, perform the following steps:"
 msgstr "XRP'ye görüntü yüklemek için şu adımları uygulayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:44
+msgid ""
+"Plug the XRP into your computer with a USB cable. You should see a red power"
+" LED that lights up."
+msgstr ""
+"XRP'yi bir USB kablosuyla bilgisayarınıza takın. Yanan kırmızı bir güç LED'i"
+" görmelisiniz."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:46
 msgid ""
@@ -214,3 +240,21 @@ msgstr ""
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:66
 msgid "XRP Power switch"
 msgstr "XRP Güç anahtarı"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:69
+msgid ""
+"Wait for the green LED to stop blinking. The XRP is now ready for a computer"
+" to connect."
+msgstr ""
+"Yeşil LED'in yanıp sönmeyi bırakmasını bekleyin. XRP artık bir bilgisayarın "
+"bağlanması için hazırdır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/hardware-and-imaging.rst:71
+msgid ""
+"To check that your computer can connect to the XRP, create and run an "
+":doc:`XRP program <programming-xrp>`, then follow the steps in "
+":doc:`connecting-to-xrp`."
+msgstr ""
+"Bilgisayarınızın XRP'ye bağlanabildiğini kontrol etmek için bir :doc:`XRP "
+"programı <programming-xrp>` oluşturup çalıştırın, ardından :doc:`connecting-"
+"to-xrp` sayfasındaki adımları izleyin."

@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Deniz Şentürk, 2025
-# Doruk Doğular, 2026
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
 # 
 #, fuzzy
@@ -13,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2021-09-29 04:10+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -120,14 +119,6 @@ msgstr ""
 "oluşturulmuş bir ``MechanismLigament2d`` nesnesi verin. C++'ta bir bağ "
 "oluşturup eklemek için oluşturma parametrelerini verin."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:50
-msgid ""
-"Then, publish the ``Mechanism2d`` object to NetworkTables using the "
-"Telemetry API:"
-msgstr ""
-"Ardından ``Mechanism2d`` nesnesini Telemetry API kullanarak NetworkTables'a "
-"yayımlayın:"
-
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:69
 msgid ""
 "To manipulate a ligament angle or length, call ``setLength()`` or "
@@ -141,23 +132,11 @@ msgstr ""
 "bağ uzunluğunu değiştirirken minimum uzunluk değerleri eklemeyi unutmayınız."
 " "
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:91
 msgid "Viewing the Mechanism2d in Glass"
 msgstr "Glass'da Mechanism2d'nin görüntülenmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:91
-msgid ""
-"After sending the ``Mechanism2d`` instance over NetworkTables, the "
-":guilabel:`Mechanism2d` widget can be added to Glass by selecting "
-":guilabel:`NetworkTables` in the menu bar, choosing the table name that the "
-"instance was sent over, and then clicking on the :guilabel:`Field` button."
-msgstr ""
-"``Mechanism2d`` örneğini NetworkTables üzerinden gönderdikten sonra menü "
-"çubuğunda :guilabel:`NetworkTables` seçilip, örneğin gönderildiği tablo adı "
-"seçilerek ve ardından :guilabel:`Field` düğmesine tıklanarak "
-":guilabel:`Mechanism2d` aracı Glass'a eklenebilmektedir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:97
 msgid ""
 "Once the widget appears as shown below, you can resize and place it on the "
 "Glass workspace as you desire. Right-clicking the top of the widget will "
@@ -169,11 +148,11 @@ msgstr ""
 " sağ tıklanarak değiştirilebilmektedir. Bilek potansiyometresi ve asansör "
 "enkoderi değiştikçe düzenek, aracı güncelleyecektir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:102
 msgid "Viewing the Mechanism2d in AdvantageScope"
 msgstr "AdvantageScope'da Mechanism2d'nin görüntülenmesi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:104
 msgid ""
 ":ref:`AdvantageScope "
 "<docs/software/dashboards/advantagescope:AdvantageScope>` is an alternative "
@@ -196,7 +175,7 @@ msgstr ""
 "reference/mechanism>`__ ve `3D field <https://docs.advantagescope.org/tab-"
 "reference/3d-field>`__  sekmeleri."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:104
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:106
 msgid ""
 "Screenshot of an AdvantageScope window displaying a robot and mechanism in "
 "3D."
@@ -204,11 +183,11 @@ msgstr ""
 "3 boyutlu bir şekilde robotu ve düzeneği görüntüleyen bir AdvantageScope "
 "penceresinin ekran görüntüsü."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:111
 msgid "Next Steps"
 msgstr "Sonraki Adımlar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/mech2d-widget.rst:113
 msgid ""
 "As mentioned above, the Mechanism2d visualization can be combined with "
 ":doc:`Physics Simulation </docs/software/wpilib-tools/robot-"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2023-10-13 16:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -51,6 +51,14 @@ msgstr ""
 "yüzeye yerleştirilmelidir; gerekirse kullanıcılar firmware'i ve IMU "
 "kalibrasyon sürecini yeniden başlatmak için reset düğmesine basabilir."
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:11
+msgid ""
+"Bluetooth will turn on, so that a computer can connect to the XRP. See "
+":doc:`connecting-to-xrp`."
+msgstr ""
+"Bir bilgisayarın XRP'ye bağlanabilmesi için Bluetooth açılır. Bkz. "
+":doc:`connecting-to-xrp`."
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:13
 msgid "After this, the XRP is ready for use."
 msgstr "Bundan sonra XRP kullanıma hazırdır."
@@ -74,6 +82,14 @@ msgid ""
 msgstr ""
 "Enkoder destekli 2 adet ek redüktörlü motor konektörü (Motor3 ve Motor4 "
 "olarak işaretli)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:22
+msgid ""
+"4x Servo connectors (marked Servo1 through Servo4). Beta versions of the XRP"
+" only have Servo1 and Servo2."
+msgstr ""
+"4x Servo konnektörü (Servo1 ile Servo4 arası işaretli). XRP'nin Beta "
+"sürümlerinde yalnızca Servo1 ve Servo2 bulunur."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:23
 msgid "1x Inertial Measurement Unit (IMU)"
@@ -228,6 +244,22 @@ msgstr "XRPServo 5"
 msgid "Servo 2"
 msgstr "Servo 2"
 
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:67
+msgid "XRPServo 6"
+msgstr "XRPServo 6"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:67
+msgid "Servo 3 (not on Beta)"
+msgstr "Servo 3 (Beta'da yok)"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:69
+msgid "XRPServo 7"
+msgstr "XRPServo 7"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:69
+msgid "Servo 4 (not on Beta)"
+msgstr "Servo 4 (Beta'da yok)"
+
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:72
 msgid "The encoder channels are listed in the table below."
 msgstr "Enkoder kanallar aşağıda listelenmiştir. "
@@ -311,6 +343,17 @@ msgid ""
 msgstr ""
 "XRP, 3 eksenli bir jiroskop ve 3 eksenli bir ivmeölçer içeren bir "
 "STMicroelectronics LSM6DSOX Eylemsizlik Ölçüm Birimi (IMU) içerir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:101
+msgid ""
+"To read the IMU in robot code, create an ``OnboardIMU`` object with the "
+"``FLAT`` mount orientation. This is the same class that reads the IMU built "
+"into Systemcore. See :ref:`docs/software/hardware-apis/sensors/gyros-"
+"software:OnboardIMU`."
+msgstr ""
+"IMU'yu robot kodunda okumak için ``FLAT`` montaj yönüyle bir ``OnboardIMU`` "
+"nesnesi oluşturun. Bu, Systemcore'da yerleşik IMU'yu okuyan sınıfla aynıdır."
+" Bkz. :ref:`docs/software/hardware-apis/sensors/gyros-software:OnboardIMU`."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/xrp-robot/getting-to-know-xrp.rst:103
 msgid ""

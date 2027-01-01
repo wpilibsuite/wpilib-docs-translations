@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-01 04:01+0000\n"
 "PO-Revision-Date: 2020-04-25 02:02+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -64,7 +64,98 @@ msgstr ""
 "gönderebilir ve böylece PWM kontrolcülerinin sunabileceğinden daha geniş bir"
 " özellik kümesi sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:13
+msgid "Choosing a CAN Bus"
+msgstr "CAN Hattı Seçme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:15
+msgid ""
+"Systemcore has five separate CAN buses, labeled S0 through S4. When you "
+"create a CAN device in code, use the ``CANPort`` enum to say which bus it's "
+"connected to: ``CAN_S0`` through ``CAN_S4`` match the labels on Systemcore. "
+"``CAN_D0`` through ``CAN_D19`` are the buses on Motioncore."
+msgstr ""
+"Systemcore'da S0'dan S4'e kadar etiketlenmiş beş ayrı CAN hattı vardır. "
+"Kodda bir CAN cihazı oluştururken hangi hatta bağlı olduğunu belirtmek için "
+"``CANPort`` enum'unu kullanın: ``CAN_S0`` ile ``CAN_S4`` arası Systemcore "
+"üzerindeki etiketlerle eşleşir. ``CAN_D0`` ile ``CAN_D19`` arası Motioncore "
+"üzerindeki hatlardır."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:17
+msgid ""
+"This example uses a REV Power Distribution Hub connected to S0 and a "
+"Pneumatic Hub connected to S1:"
+msgstr ""
+"Bu örnekte S0'a bağlı bir REV Power Distribution Hub ve S1'e bağlı bir "
+"Pneumatic Hub kullanılır:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:40
+msgid ""
+"If the code can't find a device, check that the bus in your code matches the"
+" port the device is plugged into."
+msgstr ""
+"Kod bir cihazı bulamıyorsa, kodunuzdaki hattın cihazın takılı olduğu portla "
+"eşleştiğini kontrol edin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:41
+msgid ""
+"Put a motor controller on the same bus as any device it relies on, such as a"
+" remote sensor or a motor controller that it follows."
+msgstr ""
+"Bir motor sürücüsünü, uzak bir sensör veya takip ettiği bir motor sürücüsü "
+"gibi bağımlı olduğu cihazlarla aynı hatta bağlayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:42
+msgid ""
+"Give every device of the same type its own CAN ID, even if they are on "
+"different buses. Many vendor libraries don't require this, but it's good "
+"practice in case you move a device to another bus later. WPILib currently "
+"reports an error if two pneumatics or power distribution devices of the same"
+" type use the same ID."
+msgstr ""
+"Farklı hatlarda olsalar bile aynı türdeki her cihaza kendi CAN ID'sini "
+"verin. Birçok üretici kütüphanesi bunu şart koşmaz, ancak ileride bir cihazı"
+" başka bir hatta taşımanız ihtimaline karşı iyi bir uygulamadır. WPILib şu "
+"anda aynı türden iki pnömatik veya güç dağıtım cihazı aynı ID'yi kullanırsa "
+"hata bildirir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:43
+msgid ""
+"CAN FD is a faster version of CAN. For 2027, CTR Electronics' `experimental "
+"CAN FD support <https://v6.docs.ctr-"
+"electronics.com/en/latest/docs/installation/installation-frc.html>`__ only "
+"works on S2. The other buses support CAN FD at 5 Mbit/s, but vendor support "
+"may be very limited for 2027."
+msgstr ""
+"CAN FD, CAN'in daha hızlı bir sürümüdür. 2027 için CTR Electronics'in "
+"`deneysel CAN FD desteği <https://v6.docs.ctr-"
+"electronics.com/en/latest/docs/installation/installation-frc.html>`__ "
+"yalnızca S2'de çalışır. Diğer hatlar 5 Mbit/s hızında CAN FD'yi destekler, "
+"ancak 2027 için üretici desteği çok sınırlı olabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:44
+msgid ""
+"Vendor libraries have their own way to choose the bus. See your vendor's "
+"documentation."
+msgstr ""
+"Üretici kütüphanelerinin hattı seçmek için kendi yöntemleri vardır. "
+"Üreticinizin dokümantasyonuna bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:45
+msgid ""
+"Each bus needs a terminating resistor at the far end. See "
+":external+frc:doc:`CAN Wiring Basics <docs/hardware/hardware-basics/can-"
+"wiring-basics>`."
+msgstr ""
+"Her hattın uzak ucunda bir sonlandırma direnci gerekir. Bkz. "
+":external+frc:doc:`CAN Kablolama Temelleri <docs/hardware/hardware-"
+"basics/can-wiring-basics>`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:48
+msgid "CAN Device Classes"
+msgstr "CAN Cihaz Sınıfları"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/can-devices/using-can-devices.rst:50
 msgid ""
 "CAN devices generally have their own WPILib classes.  The following sections"
 " will describe the use of several of these classes."
