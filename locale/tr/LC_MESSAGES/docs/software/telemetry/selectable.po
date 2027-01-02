@@ -5,18 +5,193 @@
 # 
 # Translators:
 # Doruk Doğular, 2027
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 16:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2027-01-01 04:03+0000\n"
-"Last-Translator: Doruk Doğular, 2027\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:2
+msgid "Choosing Options with Selectable"
+msgstr "Selectable ile Seçenek Seçme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:3
+msgid ""
+"``Selectable`` presents named options on a dashboard and returns the robot-"
+"side value associated with the selected name. It replaces "
+"``SendableChooser``. Use it for autonomous routines, drive modes, or other "
+"configuration choices. Publish it through :doc:`tunables`, since the "
+"selection is dashboard input."
+msgstr ""
+"``Selectable``, bir dashboard üzerinde adlandırılmış seçenekler sunar ve "
+"seçilen adla ilişkili robot tarafındaki değeri döndürür. "
+"``SendableChooser``'ın yerini alır. Otonom rutinler, sürüş modları veya "
+"diğer yapılandırma seçimleri için kullanın. Seçim bir dashboard girişi "
+"olduğu için onu :doc:`tunables` üzerinden yayımlayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:6
+msgid "Creating a Selection"
+msgstr "Bir Seçim Oluşturma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:7
+msgid ""
+"Create the selectable as a robot or subsystem member, add options, and "
+"publish it once during initialization:"
+msgstr ""
+"Selectable'ı bir robot veya alt sistem üyesi olarak oluşturun, seçenekleri "
+"ekleyin ve başlatma sırasında bir kez yayımlayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:60
+msgid ""
+"With the default backend, the selectable appears at "
+"``/Tunables/Drive/mode``. The dashboard displays option names, while the "
+"associated enum values or objects stay in robot code. Selectable does not "
+"run an action just because it was selected."
+msgstr ""
+"Varsayılan backend ile selectable, ``/Tunables/Drive/mode`` altında görünür."
+" Dashboard seçenek adlarını gösterir; bunlarla ilişkili enum değerleri veya "
+"nesneler ise robot kodunda kalır. Selectable, yalnızca seçildiği için bir "
+"eylem çalıştırmaz."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:62
+msgid ""
+"``getSelected()`` / ``GetSelected()`` / ``get_selected()`` returns the "
+"selected option, falling back to the default if the selected name is absent "
+"or invalid. If neither resolves to an option, Java returns ``null``, Python "
+"returns ``None``, and C++ returns a value-initialized value (for example, "
+"zero for integers or ``nullptr`` for pointers). Set a default or handle the "
+"missing-selection case before using the result."
+msgstr ""
+"``getSelected()`` / ``GetSelected()`` / ``get_selected()`` seçilen seçeneği "
+"döndürür; seçilen ad yoksa veya geçersizse varsayılana döner. İkisi de bir "
+"seçeneğe karşılık gelmiyorsa Java ``null``, Python ``None``, C++ ise value-"
+"initialized bir değer döndürür (örneğin tam sayılar için sıfır, işaretçiler "
+"için ``nullptr``). Sonucu kullanmadan önce bir varsayılan belirleyin veya "
+"seçimin eksik olduğu durumu ele alın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:65
+msgid "Selecting an Autonomous Command"
+msgstr "Bir Otonom Komut Seçme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:66
+msgid ""
+"For a :doc:`Commands v2 </docs/software/commandbased/commands-v2/index>` "
+"robot, a selectable can hold commands. The following snippets assume the "
+"command objects already exist and remain alive for the duration of the "
+"selection:"
+msgstr ""
+"Bir :doc:`Commands v2 </docs/software/commandbased/commands-v2/index>` "
+"robotunda selectable komut tutabilir. Aşağıdaki kod parçaları, komut "
+"nesnelerinin zaten var olduğunu ve seçim süresince geçerli kaldığını "
+"varsayar:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:143
+msgid ""
+"Read and save the selection when autonomous starts. This ensures a later "
+"dashboard selection change does not change which command is canceled when "
+"autonomous ends. Continue running the Commands v2 scheduler from the robot's"
+" periodic method as usual."
+msgstr ""
+"Otonom başladığında seçimi okuyup kaydedin. Bu, dashboard'da sonradan "
+"yapılan bir seçim değişikliğinin, otonom bittiğinde iptal edilecek komutu "
+"değiştirmemesini sağlar. Commands v2 zamanlayıcısını her zamanki gibi "
+"robotun periyodik yönteminden çalıştırmaya devam edin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:145
+msgid ""
+"In Java, :doc:`Commands v3 </docs/software/commandbased/commands-v3/index>` "
+"works the same way, except that you schedule the command with "
+"``Scheduler.getDefault().schedule()`` and don't need to cancel it. The "
+"scheduler cancels the command when the robot changes to another mode. By "
+"default, it also cancels commands that require a mechanism when the robot is"
+" disabled."
+msgstr ""
+"Java'da :doc:`Commands v3 </docs/software/commandbased/commands-v3/index>` "
+"de aynı şekilde çalışır; ancak komutu ``Scheduler.getDefault().schedule()`` "
+"ile zamanlarsınız ve iptal etmeniz gerekmez. Robot başka bir moda geçtiğinde"
+" zamanlayıcı komutu iptal eder. Varsayılan olarak, robot devre dışı "
+"bırakıldığında bir mekanizma gerektiren komutları da iptal eder."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:147
+msgid ""
+"C++ ``Selectable<T>`` requires a copy-constructible, default-initializable "
+"value type. A ``CommandPtr`` owns its command and is not copyable, so retain"
+" the ``CommandPtr`` in robot code and add its ``.get()`` pointer to a "
+"``Selectable<Command*>``. Do not add pointers to temporary commands. If the "
+"selectable stores ``std::shared_ptr<T>``, ``GetSelected()`` returns "
+"``std::weak_ptr<T>``."
+msgstr ""
+"C++ ``Selectable<T>``, kopyayla oluşturulabilen ve varsayılan olarak "
+"başlatılabilen bir değer türü gerektirir. Bir ``CommandPtr`` komutunun "
+"sahibidir ve kopyalanamaz; bu yüzden ``CommandPtr``'ı robot kodunda tutun ve"
+" ``.get()`` işaretçisini bir ``Selectable<Command*>`` nesnesine ekleyin. "
+"Geçici komutlara ait işaretçiler eklemeyin. Selectable "
+"``std::shared_ptr<T>`` saklıyorsa ``GetSelected()``, ``std::weak_ptr<T>`` "
+"döndürür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:149
+msgid ""
+"For robots using :doc:`/docs/software/basic-programming/opmodes`, multiple "
+"autonomous opmodes can instead be selected directly through the Driver "
+"Station."
+msgstr ""
+":doc:`/docs/software/basic-programming/opmodes` kullanan robotlarda ise "
+"birden fazla otonom opmode doğrudan Driver Station üzerinden seçilebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:152
+msgid "Changing Options and Handling Changes"
+msgstr "Seçenekleri Değiştirme ve Değişiklikleri Ele Alma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:153
+msgid ""
+"Use ``remove()`` / ``Remove()`` / ``remove()`` to remove an option, "
+"``setDefault()`` / ``SetDefault()`` / ``set_default()`` to set an existing "
+"option by name as the default, and ``clear()`` / ``Clear()`` / ``clear()`` "
+"to remove all options. These changes update an already-published selectable."
+msgstr ""
+"Bir seçeneği kaldırmak için ``remove()`` / ``Remove()`` / ``remove()``, "
+"mevcut bir seçeneği adıyla varsayılan yapmak için ``setDefault()`` / "
+"``SetDefault()`` / ``set_default()``, tüm seçenekleri kaldırmak için "
+"``clear()`` / ``Clear()`` / ``clear()`` kullanın. Bu değişiklikler, önceden "
+"yayımlanmış bir selectable'ı günceller."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:155
+msgid ""
+"An optional ``onChange()`` / ``OnChange()`` / ``on_change()`` listener "
+"receives the name and value of the selected option when a dashboard "
+"selection change is applied. Only one listener can be registered; "
+"registering another replaces it. It runs during the tunable registry update,"
+" normally on the main robot thread. For autonomous routines, schedule the "
+"selected command when autonomous starts rather than from this callback."
+msgstr ""
+"İsteğe bağlı bir ``onChange()`` / ``OnChange()`` / ``on_change()`` "
+"listener'ı, dashboard'daki bir seçim değişikliği uygulandığında seçilen "
+"seçeneğin adını ve değerini alır. Yalnızca bir listener kaydedilebilir; bir "
+"başkasını kaydetmek öncekinin yerini alır. Listener, tunable registry "
+"güncellemesi sırasında, normalde ana robot thread'inde çalışır. Otonom "
+"rutinlerde seçilen komutu bu callback'ten değil, otonom başladığında "
+"zamanlayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/telemetry/selectable.rst:157
+msgid ""
+"Selectable uses a different dashboard protocol from SendableChooser. Use a "
+"dashboard version that supports Selectable; Elastic requires 2027 alpha 9 or"
+" newer. A chooser widget in a saved dashboard layout won't find the new "
+"selectable. Delete the old widget and add the selectable from ``/Tunables``."
+msgstr ""
+"Selectable, SendableChooser'dan farklı bir dashboard protokolü kullanır. "
+"Selectable'ı destekleyen bir dashboard sürümü kullanın; Elastic için 2027 "
+"alpha 9 veya daha yenisi gerekir. Kayıtlı bir dashboard düzenindeki chooser "
+"widget'ı yeni selectable'ı bulamaz. Eski widget'ı silin ve selectable'ı "
+"``/Tunables`` altından ekleyin."

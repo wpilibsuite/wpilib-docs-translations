@@ -6,16 +6,16 @@
 # Translators:
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -68,6 +68,23 @@ msgstr ""
 " Simulator GUI'de (simülasyon sırasında) veya Glass gibi bir dashboard'da "
 "(gerçek robotta) görselleştirilebilir. Bir ``Field2d``, herhangi bir yapıcı "
 "argümanı olmadan kolayca oluşturulabilir:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:21
+msgid ""
+"Finally, the pose from your odometry must be updated periodically into the "
+"``Field2d`` object, which is then published to NetworkTables using the "
+":doc:`Telemetry API </docs/software/telemetry/telemetry>`. With the default "
+"backend, the field appears at ``/Telemetry/Field``. Remember that this "
+"should be in a general ``periodic()`` method i.e. one that runs both during "
+"simulation and during real robot operation."
+msgstr ""
+"Son olarak, odometrinizden gelen pose ``Field2d`` nesnesine periyodik olarak"
+" güncellenmelidir; bu nesne de :doc:`Telemetry API "
+"</docs/software/telemetry/telemetry>` kullanılarak NetworkTables'a "
+"yayımlanır. Varsayılan backend ile saha ``/Telemetry/Field`` konumunda "
+"görünür. Bunun genel bir ``periodic()`` metodunda, yani hem simülasyonda hem"
+" de gerçek robot çalışırken yürütülen bir metotta olması gerektiğini "
+"unutmayın."
 
 #: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/odometry-simgui.rst:0
 msgid "Java"

@@ -8,16 +8,16 @@
 # Çağan Uslu, 2026
 # Lal Serdaroğlu, 2026
 # Deniz Şentürk, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Commands"
 msgstr "Komutlar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:3
 msgid ""
 "**Commands** represent actions the robot can take. Commands run when "
 "scheduled, until they are interrupted or their end condition is met.  "
@@ -51,11 +51,11 @@ msgstr ""
 " ya da ``commands2`` kütüphanesindeki ``Command`` sınıfıyla "
 "(:external:py:class:`Python <commands2.Command>`) temsil edilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:6
 msgid "The Structure of a Command"
 msgstr "Bir Komutun Yapısı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:7
 msgid ""
 "Commands specify what the command will do in each of its possible states. "
 "This is done by overriding the ``initialize()``, ``execute()``, and "
@@ -78,11 +78,11 @@ msgstr ""
 "kendiliğinden bitmeyen ve kesintiye uğrayana kadar çalışan bir komut "
 "demektir)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:10
 msgid "Initialization"
 msgstr "Başlatma (Initialization)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:11
 msgid ""
 "The ``initialize()`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#initialize()>`__,"
@@ -116,11 +116,11 @@ msgstr ""
 " gibi, her zamanlamada yalnızca bir kez yapılması gereken işler için de "
 "kullanışlıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:14
 msgid "Execution"
 msgstr "Yürütme (Execution)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:15
 msgid ""
 "The ``execute()`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#execute()>`__,"
@@ -146,11 +146,11 @@ msgstr ""
 "döngüsünün çıkışını kullanmak gibi, komut zamanlanmışken sürekli yapılması "
 "gereken her iş için kullanılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:18
 msgid "Ending"
 msgstr "Bitirme (Ending)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:19
 msgid ""
 "The ``end(bool interrupted)`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#end(boolean)>`__,"
@@ -181,11 +181,11 @@ msgstr ""
 "``initialize()`` içinde başlatılan her durum veya kaynak ``end()`` içinde "
 "kapatılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:22
 msgid "Specifying end conditions"
 msgstr "Bitiş koşullarını belirleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:29
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:23
 msgid ""
 "The ``isFinished()`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#end(boolean)>`__,"
@@ -209,11 +209,11 @@ msgstr ""
 "yönteminden sonra çağrıldığından, komut bittiği döngüde de bir kez "
 "yürütülür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:26
 msgid "Command Properties"
 msgstr "Komut Özellikleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:27
 msgid ""
 "In addition to the four lifecycle methods described above, each ``Command`` "
 "also has three properties, defined by getter methods that should always "
@@ -223,11 +223,11 @@ msgstr ""
 "``Command``'ın, her zaman yan etkisiz olarak aynı değeri döndürmesi gereken "
 "alıcı (getter) yöntemlerle tanımlanan üç özelliği vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:30
 msgid "getRequirements"
 msgstr "getRequirements"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:31
 msgid ""
 "Each command should declare any subsystems it controls as requirements. This"
 " backs the scheduler's resource management mechanism, ensuring that no more "
@@ -241,7 +241,7 @@ msgstr ""
 "sağlar. Böylece iki farklı kod parçasının aynı motor sürücüsünü farklı çıkış"
 " değerlerine ayarlamaya çalışması gibi durumlar önlenir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:33
 msgid ""
 "Declaring requirements is done by overriding the ``getRequirements()`` "
 "method in the relevant command class, by calling ``addRequirements()``, or "
@@ -256,7 +256,7 @@ msgstr ""
 "``Requirements`` yapısı (C++) parametresini / ``requirements`` argümanını "
 "(Python) kullanarak yapılır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:49
 msgid ""
 "As a rule, command compositions require all subsystems their components "
 "require."
@@ -264,11 +264,11 @@ msgstr ""
 "Kural olarak, komut bileşimleri bileşenlerinin gerektirdiği tüm alt "
 "sistemleri gerektirir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:63
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:52
 msgid "runsWhenDisabled"
 msgstr "runsWhenDisabled"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:53
 msgid ""
 "The ``runsWhenDisabled()`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#runsWhenDisabled()>`__,"
@@ -292,7 +292,7 @@ msgstr ""
 "hiçbir şey yapmaz. ``true`` döndürmek, robot devre dışıyken komutun "
 "çalışmasına ve zamanlanmasına izin verir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:55
 msgid ""
 "When the robot is disabled, :term:`PWM` outputs are disabled and CAN motor "
 "controllers may not apply voltage, regardless of ``runsWhenDisabled``!"
@@ -300,7 +300,7 @@ msgstr ""
 "Robot devre dışıyken, ``runsWhenDisabled`` ne olursa olsun :term:`PWM` "
 "çıkışları devre dışıdır ve CAN motor sürücüleri voltaj uygulamayabilir!"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:57
 msgid ""
 "This property can be set either by overriding the ``runsWhenDisabled()`` "
 "method in the relevant command class, or by using the ``ignoringDisable`` "
@@ -318,7 +318,7 @@ msgstr ""
 " :external:py:meth:`Python <commands2.Command.ignoring_disable>`) "
 "kullanılarak ayarlanabilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:73
 msgid ""
 "As a rule, command compositions may run when disabled if all their component"
 " commands set ``runsWhenDisabled`` as ``true``."
@@ -326,11 +326,11 @@ msgstr ""
 "Kural olarak, komut bileşimleri, tüm bileşen komutları ``runsWhenDisabled`` "
 "değerini ``true`` olarak ayarlamışsa devre dışıyken çalışabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:91
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:76
 msgid "getInterruptionBehavior"
 msgstr "getInterruptionBehavior"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:77
 msgid ""
 "The ``getInterruptionBehavior()`` method (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/Command.html#getInterruptionBehavior()>`__,"
@@ -359,7 +359,7 @@ msgstr ""
 "çakışmalarının çözümünü etkilediğini unutmayın: ``getInterruptionBehavior`` "
 "ne olursa olsun tüm komutlar iptal edilebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:79
 msgid ""
 "This was previously controlled by the ``interruptible`` parameter passed "
 "when scheduling a command, and is now a property of the command object."
@@ -367,7 +367,7 @@ msgstr ""
 "Bu daha önce bir komut zamanlanırken aktarılan ``interruptible`` "
 "parametresiyle kontrol ediliyordu; artık komut nesnesinin bir özelliğidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:97
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:81
 msgid ""
 "This property can be set either by overriding the "
 "``getInterruptionBehavior`` method in the relevant command class, or by "
@@ -385,7 +385,7 @@ msgstr ""
 " :external:py:meth:`Python <commands2.Command.with_interrupt_behavior>`) "
 "kullanılarak ayarlanabilir"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:116
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:97
 msgid ""
 "As a rule, command compositions are ``kCancelIncoming`` if all their "
 "components are ``kCancelIncoming`` as well."
@@ -393,11 +393,11 @@ msgstr ""
 "Kural olarak, komut bileşimleri tüm bileşenleri de ``kCancelIncoming`` ise "
 "``kCancelIncoming``'dir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:100
 msgid "Included Command Types"
 msgstr "Dahil Edilen Komut Türleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:121
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:101
 msgid ""
 "The command-based library includes many pre-written command types. Through "
 "the use of :ref:`lambdas "
@@ -420,11 +420,11 @@ msgstr ""
 "fabrika fonksiyonlarıyla sağlanır. Java ve C++'ta ``Subsystem``'den türeyen "
 "sınıfların da örtük olarak ``this``'i gerektiren örnek yöntemleri vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:104
 msgid "Running Actions"
 msgstr "Eylem Çalıştırma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:126
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:105
 msgid ""
 "The most basic commands are actions the robot takes: setting voltage to a "
 "motor, changing a solenoid's direction, etc. For these commands, which "
@@ -438,7 +438,7 @@ msgstr ""
 " veya daha fazla lambda ile komutları satır içinde oluşturmaya yarayan "
 "birkaç fabrika sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:128
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:107
 msgid ""
 "The ``runOnce`` factory, backed by the ``InstantCommand`` (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/InstantCommand.html>`__,"
@@ -471,7 +471,7 @@ msgstr "C++ (Kaynak)"
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:143
 msgid ""
 "The ``run`` factory, backed by the ``RunCommand`` (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/RunCommand.html>`__,"
@@ -488,7 +488,7 @@ msgstr ""
 "``run`` fabrikası, kesintiye uğrayana kadar bir lambda'yı tekrar tekrar "
 "çağıran bir komut oluşturur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:177
 msgid ""
 "The ``startEnd`` factory, backed by the ``StartEndCommand`` (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/StartEndCommand.html>`__,"
@@ -505,7 +505,7 @@ msgstr ""
 "``startEnd`` fabrikası, zamanlandığında bir lambda'yı, kesintiye uğradığında"
 " ise ikinci bir lambda'yı çağırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:240
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:213
 msgid ""
 "``FunctionalCommand`` (`Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/FunctionalCommand.html>`__,"
@@ -532,7 +532,7 @@ msgstr ""
 "``isFinished()`` için bir "
 "``BooleanSupplier``/``std::function<bool()>/Callable[[],bool]``."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:291
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:261
 msgid ""
 "To print a string and ending immediately, the library offers the "
 "``Commands.print(String)``/``wpi::cmd::cmd::Print(std::string_view)``/``commands2.cmd.print(String)``"
@@ -552,11 +552,11 @@ msgstr ""
 "``Commands.print(String)``/``wpi::cmd::cmd::Print(std::string_view)``/``commands2.cmd.print(String)``"
 " fabrikasını sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:294
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:264
 msgid "Waiting"
 msgstr "Bekleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:296
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:265
 msgid ""
 "Waiting for a certain condition to happen or adding a delay can be useful to"
 " synchronize between different commands in a command composition or between "
@@ -566,7 +566,27 @@ msgstr ""
 "komut bileşimindeki farklı komutlar arasında ya da diğer robot eylemleri "
 "arasında eşzamanlama sağlamak için yararlı olabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:320
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:267
+msgid ""
+"To wait and end after a specified period of time elapses, the library offers"
+" the "
+"``Commands.waitSeconds(double)``/``wpi::cmd::cmd::Wait(wpi::units::second_t)``/``commands2.cmd.wait(float)``"
+" factory, backed by the ``WaitCommand`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/WaitCommand.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_wait_command.html>`__,"
+" :external:py:class:`Python <commands2.WaitCommand>`) class."
+msgstr ""
+"Belirtilen süre geçtikten sonra bitmek üzere beklemek için kütüphane, "
+"``WaitCommand`` (`Java "
+"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.command2/org/wpilib/command2/WaitCommand.html>`__,"
+" `C++ "
+"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_wait_command.html>`__,"
+" :external:py:class:`Python <commands2.WaitCommand>`) sınıfına dayanan "
+"``Commands.waitSeconds(double)``/``wpi::cmd::cmd::Wait(wpi::units::second_t)``/``commands2.cmd.wait(float)``"
+" fabrikasını sunar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:286
 msgid ""
 "To wait until a certain condition becomes ``true``, the library offers the "
 "``Commands.waitUntil(BooleanSupplier)``/``wpi::cmd::cmd::WaitUntil(std::function<bool()>)``"
@@ -585,15 +605,15 @@ msgstr ""
 "``Commands.waitUntil(BooleanSupplier)``/``wpi::cmd::cmd::WaitUntil(std::function<bool()>)``"
 " fabrikasını sunar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:343
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:306
 msgid "Control Algorithm Commands"
 msgstr "Kontrol Algoritması Komutları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:345
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:307
 msgid "There are commands for various control setups:"
 msgstr "Çeşitli kontrol kurulumları için komutlar vardır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:347
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:309
 msgid ""
 "``TrapezoidProfile`` tracks a trapezoid motion profile. For more info, see "
 ":doc:`/docs/software/commandbased/commands-v2/profile-subsystems-commands`."
@@ -602,11 +622,11 @@ msgstr ""
 "bilgi için bkz. :doc:`/docs/software/commandbased/commands-v2/profile-"
 "subsystems-commands`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:350
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:312
 msgid "Custom Command Classes"
 msgstr "Özel Komut Sınıfları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:352
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:313
 msgid ""
 "Users may also write custom command classes. As this is significantly more "
 "verbose, it's recommended to use the more concise factories mentioned above."
@@ -614,7 +634,7 @@ msgstr ""
 "Kullanıcılar özel komut sınıfları da yazabilir. Bu çok daha uzun bir yol "
 "olduğundan, yukarıda bahsedilen daha öz fabrikaların kullanılması önerilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:354
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:315
 msgid ""
 "In the C++ API, a :term:`CRTP` is used to allow certain Command methods to "
 "work with the object ownership model.  Users should always extend the "
@@ -629,7 +649,7 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command_helper.html>`__'ını"
 " genişletmelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:356
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:317
 msgid ""
 "To write a custom command class, subclass the abstract ``Command`` class "
 "(`Java "
@@ -651,11 +671,11 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_command.html>`__)"
 " alt sınıf türetin:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:371
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:332
 msgid "Simple Command Example"
 msgstr "Basit Komut Örneği"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:373
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:333
 msgid ""
 "What might a functional command look like in practice? As before, below is a"
 " simple command from the HatchBot example project (`Java "
@@ -671,7 +691,7 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/HatchbotTraditional>`__)"
 " ``HatchSubsystem``'i kullanan basit bir komut bulunmaktadır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:409
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:369
 msgid ""
 "Notice that the hatch subsystem used by the command is passed into the "
 "command through the command’s constructor. This is a pattern called "
@@ -687,7 +707,7 @@ msgstr ""
 "kabul edilir - bunun gerekçesi :doc:`later section <structuring-command-"
 "based-project>` ele alınmaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:411
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:371
 msgid ""
 "Notice also that the above command calls the subsystem method once from "
 "initialize, and then immediately ends (as ``isFinished()`` simply returns "
@@ -701,7 +721,7 @@ msgstr ""
 "komutlar için tipiktir; bu nedenle bu komutu yukarıda anlatılan fabrikalarla"
 " yazmak daha öz olurdu."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:413
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:373
 msgid ""
 "What about a more complicated case? Below is a drive command, from the same "
 "example project:"
@@ -709,11 +729,11 @@ msgstr ""
 "Daha karmaşık bir duruma ne dersiniz? Aşağıda aynı örnek projeden bir sürüş "
 "komutu verilmiştir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:449
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:409
 msgid "And then usage:"
 msgstr "Ve ardından kullanımı:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:468
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/commands.rst:428
 msgid ""
 "Notice that this command does not override ``isFinished()``, and thus will "
 "never end; this is the norm for commands that are intended to be used as "

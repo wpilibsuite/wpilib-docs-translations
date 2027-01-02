@@ -6,16 +6,16 @@
 # Translators:
 # Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2026
 # Lal Serdaroğlu, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2026-08-20 04:14+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,7 +27,7 @@ msgstr ""
 msgid "Subsystems"
 msgstr "Alt Sistemler (Subsystems)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:3
 msgid ""
 "Subsystems are the basic unit of robot organization in the command-based "
 "paradigm. A subsystem is an abstraction for a collection of robot hardware "
@@ -55,7 +55,7 @@ msgstr ""
 "yalıtılmasını sağlar; bu da tasarım kısıtları değiştiğinde büyük "
 "değişiklikler yapmayı çok daha kolaylaştırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:5
 msgid ""
 "Subsystems also serve as the backbone of the ``CommandScheduler``\\ 's "
 "resource management system. Commands may declare resource requirements by "
@@ -76,7 +76,7 @@ msgstr ""
 "özelliğine bağlı olarak ya çalışan komutu kesintiye uğratır ya da yok "
 "sayılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:7
 msgid ""
 "Subsystems can be associated with \"default commands\" that will be "
 "automatically scheduled when no other command is currently using the "
@@ -107,11 +107,11 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_subsystem.html>`__,"
 " :external:py:class:`Python <commands2.Subsystem>`) temsil edilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:10
 msgid "Creating a Subsystem"
 msgstr "Alt Sistem (Subsystem) Oluşturma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:11
 msgid ""
 "The recommended method to create a subsystem for most users is to subclass "
 "the abstract ``SubsystemBase`` class in (`Java "
@@ -155,7 +155,28 @@ msgstr "C++"
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:64
+msgid ""
+"This class contains a few convenience features on top of the basic "
+"``Subsystem`` interface: it automatically calls the ``register()`` method in"
+" its constructor to register the subsystem with the scheduler (this is "
+"necessary for the ``periodic()`` method to be called when the scheduler "
+"runs), and also implements ``TelemetryLoggable`` so that its status can be "
+"logged periodically with the :doc:`Telemetry API "
+"</docs/software/telemetry/telemetry>`. Subsystems are not automatically "
+"published to a dashboard; see :doc:`/docs/software/dashboards/glass/command-"
+"based-widgets`."
+msgstr ""
+"Bu sınıf, temel ``Subsystem`` arayüzünün üzerine birkaç kolaylık özelliği "
+"ekler: alt sistemi zamanlayıcıya kaydetmek için yapıcısında ``register()`` "
+"yöntemini otomatik olarak çağırır (zamanlayıcı çalışırken ``periodic()`` "
+"yönteminin çağrılması için bu gereklidir) ve ayrıca durumunun "
+":doc:`Telemetry API </docs/software/telemetry/telemetry>` ile periyodik "
+"olarak loglanabilmesi için ``TelemetryLoggable`` arayüzünü uygular. Alt "
+"sistemler bir dashboard'a otomatik olarak yayımlanmaz; bkz. "
+":doc:`/docs/software/dashboards/glass/command-based-widgets`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:66
 msgid ""
 "Advanced users seeking more flexibility may simply create a class that "
 "implements the ``Subsystem`` interface."
@@ -163,11 +184,11 @@ msgstr ""
 "Daha fazla esneklik arayan ileri düzey kullanıcılar, ``Subsystem`` arayüzünü"
 " uygulayan bir sınıf oluşturabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:69
 msgid "Simple Subsystem Example"
 msgstr "Basit Alt Sistem Örneği"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:70
 msgid ""
 "What might a functional subsystem look like in practice? Below is a simple "
 "pneumatically-actuated hatch mechanism from the HatchBotTraditional example "
@@ -195,7 +216,7 @@ msgstr "C++ (Header)"
 msgid "C++ (Source)"
 msgstr "C++ (Kaynak)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:106
 msgid ""
 "Notice that the subsystem hides the presence of the DoubleSolenoid from "
 "outside code (it is declared ``private``), and instead publicly exposes two "
@@ -217,7 +238,7 @@ msgstr ""
 "gerekmeden uygulamayı değiştirebilmesini (ör. pnömatik yerine motor "
 "kullanmak) sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:112
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:108
 msgid ""
 "Alternatively, instead of writing ``void`` public methods that are called "
 "from commands, we can define the public methods as factories that return a "
@@ -239,7 +260,7 @@ msgstr ""
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/HatchbotInlined>`__)"
 " şu örneği inceleyin:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:149
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:145
 msgid ""
 "Note the qualification of the ``RunOnce`` factory used here: this isn't the "
 "static factory in ``Commands``! Subsystems have similar instance factories "
@@ -260,7 +281,7 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1cmd_1_1_subsystem.html#a23770c1198a39c69255a2cb8ace46305>`__,"
 " :external:py:meth:`Python <commands2.Subsystem.run_once>`) kullanılmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:151
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:147
 msgid ""
 "For a comparison between these options, see "
 ":ref:`docs/software/commandbased/commands-v2/organizing-command-"
@@ -270,11 +291,11 @@ msgstr ""
 ":ref:`docs/software/commandbased/commands-v2/organizing-command-"
 "based:Instance Command Factory Methods`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:154
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:150
 msgid "Periodic"
 msgstr "Periyodik"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:156
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:151
 msgid ""
 "Subsystems have a ``periodic`` method that is called once every scheduler "
 "iteration (usually, once every 20 ms). This method is typically used for "
@@ -286,7 +307,7 @@ msgstr ""
 "telemetri ve alt sistemi gerektiren komuta müdahale etmeyen diğer periyodik "
 "eylemler için kullanılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:198
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:192
 msgid ""
 "There is also a ``simulationPeriodic()`` method that is similar to "
 "``periodic()`` except that it is only run during :doc:`Simulation "
@@ -298,11 +319,11 @@ msgstr ""
 "çalışan ve robotun durumunu güncellemek için kullanılabilen bir "
 "``simulationPeriodic()`` yöntemi de vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:195
 msgid "Default Commands"
 msgstr "Varsayılan Komutlar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:196
 msgid ""
 "In the C++ command-based library, the CommandScheduler `owns` the default "
 "command object."
@@ -310,7 +331,7 @@ msgstr ""
 "C++ komut tabanlı kütüphanesinde varsayılan komut nesnesinin `sahibi` "
 "CommandScheduler'dır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:198
 msgid ""
 "\"Default commands\" are commands that run automatically whenever a "
 "subsystem is not being used by another command. This can be useful for "
@@ -322,7 +343,7 @@ msgstr ""
 "kontrol etmek veya bir kolu bir ayar noktasında tutmak gibi \"arka plan\" "
 "eylemleri için yararlı olabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:207
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:200
 msgid ""
 "Setting a default command for a subsystem is very easy; one simply calls "
 "``CommandScheduler.getInstance().setDefaultCommand()``, or, more simply, the"
@@ -333,7 +354,7 @@ msgstr ""
 "basit olarak ``Subsystem`` arayüzünün ``setDefaultCommand()`` metodunu "
 "çağırmanız yeterlidir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:243
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/commandbased/commands-v2/subsystems.rst:230
 msgid ""
 "A command that is assigned as the default command for a subsystem must "
 "require that subsystem."

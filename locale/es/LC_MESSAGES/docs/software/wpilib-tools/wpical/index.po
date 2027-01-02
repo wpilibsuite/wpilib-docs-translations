@@ -3,16 +3,93 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Pierre Cote <persini24@outlook.com>, 2025
+# Román Hernandez sosa, 2025
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
+"PO-Revision-Date: 2025-01-01 04:06+0000\n"
+"Last-Translator: Román Hernandez sosa, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:2
+msgid "WPIcal"
+msgstr "WPIcal"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:5
+msgid "default WPIcal image with no calibration."
+msgstr "Imagen de WPIcal default sin calibración."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:8
+msgid ""
+"In Visual Studio Code, press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or "
+"click the WPILib logo in the top right to launch the WPILib Command Palette."
+" Select :guilabel:`Start Tool`, then select :guilabel:`WPIcal`."
+msgstr ""
+"En Visual Studio Code, presione :kbd:`Ctrl+Shift+P` y escriba ``WPILib``o "
+"haga clic en el logotipo de WPILib en la parte superior derecha para iniciar"
+" la paleta de comandos de WPILib. Seleccione :guilabel:`Start Tool`, luego "
+"seleccione :guilabel:`WPIcal`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:13
+msgid "Overview"
+msgstr "Vista general"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:17
+msgid "Video Capture"
+msgstr "Capturadora de video"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:18
+msgid ""
+"The best way to obtain videos for both camera and field calibration is with "
+"a phone/tablet. Users can then transfer these videos to the computer running"
+" WPIcal for processing."
+msgstr ""
+"La mejor manera de obtener videos para ambas la camara y la calibración de "
+"la cancha es con un teléfono o Tablet. Los usuarios pueden luego transferir "
+"estos videos a la computadora corriendo WPIcal para procesamiento."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:20
+msgid ""
+"Alternatively, users can use other devices to capture videos, such as a "
+"laptop cameras. Users who opt to capture videos this way should use `OBS "
+"Studio <https://obsproject.com/>`_."
+msgstr ""
+"Alternativamente, los usuarios pueden usar otros dispositivos para capturar "
+"videos, como la cámara de la laptop. Los usuarios que optan para capturar "
+"videos de esta manera deberían utilizar `OBS Studio "
+"<https://obsproject.com/>`_."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:22
+msgid ""
+"OBS Users should set the resolution of the video capture and the base video "
+"resolution in the OBS settings:"
+msgstr ""
+"Usuarios de OBS deberían colocar la resolución de la capturadora de video y "
+"la resolución base del video en la configuración de OBS:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
+msgid "Video 1"
+msgstr "Video 1"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
+msgid "Video 2"
+msgstr "Video 2"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
+msgid "tag 1, tag 2"
+msgstr "tag 1, tag 2"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
+msgid "tag 2, tag 3"
+msgstr "tag 2, tag 3"

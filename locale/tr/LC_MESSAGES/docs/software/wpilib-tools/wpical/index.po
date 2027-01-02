@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2025-01-01 04:06+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -22,32 +22,15 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:2
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:2
 msgid "WPIcal"
 msgstr "WPIcal"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:3
-msgid ""
-"WPIcal (inspired by `cowlibration from FRC 1538 "
-"<https://github.com/TheHolyCows/cowlibration-field>`_) is a cross-platform "
-"utility that can be used to empirically measure the position and orientation"
-" of Apriltags. The primary use case for WPIcal is to make sure robots can "
-"perform as they would on an event field, but on a practice field that may "
-"have imperfect Apriltags setup."
-msgstr ""
-"WPIcal (`cowlibration from FRC 1538 "
-"<https://github.com/TheHolyCows/cowlibration-field>`_'dan esinlenmiştir), "
-"Apriltag'lerin konumunu ve yönelimini deneysel olarak ölçmek için "
-"kullanılabilen platformlar arası bir yardımcı araçtır. WPIcal'ın birincil "
-"kullanım amacı, robotların Apriltag kurulumu kusurlu olabilecek bir "
-"antrenman sahasında da etkinlik sahasındaki gibi performans gösterebilmesini"
-" sağlamaktır."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:5
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:5
 msgid "default WPIcal image with no calibration."
 msgstr "Kalibrasyonsuz varsayılan WPIcal görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:8
 msgid ""
 "In Visual Studio Code, press :kbd:`Ctrl+Shift+P` and type ``WPILib`` or "
 "click the WPILib logo in the top right to launch the WPILib Command Palette."
@@ -58,7 +41,7 @@ msgstr ""
 " logosuna tıklayın. :guilabel:`Start Tool`'u, ardından :guilabel:`WPIcal`'ı "
 "seçin."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:10
 msgid ""
 "Before using this tool, it is important to understand that this tool is not "
 "a \"silver bullet\" of computer vision accuracy. The primary use case for "
@@ -80,32 +63,15 @@ msgstr ""
 " içinde olmayan antrenman sahalarındaki küçük hataları düzeltmede son derece"
 " yararlıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:13
 msgid "Overview"
 msgstr "Genel Bakış"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:14
-msgid ""
-"Conceptually, if you know how far tags are away from each other, and you "
-"know the field-relative coordinates of one of the tags, (the \"pinned\" tag)"
-" you can figure out the field-relative coordinates of the other tags. WPIcal"
-" achieves this by running an optimization on frames from videos that the "
-"user takes of the field. WPIcal is field-agnostic, meaning it will work with"
-" any FRC apriltag layout, as well as custom apriltag layouts."
-msgstr ""
-"Kavramsal olarak, etiketlerin birbirinden ne kadar uzakta olduğunu "
-"biliyorsanız ve etiketlerden birinin (\"sabitlenmiş\" etiketin) sahaya göre "
-"koordinatlarını biliyorsanız, diğer etiketlerin sahaya göre koordinatlarını "
-"bulabilirsiniz. WPIcal bunu, kullanıcının sahada çektiği videolardan alınan "
-"kareler üzerinde bir optimizasyon çalıştırarak yapar. WPIcal sahadan "
-"bağımsızdır; yani herhangi bir FRC apriltag yerleşimiyle ve özel apriltag "
-"yerleşimleriyle çalışır."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:17
 msgid "Video Capture"
 msgstr "Video Çekimi"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:18
 msgid ""
 "The best way to obtain videos for both camera and field calibration is with "
 "a phone/tablet. Users can then transfer these videos to the computer running"
@@ -115,7 +81,7 @@ msgstr ""
 "telefon/tablettir. Kullanıcılar daha sonra bu videoları işlenmek üzere "
 "WPIcal'ın çalıştığı bilgisayara aktarabilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:20
 msgid ""
 "Alternatively, users can use other devices to capture videos, such as a "
 "laptop cameras. Users who opt to capture videos this way should use `OBS "
@@ -126,7 +92,7 @@ msgstr ""
 "tercih eden kullanıcılar `OBS Studio <https://obsproject.com/>`_ "
 "kullanmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:22
 msgid ""
 "OBS Users should set the resolution of the video capture and the base video "
 "resolution in the OBS settings:"
@@ -134,21 +100,21 @@ msgstr ""
 "OBS kullanıcıları OBS ayarlarında video yakalama çözünürlüğünü ve temel "
 "video çözünürlüğünü ayarlamalıdır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:24
 msgid "OBS capture settings screenshot showing proper resolution settings."
 msgstr ""
 "Uygun çözünürlük ayarlarını gösteren OBS yakalama ayarları ekran görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:26
 msgid "OBS video settings screenshot showing proper resolution settings."
 msgstr ""
 "Uygun çözünürlük ayarlarını gösteren OBS video ayarları ekran görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:30
 msgid "Camera Calibration"
 msgstr "Kamera Kalibrasyonu"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:31
 msgid ""
 "To measure the distance between tags in a video, you need the camera's "
 "intrinsics to account for things like distortion. WPIcal allows users to "
@@ -161,15 +127,15 @@ msgstr ""
 "için bir video dosyası yüklemesine veya kameranın iç parametrelerini içeren "
 "bir JSON dosyası yüklemesine olanak tanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:34
 msgid "In-App Calibration"
 msgstr "Uygulama İçi Kalibrasyon"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:36
 msgid "Linux Users Only:"
 msgstr "Yalnızca Linux Kullanıcıları:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:37
 msgid ""
 "Linux users must transcode all videos to MJPEG codec without an audio stream"
 " in an .avi file before uploading to WPIcal. This can be done with an ffmpeg"
@@ -181,7 +147,7 @@ msgstr ""
 "komutuyla yapılabilir: ``ffmpeg -i <video_file.mp4> -f avi -c:v mjpeg -b:v "
 "20m -an <video_file.avi>``"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:40
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:40
 msgid ""
 "The ``-b:v 20m`` flag is optional, but it is recommended to use it to ensure"
 " the video quality is high enough for the calibration process. If you find "
@@ -192,11 +158,11 @@ msgstr ""
 "Çıktı .avi dosyasını çok grenli bulursanız bayrağın değerini "
 "artırabilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:43
 msgid "All Users:"
 msgstr "Tüm Kullanıcılar:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:44
 msgid ""
 "To calibrate your camera from a video file, click on :guilabel:`Calibrate "
 "Camera`"
@@ -204,11 +170,11 @@ msgstr ""
 "Kameranızı bir video dosyasından kalibre etmek için :guilabel:`Calibrate "
 "Camera`'ya tıklayın"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:46
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:46
 msgid "WPIcal image with the camera calibration button highlighted."
 msgstr "Kamera kalibrasyonu düğmesi vurgulanmış WPIcal görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:49
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:49
 msgid ""
 "There are two options for calibrating your camera, :guilabel:`OpenCV` and "
 ":guilabel:`MRcal`. It is generally recommended to calibrate with "
@@ -225,7 +191,7 @@ msgstr ""
 "oluşturabilirsiniz: `calib.io <https://calib.io/pages/camera-calibration-"
 "pattern-generator>`_"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:51
 msgid ""
 "If generating a ChArUco board with calib.io, make sure the height of the "
 "board is an odd number of squares. There is a `bug in OpenCV "
@@ -237,7 +203,7 @@ msgstr ""
 "tahtalarını etkileyen bir `bug in OpenCV "
 "<https://github.com/opencv/opencv_contrib/issues/3291>`_ vardır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:52
 msgid ""
 "Regardless of which calibration option you use, make sure your calibration "
 "board has not been bent or creased, and is lying on a flat surface. It does "
@@ -251,7 +217,7 @@ msgstr ""
 "değildir, çünkü her kalibrasyon seçeneğinde kalibrasyonu kendi tahtanıza "
 "göre özelleştirmek için alanlar vardır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:54
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:54
 msgid ""
 "There are a couple of common fields that both :guilabel:`OpenCV` and "
 ":guilabel:`MRcal` calibration options use:"
@@ -259,7 +225,7 @@ msgstr ""
 "Hem :guilabel:`OpenCV` hem de :guilabel:`MRcal` kalibrasyon seçeneklerinin "
 "kullandığı birkaç ortak alan vardır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:56
 msgid ""
 ":guilabel:`Select Camera Calibration Video` is the button to select your "
 "video file."
@@ -267,14 +233,14 @@ msgstr ""
 ":guilabel:`Select Camera Calibration Video`, video dosyanızı seçmek için "
 "kullanılan düğmedir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:58
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:58
 msgid ""
 ":guilabel:`Square Width` is the width of the squares (in inches) of the "
 "board."
 msgstr ""
 ":guilabel:`Square Width`, tahtadaki karelerin genişliğidir (inç cinsinden)."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:60
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:60
 msgid ""
 ":guilabel:`Marker Width` is the width of the ChArUco markers (in inches) on "
 "the board"
@@ -282,37 +248,37 @@ msgstr ""
 ":guilabel:`Marker Width`, tahtadaki ChArUco işaretçilerinin genişliğidir "
 "(inç cinsinden)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:62
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:62
 msgid ":guilabel:`Board Width` is the width (in squares) of the board"
 msgstr ":guilabel:`Board Width`, tahtanın genişliğidir (kare cinsinden)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:64
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:64
 msgid ":guilabel:`Board Height` is the height (in squares) of the board"
 msgstr ":guilabel:`Board Height`, tahtanın yüksekliğidir (kare cinsinden)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:66
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:66
 msgid "For :guilabel:`MRcal`, there are two more options to fill in:"
 msgstr ":guilabel:`MRcal` için doldurulması gereken iki seçenek daha vardır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:68
 msgid ""
 ":guilabel:`Image Width` is the width (in pixels) of the video's resolution"
 msgstr ""
 ":guilabel:`Image Width`, videonun çözünürlüğünün genişliğidir (piksel "
 "cinsinden)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:69
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:69
 msgid ""
 ":guilabel:`Image Height` is the height (in pixels) of the video's resolution"
 msgstr ""
 ":guilabel:`Image Height`, videonun çözünürlüğünün yüksekliğidir (piksel "
 "cinsinden)"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:71
 msgid "Camera calibration window with MRcal options filled in."
 msgstr "MRcal seçenekleri doldurulmuş kamera kalibrasyon penceresi."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:74
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:74
 msgid ""
 "For the calibration to work properly, it is important that you enter the "
 "exact width of the squares and markers. It is recommended to use calipers to"
@@ -322,7 +288,7 @@ msgstr ""
 "genişliğini girmeniz önemlidir. Bu genişlikleri doğru ölçmek için kumpas "
 "kullanmanız önerilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:76
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:76
 msgid ""
 "When all the calibration fields have been entered, select "
 ":guilabel:`Calibrate` to run the calibration. A window will appear showing "
@@ -332,11 +298,11 @@ msgstr ""
 ":guilabel:`Calibrate`'ı seçin. Köşe tespit sürecini gösteren bir pencere "
 "görünür (Linux hariç, aşağıya bakın):"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:78
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:78
 msgid "Example ChArUco detection window."
 msgstr "Örnek ChArUco tespit penceresi."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:81
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:81
 msgid ""
 "The corner detection window will not appear on Linux machines. WPIcal may "
 "show a ``not responding`` warning during the calibration, which is safe to "
@@ -346,7 +312,7 @@ msgstr ""
 "sırasında güvenle yok sayılabilecek bir ``not responding`` uyarısı "
 "gösterebilir. Uyarı kalibrasyon tamamlandıktan sonra kaybolur."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:83
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:83
 msgid ""
 "If any frames from the camera calibration look suspect, take a new video of "
 "the calibration board and try again."
@@ -354,7 +320,7 @@ msgstr ""
 "Kamera kalibrasyonundaki herhangi bir kare şüpheli görünüyorsa kalibrasyon "
 "tahtasının yeni bir videosunu çekip tekrar deneyin."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:85
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:85
 msgid ""
 "The camera calibration will automatically load the generated camera "
 "intrinsics JSON into WPIcal to continue to field calibration, but will also "
@@ -368,11 +334,11 @@ msgstr ""
 " Kalibrasyon JSON'u, WPIcal'a verdiğiniz kalibrasyon videosunu içeren dizine"
 " ``cameracalibration.json`` adıyla kaydedilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:88
 msgid "External Camera Calibration"
 msgstr "Harici Kamera Kalibrasyonu"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:89
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:89
 msgid ""
 "As opposed to calibrating cameras in the tool, WPIcal also allows you to "
 "upload a camera intrinsics JSON."
@@ -380,11 +346,11 @@ msgstr ""
 "Kameraları araçta kalibre etmenin yanı sıra WPIcal bir kamera iç "
 "parametreleri JSON'u yüklemenize de olanak tanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:92
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:92
 msgid "CalibDB"
 msgstr "CalibDB"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:93
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:93
 msgid ""
 "One common method for external camera calibration is `CalibDB.net "
 "<https://calibdb.net/>`_. WPIcal allows you to directly upload the generated"
@@ -396,19 +362,19 @@ msgstr ""
 " değişiklik yapmadan doğrudan yüklemenize izin verir. OpenCV biçimindeki "
 "JSON'u indirdiğinizden emin olun:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:95
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:95
 msgid "Calibdb Download Button."
 msgstr "Calibdb İndirme Düğmesi."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:98
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:98
 msgid "Then:"
 msgstr "Ardından:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:100
 msgid "Calibdb OpenCV Format Option."
 msgstr "Calibdb OpenCV Biçimi Seçeneği."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:103
 msgid ""
 "When uploading a CalibDB JSON, ensure that you download the calibration with"
 " the proper resolution selected."
@@ -416,7 +382,7 @@ msgstr ""
 "Bir CalibDB JSON'u yüklerken, kalibrasyonu uygun çözünürlük seçili olarak "
 "indirdiğinizden emin olun."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:105
 msgid ""
 "CalibDB calibrations have been known to fail when bad snapshots are taken. "
 "If your calibration data looks suspect, repeat calibration process again."
@@ -425,36 +391,36 @@ msgstr ""
 "olduğu bilinmektedir. Kalibrasyon verileriniz şüpheli görünüyorsa "
 "kalibrasyon işlemini tekrarlayın."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:108
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:108
 msgid "Custom JSON"
 msgstr "Özel JSON"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:109
 msgid "There are three things each calibration JSON needs:"
 msgstr "Her kalibrasyon JSON'unda bulunması gereken üç şey vardır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:111
 msgid "``avg_reprojection_error``"
 msgstr "``avg_reprojection_error``"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:112
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:112
 msgid "``camera_matrix``"
 msgstr "``camera_matrix``"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:113
 msgid "``distortion_coefficients``"
 msgstr "``distortion_coefficients``"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:115
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:181
 msgid "Example:"
 msgstr "Örnek:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:151
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:151
 msgid "Field Calibration"
 msgstr "Saha Kalibrasyonu"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:152
 msgid ""
 "After calibrating the camera, you can use the camera model to find the "
 "relative positions of the Apriltags. The calibration process will generate a"
@@ -470,29 +436,29 @@ msgstr ""
 "düğmesine basıldığında WPIcal, kullanıcıdan üretilen .json ve .fmap saha "
 "yerleşimlerinin kaydedileceği bir konum belirtmesini ister."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:154
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:154
 msgid "WPIcal image with the calibrate!!! button highlighted."
 msgstr "calibrate!!! düğmesi vurgulanmış WPIcal görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:158
 msgid "Field Video Tips"
 msgstr "Saha Videosu İpuçları"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:159
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:159
 msgid ""
 "In order to get a good field calibration, it is important to follow these "
 "tips:"
 msgstr ""
 "İyi bir saha kalibrasyonu elde etmek için şu ipuçlarını izlemek önemlidir:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:161
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:161
 msgid ""
 "Make sure to use the same camera as was used in the camera calibration."
 msgstr ""
 "Kamera kalibrasyonunda kullanılan kamerayla aynı kamerayı kullandığınızdan "
 "emin olun."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:163
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:163
 msgid ""
 "WPIcal can take in a directory of videos to calibrate the field. It is "
 "recommended to take videos from multiple angles on the tags of interest to "
@@ -502,7 +468,7 @@ msgstr ""
 "kalibrasyonu elde etmek için ilgilenilen etiketlerin birden fazla açıdan "
 "videolarının çekilmesi önerilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:165
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:165
 msgid ""
 "Tags of interest should clearly link back to the pinned tag. For example if "
 "tag 1 is pinned:"
@@ -510,27 +476,27 @@ msgstr ""
 "İlgilenilen etiketler açıkça sabitlenmiş etikete bağlanmalıdır. Örneğin "
 "etiket 1 sabitlenmişse:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
 msgid "Video 1"
 msgstr "Video 1"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:168
 msgid "Video 2"
 msgstr "Video 2"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
 msgid "tag 1, tag 2"
 msgstr "etiket 1, etiket 2"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:170
 msgid "tag 2, tag 3"
 msgstr "etiket 2, etiket 3"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:175
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:175
 msgid "Upload Ideal Field Map"
 msgstr "İdeal Saha Haritasını Yükleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:176
 msgid ""
 "WPIcal uses an \"ideal\" field map JSON as an initial guess point for the "
 "optimization. It is recommended to upload the json file included with "
@@ -544,22 +510,15 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/main/fields/src/main/native/resources/org/wpilib/fields>`_."
 " Özel bir harita kullanılıyorsa şu kurallara uymalıdır:"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:178
-msgid ""
-"Translation components (in meters) are measured relative to the blue "
-"alliance origin."
-msgstr ""
-"Öteleme bileşenleri (metre cinsinden) mavi ittifak orijinine göre ölçülür."
-
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:179
 msgid "Rotations are represented as Quaternions."
 msgstr "Dönüşler Kuaterniyonlar olarak temsil edilir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:205
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:205
 msgid "Select Field Calibration Directory"
 msgstr "Saha Kalibrasyon Dizinini Seçme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:206
 msgid ""
 "WPIcal can calibrate a field based on one or more videos. All the "
 "calibration videos must be stored in their own directory, separate from any "
@@ -569,11 +528,11 @@ msgstr ""
 "Tüm kalibrasyon videoları, diğer dosyalardan ayrı olarak kendi dizinlerinde "
 "saklanmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:209
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:209
 msgid "Pinned Tag"
 msgstr "Sabitlenmiş Etiket"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:210
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:210
 msgid ""
 "The pinned tag is the tag that other tags are transformed relative to. This "
 "tag should be the tag that is the most accurate on the field."
@@ -581,11 +540,11 @@ msgstr ""
 "Sabitlenmiş etiket, diğer etiketlerin ona göre dönüştürüldüğü etikettir. Bu "
 "etiket sahadaki en doğru etiket olmalıdır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:213
 msgid "View Field Calibration"
 msgstr "Saha Kalibrasyonunu Görüntüleme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:214
 msgid ""
 "After the calibration is completed, you can view the difference between the "
 "reference tags and the calibrated tags to double check that your calibrated "
@@ -595,7 +554,7 @@ msgstr ""
 "görünüp görünmediğini iki kez kontrol etmek için referans etiketler ile "
 "kalibre edilmiş etiketler arasındaki farkı görüntüleyebilirsiniz."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:216
 msgid ""
 "Differences are shown in meters and degrees. The differences are calculated "
 "by taking the difference between the pose of the tag in the ideal map and "
@@ -605,7 +564,7 @@ msgstr ""
 "haritadaki pozu ile kalibre edilmiş haritadaki pozu arasındaki fark alınarak"
 " hesaplanır."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:218
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:218
 msgid ""
 "References show the pose of the calibrated tag in relation to another "
 "calibrated tag to aid in double checking the tag's position relative to "
@@ -615,14 +574,14 @@ msgstr ""
 "yardımcı olmak için kalibre edilmiş etiketin başka bir kalibre edilmiş "
 "etikete göre pozunu gösterir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:220
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:220
 msgid ""
 ":guilabel:`Focused Tag` is the tag that WPIcal is calculating the position "
 "error of."
 msgstr ""
 ":guilabel:`Focused Tag`, WPIcal'ın konum hatasını hesapladığı etikettir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:222
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:222
 msgid ""
 ":guilabel:`Reference Tag` is the tag that the :guilabel:`Focused Tag` is "
 "being compared to."
@@ -630,11 +589,11 @@ msgstr ""
 ":guilabel:`Reference Tag`, :guilabel:`Focused Tag`'in karşılaştırıldığı "
 "etikettir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:224
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:224
 msgid "Image of WPIcal's visualization window."
 msgstr "WPIcal'ın görselleştirme penceresinin görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:227
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:227
 msgid ""
 "WPIcal is meant to correct for SMALL variations in tag placement. It is "
 "still important that you set up your Apriltags in mostly the correct "
@@ -645,7 +604,7 @@ msgstr ""
 "Apriltag'lerinizi büyük ölçüde doğru konum ve yönelimde kurmanız yine de "
 "önemlidir."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:228
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:228
 msgid ""
 "Make sure that you verify the results of each calibration thoroughly to "
 "ensure that your calibration matches your field setup accurately."
@@ -654,11 +613,11 @@ msgstr ""
 "için her kalibrasyonun sonuçlarını ayrıntılı olarak doğruladığınızdan emin "
 "olun."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:231
 msgid "Combine Field Calibrations"
 msgstr "Saha Kalibrasyonlarını Birleştirme"
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:233
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:232
 msgid ""
 "WPIcal can combine multiple field calibrations into a single field "
 "calibration. This is useful in cases where fields are split into multiple "
@@ -670,11 +629,11 @@ msgstr ""
 "yararlıdır. Saha kalibrasyonlarını birleştirmek için :guilabel:`Combine "
 "Calibrations` düğmesini seçin."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:235
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:234
 msgid "Image of WPIcal's combine calibrations button highlighted."
 msgstr "WPIcal'ın kalibrasyonları birleştir düğmesi vurgulanmış görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:239
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:238
 msgid ""
 "Load in the ideal field map JSON and the field calibration JSONs you want to"
 " combine."
@@ -682,11 +641,11 @@ msgstr ""
 "İdeal saha haritası JSON'unu ve birleştirmek istediğiniz saha kalibrasyonu "
 "JSON'larını yükleyin."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:241
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:240
 msgid "Image of WPIcal's combine calibrations window."
 msgstr "WPIcal'ın kalibrasyonları birleştirme penceresinin görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:244
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:243
 msgid ""
 "WPIcal will prompt you to select which tags you would like to add to your "
 "combined field calibration. Change :guilabel:`Tag ID` to the ID of the tag "
@@ -700,21 +659,21 @@ msgstr ""
 "Etiketi birleşik saha kalibrasyonuna eklemek için :guilabel:`Add`'e, "
 "birleşik saha kalibrasyonundan kaldırmak için :guilabel:`Remove`'a basın."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:246
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:245
 msgid ""
 "Image of WPIcal's combine calibrations window after selecting field maps."
 msgstr ""
 "Saha haritaları seçildikten sonra WPIcal'ın kalibrasyonları birleştirme "
 "penceresinin görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:249
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:248
 msgid ""
 "Any tags that you do not include in the combination will fall back to the "
 "ideal field map."
 msgstr ""
 "Birleştirmeye dahil etmediğiniz etiketler ideal saha haritasına geri döner."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:251
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:250
 msgid ""
 "After selecting the tags you would like to add to your combined field "
 "calibration, drag and drop the calibrated fields to the tags you wish to "
@@ -724,7 +683,7 @@ msgstr ""
 "sonra kalibre edilmiş sahaları ilişkilendirmek istediğiniz etiketlere "
 "sürükleyip bırakın."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:253
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:252
 msgid ""
 "Image of WPIcal's combine calibrations window after dragging and dropping "
 "field maps."
@@ -732,7 +691,7 @@ msgstr ""
 "Saha haritaları sürükleyip bırakıldıktan sonra WPIcal'ın kalibrasyonları "
 "birleştirme penceresinin görüntüsü."
 
-#: ../../wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:256
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/wpilib-tools/wpical/index.rst:255
 msgid ""
 "After dragging and dropping the field maps, press :guilabel:`Download` to "
 "generate the combined field calibration .json and .fmap. If you have not yet"

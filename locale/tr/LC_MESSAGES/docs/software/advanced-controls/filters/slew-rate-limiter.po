@@ -5,16 +5,16 @@
 # 
 # Translators:
 # Duru Ünlü <aodunlu@gmail.com>, 2020
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:01+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,7 +26,28 @@ msgstr ""
 msgid "Slew Rate Limiter"
 msgstr "Dönme Hızı Sınırlayıcı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:5
+msgid ""
+"A common use for filters in *FIRST*\\ |reg| is to soften the behavior of "
+"control inputs (for example, the joystick inputs from your driver controls)."
+"  Unfortunately, a simple low-pass filter is poorly-suited for this job; "
+"while a low-pass filter will soften the response of an input stream to "
+"sudden changes, it will also wash out fine control detail and introduce "
+"phase lag.  A better solution is to limit the rate-of-change of the control "
+"input directly.  This is performed with a *slew rate limiter* - a filter "
+"that caps the maximum rate-of-change of the signal."
+msgstr ""
+"*FIRST*\\ |reg|'te filtrelerin yaygın bir kullanımı, kontrol girişlerinin "
+"(örneğin sürücü kontrollerinizden gelen joystick girişlerinin) davranışını "
+"yumuşatmaktır. Ne yazık ki basit bir alçak geçiren filtre bu iş için pek "
+"uygun değildir; alçak geçiren filtre bir giriş akışının ani değişikliklere "
+"verdiği yanıtı yumuşatsa da ince kontrol ayrıntılarını da silip faz "
+"gecikmesi ekler. Daha iyi bir çözüm, kontrol girişinin değişim hızını "
+"doğrudan sınırlamaktır. Bu bir *slew rate limiter* (değişim hızı "
+"sınırlayıcı) ile yapılır - sinyalin maksimum değişim hızını sınırlayan bir "
+"filtre."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:7
 msgid ""
 "A slew rate limiter can be thought of as a sort of primitive motion profile."
 "  In fact, the slew rate limiter is the first-order equivalent of the "
@@ -52,7 +73,7 @@ msgstr ""
 "giriş akışları için uygun bir trapezoidal profil kullanmak genellikle daha "
 "iyidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:9
 msgid ""
 "Slew rate limiting is supported in WPILib through the ``SlewRateLimiter`` "
 "class (`Java "
@@ -68,11 +89,11 @@ msgstr ""
 " :external:py:class:`Python <wpimath.SlewRateLimiter>`) aracılığıyla "
 "desteklenir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:12
 msgid "Creating a SlewRateLimiter"
 msgstr "Bir SlewRate Limiter oluşturma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:15
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:13
 msgid ""
 "The C++ ``SlewRateLimiter`` class is templated on the unit type of the "
 "input.  For more information on C++ units, see :ref:`docs/software/basic-"
@@ -82,7 +103,7 @@ msgstr ""
 "birimleri hakkında daha fazla bilgi için bkz. :ref:`docs/software/basic-"
 "programming/cpp-units:The C++ Units Library`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:15
 msgid ""
 "Because filters have \"memory\", each input stream requires its own filter "
 "object.  Do *not* attempt to use the same filter object for multiple input "
@@ -92,15 +113,15 @@ msgstr ""
 "gerektirir. Birden çok giriş akışı için aynı filtre nesnesini kullanmaya "
 "çalışmayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:17
 msgid "Creating a SlewRateLimiter is simple:"
 msgstr "Bir SlewRateLimiter oluşturmak basittir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:38
 msgid "Using a SlewRateLimiter"
 msgstr "Bir SlewRateLimiter' ı kullanma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:39
 msgid ""
 "Once your filter has been created, using it is easy - simply call the "
 "``calculate()`` method with the most recent input to obtain the filtered "
@@ -110,11 +131,20 @@ msgstr ""
 "elde etmek için en son girdiyle ``calculate()`` yöntemini çağırmanız "
 "yeterlidir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:68
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:59
 msgid "Using a SlewRateLimiter with DifferentialDrive"
 msgstr "DifferentialDrive ile SlewRateLimiter Kullanımı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:60
+msgid ""
+"The C++ example below templates the filter on ``wpi::units::scalar`` for use"
+" with doubles, since joystick values are typically dimensionless."
+msgstr ""
+"Aşağıdaki C++ örneği, joystick değerleri genellikle boyutsuz olduğundan, "
+"filtreyi double'larla kullanmak için ``wpi::units::scalar`` üzerinde "
+"şablonlar."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/advanced-controls/filters/slew-rate-limiter.rst:62
 msgid ""
 "A typical use of a SlewRateLimiter is to limit the acceleration of a robot's"
 " drive.  This can be especially handy for robots that are very top-heavy, or"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:05+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -28,7 +28,19 @@ msgstr ""
 msgid "Glass Widgets"
 msgstr "Glass Araçları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:3
+msgid ""
+"Specialized widgets are available for certain types that exist in robot "
+"code. These include objects logged through :doc:`Telemetry "
+"</docs/software/telemetry/telemetry>` or published through :doc:`Tunables "
+"</docs/software/telemetry/tunables>`, such as ``Selectable`` instances."
+msgstr ""
+"Robot kodunda bulunan belirli türler için özel widget'lar mevcuttur. Bunlara"
+" :doc:`Telemetry </docs/software/telemetry/telemetry>` üzerinden loglanan "
+"veya ``Selectable`` örnekleri gibi :doc:`Tunables "
+"</docs/software/telemetry/tunables>` üzerinden yayımlanan nesneler dahildir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:5
 msgid ""
 "Widget support in Glass is still in its infancy -- therefore, there are only"
 " a handful of widgets available. This list will grow as development work "
@@ -38,7 +50,7 @@ msgstr ""
 "yalnızca birkaç araç mevcuttur. Geliştirme çalışmaları devam ettikçe bu "
 "araçların sayısı artacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:7
 msgid ""
 "A widget can be renamed by right-clicking on its header and specifying a new"
 " name."
@@ -46,11 +58,22 @@ msgstr ""
 "Bir araç, başlığına sağ tıklanıp, yeni bir ad belirtilerek yeniden "
 "adlandırılabilmektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:11
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:10
 msgid "Hardware Widgets"
 msgstr "Donanım Araçları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:11
+msgid ""
+"Widgets for specific hardware (such as motor controllers) are available when"
+" the hardware object is logged with ``Telemetry``. Hardware is no longer "
+"published automatically through LiveWindow, so log each object periodically:"
+msgstr ""
+"Belirli donanımlara (motor sürücüleri gibi) ait widget'lar, donanım nesnesi "
+"``Telemetry`` ile loglandığında kullanılabilir. Donanım artık LiveWindow "
+"üzerinden otomatik olarak yayımlanmaz, bu yüzden her nesneyi periyodik "
+"olarak loglayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:27
 msgid ""
 "These can be accessed by selecting the :guilabel:`NetworkTables` menu "
 "option, clicking on :guilabel:`Telemetry` and choosing the desired widget."
@@ -59,23 +82,27 @@ msgstr ""
 ":guilabel:`Telemetry` üzerine tıklayarak ve istediğiniz widget'ı seçerek "
 "erişilebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:34
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:29
 msgid "The list of hardware that has widgets is below:"
 msgstr "Widget'ı bulunan donanımların listesi aşağıdadır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:31
 msgid "``DigitalInput``"
 msgstr "``DigitalInput``"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:37
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:32
 msgid "``DigitalOutput``"
 msgstr "``DigitalOutput``"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:33
+msgid "``OnboardIMU``"
+msgstr "``OnboardIMU``"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:34
 msgid "PWM motor controllers"
 msgstr "PWM motor sürücüleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:36
 msgid ""
 "Glass widgets for a PWM motor controller showing its output and a "
 "DigitalInput showing its state."
@@ -83,11 +110,41 @@ msgstr ""
 "Bir PWM motor sürücüsünün çıkışını ve bir DigitalInput'un durumunu gösteren "
 "Glass widget'ları."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:39
+msgid ""
+"The ``OnboardIMU`` widget shows the yaw angle in degrees. Counterclockwise "
+"is positive."
+msgstr ""
+"``OnboardIMU`` widget'ı yaw açısını derece cinsinden gösterir. Saat yönünün "
+"tersi pozitiftir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:41
+msgid ""
+"Glass gyro widget with a text box and a dial. Both show the yaw angle as 30 "
+"degrees, to the left of zero."
+msgstr ""
+"Bir metin kutusu ve bir kadran içeren Glass jiroskop widget'ı. İkisi de yaw "
+"açısını sıfırın solunda, 30 derece olarak gösterir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:45
 msgid "Selectable Widget"
 msgstr "Selectable Widget"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:71
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:46
+msgid ""
+"The :guilabel:`Selectable` widget represents a :doc:`Selectable "
+"</docs/software/telemetry/selectable>` instance from robot code. It is often"
+" used to select autonomous modes. Add named options and a default, then "
+"publish the ``Selectable`` instance with ``Tunables`` once during "
+"initialization:"
+msgstr ""
+":guilabel:`Selectable` widget'ı, robot kodundaki bir :doc:`Selectable "
+"</docs/software/telemetry/selectable>` örneğini temsil eder. Genellikle "
+"otonom modları seçmek için kullanılır. Adlandırılmış seçenekleri ve bir "
+"varsayılanı ekleyin, ardından ``Selectable`` örneğini başlatma sırasında bir"
+" kez ``Tunables`` ile yayımlayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:62
 msgid ""
 "The :guilabel:`Selectable` widget will appear in the "
 ":guilabel:`NetworkTables` menu underneath the :guilabel:`Tunables` table."
@@ -95,7 +152,7 @@ msgstr ""
 ":guilabel:`Selectable` widget'ı :guilabel:`NetworkTables` menüsünde "
 ":guilabel:`Tunables` tablosunun altında görünür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:73
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:64
 msgid ""
 "The NetworkTables menu open to Tunables, Auto Selector, with the Auto "
 "Selector widget showing \"Simple Auto\"."
@@ -103,11 +160,42 @@ msgstr ""
 "Tunables, Auto Selector'a açılmış NetworkTables menüsü ve \"Simple Auto\" "
 "gösteren Auto Selector widget'ı."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:79
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:67
+msgid ""
+"See :doc:`/docs/software/telemetry/selectable` for how to add options, set a"
+" default, and read the selected option in robot code."
+msgstr ""
+"Seçeneklerin nasıl ekleneceği, varsayılanın nasıl ayarlanacağı ve seçilen "
+"seçeneğin robot kodunda nasıl okunacağı için "
+":doc:`/docs/software/telemetry/selectable` sayfasına bakın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:70
 msgid "PID Controller Widget"
 msgstr "PID Kontrolör Aracı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:71
+msgid ""
+"The :guilabel:`PID Controller` widget allows you to quickly tune PID values "
+"for a certain controller. Publish the ``PIDController`` instance through "
+"Tunables once during initialization:"
+msgstr ""
+":guilabel:`PID Controller` widget'ı, belirli bir kontrolcünün PID "
+"değerlerini hızlıca ayarlamanıza olanak tanır. ``PIDController`` örneğini "
+"başlatma sırasında bir kez Tunables üzerinden yayımlayın:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:88
+msgid ""
+"Open the controller under :guilabel:`NetworkTables` -> :guilabel:`Tunables` "
+"to tune P, I, and D values for various setpoints. To display controller "
+"state without allowing edits, log the controller periodically through "
+"Telemetry instead."
+msgstr ""
+"Çeşitli setpoint'ler için P, I ve D değerlerini ayarlamak üzere kontrolcüyü "
+":guilabel:`NetworkTables` -> :guilabel:`Tunables` altında açın. Kontrolcü "
+"durumunu düzenlemeye izin vermeden görüntülemek için bunun yerine "
+"kontrolcüyü Telemetry üzerinden periyodik olarak loglayın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:90
 msgid ""
 "PID widget for the Elevator PID Controller. P = 3.0, I = 0.001, D = 0.050, "
 "Setpoint = 0.0."
@@ -115,11 +203,11 @@ msgstr ""
 "Asansör PID Kontrolörü için PID aracı. P = 3.0, I = 0.001, D = 0.050, Ayar "
 "Noktası = 0.0."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:94
 msgid "DriverStation Widget"
 msgstr "DriverStation Widget'ı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:95
 msgid ""
 "The :guilabel:`DriverStation` widget is published by default by the robot "
 "program. This widget displays basic information about the robot's enabled "
@@ -134,7 +222,7 @@ msgstr ""
 "veriler vb. gibi temel bilgileri görüntüler. :guilabel:`NetworkTables` menü "
 "öğesi seçilip :guilabel:`DriverStation` üzerine tıklanarak görülebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/dashboards/glass/widgets.rst:97
 msgid ""
 "DriverStation widget showing E-Stopped, Robot Enabled, Robot Mode, FMS "
 "Attached, DS Attached, Alliance Station and Game Data."

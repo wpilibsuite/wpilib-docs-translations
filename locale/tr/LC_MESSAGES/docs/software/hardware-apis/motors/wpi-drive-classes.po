@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2021-06-22 22:07+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -30,26 +30,26 @@ msgstr ""
 msgid "Using the WPILib Classes to Drive your Robot"
 msgstr "Robotunuzu Sürmek için WPILib Sınıflarının Kullanımı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:5
 msgid ""
 "WPILib includes many classes to help make your robot get driving faster."
 msgstr ""
 "WPILib, robotunuzun daha kısa sürede işlevsel hale getirmeye yardımcı birçok"
 " sınıf içermektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:8
 msgid "Standard drivetrains"
 msgstr "Standart drivetrain'ler"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:10
 msgid "Differential Drive Robots"
 msgstr "Diferansiyel Sürüş Robotları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:13
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:11
 msgid "The wiring of a simple differential drive robot."
 msgstr "Basit bir diferansiyel sürüş robotunun kablolaması."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:17
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:15
 msgid ""
 "These drive bases typically have two or more in-line traction or omni  "
 "wheels per side (e.g., 6WD or 8WD) and may also be known as  \"skid-steer\","
@@ -68,15 +68,15 @@ msgstr ""
 "dönüş yapabilmektedir. Bu drivetrain'ler, yanlamasına öteleme hareketine "
 "olanak tanımamaktadır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:20
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:18
 msgid "Mecanum Drive"
 msgstr "Mecanum Sürüşü"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:19
 msgid "A four wheel Mecanum robot using the KOP chassis."
 msgstr "KOP şasesini kullanan dört tekerlekli bir Mecanum robotu."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:25
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:23
 msgid ""
 "Mecanum drive is a method of driving using specially designed wheels that "
 "allow the robot to drive in any direction without changing the orientation "
@@ -96,7 +96,7 @@ msgstr ""
 "geleneksel bir sürücüde olduğu gibi düz ileriye değil 45 derecelik bir "
 "açıyla uygulanmasına neden olan silindirik baklalara sahiptir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:27
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:25
 msgid ""
 "When viewed from the top, the rollers on a mecanum drivetrain should form an"
 " 'X' pattern. This results in the force vectors (when driving the wheel "
@@ -121,15 +121,15 @@ msgstr ""
 "birleştirilerek herhangi bir yönde ve dönüşte aynı anda öteleme "
 "sağlanabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:30
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:28
 msgid "Swerve Drive"
 msgstr "Swerve Sürüş"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:32
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:29
 msgid "A swerve drive robot using WCP X2i swerve modules."
 msgstr "WCP X2i swerve modülleri kullanan bir swerve sürüşlü robot."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:33
 msgid ""
 "Swerve drive is a method of driving using independently steerable and "
 "drivable wheels. This allows the robot to drive in any direction without "
@@ -146,15 +146,15 @@ msgstr ""
 "değil, kuvvet vektörleri doğrudan ileriyi gösterecek şekilde sürülebilirler."
 " Bu, mecanum sürüşe göre daha verimli hareket ve daha iyi çekiş sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:36
 msgid "Drive Class Conventions"
 msgstr "Sürüş Sınıfı Kuralları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:42
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:38
 msgid "Motor Inversion"
 msgstr "Motor Yönünü Ters Çevirme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:44
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:39
 msgid ""
 "It is the responsibility of the user to manage proper inversions for their "
 "drivetrain. Users can invert motors by calling "
@@ -182,11 +182,11 @@ msgstr "C++"
 msgid "Python"
 msgstr "Python"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:70
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:65
 msgid "Squaring Inputs"
 msgstr "Girişlerin Karesini Alma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:72
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:66
 msgid ""
 "When driving robots, it is often desirable to manipulate the joystick inputs"
 " such that the robot has finer control at low speeds while still using the "
@@ -205,11 +205,11 @@ msgstr ""
 "squaredInputs parametresiyle sürüş metotlarından birini kullanın ve bunu "
 "false olarak ayarlayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:75
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:69
 msgid "Maximum Output"
 msgstr "Maksimum Çıkış"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:77
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:70
 msgid ""
 "Sometimes drivers feel that their drivetrain is driving too fast and want to"
 " limit the output.  This can be accomplished with the `setMaxOutput()` "
@@ -221,11 +221,11 @@ msgstr ""
 "çıkış, kareli girişler gibi önceki sürüş fonksiyonlarının sonucuyla "
 "çarpılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:80
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:73
 msgid "Motor Safety"
 msgstr "Motor Safety"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:82
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:74
 msgid ""
 "Motor Safety is a mechanism in WPILib that takes the concept of a watchdog "
 "and breaks it out into one watchdog (Motor Safety timer) for each individual"
@@ -239,7 +239,7 @@ msgstr ""
 "bırakırsa tüm aktüatör çıkışlarını devre dışı bırakan sistem watchdog'una ek"
 " olduğunu unutmayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:76
 msgid ""
 "The purpose of the Motor Safety mechanism is the same as the purpose of a "
 "watchdog timer, to disable mechanisms which may cause harm to themselves, "
@@ -272,7 +272,7 @@ msgstr ""
 "nesnelerinde etkin, diğer tüm motor sürücüleri ve servolar içinse devre "
 "dışıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:78
 msgid ""
 "The Motor Safety feature operates by maintaining a timer that tracks how "
 "long it has been since the feed() method has been called for that actuator. "
@@ -290,7 +290,7 @@ msgstr ""
 "sınıfının set() ve setAngle() yöntemleri, aktüatör çıkışının güncellendiğini"
 " bildirmek için feed() çağırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:88
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:80
 msgid ""
 "The Motor Safety interface of motor controllers can be interacted with by "
 "the user using the following methods:"
@@ -298,7 +298,7 @@ msgstr ""
 "Motor sürücülerinin Motor Güvenliği arabirimi, aşağıdaki yöntemler "
 "kullanılarak kullanıcı tarafından etkileşime girebilir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:98
 msgid ""
 "By default all Drive objects enable Motor Safety. Depending on the mechanism"
 " and the structure of your program, you may wish to configure the timeout "
@@ -312,11 +312,11 @@ msgstr ""
 "Zaman aşımı süresi aktüatör başına gerçekleştirilen bir yapılandırmadır, "
 "genel bir ayar değildir. Varsayılan (ve faydalı en düşük) değer 100ms'dir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:109
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:101
 msgid "Axis Conventions"
 msgstr "Eksen Düzenleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:111
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:102
 msgid ""
 "The drive classes use the NWU axes convention (North-West-Up as external "
 "reference in the world frame). The positive X axis points ahead, the "
@@ -330,7 +330,7 @@ msgstr ""
 "kullanmamızın sebebi kütüphanenin geri kalanının, ve genel olarak "
 "matematiğin, NWU eksen düzeni kullanıyor olmasıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:113
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:104
 msgid ""
 "Joysticks follow NED (North-East-Down) convention, where the positive X axis"
 " points ahead, the positive Y axis points right, and the positive Z axis "
@@ -350,7 +350,7 @@ msgstr ""
 "değer negatif olacaktır. Kolunun ileri doğru oynatmak X ekseni etrafında "
 "gerçekleşen bir CCW dönmesidir, yani elde edilen değer pozitif olacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:106
 msgid ""
 "See the :doc:`/docs/software/basic-programming/coordinate-system` section "
 "for more detail about the axis conventions and coordinate systems."
@@ -358,13 +358,13 @@ msgstr ""
 "Eksen düzenleri ve koordinat düzlemlerine dair daha fazla bilgi için bkz. "
 ":doc:`/docs/software/basic-programming/coordinate-system` bölümü."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:118
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:109
 msgid "Using the DifferentialDrive class to control Differential Drive robots"
 msgstr ""
 "Diferansiyel Sürüşe sahip robotların yönetimi için DifferentialDrive "
 "sınıfını kullanmak"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:120
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:110
 msgid ""
 "The DifferentialDrive class handles the differential drivetrain "
 "configuration. These drive bases typically have two or more in-line traction"
@@ -382,7 +382,7 @@ msgstr ""
 " (\"Tank\", \"Arcade\" veya \"Curvature\") kontrol etmek için aşağıdaki "
 "makalede açıklanan yöntemler vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:112
 msgid ""
 "DifferentialDrive is a method provided for the control of \"skid-steer\" or "
 "\"West Coast\" drivetrains, such as the Kit of Parts chassis. Instantiating "
@@ -396,46 +396,17 @@ msgstr ""
 msgid "C++ (Header)"
 msgstr "C ++ (Header-Üstbilgi)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:149
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:139
 msgid "Multi-Motor DifferentialDrive"
 msgstr "Çok Motorlu DifferentialDrive"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:151
-msgid ""
-"Many FRC\\ |reg| drivetrains have more than 1 motor on each side. Classes "
-"derived from ``PWMMotorController`` (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/motor/PWMMotorController.html>`__"
-" / `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_p_w_m_motor_controller.html>`__"
-" / :external:py:class:`Python <wpilib.PWMMotorController>`) have an "
-"``addFollower`` method so that multiple follower motor controllers can be "
-"updated when the leader motor controller is commanded. CAN motor controllers"
-" have similar features, review the vendor's documentation to see how to use "
-"them. The examples below show a 4 motor (2 per side) drivetrain. To extend "
-"to more motors, simply create the additional controllers and use additional "
-"``addFollower`` calls."
-msgstr ""
-"Birçok FRC\\ |reg| drivetrain'inde her tarafta 1'den fazla motor bulunur. "
-"``PWMMotorController``'dan (`Java "
-"<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/hardware/motor/PWMMotorController.html>`__"
-" / `C++ "
-"<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_p_w_m_motor_controller.html>`__"
-" / :external:py:class:`Python <wpilib.PWMMotorController>`) türetilen "
-"sınıfların bir ``addFollower`` yöntemi vardır; böylece lider motor "
-"sürücüsüne komut verildiğinde birden fazla takipçi motor sürücüsü "
-"güncellenebilir. CAN motor sürücülerinin benzer özellikleri vardır; nasıl "
-"kullanılacaklarını görmek için tedarikçinin dokümantasyonunu inceleyin. "
-"Aşağıdaki örnekler 4 motorlu (her tarafta 2) bir drivetrain'i gösterir. Daha"
-" fazla motora genişletmek için ek sürücüleri oluşturmanız ve ek "
-"``addFollower`` çağrıları kullanmanız yeterlidir."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:158
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:147
 msgid "Class variables (e.g. in Robot.java or Subsystem):"
 msgstr ""
 "Sınıf değişkenleri (örn. Robot.java veya Alt sistem) aşağıdaki şekildedir:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:164
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:180
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:153
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:169
 msgid "In Robot or Subsystem constructor:"
 msgstr "Robot veya Alt sistem constructor'ında aşağıdaki şekildedir:"
 
@@ -443,11 +414,11 @@ msgstr "Robot veya Alt sistem constructor'ında aşağıdaki şekildedir:"
 msgid "C++ (Source)"
 msgstr "C ++ (Kaynak)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:195
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:184
 msgid "Drive Modes"
 msgstr "Sürüş Modları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:197
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:185
 msgid ""
 "The DifferentialDrive class contains three default methods for controlling "
 "skid-steer or WCD robots. Note that you can create your own methods of "
@@ -459,7 +430,7 @@ msgstr ""
 "metotlarınızı oluşturabileceğinizi ve bunların sol ve sağ motorlar için "
 "türetilmiş girdilerle tankDrive() çağırmasını sağlayabileceğinizi unutmayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:187
 msgid ""
 "The Tank Drive mode is used to control each side of the drivetrain "
 "independently (usually with an individual joystick axis controlling each). "
@@ -474,7 +445,7 @@ msgstr ""
 "atlanmıştır; drivetrain oluşturma için yukarıya, Joystick oluşturma için "
 "aşağıya bakın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:189
 msgid ""
 "The Arcade Drive mode is used to control the drivetrain using speed/throttle"
 " and rotation rate. This is typically used either with two axes from a "
@@ -492,7 +463,7 @@ msgstr ""
 "Nesnelerin oluşturulması atlanmıştır; drivetrain oluşturma için yukarıya, "
 "Joystick oluşturma için aşağıya bakın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:191
 msgid ""
 "Like Arcade Drive, the Curvature Drive mode is used to control the "
 "drivetrain using speed/throttle and rotation rate. The difference is that "
@@ -508,22 +479,22 @@ msgstr ""
 "üçüncü :code:`boolean` parametresi true olduğunda etkinleştirilen yerinde "
 "döndürmeyi de destekler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:226
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:277
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:262
 msgid "Todo"
 msgstr "Yapılacaklar"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:226
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:277
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:213
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:262
 msgid "Add RLI for python example above."
 msgstr "Yukarıdaki python örneği için RLI ekle."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:229
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:216
 msgid "Using the MecanumDrive class to control Mecanum Drive robots"
 msgstr ""
 "Mecanum Drive robotlarını kontrol etmek için MecanumDrive sınıfını kullanma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:231
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:217
 msgid ""
 "MecanumDrive is a method provided for the control of holonomic drivetrains "
 "with Mecanum wheels, such as the Kit of Parts chassis with the mecanum drive"
@@ -535,11 +506,11 @@ msgstr ""
 "kontrolü için sağlanan bir yöntemdir. Bir MecanumDrive'ı örneklemek bu kadar"
 " basit:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:248
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:234
 msgid "Mecanum Drive Modes"
 msgstr "Mecanum Sürüş Modları"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:250
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:236
 msgid ""
 "The drive axis conventions are different from common joystick axis "
 "conventions. See the `Axis Conventions`_ above for more information."
@@ -547,7 +518,7 @@ msgstr ""
 "Sürüş ekseni kuralları, yaygın joystick ekseni kurallarından farklıdır. Daha"
 " fazla bilgi için yukarıdaki `Axis Conventions`_ bölümüne bakın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:252
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:238
 msgid ""
 "The MecanumDrive class contains two different default modes of driving your "
 "robot's motors."
@@ -555,7 +526,7 @@ msgstr ""
 "MecanumDrive sınıfı, robotunuzun motorlarını sürmek için iki farklı "
 "varsayılan mod içerir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:254
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:240
 msgid ""
 "driveCartesian: Angles are measured counterclockwise from the positive X "
 "axis. The robot's speed is independent from its angle or rotation rate."
@@ -563,7 +534,7 @@ msgstr ""
 "driveCartesian: Açılar pozitif X ekseninden saat yönünün tersine ölçülür. "
 "Robotun hızı, açısından veya dönme hızından bağımsızdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:256
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:242
 msgid ""
 "drivePolar: Angles are measured counter-clockwise from straight ahead. The "
 "speed at which the robot drives (translation) is independent from its angle "
@@ -572,11 +543,11 @@ msgstr ""
 "drivePolar: Açılar, önden saat yönünün tersine ölçülür. Robotun hareket "
 "ettiği hız (öteleme), açısından veya dönüş hızından bağımsızdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:280
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:265
 msgid "Field-Oriented Driving"
 msgstr "Sahaya Göre Sürüş (Field-Oriented Driving)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:282
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:266
 msgid ""
 "A 4th parameter can be supplied to the ``driveCartesian(double xVelocity, "
 "double yVelocity, double zRotation, Rotation2d gyroAngle)`` method, the "
@@ -597,7 +568,7 @@ msgstr ""
 "robotun sürücülerden uzaklaşmasını, kendilerine doğru çekildiğinde ise "
 "sürücülere yaklaşmasını sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:284
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:268
 msgid ""
 "The use of field-oriented driving often makes the robot much easier to "
 "drive, especially compared to a \"robot-oriented\" drive system where the "
@@ -607,14 +578,14 @@ msgstr ""
 "kontrollerin ters döndüğü \"robota yönelik\" bir sürüş sistemine kıyasla "
 "robotu sürmeyi çoğu zaman çok daha kolay hâle getirir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:286
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:270
 msgid ""
 "Just remember to get the gyro angle each time ``driveCartesian()`` is "
 "called."
 msgstr ""
 "``driveCartesian()`` her çağrıldığında jiroskop açısını almayı unutmayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:288
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:274
 msgid ""
 "Many teams also like to ramp the joysticks inputs over time to promote a "
 "smooth acceleration and reduce jerk.  This can be accomplished with a "
@@ -626,11 +597,11 @@ msgstr ""
 "<docs/software/advanced-controls/filters/slew-rate-limiter:Slew Rate "
 "Limiter>` ile gerçekleştirilebilmektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:291
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:277
 msgid "Swerve Drive SW"
 msgstr "Swerve Sürüş Yazılımı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:293
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:278
 msgid ""
 "WPILib does not have a default class for controlling swerve drive. The "
 "WPILib swerve drive kinematics classes can be used to help with the math for"
@@ -672,11 +643,11 @@ msgstr ""
 "<https://github.com/wpilibsuite/allwpilib/tree/v2027.1-1.0-beta/wpilibcExamples/src/main/cpp/examples/SwerveDrivePoseEstimator>`__)"
 " örneklerinde kullanılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:296
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:281
 msgid "Third Party Swerve Drive Libraries"
 msgstr "Üçüncü Taraf Swerve Sürüş Kütüphaneleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:298
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:282
 msgid ""
 "There are also third party libraries for controlling swerve drive. These "
 "libraries typically include classes for controlling the swerve modules and "
@@ -690,7 +661,7 @@ msgstr ""
 "özellikler de içerebilir. Bu kütüphanelerin nasıl kullanılacağı hakkında "
 "daha fazla bilgi için tedarikçinin dokümantasyonuna bakın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:300
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:284
 msgid ""
 "`AdvantageKit Swerve <https://docs.advantagekit.org/getting-"
 "started/template-projects>`__: There are templates provided by AdvantageKit "
@@ -701,7 +672,7 @@ msgstr ""
 "swerve sürüşlü robotları kontrol etmeye yönelik AdvantageKit tarafından "
 "sağlanan şablonlar vardır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:302
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:286
 msgid ""
 "`CTRE Swerve Project Generator <https://v6.docs.ctr-"
 "electronics.com/en/latest/docs/tuner/tuner-swerve/index.html>`__: This is a "
@@ -713,7 +684,7 @@ msgstr ""
 "tarafından motor sürücüleri, enkoderleri ve jiroskopları için swerve sürüş "
 "kodu üretmek amacıyla sağlanan bir araçtır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:304
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:288
 msgid ""
 "`Rev Max Swerve Template <https://github.com/REVrobotics/MAXSwerve-Java-"
 "Template>`__: This is a template provided by REV Robotics for controlling "
@@ -723,7 +694,7 @@ msgstr ""
 "Template>`__: REV Robotics tarafından MAX Swerve sürüş sistemlerini kontrol "
 "etmek için sağlanan bir şablondur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:306
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:290
 msgid ""
 "`Thrifty Swerve Generator "
 "<https://docs.home.thethriftybot.com/pages/thrifty-config.html>`__: This is "
@@ -735,7 +706,7 @@ msgstr ""
 "ThriftyBot tarafından motor sürücüleri ve enkoderleri için swerve sürüş kodu"
 " üretmek amacıyla sağlanan bir araçtır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:308
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/hardware-apis/motors/wpi-drive-classes.rst:292
 msgid ""
 "`Yet Another Mechanism System (YAMS) "
 "<https://yagsl.gitbook.io/yams/documentation/tutorials/swerve-drive>`__: "

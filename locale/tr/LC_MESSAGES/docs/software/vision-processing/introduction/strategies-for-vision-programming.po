@@ -7,16 +7,16 @@
 # Esra ÖZEMRE <esra.ozemre@tfo.k12.tr>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Doruk Doğular, 2026
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:05+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,7 +28,7 @@ msgstr ""
 msgid "Strategies for Vision Programming"
 msgstr "Görüntü Programlama Stratejileri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:6
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:5
 msgid ""
 "Using computer vision is a great way of making your robot be responsive to "
 "the elements on the field and make it much more autonomous. Often in FRC\\ "
@@ -46,7 +46,7 @@ msgstr ""
 "eğer meydan okumayı gerçekleştirebilecek özerk bir kodunuz varsa, o zaman "
 "insan sürücülere yardımcı olmak için teleop döneminde de kullanılabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:8
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:7
 msgid ""
 "There are many options for choosing the components for vision processing and"
 " where the vision program should run. WPILib and associated tools support a "
@@ -60,15 +60,15 @@ msgstr ""
 "vermeleri için büyük bir esneklik sağlar. Bu makale, mevcut birçok seçenek "
 "ve değiş tokuş hakkında size fikir vermeye çalışacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:10
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:9
 msgid "Different vision workflows in FRC."
 msgstr "FRC'deki farklı görüntü işleme iş akışları."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:13
 msgid "OpenCV Computer Vision Library"
 msgstr "OpenCV Computer Vision Kitaplığı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:16
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:14
 msgid ""
 "**OpenCV** is an open source computer vision library that is widely used "
 "throughout academia and industry. It has support from hardware manufacturers"
@@ -92,11 +92,11 @@ msgstr ""
 "yardımcı araçlar bulunur. OpenCV hakkında daha fazla bilgi için bkz. "
 "https://opencv.org."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:19
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:17
 msgid "Vision Code on Systemcore"
 msgstr "Systemcore üzerinde görüntü işleme kodu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:21
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:18
 msgid ""
 "The chain from a USB Webcam to Systemcore to the VH-109 radio over a video "
 "stream to the driver station computer."
@@ -104,7 +104,7 @@ msgstr ""
 "Bir USB web kamerasından Systemcore'a, oradan VH-109 radyosuna ve video "
 "yayını üzerinden driver station bilgisayarına uzanan zincir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:21
 msgid ""
 "Vision code can be embedded into the main robot program on Systemcore. "
 "Building and running the vision code is straightforward because it is built "
@@ -128,7 +128,7 @@ msgstr ""
 "izleyin; istediğiniz kare hızını korumak için gerekirse çözünürlüğü düşürün,"
 " decimation değerini artırın veya daha az kamera kullanın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:26
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:23
 msgid ""
 "In this approach, the vision code simply produces results that the robot "
 "code directly uses. Be careful about synchronization issues when writing "
@@ -140,7 +140,7 @@ msgstr ""
 " yazarken senkronizasyon sorunlarına dikkat edin. WPILib'deki VisionRunner "
 "sınıfı bunu kolaylaştırır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:28
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:25
 msgid ""
 "Using functions provided by the CameraServer class, the video stream can be "
 "sent to dashboards such as Elastic so operators can see what the camera "
@@ -154,11 +154,11 @@ msgstr ""
 "dashboard görünümünde ayırt edilebilmesi için OpenCV komutlarıyla "
 "görüntülere işaretlemeler eklenebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:31
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:28
 msgid "Vision Code on DS Computer"
 msgstr "DS Bilgisayarda Görüntü Kodu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:33
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:29
 msgid ""
 "Same as the above diagram but the Driver Station computer must process that "
 "video and send NetworkTables updates back to Systemcore."
@@ -167,7 +167,7 @@ msgstr ""
 "işlemesi ve NetworkTables güncellemelerini Systemcore'a geri göndermesi "
 "gerekir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:36
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:32
 msgid ""
 "When vision code is running on the DS computer, the video is streamed back "
 "to the Driver Station laptop for processing. You can write your own vision "
@@ -181,7 +181,7 @@ msgstr ""
 "uygulaması bulunduğu ve OpenCV bağlayıcıları çok iyi olduğu için Python iyi "
 "bir seçimdir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:38
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:34
 msgid ""
 "After the images are processed, the key values such as the target position, "
 "distance, or anything else you need can be sent back to the robot with "
@@ -196,11 +196,19 @@ msgstr ""
 "genişliği sınırlamaları da işleme için kullanılan görüntülerin maksimum "
 "çözünürlüğünü ve FPS'sini sınırlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:43
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:36
+msgid ""
+"The video stream can be displayed on a dashboard such as "
+":doc:`/docs/software/dashboards/elastic`."
+msgstr ""
+"Video yayını :doc:`/docs/software/dashboards/elastic` gibi bir dashboard'da "
+"görüntülenebilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:39
 msgid "Vision Code on Coprocessor"
 msgstr "Yardımcı İşlemcide Görüntü Kodu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:40
 msgid ""
 "Coprocessor is on same network as Systemcore so it offloads the compute "
 "without having the latency of going to the Driver Station and back."
@@ -208,7 +216,7 @@ msgstr ""
 "Yardımcı işlemci Systemcore ile aynı ağdadır; böylece Driver Station'a gidip"
 " dönmenin gecikmesi olmadan hesaplama yükünü üstlenir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:48
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:43
 msgid ""
 "Coprocessors such as the Raspberry Pi are ideal for supporting vision code "
 "(see :ref:`docs/software/vision-processing/wpilibpi/using-the-raspberry-pi-"
@@ -234,7 +242,7 @@ msgstr ""
 "yardımcı işlemcileri kullandı, ancak bu yaklaşım genellikle gelişmiş Linux "
 "ve programlama bilgisi gerektiriyor."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:50
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:45
 msgid ""
 "This approach takes a bit more programming expertise as well as a small "
 "amount of additional weight, but otherwise it brings the best of both worlds"
@@ -248,7 +256,7 @@ msgstr ""
 "paylaşmaz ve görüntü işleme çok düşük gecikme veya bant genişliği "
 "kullanımıyla yapılabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:52
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:47
 msgid ""
 "Data can be sent from the vision program on the coprocessor to the robot "
 "using NetworkTables or a private protocol over a network or serial "
@@ -258,11 +266,11 @@ msgstr ""
 " bir ağ veya seri bağlantı üzerinden özel bir protokol kullanılarak "
 "gönderilebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:55
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:50
 msgid "Camera Options"
 msgstr "Kamera Seçenekleri"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:51
 msgid ""
 "There are a number of camera options supported by WPILib. Cameras have a "
 "number of parameters that affect operation; for example, frame rate and "
@@ -276,7 +284,7 @@ msgstr ""
 " etkili işleme süresi ayarlandığında ve sürücü istasyonuna gönderilirse, "
 "sahadaki mevcut bant genişliğini aşabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vision-processing/introduction/strategies-for-vision-programming.rst:53
 msgid ""
 "The CameraServer class in C++ and Java is used to interface with cameras "
 "connected to the robot. It retrieves frames for local processing through a "

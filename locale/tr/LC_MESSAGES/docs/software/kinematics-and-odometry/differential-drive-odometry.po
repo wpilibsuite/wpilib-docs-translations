@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2020-04-25 02:03+0000\n"
 "Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -90,27 +90,11 @@ msgstr ""
 "olarak). Varsayılan olarak robot ``x = 0, y = 0, theta = 0`` konumunda "
 "başlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:16
-msgid ""
-"0 degrees / radians represents the robot angle when the robot is facing "
-"directly toward your opponent's alliance station. As your robot turns to the"
-" left, your gyroscope angle should increase. Gyroscopes should supply a "
-"``getRotation2d``/``GetRotation2d`` method that you can use for this "
-"purpose. See :doc:`/docs/software/basic-programming/coordinate-system` for "
-"more information about the coordinate system."
-msgstr ""
-"0 derece / radyan, robot doğrudan rakip ittifak istasyonuna baktığındaki "
-"robot açısını temsil eder. Robotunuz sola döndükçe jiroskop açınız "
-"artmalıdır. Jiroskoplar bu amaçla kullanabileceğiniz bir "
-"``getRotation2d``/``GetRotation2d`` yöntemi sağlamalıdır. Koordinat sistemi "
-"hakkında daha fazla bilgi için bkz. :doc:`/docs/software/basic-"
-"programming/coordinate-system`."
-
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:56
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:53
 msgid "Updating the Robot Pose"
 msgstr "Robot Duruşunu Güncelleme"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:57
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:54
 msgid ""
 "The ``update`` method can be used to update the robot's position on the "
 "field. This method must be called periodically, preferably in the "
@@ -127,7 +111,7 @@ msgstr ""
 "güncellenmiş yeni pozunu döndürür. Bu yöntem robotun jiroskop açısını, sol "
 "enkoder mesafesini ve sağ enkoder mesafesini alır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:59
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:56
 msgid ""
 "If the robot is moving forward in a straight line, **both** distances (left "
 "and right) must be increasing positively -- the rate of change must be "
@@ -136,11 +120,11 @@ msgstr ""
 "Robot düz bir çizgide ileri gidiyorsa **her iki** mesafe de (sol ve sağ) "
 "pozitif yönde artmalıdır -- değişim hızı pozitif olmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:94
 msgid "Resetting the Robot Pose"
 msgstr "Robot Duruşunu Sıfırlama"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:101
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:95
 msgid ""
 "The robot pose can be reset via the ``resetPosition`` (Java) / "
 "``reset_position`` (Python) / ``ResetPosition`` (C++) method. This method "
@@ -152,7 +136,7 @@ msgstr ""
 "alır: mevcut jiroskop açısı, sol ve sağ tekerlek konumları ve sahaya göre "
 "yeni pose."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:103
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:97
 msgid ""
 "If at any time, you decide to reset your gyroscope or encoders, the "
 "``resetPosition`` method MUST be called with the new gyro angle and wheel "
@@ -162,7 +146,7 @@ msgstr ""
 "verirseniz, ``resetPosition`` yöntemi yeni jiroskop açısı ve tekerlek "
 "mesafeleriyle MUTLAKA çağrılmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:105
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:99
 msgid ""
 "A full example of a differential drive robot with odometry is available "
 "here: `C++ "
@@ -180,7 +164,7 @@ msgstr ""
 " / `Python "
 "<https://github.com/robotpy/mostrobotpy/tree/main/examples/robot/DifferentialDriveBot>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:107
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/kinematics-and-odometry/differential-drive-odometry.rst:101
 msgid ""
 "In addition, the ``getPose`` (Java) / ``get_pose`` (Python) / ``GetPose`` "
 "(C++) methods can be used to retrieve the current robot pose without an "

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 16:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2027-01-01 04:03+0000\n"
 "Last-Translator: Doruk Doğular, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -20,3 +20,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:4
+msgid "Field Layouts"
+msgstr "Saha Yerleşimleri"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:5
+msgid ""
+"WPILib includes the size of the field for current and past games. For "
+"*FIRST*\\ |reg| Robotics Competition games since 2022, it also includes the "
+"position of each AprilTag. Use them to find where a tag is on the field, "
+"instead of typing the numbers into your code."
+msgstr ""
+"WPILib, mevcut ve geçmiş oyunlar için saha boyutunu içerir. 2022'den bu yana"
+" *FIRST*\\ |reg| Robotics Competition oyunları için her AprilTag'in konumunu"
+" da içerir. Sayıları kodunuza elle yazmak yerine, bir etiketin sahada nerede"
+" olduğunu bulmak için bunları kullanın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:7
+msgid ""
+"In 2026, AprilTag layouts (``AprilTagFieldLayout``) were separate from field"
+" layouts. For 2027, they are combined into ``Field``."
+msgstr ""
+"2026'da AprilTag yerleşimleri (``AprilTagFieldLayout``) saha "
+"yerleşimlerinden ayrıydı. 2027 için bunlar ``Field`` içinde birleştirildi."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:10
+msgid "Loading a Field"
+msgstr "Bir Saha Yükleme"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:11
+msgid ""
+"Each field has an entry in the ``Fields`` enum in Java, or ``FieldId`` in "
+"C++ and Python. Some games have more than one entry because the AprilTags "
+"are in slightly different places on the welded field and the AndyMark field."
+" Use the one that matches the field at your event."
+msgstr ""
+"Her sahanın Java'da ``Fields``, C++ ve Python'da ise ``FieldId`` enum'unda "
+"bir girdisi vardır. Bazı oyunların birden fazla girdisi vardır, çünkü "
+"AprilTag'ler kaynaklı sahada ve AndyMark sahasında biraz farklı yerlerdedir."
+" Etkinliğinizdeki sahayla eşleşeni kullanın."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:28
+msgid ""
+"In Java and C++, this is included in every robot project. In Python, add "
+"``robotpy-fields`` to ``requires`` in :doc:`pyproject.toml "
+"</docs/software/python/pyproject_toml>`."
+msgstr ""
+"Java ve C++'ta bu, her robot projesine dahildir. Python'da "
+":doc:`pyproject.toml </docs/software/python/pyproject_toml>` dosyasındaki "
+"``requires`` listesine ``robotpy-fields`` ekleyin."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:30
+msgid ""
+"``getFieldLength()`` and ``getFieldWidth()`` (Java), ``GetLength()`` and "
+"``GetWidth()`` (C++) or ``get_length()`` and ``get_width()`` (Python) return"
+" the size of the field in meters."
+msgstr ""
+"``getFieldLength()`` ve ``getFieldWidth()`` (Java), ``GetLength()`` ve "
+"``GetWidth()`` (C++) veya ``get_length()`` ve ``get_width()`` (Python) "
+"sahanın boyutunu metre cinsinden döndürür."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:33
+msgid "Finding an AprilTag"
+msgstr "Bir AprilTag Bulma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:34
+msgid ""
+"``getTagPose()`` returns the position of the center of a tag. There is no "
+"pose if the field doesn't have a tag with that ID, so check before you use "
+"it:"
+msgstr ""
+"``getTagPose()`` bir etiketin merkezinin konumunu döndürür. Sahada o ID'ye "
+"sahip bir etiket yoksa pose da yoktur; bu yüzden kullanmadan önce kontrol "
+"edin:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:58
+msgid ""
+"Tag positions use WPILib's field coordinates: the origin is at the center of"
+" the field, and +X points toward the blue alliance wall. An angle of 0 means"
+" the tag faces the blue alliance wall. These are the same for both "
+"alliances. See :ref:`docs/software/basic-programming/coordinate-"
+"system:Field-centered origin`."
+msgstr ""
+"Etiket konumları WPILib'in saha koordinatlarını kullanır: orijin sahanın "
+"merkezindedir ve +X mavi ittifak duvarına doğrudur. 0 açısı, etiketin mavi "
+"ittifak duvarına baktığı anlamına gelir. Bunlar her iki ittifak için de "
+"aynıdır. Bkz. :ref:`docs/software/basic-programming/coordinate-system:Field-"
+"centered origin`."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:60
+msgid ""
+"If you use a vision library with its own copy of the field layout, make sure"
+" that it uses the same coordinates."
+msgstr ""
+"Saha yerleşiminin kendi kopyasını barındıran bir görüntü işleme kütüphanesi "
+"kullanıyorsanız, onun da aynı koordinatları kullandığından emin olun."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:63
+msgid "Using Your Own Field Layout"
+msgstr "Kendi Saha Yerleşiminizi Kullanma"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:64
+msgid ""
+"You can also load a field layout from a JSON file, such as one from "
+":doc:`WPIcal </docs/software/wpilib-tools/wpical/index>`. Put the file in "
+"your project's :doc:`deploy directory </docs/software/basic-"
+"programming/deploy-directory>`. This example loads a file named ``practice-"
+"field.json``:"
+msgstr ""
+"Bir saha yerleşimini :doc:`WPIcal </docs/software/wpilib-"
+"tools/wpical/index>` gibi bir araçtan alınan bir JSON dosyasından da "
+"yükleyebilirsiniz. Dosyayı projenizin :doc:`deploy dizinine "
+"</docs/software/basic-programming/deploy-directory>` koyun. Bu örnek "
+"``practice-field.json`` adlı bir dosyayı yükler:"
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/basic-programming/field-layouts.rst:86
+msgid ""
+"Layout files made for 2026 or earlier can't be loaded, and will crash your "
+"robot code. The file format and the field coordinates both changed for 2027."
+" Run the 2027 version of WPIcal to make a new file."
+msgstr ""
+"2026 veya öncesi için hazırlanmış yerleşim dosyaları yüklenemez ve robot "
+"kodunuzu çökertir. 2027 için hem dosya biçimi hem de saha koordinatları "
+"değişti. Yeni bir dosya oluşturmak için WPIcal'ın 2027 sürümünü çalıştırın."

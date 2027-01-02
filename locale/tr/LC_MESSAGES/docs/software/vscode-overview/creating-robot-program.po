@@ -8,16 +8,16 @@
 # ceren oktemer <ceren.oktemer@gmail.com>, 2021
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2021
 # Deniz Şentürk, 2025
-# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026
+# Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 04:01+0000\n"
+"POT-Creation-Date: 2027-01-02 04:02+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
-"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2026\n"
+"Last-Translator: Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2027\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Creating a Robot Program"
 msgstr "Bir Robot Programı Oluşturmak"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:4
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:3
 msgid ""
 "Once everything is installed, we're ready to create a robot program.  WPILib"
 " comes with several templates for robot programs.  Use of these templates is"
@@ -42,11 +42,11 @@ msgstr ""
 "daha deneyimli kullanıcılar kendi robot kodlarını sıfırdan yazmakta "
 "özgürdür."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:7
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:6
 msgid "Choosing a Base Class"
 msgstr "Temel Sınıf Seçimi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:9
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:7
 msgid ""
 "To start a project using one of the WPILib robot program templates, users "
 "must first choose a base class for their robot.  Users subclass these base "
@@ -60,11 +60,11 @@ msgstr ""
 "sınıflarını oluşturmak için bu temel sınıflardan alt sınıf türetir. Temel "
 "sınıf için çeşitli seçenekler vardır:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:12
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:10
 msgid "OpModeRobot"
 msgstr "OpModeRobot"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:14
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:11
 msgid ""
 "Documentation: `Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/OpModeRobot.html>`__"
@@ -76,7 +76,7 @@ msgstr ""
 " - `C++ "
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_op_mode_robot_base.html>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:18
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:15
 msgid ""
 "Source: `Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibj/src/main/java/org/wpilib/framework/OpModeRobot.java>`__"
@@ -88,7 +88,7 @@ msgstr ""
 " - `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibc/src/main/native/include/wpi/framework/OpModeRobot.hpp>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:22
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:19
 msgid ""
 "``OpModeRobot`` is the recommended base class for most users.  It structures"
 " robot code around individual *opmode* classes, one per autonomous routine, "
@@ -108,7 +108,7 @@ msgstr ""
 "sınıfı paylaşılan donanımı ve alt sistemleri tutar; opmode'lar bunları "
 "yapıcıları aracılığıyla alır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:24
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:21
 msgid ""
 "See :doc:`/docs/software/basic-programming/opmodes` for full documentation, "
 "including the opmode lifecycle, multiple opmode selection, and DS "
@@ -117,11 +117,11 @@ msgstr ""
 "Opmode yaşam döngüsü, birden fazla opmode seçimi ve DS entegrasyonu dahil "
 "tam dokümantasyon için bkz. :doc:`/docs/software/basic-programming/opmodes`."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:39
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:36
 msgid "TimedRobot"
 msgstr "TimedRobot"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:41
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:37
 msgid ""
 "Documentation: `Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/TimedRobot.html>`__"
@@ -133,7 +133,7 @@ msgstr ""
 " - `C++ "
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_timed_robot.html>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:45
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:41
 msgid ""
 "Source: `Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibj/src/main/java/org/wpilib/framework/TimedRobot.java>`__"
@@ -145,7 +145,31 @@ msgstr ""
 " - `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibc/src/main/native/cpp/framework/TimedRobot.cpp>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:51
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:45
+msgid ""
+"The :code:`TimedRobot` class is an alternative base class that structures "
+"robot code around a single :code:`Robot` class with :code:`start()`, "
+":code:`periodic()`, and :code:`end()` methods for each mode (autonomous, "
+"teleoperated, utility), which are called by WPILib during the corresponding "
+"robot states. During these calls, your code typically polls each input "
+"device and acts according to the data it receives.  For instance, you would "
+"typically determine the position of the joystick and state of the joystick "
+"buttons on each call and act accordingly.  ``TimedRobot`` programs can use "
+":doc:`Selectable </docs/software/telemetry/selectable>` for autonomous "
+"routine selection via the dashboard."
+msgstr ""
+":code:`TimedRobot` sınıfı, robot kodunu her mod (otonom, teleoperated, "
+"utility) için WPILib tarafından ilgili robot durumlarında çağrılan "
+":code:`start()`, :code:`periodic()` ve :code:`end()` yöntemlerine sahip tek "
+"bir :code:`Robot` sınıfı etrafında yapılandıran alternatif bir temel "
+"sınıftır. Bu çağrılar sırasında kodunuz genellikle her giriş cihazını yoklar"
+" ve aldığı verilere göre hareket eder. Örneğin genellikle her çağrıda "
+"joystick'in konumunu ve joystick düğmelerinin durumunu belirleyip buna göre "
+"hareket edersiniz. ``TimedRobot`` programları, dashboard üzerinden otonom "
+"rutin seçimi için :doc:`Selectable </docs/software/telemetry/selectable>` "
+"kullanabilir."
+
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:47
 msgid ""
 "A `TimedRobot Skeleton` template is available that removes some informative "
 "comments and the autonomous example. You can use this if you're already "
@@ -156,7 +180,7 @@ msgstr ""
 "Skeleton` şablonu mevcuttur. Zaten `TimedRobot` u biliyorsanız bunu "
 "kullanabilirsiniz. Aşağıda gösterilen örnek `TimedRobot Skeleton` içindir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:65
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:61
 msgid ""
 "Periodic methods are called every 20 ms by default. This can be changed by "
 "calling the superclass constructor with the new desired update rate."
@@ -164,7 +188,7 @@ msgstr ""
 "Periyodik yöntemler varsayılan olarak her 20 ms'de bir çağrılır. Bu, istenen"
 " yeni güncelleme oranıyla üst sınıf kurucusunu çağırarak değiştirilebilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:67
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:63
 msgid ""
 "Changing your robot rate can cause some unintended behavior (loop overruns)."
 " Teams can also use `Notifiers "
@@ -177,11 +201,11 @@ msgstr ""
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/system/Notifier.html>`__"
 " da kullanabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:84
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:78
 msgid "Timeslice Robot"
 msgstr "Timeslice Robot"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:86
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:79
 msgid ""
 "Documentation: `Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/TimesliceRobot.html>`__"
@@ -193,7 +217,7 @@ msgstr ""
 " - `C++ "
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_timeslice_robot.html#details>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:90
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:83
 msgid ""
 "Source: `Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibj/src/main/java/org/wpilib/framework/TimesliceRobot.java>`__"
@@ -205,7 +229,7 @@ msgstr ""
 " - `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibc/src/main/native/cpp/framework/TimesliceRobot.cpp>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:94
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:87
 msgid ""
 "The :code:`TimesliceRobot` class extends the :code:`TimedRobot` framework to"
 " provide more control over the scheduling of periodic functions. It allows "
@@ -224,7 +248,7 @@ msgstr ""
 "kontrolü ve robotlarının periyodik işlevlerinin daha tutarlı başlangıç "
 "zamanlarına sahip olmasına ihtiyaç duyan kullanıcılara tavsiye edilmektedir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:96
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:89
 msgid ""
 ":code:`TimesliceRobot` provides the same :code:`start()`, "
 ":code:`periodic()`, and :code:`end()` methods as :code:`TimedRobot`, but "
@@ -240,11 +264,11 @@ msgstr ""
 "da odometri ile kestiricilerin daha isabetli olmasına ve kontrolcü "
 "çıkışlarının daha tutarlı değişmesine yol açabilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:100
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:93
 msgid "RobotBase"
 msgstr "RobotBase"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:102
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:94
 msgid ""
 "Documentation: `Java "
 "<https://github.wpilib.org/allwpilib/docs/2027/java/wpilib.core/org/wpilib/framework/RobotBase.html>`__"
@@ -256,7 +280,7 @@ msgstr ""
 " - `C++ "
 "<https://github.wpilib.org/allwpilib/docs/2027/cpp/classwpi_1_1_robot_base.html>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:106
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:98
 msgid ""
 "Source: `Java "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibj/src/main/java/org/wpilib/framework/RobotBase.java>`__"
@@ -268,7 +292,7 @@ msgstr ""
 " - `C++ "
 "<https://github.com/wpilibsuite/allwpilib/blob/v2027.1-1.0-beta/wpilibc/src/main/native/cpp/framework/RobotBase.cpp>`__"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:110
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:102
 msgid ""
 "The :code:`RobotBase` class is the most minimal base-class offered, and is "
 "generally not recommended for direct use.  No robot control flow is handled "
@@ -282,7 +306,7 @@ msgstr ""
 "yazılmalıdır. Şablon varsayılan olarak farklı çalışma modlarının (teleop, "
 "otomatik vb.) nasıl işleneceğini gösterir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:112
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:104
 msgid ""
 "A ``RobotBase Skeleton`` template is available that offers a blank "
 "``startCompetition()`` method."
@@ -290,11 +314,11 @@ msgstr ""
 "Boş bir ``startCompetition()`` metodu sunan bir ``RobotBase Skeleton`` "
 "şablonu mevcuttur."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:115
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:107
 msgid "Command Robot"
 msgstr "Command Robot-Komut Robotu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:117
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:108
 msgid ""
 "The ``Command Robot`` framework adds to the basic functionality of a ``Timed"
 " Robot`` by automatically polling inputs and converting the raw input data "
@@ -316,7 +340,7 @@ msgstr ""
 "Command Robot çatısının nasıl çalıştığını anlamak için baştan ek zaman "
 "ayırmasını gerektirir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:119
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:110
 msgid ""
 "Teams using ``Command Robot`` should see the :ref:`Command-Based Programming"
 " Tutorial <docs/software/commandbased/index:Command-Based Programming>`."
@@ -325,11 +349,11 @@ msgstr ""
 "Rehberini <docs/software/commandbased/index:Command-Based Programming>` "
 "incelemelidir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:122
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:113
 msgid "Romi"
 msgstr "Romi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:124
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:114
 msgid ""
 "Teams using a :ref:`Romi <docs/romi-robot/index:Getting Started with Romi>` "
 "should use the ``Romi - Timed`` or ``Romi - Command Bot`` template."
@@ -338,11 +362,11 @@ msgstr ""
 "takımlar ``Romi - Timed`` veya ``Romi - Command Bot`` şablonunu "
 "kullanmalıdır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:127
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:117
 msgid "Romi - Timed"
 msgstr "Romi - Zamanlı"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:129
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:118
 msgid ""
 "The ``Romi - Timed`` template provides a ``RomiDrivetrain`` class that "
 "exposes an ``arcadeDrive(double xaxisSpeed, double zaxisRotate)`` method. "
@@ -352,7 +376,7 @@ msgstr ""
 "zaxisRotate)`` yöntemini sunan bir ``RomiDrivetrain`` sınıfı sağlar. Bu "
 "arcadeDrive işlevini beslemek kullanıcıya kalmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:131
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:120
 msgid ""
 "This class also provides functions for retrieving and resetting the Romi's "
 "onboard encoders."
@@ -360,11 +384,11 @@ msgstr ""
 "Bu sınıf ayrıca Romi'nin yerleşik enkoderlerinin alınması ve sıfırlanması "
 "için işlevler de sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:134
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:123
 msgid "Romi - Command Bot"
 msgstr "Romi - Komut Robotu"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:136
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:124
 msgid ""
 "The ``Romi - Command Bot`` template provides a ``RomiDrivetrain`` subsystem "
 "that exposes an ``arcadeDrive(double xaxisSpeed, double zaxisRotate)`` "
@@ -374,7 +398,7 @@ msgstr ""
 "zaxisRotate)`` yöntemini sunan bir ``RomiDrivetrain`` alt sistemi sağlar. Bu"
 " arcadeDrive işlevini beslemek kullanıcıya kalmıştır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:138
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:126
 msgid ""
 "This subsystem also provides functions for retrieving and resetting the "
 "Romi's onboard encoders."
@@ -382,11 +406,11 @@ msgstr ""
 "Bu alt sistem aynı zamanda Romi'nin yerleşik enkoderlerinin alınması ve "
 "sıfırlanması için işlevler de sağlar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:141
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:129
 msgid "Not Using a Base Class"
 msgstr "Temel Sınıf Kullanmama"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:143
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:130
 msgid ""
 "If desired, users can omit a base class entirely and simply write their "
 "program in a :code:`main()` method, as they would for any other program.  "
@@ -401,7 +425,7 @@ msgstr ""
 " - ancak program akışları üzerinde mutlak kontrole sahip olmak isteyenler "
 "için desteklenir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:145
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:132
 msgid ""
 "Users should *not* modify the :code:`main()` method of a robot program "
 "unless they are absolutely sure of what they are doing."
@@ -409,11 +433,11 @@ msgstr ""
 "Kullanıcılar, ne yaptıklarından kesinlikle emin olmadıkları sürece bir robot"
 " programının :code:`main()` yöntemini *değiştirmemelidir*."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:135
 msgid "Creating a New WPILib Project"
 msgstr "Yeni bir WPILib Projesi Oluşturma"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:150
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:136
 msgid ""
 "Once we've decided on a base class, we can create our new robot project.  "
 "Bring up the Visual Studio Code command palette with :kbd:`Ctrl+Shift+P`. "
@@ -428,19 +452,19 @@ msgstr ""
 "görüntüleyecektir. Şimdi :guilabel:`Create a new project` - Yeni bir proje "
 "oluştur komutunu seçiniz:"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:152
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:138
 msgid "Highlights the \"WPILib: Create a new project\" command."
 msgstr "\"WPILib: Create a new project\" komutunu vurgular."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:155
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:141
 msgid "This will bring up the \"WPILib New Project Creator\""
 msgstr "Bu, \"WPILib New Project Creator\" penceresini açacaktır"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:157
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:143
 msgid "The project type selector of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın proje türü seçicisi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:160
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:146
 msgid ""
 "The **Project Type** chooses between an empty template project of one of the"
 " base classes, or a :doc:`WPILib example project </docs/software/examples-"
@@ -460,26 +484,26 @@ msgstr ""
 "</docs/software/commandbased/commands-v3/index>` projeleri için şablonlar "
 "vardır - bu tür robot programı yeni takımlar için şiddetle önerilir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:162
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:172
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:148
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:158
 msgid "After making the selections, click :guilabel:`Next`."
 msgstr "Seçimleri yaptıktan sonra :guilabel:`Next` düğmesine tıklayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:164
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:150
 msgid "This will bring up the language and base selection window."
 msgstr "Bu, dil ve taban seçimi penceresini açacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:166
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:152
 msgid "The language and base page of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın dil ve taban sayfası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:169
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:155
 msgid ""
 "**Language**: This is the language (C++ or Java) that will be used for this "
 "project."
 msgstr "**Language -Dil**: Bu proje için kullanılacak dildir (C++ veya Java)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:170
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:156
 msgid ""
 "**Project Base**: This box is used to select the base class or example to "
 "generate the project from."
@@ -487,21 +511,21 @@ msgstr ""
 "**Project Base**: Bu kutu, projenin üretileceği temel sınıfı veya örneği "
 "seçmek için kullanılır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:174
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:160
 msgid "This will bring up the Project and Configuration window."
 msgstr "Bu, Proje ve Yapılandırma penceresini açacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:176
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:162
 msgid "The project and configuration page of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın proje ve yapılandırma sayfası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:179
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:165
 msgid ""
 "**Base Folder**: This determines the folder in which the robot project will "
 "be located."
 msgstr "**Base Folder**: Robot projesinin bulunacağı klasörü belirler."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:180
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:166
 msgid ""
 "**Project Name**: The name of the robot project.  This also specifies the "
 "name that the project folder will be given if the Create New Folder box is "
@@ -511,7 +535,7 @@ msgstr ""
 "Folder -Yeni Klasör Oluştur kutusu işaretlendiğinde proje klasörünün "
 "verileceği adı da belirtir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:181
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:167
 msgid ""
 "**Create a New Folder**: If this is checked, a new folder will be created to"
 " hold the project within the previously-specified folder.  If it is *not* "
@@ -524,7 +548,7 @@ msgstr ""
 "*not-işaretli değilse *, proje doğrudan önceden belirtilen klasörde yer "
 "alacaktır. Klasör boş değilse ve bu kontrol edilmezse bir hata atılacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:182
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:168
 msgid ""
 "**Team Number**: The team number for the project, which will be used for "
 "package names within the project and to locate the robot when deploying "
@@ -533,7 +557,7 @@ msgstr ""
 "**Team Number -Takım Numarası**: Proje içindeki paket isimleri için ve kodu "
 "yüklerken robotu bulmak için kullanılacak proje takım numarası."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:183
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:169
 msgid ""
 "**Enable Desktop Support**: Enables unit test and simulation support (see "
 ":doc:`/docs/software/wpilib-tools/robot-simulation/introduction`)."
@@ -542,7 +566,7 @@ msgstr ""
 "etkinleştirir (bkz. :doc:`/docs/software/wpilib-tools/robot-"
 "simulation/introduction`)."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:185
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:171
 msgid ""
 "Creating projects on OneDrive is not supported as OneDrive's caching "
 "interferes with the build system. Some Windows installations put the "
@@ -552,21 +576,21 @@ msgstr ""
 "üzerinde proje oluşturmak desteklenmez. Bazı Windows kurulumları Belgeler ve"
 " Masaüstü klasörlerini varsayılan olarak OneDrive'a koyar."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:187
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:173
 msgid "Once all the above have been configured, click :guilabel:`Next`."
 msgstr ""
 "Yukarıdakilerin tümü yapılandırıldıktan sonra :guilabel:`Next` düğmesine "
 "tıklayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:189
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:175
 msgid "This will bring up the Review and Create window."
 msgstr "Bu, Gözden Geçir ve Oluştur penceresini açacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:191
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:177
 msgid "The review and create page of the WPILib New Project Creator"
 msgstr "WPILib New Project Creator'ın gözden geçirme ve oluşturma sayfası"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:194
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:180
 msgid ""
 "Double check all the settings and click :guilabel:`Create Project`. If "
 "anything is not correct, click :guilabel:`Back` and make the necessary "
@@ -576,7 +600,7 @@ msgstr ""
 "tıklayın. Herhangi bir şey doğru değilse :guilabel:`Back` düğmesine tıklayın"
 " ve gerekli düzeltmeleri yapın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:196
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:182
 msgid ""
 "Any errors in project generation will appear in the bottom right-hand corner"
 " of the screen."
@@ -584,11 +608,11 @@ msgstr ""
 "Proje oluşturmadaki herhangi bir hata, ekranın sağ alt köşesinde "
 "görünecektir."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:199
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:185
 msgid "Opening The New Project"
 msgstr "Yeni Projeyi Açmak"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:201
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:186
 msgid ""
 "After successfully creating your project, VS Code will give the option of "
 "opening the project as shown below. We can choose to do that now or later by"
@@ -600,11 +624,11 @@ msgstr ""
 ":kbd:`Ctrl+K` ardından :kbd:`Ctrl+O` (macOS'ta yalnızca :kbd:`Command+O`) "
 "tuşlarına basıp projeyi kaydettiğimiz klasörü seçerek yapabiliriz."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:203
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:188
 msgid "Opening Project pop-up in VS Code"
 msgstr "VS Code'da proje açma açılır penceresi"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:206
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:191
 msgid ""
 "Once opened we will see the project hierarchy on the left. Double clicking "
 "on the file will open that file in the editor."
@@ -612,15 +636,15 @@ msgstr ""
 "Açıldıktan sonra solda proje hiyerarşisini göreceğiz. Dosyaya çift tıklamak "
 "o dosyayı düzenleyicide açacaktır."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:208
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:193
 msgid "Opening a file in the VS Code editor."
 msgstr "VS Code editöründe bir dosyanın açılması."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:212
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:197
 msgid "C++ Configurations (C++ Only)"
 msgstr "C++ Yapılandırmaları (Yalnızca C++)"
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:214
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:198
 msgid ""
 "For C++ projects, there is one more step to set up IntelliSense.  Whenever "
 "we open a project, we should get a pop-up in the bottom right corner asking "
@@ -631,6 +655,6 @@ msgstr ""
 "isteyen bir pencere açmalıyız. IntelliSense'i kurmak için \"Yes-Evet\" i "
 "tıklayın."
 
-#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:216
+#: ../../wpilib-docs/wpilib-docs/source/docs/software/vscode-overview/creating-robot-program.rst:200
 msgid "Choosing \"Yes\" when asked to refresh C++ configurations."
 msgstr "C++ yapılandırmalarını yenileme sorulduğunda \"Yes\" seçeneğini seçme."
